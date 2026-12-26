@@ -1,0 +1,1844 @@
+{
+ "id": "g2-1-51-6",
+ "topic": "Sultanate Central Administration – Sultan, Wazir, Diwans, Nobility, Theory of Kingship",
+ "title": "Provincial and Local Units",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Indian History",
+   "title": "PROVINCE TO VILLAGE",
+   "subtitle": "Local units and officers of the Sultanate",
+   "highlight": [],
+   "say": [
+    "How did the Sultan's government reach a single village?",
+    "It worked through smaller and smaller units, each with its own officers."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 UNITS AND OFFICERS",
+   "heading": "Four levels, one below another",
+   "say": [
+    "Picture four levels, placed one below another.",
+    "At the top was the iqta, which means a province.",
+    "Below it came the shiq, and then the pargana.",
+    "At the base was the village."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "crown",
+     "icon": "fluent-emoji-flat:crown",
+     "x": 170,
+     "y": 270,
+     "width": 170,
+     "height": 170,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "spine",
+     "x": 420,
+     "y": 290,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       700
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "iqta",
+     "x": 560,
+     "y": 270,
+     "width": 1100,
+     "height": 140,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Iqta (province)",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 1110,
+     "y": 412,
+     "width": 0,
+     "height": 50,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       50
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "iqta"
+     },
+     "end": {
+      "id": "shiq"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "shiq",
+     "x": 650,
+     "y": 465,
+     "width": 920,
+     "height": 130,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Shiq",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1110,
+     "y": 597,
+     "width": 0,
+     "height": 50,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       50
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "shiq"
+     },
+     "end": {
+      "id": "par"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "par",
+     "x": 740,
+     "y": 650,
+     "width": 740,
+     "height": 130,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Pargana",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a3",
+     "x": 1110,
+     "y": 782,
+     "width": 0,
+     "height": 50,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       50
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "par"
+     },
+     "end": {
+      "id": "vil"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "vil",
+     "x": 830,
+     "y": 835,
+     "width": 560,
+     "height": 150,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Village",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "houses",
+     "icon": "fluent-emoji-flat:houses",
+     "x": 1560,
+     "y": 830,
+     "width": 170,
+     "height": 170,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "big",
+     "x": 150,
+     "y": 500,
+     "text": "Biggest",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "small",
+     "x": 150,
+     "y": 890,
+     "text": "Smallest",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 UNITS AND OFFICERS",
+   "heading": "Who headed the province and the shiq?",
+   "say": [
+    "The province, or iqta, was held by an officer with three names.",
+    "He was called muqti, wali or iqtadar.",
+    "The shiq was under an officer called the shiqdar."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "iq",
+     "x": 120,
+     "y": 290,
+     "width": 780,
+     "height": 180,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Iqta: the province",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "castle",
+     "icon": "fluent-emoji-flat:castle",
+     "x": 400,
+     "y": 500,
+     "width": 220,
+     "height": 220,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "m1",
+     "x": 110,
+     "y": 780,
+     "width": 240,
+     "height": 120,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Muqti",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "m2",
+     "x": 390,
+     "y": 780,
+     "width": 240,
+     "height": 120,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Wali",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "m3",
+     "x": 670,
+     "y": 780,
+     "width": 260,
+     "height": 120,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Iqtadar",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "l1",
+     "x": 510,
+     "y": 722,
+     "width": 260,
+     "height": 56,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -260,
+       56
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "end": {
+      "id": "m1"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "l2",
+     "x": 510,
+     "y": 722,
+     "width": 0,
+     "height": 56,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       56
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "end": {
+      "id": "m2"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "l3",
+     "x": 510,
+     "y": 722,
+     "width": 290,
+     "height": 56,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       290,
+       56
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "end": {
+      "id": "m3"
+     }
+    },
+    {
+     "type": "line",
+     "id": "div",
+     "x": 990,
+     "y": 280,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       700
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 2,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "sh",
+     "x": 1100,
+     "y": 290,
+     "width": 700,
+     "height": 180,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Shiq",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "s1",
+     "x": 1450,
+     "y": 472,
+     "width": 0,
+     "height": 286,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       286
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "sh"
+     },
+     "end": {
+      "id": "sd"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "sd",
+     "x": 1180,
+     "y": 760,
+     "width": 540,
+     "height": 160,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Shiqdar",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "scroll",
+     "icon": "fluent-emoji-flat:scroll",
+     "x": 1550,
+     "y": 530,
+     "width": 180,
+     "height": 180,
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 UNITS AND OFFICERS",
+   "heading": "The pargana",
+   "say": [
+    "Next comes the pargana.",
+    "Here the amil was in charge of revenue collection.",
+    "Along with the amil, there was the chaudhri."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "pg",
+     "x": 610,
+     "y": 270,
+     "width": 700,
+     "height": 160,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Pargana",
+      "fontSize": 60,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "map",
+     "icon": "fluent-emoji-flat:houses",
+     "x": 1460,
+     "y": 260,
+     "width": 180,
+     "height": 180,
+     "step": 0
+    },
+    {
+     "type": "arrow",
+     "id": "p1",
+     "x": 760,
+     "y": 432,
+     "width": 290,
+     "height": 196,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -290,
+       196
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "pg"
+     },
+     "end": {
+      "id": "amil"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "amil",
+     "x": 180,
+     "y": 630,
+     "width": 580,
+     "height": 160,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Amil",
+      "fontSize": 60,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "rc",
+     "x": 250,
+     "y": 830,
+     "text": "Revenue collection",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "coin",
+     "icon": "fluent-emoji-flat:coin",
+     "x": 180,
+     "y": 890,
+     "width": 120,
+     "height": 120,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "bag",
+     "icon": "fluent-emoji-flat:money-bag",
+     "x": 660,
+     "y": 890,
+     "width": 120,
+     "height": 120,
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "p2",
+     "x": 1160,
+     "y": 432,
+     "width": 290,
+     "height": 196,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       290,
+       196
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "pg"
+     },
+     "end": {
+      "id": "ch"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "ch",
+     "x": 1160,
+     "y": 630,
+     "width": 580,
+     "height": 160,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Chaudhri",
+      "fontSize": 60,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "and",
+     "x": 790,
+     "y": 710,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       340,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "plus",
+     "x": 935,
+     "y": 640,
+     "text": "+",
+     "fontSize": 60,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 THE VILLAGE",
+   "heading": "Officers of the village",
+   "say": [
+    "Now step into the village itself.",
+    "The headman was called the muqaddam or chaudhari.",
+    "The page also names the khot among the village officers.",
+    "The accounts were kept by the patwari."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "h1",
+     "icon": "fluent-emoji-flat:hut",
+     "x": 150,
+     "y": 300,
+     "width": 220,
+     "height": 220,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "h2",
+     "icon": "fluent-emoji-flat:house-with-garden",
+     "x": 850,
+     "y": 270,
+     "width": 220,
+     "height": 220,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "h3",
+     "icon": "fluent-emoji-flat:hut",
+     "x": 1550,
+     "y": 300,
+     "width": 220,
+     "height": 220,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "ground",
+     "x": 100,
+     "y": 540,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       330,
+       -20
+      ],
+      [
+       700,
+       10
+      ],
+      [
+       1100,
+       -15
+      ],
+      [
+       1450,
+       10
+      ],
+      [
+       1720,
+       -5
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "vt",
+     "x": 760,
+     "y": 570,
+     "width": 400,
+     "height": 100,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Village",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "hm",
+     "x": 100,
+     "y": 760,
+     "width": 600,
+     "height": 200,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Muqaddam / chaudhari",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "hmt",
+     "x": 290,
+     "y": 690,
+     "text": "Headman",
+     "fontSize": 42,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "kh",
+     "x": 790,
+     "y": 760,
+     "width": 340,
+     "height": 200,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Khot",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "pw",
+     "x": 1220,
+     "y": 760,
+     "width": 580,
+     "height": 200,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Patwari",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "acc",
+     "x": 1390,
+     "y": 690,
+     "text": "Accountant",
+     "fontSize": 42,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    },
+    {
+     "type": "image",
+     "id": "ledger",
+     "icon": "fluent-emoji-flat:ledger",
+     "x": 1650,
+     "y": 560,
+     "width": 140,
+     "height": 140,
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 THE VILLAGE",
+   "heading": "The chaudhari stood higher too",
+   "say": [
+    "Remember the chaudhari for one more reason.",
+    "He was the leading rural land revenue official above the village.",
+    "So his role could reach beyond one village."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "v1",
+     "x": 160,
+     "y": 790,
+     "width": 400,
+     "height": 170,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Village",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "v2",
+     "x": 760,
+     "y": 790,
+     "width": 400,
+     "height": 170,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Village",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "v3",
+     "x": 1360,
+     "y": 790,
+     "width": 400,
+     "height": 170,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Village",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "cd",
+     "x": 610,
+     "y": 290,
+     "width": 700,
+     "height": 190,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Chaudhari",
+      "fontSize": 60,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "lead",
+     "x": 620,
+     "y": 520,
+     "text": "Leading rural land revenue official",
+     "fontSize": 38,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "level",
+     "x": 100,
+     "y": 660,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1720,
+       0
+      ]
+     ],
+     "strokeColor": "#a5d8ff",
+     "strokeWidth": 2,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "above",
+     "x": 110,
+     "y": 600,
+     "text": "Above the village",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "sheaf",
+     "icon": "fluent-emoji-flat:sheaf-of-rice",
+     "x": 1420,
+     "y": 300,
+     "width": 200,
+     "height": 200,
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "r1",
+     "x": 660,
+     "y": 482,
+     "width": 300,
+     "height": 305,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -300,
+       305
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "cd"
+     },
+     "end": {
+      "id": "v1"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "r2",
+     "x": 960,
+     "y": 580,
+     "width": 0,
+     "height": 207,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       207
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "end": {
+      "id": "v2"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "r3",
+     "x": 1260,
+     "y": 482,
+     "width": 300,
+     "height": 305,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       300,
+       305
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "cd"
+     },
+     "end": {
+      "id": "v3"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 REVENUE AND REFORM",
+   "heading": "Who collected kharaj?",
+   "say": [
+    "Three groups of rural chiefs mattered for revenue.",
+    "These were the khots, muqaddams and chaudharis.",
+    "They collected kharaj for the state."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "rural",
+     "x": 150,
+     "y": 270,
+     "text": "Rural chiefs",
+     "fontSize": 48,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "farmer",
+     "icon": "fluent-emoji-flat:farmer",
+     "x": 1500,
+     "y": 830,
+     "width": 160,
+     "height": 160,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "k",
+     "x": 120,
+     "y": 360,
+     "width": 520,
+     "height": 150,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Khots",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "m",
+     "x": 120,
+     "y": 580,
+     "width": 520,
+     "height": 150,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Muqaddams",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "c",
+     "x": 120,
+     "y": 800,
+     "width": 520,
+     "height": 150,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Chaudharis",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "st",
+     "x": 1350,
+     "y": 490,
+     "width": 450,
+     "height": 330,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "label": {
+      "text": "State",
+      "fontSize": 64,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "k1",
+     "x": 642,
+     "y": 435,
+     "width": 715,
+     "height": 160,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       715,
+       160
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "k"
+     },
+     "end": {
+      "id": "st"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "k2",
+     "x": 642,
+     "y": 655,
+     "width": 705,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       705,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "m"
+     },
+     "end": {
+      "id": "st"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "k3",
+     "x": 642,
+     "y": 875,
+     "width": 715,
+     "height": 160,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       715,
+       -160
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "c"
+     },
+     "end": {
+      "id": "st"
+     }
+    },
+    {
+     "type": "text",
+     "id": "kh",
+     "x": 880,
+     "y": 590,
+     "text": "Kharaj",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "bag",
+     "icon": "fluent-emoji-flat:money-bag",
+     "x": 1480,
+     "y": 290,
+     "width": 180,
+     "height": 180,
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 REVENUE AND REFORM",
+   "heading": "Alauddin's action",
+   "say": [
+    "These chiefs had also enjoyed privileges and cesses.",
+    "Alauddin ended both of them."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "grp",
+     "x": 660,
+     "y": 260,
+     "width": 600,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Khots, muqaddams",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "chd",
+     "x": 830,
+     "y": 430,
+     "text": "and chaudharis",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "pv",
+     "x": 220,
+     "y": 560,
+     "width": 560,
+     "height": 200,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Privileges",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "cs",
+     "x": 1140,
+     "y": 560,
+     "width": 560,
+     "height": 200,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Cesses",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "coin",
+     "icon": "fluent-emoji-flat:coin",
+     "x": 1330,
+     "y": 790,
+     "width": 160,
+     "height": 160,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "crown",
+     "icon": "fluent-emoji-flat:crown",
+     "x": 420,
+     "y": 790,
+     "width": 160,
+     "height": 160,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "x1",
+     "x": 210,
+     "y": 550,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       580,
+       220
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 8,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "x2",
+     "x": 210,
+     "y": 770,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       580,
+       -220
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 8,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "x3",
+     "x": 1130,
+     "y": 550,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       580,
+       220
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 8,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "x4",
+     "x": 1130,
+     "y": 770,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       580,
+       -220
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 8,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "al",
+     "x": 710,
+     "y": 850,
+     "width": 500,
+     "height": 140,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Alauddin ended them",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 REVENUE AND REFORM",
+   "heading": "Recap: unit and officer",
+   "say": [
+    "Let us match each unit with its officer.",
+    "Iqta goes with muqti, wali or iqtadar, and shiq with shiqdar.",
+    "Pargana goes with amil and chaudhri.",
+    "The village had its headman, khot and patwari."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "u",
+     "x": 260,
+     "y": 260,
+     "text": "Unit",
+     "fontSize": 52,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "o",
+     "x": 1120,
+     "y": 260,
+     "text": "Officer",
+     "fontSize": 52,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "head",
+     "x": 150,
+     "y": 345,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1620,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "mid",
+     "x": 700,
+     "y": 260,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       740
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 2,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "u1",
+     "x": 170,
+     "y": 375,
+     "width": 440,
+     "height": 120,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Iqta",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "o1",
+     "x": 820,
+     "y": 375,
+     "width": 920,
+     "height": 120,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Muqti / wali / iqtadar",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "u2",
+     "x": 170,
+     "y": 530,
+     "width": 440,
+     "height": 120,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Shiq",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "o2",
+     "x": 820,
+     "y": 530,
+     "width": 920,
+     "height": 120,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Shiqdar",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "u3",
+     "x": 170,
+     "y": 685,
+     "width": 440,
+     "height": 120,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Pargana",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "o3",
+     "x": 820,
+     "y": 685,
+     "width": 920,
+     "height": 120,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Amil and chaudhri",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "u4",
+     "x": 170,
+     "y": 840,
+     "width": 440,
+     "height": 120,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Village",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "o4",
+     "x": 820,
+     "y": 840,
+     "width": 920,
+     "height": 120,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Headman, khot, patwari",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "FOUR LEVELS",
+   "subtitle": "Iqta, shiq, pargana, village",
+   "say": [
+    "A government is only as close as its last officer.",
+    "Keep the four levels in order, and the officers will follow."
+   ]
+  }
+ ]
+}
