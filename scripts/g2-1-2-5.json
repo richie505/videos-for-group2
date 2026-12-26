@@ -1,0 +1,2626 @@
+{
+ "id": "g2-1-2-5",
+ "topic": "Ivc Town Planning – Grid Layout, Citadel and Lower Town, Drainage, Great Bath, Granaries",
+ "title": "Granaries and Other Public Buildings",
+ "scenes": [
+  {
+   "kicker": "Indian History",
+   "title": "GRANARIES AND HALLS",
+   "subtitle": "Public buildings of the Harappan cities",
+   "highlight": [],
+   "say": [
+    "Picture one building almost forty six metres long, linked with stored grain.",
+    "Let us explore the granaries and public buildings of the Indus Valley Civilisation."
+   ],
+   "kind": "title"
+  },
+  {
+   "chapter": "01 GRAIN STORES",
+   "heading": "Why build granaries?",
+   "say": [
+    "Granaries stored the surplus produced by the farms.",
+    "These cereals were probably collected as tax."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "sheaf",
+     "icon": "fluent-emoji-flat:sheaf-of-rice",
+     "x": 140,
+     "y": 430,
+     "width": 240,
+     "height": 240,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t_farm",
+     "x": 190,
+     "y": 700,
+     "text": "Farms",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 420,
+     "y": 550,
+     "width": 250,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       250,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "sur",
+     "x": 690,
+     "y": 430,
+     "width": 400,
+     "height": 240,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "Farm surplus",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1110,
+     "y": 550,
+     "width": 250,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       250,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "roof",
+     "x": 1390,
+     "y": 430,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       200,
+       -140
+      ],
+      [
+       400,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "store",
+     "x": 1420,
+     "y": 430,
+     "width": 340,
+     "height": 270,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Granary",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t_tax",
+     "x": 500,
+     "y": 860,
+     "text": "Cereals probably taken as tax",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a3",
+     "x": 890,
+     "y": 840,
+     "width": 0,
+     "height": -150,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -150
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 1,
+     "end": {
+      "id": "sur"
+     }
+    }
+   ],
+   "kind": "draw"
+  },
+  {
+   "chapter": "01 GRAIN STORES",
+   "heading": "The Great Granary",
+   "say": [
+    "The Great Granary stood on the citadel, the raised part of the city.",
+    "It was the largest building of all.",
+    "It measured 45.71 metres by 15.23 metres.",
+    "Remember that it belongs to Mohenjodaro."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "mound",
+     "x": 240,
+     "y": 720,
+     "width": 1440,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Citadel",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "gg",
+     "x": 400,
+     "y": 450,
+     "width": 1120,
+     "height": 270,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Great Granary",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "roof",
+     "x": 370,
+     "y": 450,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       590,
+       -110
+      ],
+      [
+       1180,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t_big",
+     "x": 100,
+     "y": 270,
+     "text": "The largest building",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "abig",
+     "x": 420,
+     "y": 340,
+     "width": 200,
+     "height": 90,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       200,
+       90
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 1,
+     "end": {
+      "id": "gg"
+     }
+    },
+    {
+     "type": "line",
+     "id": "dimw",
+     "x": 400,
+     "y": 915,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1120,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "d1",
+     "x": 400,
+     "y": 895,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       40
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "d2",
+     "x": 1520,
+     "y": 895,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       40
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t_len",
+     "x": 870,
+     "y": 940,
+     "text": "45.71 m",
+     "fontSize": 56,
+     "strokeColor": "#8ce99a",
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "dimh",
+     "x": 1580,
+     "y": 450,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       270
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "d3",
+     "x": 1560,
+     "y": 450,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       40,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "d4",
+     "x": 1560,
+     "y": 720,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       40,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t_wid",
+     "x": 1610,
+     "y": 560,
+     "text": "15.23 m",
+     "fontSize": 48,
+     "strokeColor": "#8ce99a",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t_site",
+     "x": 1420,
+     "y": 270,
+     "text": "Mohenjodaro",
+     "fontSize": 56,
+     "strokeColor": "#ffa94d",
+     "step": 3
+    },
+    {
+     "type": "image",
+     "id": "sh",
+     "icon": "fluent-emoji-flat:sheaf-of-rice",
+     "x": 150,
+     "y": 560,
+     "width": 140,
+     "height": 140,
+     "step": 3
+    }
+   ],
+   "kind": "draw"
+  },
+  {
+   "chapter": "01 GRAIN STORES",
+   "heading": "Twelve rooms near the river",
+   "say": [
+    "Harappa had its own granary.",
+    "It had twelve rooms, arranged in two rows of six.",
+    "It stood near the river Ravi."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "t_h",
+     "x": 120,
+     "y": 270,
+     "text": "Harappa granary",
+     "fontSize": 56,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "r00",
+     "x": 140,
+     "y": 390,
+     "width": 185,
+     "height": 200,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "1",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r01",
+     "x": 355,
+     "y": 390,
+     "width": 185,
+     "height": 200,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "2",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r02",
+     "x": 570,
+     "y": 390,
+     "width": 185,
+     "height": 200,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "3",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r03",
+     "x": 785,
+     "y": 390,
+     "width": 185,
+     "height": 200,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "4",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r04",
+     "x": 1000,
+     "y": 390,
+     "width": 185,
+     "height": 200,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "5",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r05",
+     "x": 1215,
+     "y": 390,
+     "width": 185,
+     "height": 200,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "6",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r10",
+     "x": 140,
+     "y": 660,
+     "width": 185,
+     "height": 200,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "7",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r11",
+     "x": 355,
+     "y": 660,
+     "width": 185,
+     "height": 200,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "8",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r12",
+     "x": 570,
+     "y": 660,
+     "width": 185,
+     "height": 200,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "9",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r13",
+     "x": 785,
+     "y": 660,
+     "width": 185,
+     "height": 200,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "10",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r14",
+     "x": 1000,
+     "y": 660,
+     "width": 185,
+     "height": 200,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "11",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r15",
+     "x": 1215,
+     "y": 660,
+     "width": 185,
+     "height": 200,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "12",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t_rows",
+     "x": 420,
+     "y": 920,
+     "text": "Two rows of six = 12 rooms",
+     "fontSize": 52,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "river",
+     "x": 1620,
+     "y": 280,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       70,
+       130
+      ],
+      [
+       -10,
+       260
+      ],
+      [
+       80,
+       400
+      ],
+      [
+       10,
+       540
+      ],
+      [
+       90,
+       720
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 8,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "river2",
+     "x": 1680,
+     "y": 280,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       70,
+       130
+      ],
+      [
+       -10,
+       260
+      ],
+      [
+       80,
+       400
+      ],
+      [
+       10,
+       540
+      ],
+      [
+       90,
+       720
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t_ravi",
+     "x": 1320,
+     "y": 270,
+     "text": "River Ravi",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 1440,
+     "y": 640,
+     "width": 150,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       150,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 2
+    }
+   ],
+   "kind": "draw"
+  },
+  {
+   "chapter": "01 GRAIN STORES",
+   "heading": "Granaries and a warehouse",
+   "say": [
+    "Other granaries are found at Kalibangan and Rakhigarhi.",
+    "Lothal had a warehouse built on a raised platform.",
+    "This warehouse stood beside the dock.",
+    "Seal impressions were found there."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "t_o",
+     "x": 140,
+     "y": 270,
+     "text": "Other granaries",
+     "fontSize": 52,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "k",
+     "x": 140,
+     "y": 380,
+     "width": 480,
+     "height": 200,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "Kalibangan",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "rk",
+     "x": 140,
+     "y": 660,
+     "width": 480,
+     "height": 200,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "Rakhigarhi",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t_l",
+     "x": 920,
+     "y": 270,
+     "text": "Lothal warehouse",
+     "fontSize": 52,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "plat",
+     "x": 800,
+     "y": 760,
+     "width": 640,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Raised platform",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "wh",
+     "x": 870,
+     "y": 500,
+     "width": 500,
+     "height": 260,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Warehouse",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "roof",
+     "x": 850,
+     "y": 500,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       270,
+       -120
+      ],
+      [
+       540,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "dock",
+     "x": 1500,
+     "y": 760,
+     "width": 340,
+     "height": 200,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Dock",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "ship",
+     "icon": "fluent-emoji-flat:ship",
+     "x": 1570,
+     "y": 560,
+     "width": 190,
+     "height": 190,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "water",
+     "x": 1500,
+     "y": 985,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       60,
+       -20
+      ],
+      [
+       120,
+       0
+      ],
+      [
+       180,
+       -20
+      ],
+      [
+       240,
+       0
+      ],
+      [
+       300,
+       -20
+      ],
+      [
+       340,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "si",
+     "x": 870,
+     "y": 910,
+     "width": 500,
+     "height": 100,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "label": {
+      "text": "Seal impressions",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 1120,
+     "y": 905,
+     "width": 0,
+     "height": -30,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -30
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "si"
+     },
+     "end": {
+      "id": "plat"
+     }
+    }
+   ],
+   "kind": "draw"
+  },
+  {
+   "chapter": "02 PUBLIC BUILDINGS",
+   "heading": "Hall and college",
+   "say": [
+    "Mohenjodaro also had a pillared assembly hall.",
+    "It had twenty pillars, standing in four rows.",
+    "The same city had a college of priests."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "t_m",
+     "x": 140,
+     "y": 265,
+     "text": "Mohenjodaro",
+     "fontSize": 56,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "hall",
+     "x": 120,
+     "y": 360,
+     "width": 1000,
+     "height": 560,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "t_hall",
+     "x": 300,
+     "y": 945,
+     "text": "Pillared assembly hall",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "p00",
+     "x": 210,
+     "y": 420,
+     "width": 90,
+     "height": 70,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "p01",
+     "x": 390,
+     "y": 420,
+     "width": 90,
+     "height": 70,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "p02",
+     "x": 570,
+     "y": 420,
+     "width": 90,
+     "height": 70,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "p03",
+     "x": 750,
+     "y": 420,
+     "width": 90,
+     "height": 70,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "p04",
+     "x": 930,
+     "y": 420,
+     "width": 90,
+     "height": 70,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "p10",
+     "x": 210,
+     "y": 545,
+     "width": 90,
+     "height": 70,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "p11",
+     "x": 390,
+     "y": 545,
+     "width": 90,
+     "height": 70,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "p12",
+     "x": 570,
+     "y": 545,
+     "width": 90,
+     "height": 70,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "p13",
+     "x": 750,
+     "y": 545,
+     "width": 90,
+     "height": 70,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "p14",
+     "x": 930,
+     "y": 545,
+     "width": 90,
+     "height": 70,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "p20",
+     "x": 210,
+     "y": 670,
+     "width": 90,
+     "height": 70,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "p21",
+     "x": 390,
+     "y": 670,
+     "width": 90,
+     "height": 70,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "p22",
+     "x": 570,
+     "y": 670,
+     "width": 90,
+     "height": 70,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "p23",
+     "x": 750,
+     "y": 670,
+     "width": 90,
+     "height": 70,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "p24",
+     "x": 930,
+     "y": 670,
+     "width": 90,
+     "height": 70,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "p30",
+     "x": 210,
+     "y": 795,
+     "width": 90,
+     "height": 70,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "p31",
+     "x": 390,
+     "y": 795,
+     "width": 90,
+     "height": 70,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "p32",
+     "x": 570,
+     "y": 795,
+     "width": 90,
+     "height": 70,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "p33",
+     "x": 750,
+     "y": 795,
+     "width": 90,
+     "height": 70,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "p34",
+     "x": 930,
+     "y": 795,
+     "width": 90,
+     "height": 70,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t_20",
+     "x": 1160,
+     "y": 620,
+     "text": "20 pillars",
+     "fontSize": 44,
+     "strokeColor": "#8ce99a",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t_44",
+     "x": 1160,
+     "y": 690,
+     "text": "in 4 rows",
+     "fontSize": 44,
+     "strokeColor": "#8ce99a",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "roof",
+     "x": 1380,
+     "y": 540,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       220,
+       -160
+      ],
+      [
+       440,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "col",
+     "x": 1410,
+     "y": 540,
+     "width": 380,
+     "height": 320,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "door",
+     "x": 1555,
+     "y": 720,
+     "width": 90,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "t_col",
+     "x": 1360,
+     "y": 900,
+     "text": "College of priests",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    }
+   ],
+   "kind": "draw"
+  },
+  {
+   "chapter": "02 PUBLIC BUILDINGS",
+   "heading": "Where fire altars burned",
+   "say": [
+    "Fire altars are another important group of structures.",
+    "Kalibangan had seven of them.",
+    "Lothal, Banawali and Rakhigarhi had fire altars too."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "t_f",
+     "x": 720,
+     "y": 270,
+     "text": "Fire altars",
+     "fontSize": 64,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "kbf",
+     "icon": "fluent-emoji-flat:fire",
+     "x": 880,
+     "y": 390,
+     "width": 160,
+     "height": 160,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "kb",
+     "x": 670,
+     "y": 560,
+     "width": 580,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Kalibangan",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t_7",
+     "x": 1300,
+     "y": 570,
+     "text": "Seven altars",
+     "fontSize": 52,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "lof",
+     "icon": "fluent-emoji-flat:fire",
+     "x": 290,
+     "y": 720,
+     "width": 160,
+     "height": 160,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "lo",
+     "x": 140,
+     "y": 890,
+     "width": 460,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Lothal",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "baf",
+     "icon": "fluent-emoji-flat:fire",
+     "x": 880,
+     "y": 720,
+     "width": 160,
+     "height": 160,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "ba",
+     "x": 730,
+     "y": 890,
+     "width": 460,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Banawali",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "raf",
+     "icon": "fluent-emoji-flat:fire",
+     "x": 1470,
+     "y": 720,
+     "width": 160,
+     "height": 160,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "ra",
+     "x": 1320,
+     "y": 890,
+     "width": 460,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Rakhigarhi",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ],
+   "kind": "draw"
+  },
+  {
+   "chapter": "03 FINDS BY SITE",
+   "heading": "What Harappa gave us",
+   "say": [
+    "Now match finds with sites, starting with Harappa and its Cemetery H.",
+    "Harappa also has the R thirty seven cemetery and a coffin burial.",
+    "Wheat and barley were found in a wooden mortar.",
+    "Dice and a unicorn seal also come from Harappa."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "h",
+     "x": 710,
+     "y": 540,
+     "width": 500,
+     "height": 200,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "Harappa",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "cem",
+     "x": 120,
+     "y": 290,
+     "width": 520,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Cemetery H",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 740,
+     "y": 560,
+     "width": -180,
+     "height": -120,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -180,
+       -120
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 0,
+     "start": {
+      "id": "h"
+     },
+     "end": {
+      "id": "cem"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r37",
+     "x": 1280,
+     "y": 290,
+     "width": 520,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Cemetery R-37",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "cof",
+     "icon": "fluent-emoji-flat:coffin",
+     "x": 1600,
+     "y": 460,
+     "width": 170,
+     "height": 170,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t_cof",
+     "x": 1280,
+     "y": 520,
+     "text": "Coffin burial",
+     "fontSize": 40,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1180,
+     "y": 560,
+     "width": 170,
+     "height": -120,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       170,
+       -120
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "h"
+     },
+     "end": {
+      "id": "r37"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "mor",
+     "x": 100,
+     "y": 700,
+     "width": 620,
+     "height": 170,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Wheat and barley",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t_mor",
+     "x": 170,
+     "y": 900,
+     "text": "in a wooden mortar",
+     "fontSize": 42,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "sh",
+     "icon": "fluent-emoji-flat:sheaf-of-rice",
+     "x": 250,
+     "y": 500,
+     "width": 160,
+     "height": 160,
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "a3",
+     "x": 750,
+     "y": 700,
+     "width": -60,
+     "height": 40,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -60,
+       40
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "h"
+     },
+     "end": {
+      "id": "mor"
+     }
+    },
+    {
+     "type": "image",
+     "id": "die",
+     "icon": "fluent-emoji-flat:game-die",
+     "x": 850,
+     "y": 820,
+     "width": 170,
+     "height": 170,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "t_die",
+     "x": 1050,
+     "y": 890,
+     "text": "Dice",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "uni",
+     "x": 1280,
+     "y": 720,
+     "width": 520,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Unicorn seal",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "u",
+     "icon": "fluent-emoji-flat:unicorn",
+     "x": 1620,
+     "y": 890,
+     "width": 120,
+     "height": 120,
+     "step": 3
+    },
+    {
+     "type": "arrow",
+     "id": "a4",
+     "x": 1180,
+     "y": 690,
+     "width": 120,
+     "height": 60,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       120,
+       60
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "h"
+     },
+     "end": {
+      "id": "uni"
+     }
+    }
+   ],
+   "kind": "draw"
+  },
+  {
+   "chapter": "03 FINDS BY SITE",
+   "heading": "Three more site clues",
+   "say": [
+    "Lothal is known for its dockyard.",
+    "Surkotada is known for horse bones.",
+    "Daimabad is known for a bronze chariot."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "c1",
+     "x": 120,
+     "y": 330,
+     "width": 500,
+     "height": 640,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "c1a",
+     "x": 220,
+     "y": 690,
+     "text": "Dockyard",
+     "fontSize": 52,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "c1l",
+     "x": 180,
+     "y": 790,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       380,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "c1b",
+     "x": 220,
+     "y": 840,
+     "text": "Lothal",
+     "fontSize": 52,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "anc",
+     "icon": "fluent-emoji-flat:anchor",
+     "x": 250,
+     "y": 390,
+     "width": 240,
+     "height": 240,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "c2",
+     "x": 710,
+     "y": 330,
+     "width": 500,
+     "height": 640,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "c2a",
+     "x": 810,
+     "y": 690,
+     "text": "Horse bones",
+     "fontSize": 52,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "c2l",
+     "x": 770,
+     "y": 790,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       380,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "c2b",
+     "x": 810,
+     "y": 840,
+     "text": "Surkotada",
+     "fontSize": 52,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "hor",
+     "icon": "fluent-emoji-flat:horse",
+     "x": 840,
+     "y": 390,
+     "width": 240,
+     "height": 240,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "c3",
+     "x": 1300,
+     "y": 330,
+     "width": 500,
+     "height": 640,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "c3a",
+     "x": 1400,
+     "y": 690,
+     "text": "Chariot",
+     "fontSize": 52,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "c3l",
+     "x": 1360,
+     "y": 790,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       380,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "c3b",
+     "x": 1400,
+     "y": 840,
+     "text": "Daimabad",
+     "fontSize": 52,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "wh",
+     "x": 1450,
+     "y": 400,
+     "width": 220,
+     "height": 220,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "hub",
+     "x": 1535,
+     "y": 485,
+     "width": 50,
+     "height": 50,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "sp1",
+     "x": 1560,
+     "y": 400,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       220
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "sp2",
+     "x": 1450,
+     "y": 510,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       220,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "pole",
+     "x": 1670,
+     "y": 510,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       100,
+       -70
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 6,
+     "step": 2
+    }
+   ],
+   "kind": "draw"
+  },
+  {
+   "chapter": "03 FINDS BY SITE",
+   "heading": "Do not mix these two",
+   "say": [
+    "For the exam, keep two granaries apart.",
+    "The Great Granary points to Mohenjodaro.",
+    "The granary with two rows of six points to Harappa."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "q",
+     "x": 760,
+     "y": 270,
+     "width": 400,
+     "height": 160,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "Which city?",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "big",
+     "x": 160,
+     "y": 560,
+     "width": 640,
+     "height": 250,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Great Granary",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t_m",
+     "x": 290,
+     "y": 880,
+     "text": "Mohenjodaro",
+     "fontSize": 60,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 790,
+     "y": 400,
+     "width": -240,
+     "height": 140,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -240,
+       140
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "q"
+     },
+     "end": {
+      "id": "big"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "g00",
+     "x": 1120,
+     "y": 560,
+     "width": 90,
+     "height": 115,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "g01",
+     "x": 1225,
+     "y": 560,
+     "width": 90,
+     "height": 115,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "g02",
+     "x": 1330,
+     "y": 560,
+     "width": 90,
+     "height": 115,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "g03",
+     "x": 1435,
+     "y": 560,
+     "width": 90,
+     "height": 115,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "g04",
+     "x": 1540,
+     "y": 560,
+     "width": 90,
+     "height": 115,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "g05",
+     "x": 1645,
+     "y": 560,
+     "width": 90,
+     "height": 115,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "g10",
+     "x": 1120,
+     "y": 695,
+     "width": 90,
+     "height": 115,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "g11",
+     "x": 1225,
+     "y": 695,
+     "width": 90,
+     "height": 115,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "g12",
+     "x": 1330,
+     "y": 695,
+     "width": 90,
+     "height": 115,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "g13",
+     "x": 1435,
+     "y": 695,
+     "width": 90,
+     "height": 115,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "g14",
+     "x": 1540,
+     "y": 695,
+     "width": 90,
+     "height": 115,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "g15",
+     "x": 1645,
+     "y": 695,
+     "width": 90,
+     "height": 115,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "t_two",
+     "x": 1220,
+     "y": 850,
+     "text": "Two rows of six",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t_h",
+     "x": 1320,
+     "y": 930,
+     "text": "Harappa",
+     "fontSize": 60,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1130,
+     "y": 400,
+     "width": 190,
+     "height": 140,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       190,
+       140
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "q"
+     },
+     "end": {
+      "id": "g02"
+     }
+    }
+   ],
+   "kind": "draw"
+  },
+  {
+   "title": "STORED WEALTH",
+   "subtitle": "Granaries, halls, altars and finds",
+   "say": [
+    "Granaries show that farm surplus was gathered and stored.",
+    "As you revise, link every building and find with its site."
+   ],
+   "kind": "closing"
+  }
+ ]
+}
