@@ -1,0 +1,2469 @@
+{
+ "id": "g2-1-51-4",
+ "topic": "Sultanate Central Administration – Sultan, Wazir, Diwans, Nobility, Theory of Kingship",
+ "title": "The Iqta System",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Indian History",
+   "title": "THE IQTA SYSTEM",
+   "subtitle": "Land revenue in place of salary",
+   "highlight": [],
+   "say": [
+    "Imagine an officer who gets no salary from the Sultan.",
+    "Instead, he gets the revenue of a whole territory. This was the iqta."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 WHAT IS IQTA",
+   "heading": "Revenue, not ownership",
+   "say": [
+    "Iqta means the revenue of a territory assigned to an officer.",
+    "It was given in lieu of salary.",
+    "It did not give him ownership of the land.",
+    "The holder was called the iqtadar or muqti.",
+    "He was the wali of a province."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "i1",
+     "icon": "fluent-emoji-flat:sheaf-of-rice",
+     "x": 130,
+     "y": 330,
+     "width": 220,
+     "height": 220,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t0",
+     "x": 130,
+     "y": 580,
+     "text": "Territory",
+     "fontSize": 44,
+     "strokeColor": "#8ce99a",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "rev",
+     "x": 500,
+     "y": 360,
+     "width": 420,
+     "height": 150,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Revenue",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 0
+    },
+    {
+     "type": "arrow",
+     "id": "a0",
+     "x": 370,
+     "y": 435,
+     "width": 110,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       110,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "off",
+     "x": 1360,
+     "y": 360,
+     "width": 420,
+     "height": 150,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Officer",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 920,
+     "y": 435,
+     "width": 440,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       440,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "rev"
+     },
+     "end": {
+      "id": "off"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t1",
+     "x": 990,
+     "y": 370,
+     "text": "in lieu of salary",
+     "fontSize": 36,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "own",
+     "x": 500,
+     "y": 640,
+     "width": 420,
+     "height": 150,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Land ownership",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "x1",
+     "x": 530,
+     "y": 650,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       360,
+       130
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 6,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "x2",
+     "x": 890,
+     "y": 650,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -360,
+       130
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 6,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t2",
+     "x": 560,
+     "y": 830,
+     "text": "Not given to him",
+     "fontSize": 38,
+     "strokeColor": "#ff8787",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "hold",
+     "x": 1360,
+     "y": 640,
+     "width": 420,
+     "height": 150,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Iqtadar / Muqti",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 3
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1570,
+     "y": 510,
+     "width": 0,
+     "height": 130,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       130
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "off"
+     },
+     "end": {
+      "id": "hold"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t4",
+     "x": 1400,
+     "y": 840,
+     "text": "Wali of a province",
+     "fontSize": 38,
+     "strokeColor": "#ffd43b",
+     "step": 4
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 WHAT IS IQTA",
+   "heading": "Where did the iqta come from?",
+   "say": [
+    "The iqta began as an Arabic institution of the Caliphate.",
+    "Land revenue went to officers for limited periods.",
+    "Nizam-ul-Mulk Tusi described it in his book, the Siyasatnama.",
+    "So it was a foreign Turkish import into India.",
+    "It was not an ancient Indian institution."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "i1",
+     "icon": "fluent-emoji-flat:mosque",
+     "x": 150,
+     "y": 330,
+     "width": 230,
+     "height": 230,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "cal",
+     "x": 100,
+     "y": 600,
+     "width": 440,
+     "height": 140,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Arabic Caliphate",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "lim",
+     "x": 100,
+     "y": 830,
+     "width": 440,
+     "height": 130,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Limited periods",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a0",
+     "x": 320,
+     "y": 740,
+     "width": 0,
+     "height": 90,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       90
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "cal"
+     },
+     "end": {
+      "id": "lim"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i2",
+     "icon": "fluent-emoji-flat:scroll",
+     "x": 840,
+     "y": 330,
+     "width": 230,
+     "height": 230,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t1",
+     "x": 780,
+     "y": 590,
+     "text": "Siyasatnama",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t2",
+     "x": 760,
+     "y": 670,
+     "text": "Nizam-ul-Mulk Tusi",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "ind",
+     "x": 1340,
+     "y": 600,
+     "width": 440,
+     "height": 140,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "India",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 3
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 540,
+     "y": 670,
+     "width": 800,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       800,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "cal"
+     },
+     "end": {
+      "id": "ind"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t3",
+     "x": 800,
+     "y": 780,
+     "text": "Turkish import",
+     "fontSize": 44,
+     "strokeColor": "#ffa94d",
+     "step": 3
+    },
+    {
+     "type": "image",
+     "id": "i3",
+     "icon": "fluent-emoji-flat:classical-building",
+     "x": 1445,
+     "y": 330,
+     "width": 230,
+     "height": 230,
+     "step": 4
+    },
+    {
+     "type": "rectangle",
+     "id": "anc",
+     "x": 1340,
+     "y": 830,
+     "width": 440,
+     "height": 130,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Not ancient Indian",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 4
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 WHAT IS IQTA",
+   "heading": "The first iqta, then a system",
+   "say": [
+    "The first iqta in India was Hansi.",
+    "Muhammad Ghori granted it to Qutbuddin Aibak.",
+    "Later, Iltutmish introduced the iqta as a systematic institution.",
+    "He gave iqtas to his Turkish officers."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "i1",
+     "icon": "fluent-emoji-flat:castle",
+     "x": 180,
+     "y": 320,
+     "width": 250,
+     "height": 250,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "han",
+     "x": 100,
+     "y": 620,
+     "width": 420,
+     "height": 150,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Hansi",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t0",
+     "x": 150,
+     "y": 810,
+     "text": "First iqta in India",
+     "fontSize": 36,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "gho",
+     "x": 760,
+     "y": 300,
+     "width": 480,
+     "height": 130,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Muhammad Ghori",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "aib",
+     "x": 760,
+     "y": 620,
+     "width": 480,
+     "height": 150,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Qutbuddin Aibak",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a0",
+     "x": 1000,
+     "y": 430,
+     "width": 0,
+     "height": 190,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       190
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "gho"
+     },
+     "end": {
+      "id": "aib"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 520,
+     "y": 695,
+     "width": 240,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       240,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "han"
+     },
+     "end": {
+      "id": "aib"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i2",
+     "icon": "fluent-emoji-flat:crown",
+     "x": 1460,
+     "y": 290,
+     "width": 180,
+     "height": 180,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "ilt",
+     "x": 1360,
+     "y": 500,
+     "width": 400,
+     "height": 130,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Iltutmish",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t1",
+     "x": 1400,
+     "y": 660,
+     "text": "Made it a system",
+     "fontSize": 36,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "tur",
+     "x": 1360,
+     "y": 840,
+     "width": 400,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Turkish officers",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 3
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1560,
+     "y": 710,
+     "width": 0,
+     "height": 130,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       130
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 THE MUQTI",
+   "heading": "Duties of the muqti",
+   "say": [
+    "The muqti had to collect the revenue.",
+    "He had to maintain troops from it.",
+    "He kept law and order.",
+    "He also paid his men.",
+    "He then sent the surplus to the treasury."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "muq",
+     "x": 740,
+     "y": 540,
+     "width": 440,
+     "height": 180,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Muqti",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "col",
+     "x": 100,
+     "y": 300,
+     "width": 460,
+     "height": 140,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Collect revenue",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "i1",
+     "icon": "fluent-emoji-flat:coin",
+     "x": 620,
+     "y": 280,
+     "width": 150,
+     "height": 150,
+     "step": 0
+    },
+    {
+     "type": "arrow",
+     "id": "a0",
+     "x": 780,
+     "y": 575,
+     "width": 260,
+     "height": 135,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -260,
+       -135
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 0,
+     "start": {
+      "id": "muq"
+     },
+     "end": {
+      "id": "col"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "tro",
+     "x": 1360,
+     "y": 300,
+     "width": 460,
+     "height": 140,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Maintain troops",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "i2",
+     "icon": "fluent-emoji-flat:crossed-swords",
+     "x": 1150,
+     "y": 280,
+     "width": 150,
+     "height": 150,
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 1140,
+     "y": 575,
+     "width": 260,
+     "height": 135,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       260,
+       -135
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "muq"
+     },
+     "end": {
+      "id": "tro"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "law",
+     "x": 100,
+     "y": 640,
+     "width": 460,
+     "height": 140,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Law and order",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 740,
+     "y": 640,
+     "width": 180,
+     "height": 60,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -180,
+       60
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "muq"
+     },
+     "end": {
+      "id": "law"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "pay",
+     "x": 1360,
+     "y": 640,
+     "width": 460,
+     "height": 140,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Pay his men",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 3
+    },
+    {
+     "type": "arrow",
+     "id": "a3",
+     "x": 1180,
+     "y": 640,
+     "width": 180,
+     "height": 60,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       180,
+       60
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "muq"
+     },
+     "end": {
+      "id": "pay"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "tre",
+     "x": 710,
+     "y": 860,
+     "width": 500,
+     "height": 140,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Sultan's treasury",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 4
+    },
+    {
+     "type": "arrow",
+     "id": "a4",
+     "x": 960,
+     "y": 720,
+     "width": 0,
+     "height": 140,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       140
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 4,
+     "start": {
+      "id": "muq"
+     },
+     "end": {
+      "id": "tre"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t4",
+     "x": 1010,
+     "y": 770,
+     "text": "surplus",
+     "fontSize": 36,
+     "strokeColor": "#ffd43b",
+     "step": 4
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 THE MUQTI",
+   "heading": "Fawazil: the surplus",
+   "say": [
+    "This surplus was called fawazil.",
+    "It was the excess left after salary and troops.",
+    "The iqtadar paid this excess to the exchequer.",
+    "So the revenue was not deposited directly in the Sultan's treasury."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "tot",
+     "x": 100,
+     "y": 500,
+     "width": 420,
+     "height": 200,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Revenue",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t0",
+     "x": 140,
+     "y": 340,
+     "text": "Fawazil = surplus",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "sal",
+     "x": 760,
+     "y": 300,
+     "width": 440,
+     "height": 140,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Salary",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "trp",
+     "x": 760,
+     "y": 520,
+     "width": 440,
+     "height": 140,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Troops",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "faw",
+     "x": 760,
+     "y": 800,
+     "width": 440,
+     "height": 150,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Fawazil",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a0",
+     "x": 520,
+     "y": 540,
+     "width": 240,
+     "height": 170,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       240,
+       -170
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "tot"
+     },
+     "end": {
+      "id": "sal"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 520,
+     "y": 600,
+     "width": 240,
+     "height": 10,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       240,
+       -10
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "tot"
+     },
+     "end": {
+      "id": "trp"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 520,
+     "y": 660,
+     "width": 240,
+     "height": 215,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       240,
+       215
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "tot"
+     },
+     "end": {
+      "id": "faw"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i1",
+     "icon": "fluent-emoji-flat:classical-building",
+     "x": 1500,
+     "y": 520,
+     "width": 250,
+     "height": 250,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "exc",
+     "x": 1420,
+     "y": 800,
+     "width": 400,
+     "height": 150,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Exchequer",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "a3",
+     "x": 1200,
+     "y": 875,
+     "width": 220,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       220,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "faw"
+     },
+     "end": {
+      "id": "exc"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t3",
+     "x": 1340,
+     "y": 300,
+     "text": "Not straight to",
+     "fontSize": 42,
+     "strokeColor": "#ff8787",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "t4",
+     "x": 1340,
+     "y": 370,
+     "text": "Sultan's treasury",
+     "fontSize": 42,
+     "strokeColor": "#ff8787",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 THE MUQTI",
+   "heading": "A military administration",
+   "say": [
+    "The country was parcelled out as iqtas among military leaders.",
+    "So early Turkish administration was essentially military."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "m0",
+     "x": 150,
+     "y": 320,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       500,
+       -40
+      ],
+      [
+       880,
+       30
+      ],
+      [
+       900,
+       420
+      ],
+      [
+       520,
+       600
+      ],
+      [
+       60,
+       540
+      ],
+      [
+       -40,
+       250
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "m1",
+     "x": 460,
+     "y": 305,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       40,
+       250
+      ],
+      [
+       -30,
+       590
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "m2",
+     "x": 110,
+     "y": 590,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       390,
+       -30
+      ],
+      [
+       935,
+       20
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "i1",
+     "icon": "fluent-emoji-flat:shield",
+     "x": 230,
+     "y": 390,
+     "width": 150,
+     "height": 150,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "i2",
+     "icon": "fluent-emoji-flat:crossed-swords",
+     "x": 680,
+     "y": 390,
+     "width": 150,
+     "height": 150,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "i3",
+     "icon": "fluent-emoji-flat:military-helmet",
+     "x": 230,
+     "y": 660,
+     "width": 150,
+     "height": 150,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "i4",
+     "icon": "fluent-emoji-flat:horse",
+     "x": 680,
+     "y": 660,
+     "width": 150,
+     "height": 150,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t0",
+     "x": 330,
+     "y": 950,
+     "text": "Iqtas to military leaders",
+     "fontSize": 40,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "i5",
+     "icon": "fluent-emoji-flat:castle",
+     "x": 1370,
+     "y": 330,
+     "width": 250,
+     "height": 250,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "mil",
+     "x": 1240,
+     "y": 660,
+     "width": 540,
+     "height": 200,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Essentially military",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a0",
+     "x": 1070,
+     "y": 760,
+     "width": 160,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       160,
+       0
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 1
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 SULTANS",
+   "heading": "Iltutmish and Balban",
+   "say": [
+    "Iltutmish organised the iqta system.",
+    "Balban tried to take back the iqtas of old soldiers.",
+    "He also used auditors, called khwajas, to check the muqtis."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "road",
+     "x": 100,
+     "y": 900,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       400,
+       -30
+      ],
+      [
+       900,
+       20
+      ],
+      [
+       1300,
+       -30
+      ],
+      [
+       1720,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 6,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "i1",
+     "icon": "fluent-emoji-flat:crown",
+     "x": 330,
+     "y": 320,
+     "width": 180,
+     "height": 180,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "ilt",
+     "x": 200,
+     "y": 560,
+     "width": 440,
+     "height": 140,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Iltutmish",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t0",
+     "x": 230,
+     "y": 740,
+     "text": "Organised it",
+     "fontSize": 40,
+     "strokeColor": "#8ce99a",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "bal",
+     "x": 800,
+     "y": 300,
+     "width": 400,
+     "height": 140,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Balban",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "old",
+     "x": 800,
+     "y": 620,
+     "width": 400,
+     "height": 160,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Old soldiers",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a0",
+     "x": 1000,
+     "y": 440,
+     "width": 0,
+     "height": 180,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       180
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "bal"
+     },
+     "end": {
+      "id": "old"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t1",
+     "x": 1030,
+     "y": 510,
+     "text": "resume iqtas",
+     "fontSize": 36,
+     "strokeColor": "#ff8787",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "i2",
+     "icon": "fluent-emoji-flat:magnifying-glass-tilted-left",
+     "x": 1500,
+     "y": 280,
+     "width": 180,
+     "height": 180,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "khw",
+     "x": 1420,
+     "y": 540,
+     "width": 380,
+     "height": 140,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Khwajas",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t2",
+     "x": 1430,
+     "y": 720,
+     "text": "Check muqtis",
+     "fontSize": 40,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 SULTANS",
+   "heading": "Alauddin and MBT: strict control",
+   "say": [
+    "Alauddin and Muhammad bin Tughlaq kept strict control.",
+    "Income was assessed and accountants were appointed.",
+    "Payment was made in cash.",
+    "They also enlarged the khalisa, or crown land.",
+    "Milk, idrarat and waqf lands were taken back."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "ala",
+     "x": 680,
+     "y": 280,
+     "width": 560,
+     "height": 150,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Alauddin and MBT",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "i1",
+     "icon": "fluent-emoji-flat:ledger",
+     "x": 180,
+     "y": 480,
+     "width": 200,
+     "height": 200,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "inc",
+     "x": 100,
+     "y": 730,
+     "width": 400,
+     "height": 130,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Income assessed",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "acc",
+     "x": 100,
+     "y": 890,
+     "width": 400,
+     "height": 120,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Accountants",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a0",
+     "x": 670,
+     "y": 355,
+     "width": 370,
+     "height": 115,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -370,
+       115
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "i2",
+     "icon": "fluent-emoji-flat:money-bag",
+     "x": 860,
+     "y": 510,
+     "width": 200,
+     "height": 200,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "cash",
+     "x": 760,
+     "y": 760,
+     "width": 400,
+     "height": 130,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Cash pay",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 960,
+     "y": 430,
+     "width": 0,
+     "height": 70,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       70
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "kha",
+     "x": 1360,
+     "y": 520,
+     "width": 440,
+     "height": 160,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Khalisa grows",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 3
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1200,
+     "y": 400,
+     "width": 260,
+     "height": 120,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       260,
+       120
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "ala"
+     },
+     "end": {
+      "id": "kha"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "mil",
+     "x": 1300,
+     "y": 850,
+     "width": 160,
+     "height": 110,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Milk",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 4
+    },
+    {
+     "type": "rectangle",
+     "id": "idr",
+     "x": 1480,
+     "y": 850,
+     "width": 180,
+     "height": 110,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Idrarat",
+      "fontSize": 32,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 4
+    },
+    {
+     "type": "rectangle",
+     "id": "waq",
+     "x": 1680,
+     "y": 850,
+     "width": 160,
+     "height": 110,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Waqf",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 4
+    },
+    {
+     "type": "arrow",
+     "id": "a3",
+     "x": 1580,
+     "y": 840,
+     "width": 0,
+     "height": 160,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -160
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 4,
+     "end": {
+      "id": "kha"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 SULTANS",
+   "heading": "Firoz: control relaxed",
+   "say": [
+    "Firoz Tughlaq relaxed this control.",
+    "Iqtas became hereditary.",
+    "He also revived the jagir.",
+    "As a result, the efficiency of the army fell."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "fir",
+     "x": 120,
+     "y": 330,
+     "width": 460,
+     "height": 150,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Firoz",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t0",
+     "x": 150,
+     "y": 520,
+     "text": "Control relaxed",
+     "fontSize": 44,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "fat",
+     "x": 800,
+     "y": 330,
+     "width": 320,
+     "height": 130,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Father",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "son",
+     "x": 800,
+     "y": 620,
+     "width": 320,
+     "height": 130,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Son",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a0",
+     "x": 960,
+     "y": 460,
+     "width": 0,
+     "height": 160,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       160
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "fat"
+     },
+     "end": {
+      "id": "son"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t1",
+     "x": 1000,
+     "y": 515,
+     "text": "hereditary",
+     "fontSize": 40,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "i1",
+     "icon": "fluent-emoji-flat:scroll",
+     "x": 1450,
+     "y": 320,
+     "width": 210,
+     "height": 210,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "jag",
+     "x": 1360,
+     "y": 580,
+     "width": 400,
+     "height": 140,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Jagir revived",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "i2",
+     "icon": "fluent-emoji-flat:shield",
+     "x": 400,
+     "y": 720,
+     "width": 200,
+     "height": 200,
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "eff",
+     "x": 800,
+     "y": 850,
+     "width": 700,
+     "height": 140,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Army efficiency fell",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 3
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 1700,
+     "y": 770,
+     "width": 0,
+     "height": 190,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       190
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 LEGACY",
+   "heading": "Transfer and later legacy",
+   "say": [
+    "Until Firoz, iqtas were transferable.",
+    "Muqtis were rotated every three to four years.",
+    "The iqta is the ancestor of the Mughal jagir and mansab system."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "p1",
+     "x": 100,
+     "y": 330,
+     "width": 380,
+     "height": 140,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Iqta A",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "p2",
+     "x": 800,
+     "y": 330,
+     "width": 380,
+     "height": 140,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Iqta B",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t0",
+     "x": 120,
+     "y": 520,
+     "text": "Transferable till Firoz",
+     "fontSize": 40,
+     "strokeColor": "#74c0fc",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "mu",
+     "x": 460,
+     "y": 640,
+     "width": 360,
+     "height": 130,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Muqti moves",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a0",
+     "x": 480,
+     "y": 400,
+     "width": 320,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       320,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "p1"
+     },
+     "end": {
+      "id": "p2"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i1",
+     "icon": "fluent-emoji-flat:repeat-button",
+     "x": 1380,
+     "y": 310,
+     "width": 200,
+     "height": 200,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t1",
+     "x": 1340,
+     "y": 540,
+     "text": "Every 3-4 years",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "iq",
+     "x": 150,
+     "y": 850,
+     "width": 360,
+     "height": 140,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Iqta",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "mug",
+     "x": 1100,
+     "y": 850,
+     "width": 660,
+     "height": 140,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Mughal jagir and mansab",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 510,
+     "y": 920,
+     "width": 590,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       590,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "iq"
+     },
+     "end": {
+      "id": "mug"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t2",
+     "x": 680,
+     "y": 850,
+     "text": "ancestor of",
+     "fontSize": 36,
+     "strokeColor": "#8ce99a",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "IQTA",
+   "subtitle": "Revenue for service, not ownership",
+   "say": [
+    "The iqta paid officers through revenue, not through ownership of land.",
+    "Its story shows how control could tighten under one Sultan and loosen under another."
+   ]
+  }
+ ]
+}
