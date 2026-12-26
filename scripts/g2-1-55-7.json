@@ -1,0 +1,1343 @@
+{
+ "id": "g2-1-55-7",
+ "topic": "Sources for Medieval India - Persian Chronicles, Inscriptions, Travellers' Accounts",
+ "title": "Using the Sources – Bias and Cross-checking",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Medieval India",
+   "title": "BIAS AND CROSS-CHECKING",
+   "subtitle": "Using the sources with care",
+   "highlight": [],
+   "say": [
+    "How many times was Warangal invaded?",
+    "One group of sources counts eight, while another counts only five."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 READ WITH CARE",
+   "say": [
+    "Travellers and other foreigners have left us their own accounts.",
+    "These foreign accounts supplement what Indian texts tell us.",
+    "But we must not accept them on their own.",
+    "We have to cross-verify them with inscriptions and archaeology."
+   ],
+   "heading": "Foreign accounts",
+   "elements": [
+    {
+     "type": "image",
+     "id": "ship",
+     "icon": "fluent-emoji-flat:ship",
+     "x": 130,
+     "y": 300,
+     "width": 230,
+     "height": 230,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "foreign",
+     "x": 80,
+     "y": 560,
+     "width": 420,
+     "height": 170,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Foreign accounts",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "indian",
+     "x": 80,
+     "y": 830,
+     "width": 420,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Indian texts",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "sup",
+     "x": 290,
+     "y": 735,
+     "width": 0,
+     "height": 90,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       90
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "foreign"
+     },
+     "end": {
+      "id": "indian"
+     }
+    },
+    {
+     "type": "text",
+     "id": "supt",
+     "x": 320,
+     "y": 760,
+     "text": "supplement",
+     "fontSize": 36,
+     "strokeColor": "#8ce99a",
+     "step": 1
+    },
+    {
+     "type": "diamond",
+     "id": "check",
+     "x": 700,
+     "y": 470,
+     "width": 480,
+     "height": 340,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "label": {
+      "text": "Cross-verify",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "in",
+     "x": 505,
+     "y": 645,
+     "width": 195,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       195,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "foreign"
+     },
+     "end": {
+      "id": "check"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "insc",
+     "x": 1400,
+     "y": 340,
+     "width": 400,
+     "height": 200,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Inscriptions",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "scroll",
+     "icon": "fluent-emoji-flat:scroll",
+     "x": 1200,
+     "y": 300,
+     "width": 160,
+     "height": 160,
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "arch",
+     "x": 1400,
+     "y": 760,
+     "width": 400,
+     "height": 200,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Archaeology",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "glass",
+     "icon": "fluent-emoji-flat:magnifying-glass-tilted-left",
+     "x": 1200,
+     "y": 820,
+     "width": 160,
+     "height": 160,
+     "step": 3
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 1110,
+     "y": 570,
+     "width": 290,
+     "height": -130,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       290,
+       -130
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "check"
+     },
+     "end": {
+      "id": "insc"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1110,
+     "y": 710,
+     "width": 290,
+     "height": 150,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       290,
+       150
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "check"
+     },
+     "end": {
+      "id": "arch"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 READ WITH CARE",
+   "say": [
+    "Court chroniclers carry another problem, which is bias.",
+    "They often wrote in the hope of rewards.",
+    "So their writing glorified the patron who supported them.",
+    "Read their praise as praise, not as plain proof."
+   ],
+   "heading": "Court bias",
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "chron",
+     "x": 100,
+     "y": 520,
+     "width": 420,
+     "height": 240,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "Chronicler",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "pen",
+     "icon": "fluent-emoji-flat:fountain-pen",
+     "x": 210,
+     "y": 300,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "patron",
+     "x": 1380,
+     "y": 520,
+     "width": 420,
+     "height": 240,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Royal patron",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "crown",
+     "icon": "fluent-emoji-flat:crown",
+     "x": 1490,
+     "y": 300,
+     "width": 200,
+     "height": 200,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "coin",
+     "icon": "fluent-emoji-flat:coin",
+     "x": 870,
+     "y": 370,
+     "width": 180,
+     "height": 180,
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "rew",
+     "x": 1380,
+     "y": 580,
+     "width": -860,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -860,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "patron"
+     },
+     "end": {
+      "id": "chron"
+     }
+    },
+    {
+     "type": "text",
+     "id": "rewt",
+     "x": 870,
+     "y": 560,
+     "text": "rewards",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "praise",
+     "x": 520,
+     "y": 710,
+     "width": 860,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       860,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "chron"
+     },
+     "end": {
+      "id": "patron"
+     }
+    },
+    {
+     "type": "text",
+     "id": "prt",
+     "x": 800,
+     "y": 730,
+     "text": "glorifying praise",
+     "fontSize": 44,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "warn",
+     "x": 520,
+     "y": 860,
+     "width": 880,
+     "height": 140,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Praise is not plain proof",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "glass",
+     "icon": "fluent-emoji-flat:magnifying-glass-tilted-right",
+     "x": 300,
+     "y": 840,
+     "width": 170,
+     "height": 170,
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 TWO WRITERS",
+   "say": [
+    "Amir Khusrau was the court poet of Alauddin.",
+    "He went with Malik Kafur on the Warangal campaign of thirteen ten.",
+    "So he was close to the events, and also close to the court."
+   ],
+   "heading": "Amir Khusrau",
+   "elements": [
+    {
+     "type": "image",
+     "id": "crown",
+     "icon": "fluent-emoji-flat:crown",
+     "x": 150,
+     "y": 290,
+     "width": 190,
+     "height": 190,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "ala",
+     "x": 80,
+     "y": 520,
+     "width": 360,
+     "height": 160,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Alauddin",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "ak",
+     "x": 640,
+     "y": 460,
+     "width": 460,
+     "height": 280,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "Amir Khusrau",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "serve",
+     "x": 640,
+     "y": 600,
+     "width": -200,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -200,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 0,
+     "start": {
+      "id": "ak"
+     },
+     "end": {
+      "id": "ala"
+     }
+    },
+    {
+     "type": "text",
+     "id": "cp",
+     "x": 660,
+     "y": 390,
+     "text": "court poet",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "war",
+     "x": 1420,
+     "y": 480,
+     "width": 380,
+     "height": 240,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Warangal",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "castle",
+     "icon": "fluent-emoji-flat:castle",
+     "x": 1500,
+     "y": 270,
+     "width": 200,
+     "height": 200,
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "march",
+     "x": 1100,
+     "y": 600,
+     "width": 320,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       320,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "ak"
+     },
+     "end": {
+      "id": "war"
+     }
+    },
+    {
+     "type": "text",
+     "id": "yr",
+     "x": 1180,
+     "y": 520,
+     "text": "1310",
+     "fontSize": 52,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "horse",
+     "icon": "fluent-emoji-flat:horse",
+     "x": 1170,
+     "y": 640,
+     "width": 180,
+     "height": 180,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "mk",
+     "x": 1070,
+     "y": 830,
+     "text": "with Malik Kafur",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "near",
+     "x": 80,
+     "y": 880,
+     "width": 780,
+     "height": 130,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Near the events",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "court",
+     "x": 1020,
+     "y": 880,
+     "width": 780,
+     "height": 130,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Near the court",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "plus",
+     "x": 915,
+     "y": 910,
+     "text": "+",
+     "fontSize": 60,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 TWO WRITERS",
+   "say": [
+    "Barani is another writer we must read with care.",
+    "He held an orthodox Sunni view.",
+    "He also put forward a theory of kingship.",
+    "His outlook shaped how he saw kings and their rule."
+   ],
+   "heading": "Barani",
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "barani",
+     "x": 760,
+     "y": 520,
+     "width": 400,
+     "height": 250,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "Barani",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "books",
+     "icon": "fluent-emoji-flat:books",
+     "x": 850,
+     "y": 285,
+     "width": 210,
+     "height": 210,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "sunni",
+     "x": 80,
+     "y": 540,
+     "width": 480,
+     "height": 210,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Orthodox Sunni view",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 760,
+     "y": 645,
+     "width": -200,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -200,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "barani"
+     },
+     "end": {
+      "id": "sunni"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "king",
+     "x": 1360,
+     "y": 540,
+     "width": 440,
+     "height": 210,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Theory of kingship",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1160,
+     "y": 645,
+     "width": 200,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       200,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "barani"
+     },
+     "end": {
+      "id": "king"
+     }
+    },
+    {
+     "type": "image",
+     "id": "crown",
+     "icon": "fluent-emoji-flat:crown",
+     "x": 1490,
+     "y": 320,
+     "width": 180,
+     "height": 180,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "lens",
+     "x": 520,
+     "y": 870,
+     "width": 880,
+     "height": 140,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "His view colours his account",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a3",
+     "x": 960,
+     "y": 770,
+     "width": 0,
+     "height": 100,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       100
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "barani"
+     },
+     "end": {
+      "id": "lens"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 COUNT WARANGAL",
+   "say": [
+    "Now compare two groups of sources on the invasions of Warangal.",
+    "Telugu sources count eight invasions.",
+    "These include Pratapa Charitra, Vilasa and Kaluvacheru.",
+    "Muslim sources count only five invasions.",
+    "These are the accounts of Amir Khusrau and Wassaf."
+   ],
+   "heading": "Invasions of Warangal",
+   "elements": [
+    {
+     "type": "line",
+     "id": "base",
+     "x": 150,
+     "y": 880,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1620,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "castle",
+     "icon": "fluent-emoji-flat:castle",
+     "x": 870,
+     "y": 260,
+     "width": 180,
+     "height": 180,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "tel",
+     "x": 280,
+     "y": 400,
+     "width": 400,
+     "height": 480,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "t8",
+     "x": 440,
+     "y": 290,
+     "text": "8",
+     "fontSize": 72,
+     "strokeColor": "#8ce99a",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "tl",
+     "x": 300,
+     "y": 905,
+     "text": "Telugu sources",
+     "fontSize": 46,
+     "strokeColor": "#8ce99a",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "s1",
+     "x": 325,
+     "y": 470,
+     "text": "Pratapa Charitra",
+     "fontSize": 38,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "s2",
+     "x": 420,
+     "y": 600,
+     "text": "Vilasa",
+     "fontSize": 42,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "s3",
+     "x": 370,
+     "y": 730,
+     "text": "Kaluvacheru",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "mus",
+     "x": 1240,
+     "y": 580,
+     "width": 400,
+     "height": 300,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "t5",
+     "x": 1400,
+     "y": 470,
+     "text": "5",
+     "fontSize": 72,
+     "strokeColor": "#ffa94d",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "ml",
+     "x": 1260,
+     "y": 905,
+     "text": "Muslim sources",
+     "fontSize": 46,
+     "strokeColor": "#ffa94d",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "m1",
+     "x": 1320,
+     "y": 650,
+     "text": "Amir Khusrau",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "m2",
+     "x": 1375,
+     "y": 770,
+     "text": "Wassaf",
+     "fontSize": 42,
+     "strokeColor": "#f1f3f5",
+     "step": 4
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 COUNT WARANGAL",
+   "say": [
+    "The two counts differ by three.",
+    "A careful student does not pick a number without thinking.",
+    "We note who wrote each account and whom they served.",
+    "Then we test it against inscriptions and archaeology."
+   ],
+   "heading": "Why cross-check",
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "eight",
+     "x": 120,
+     "y": 330,
+     "width": 300,
+     "height": 220,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "8",
+      "fontSize": 72,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "five",
+     "x": 1500,
+     "y": 330,
+     "width": 300,
+     "height": 220,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "5",
+      "fontSize": 72,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "diff",
+     "x": 790,
+     "y": 300,
+     "text": "Gap of 3",
+     "fontSize": 72,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "scale",
+     "icon": "fluent-emoji-flat:balance-scale",
+     "x": 830,
+     "y": 420,
+     "width": 260,
+     "height": 260,
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "l",
+     "x": 420,
+     "y": 470,
+     "width": 390,
+     "height": 70,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       390,
+       70
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "eight"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "r",
+     "x": 1500,
+     "y": 470,
+     "width": -390,
+     "height": 70,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -390,
+       70
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "five"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "who",
+     "x": 160,
+     "y": 760,
+     "width": 480,
+     "height": 200,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Who wrote it?",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "whom",
+     "x": 720,
+     "y": 760,
+     "width": 480,
+     "height": 200,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Whom did they serve?",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "test",
+     "x": 1280,
+     "y": 760,
+     "width": 520,
+     "height": 200,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Test with evidence",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "n1",
+     "x": 640,
+     "y": 860,
+     "width": 80,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       80,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "who"
+     },
+     "end": {
+      "id": "whom"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "n2",
+     "x": 1200,
+     "y": 860,
+     "width": 80,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       80,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "whom"
+     },
+     "end": {
+      "id": "test"
+     }
+    },
+    {
+     "type": "image",
+     "id": "glass",
+     "icon": "fluent-emoji-flat:magnifying-glass-tilted-left",
+     "x": 1180,
+     "y": 560,
+     "width": 170,
+     "height": 170,
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "CROSS-CHECK",
+   "subtitle": "Every source has a point of view",
+   "say": [
+    "Every writer stood somewhere, and that place shaped the story.",
+    "So listen to each source, and then check it against another."
+   ]
+  }
+ ]
+}

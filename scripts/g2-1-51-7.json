@@ -1,0 +1,1793 @@
+{
+ "id": "g2-1-51-7",
+ "topic": "Sultanate Central Administration – Sultan, Wazir, Diwans, Nobility, Theory of Kingship",
+ "title": "Land Assignments, Post and Intelligence",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Indian History",
+   "title": "LAND, POST AND SPIES",
+   "subtitle": "How the Sultanate ran its territory",
+   "highlight": [],
+   "say": [
+    "Land assignments, post and intelligence in the Sultanate.",
+    "Who got the revenue, and how did news travel?"
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 LAND AND REVENUE",
+   "heading": "Fruit, delivered on foot",
+   "say": [
+    "Picture fruits from Khurasan on their way to India.",
+    "Very often, it was runners on foot who brought them.",
+    "To run such a system, the state needed land, revenue and information."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "khur",
+     "x": 120,
+     "y": 520,
+     "width": 420,
+     "height": 200,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Khurasan",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "mel",
+     "icon": "fluent-emoji-flat:melon",
+     "x": 170,
+     "y": 300,
+     "width": 180,
+     "height": 180,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "grp",
+     "icon": "fluent-emoji-flat:grapes",
+     "x": 370,
+     "y": 300,
+     "width": 180,
+     "height": 180,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "ind",
+     "x": 1380,
+     "y": 520,
+     "width": 420,
+     "height": 200,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "India",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "road",
+     "x": 560,
+     "y": 660,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       200,
+       40
+      ],
+      [
+       400,
+       -20
+      ],
+      [
+       600,
+       40
+      ],
+      [
+       800,
+       -40
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "run1",
+     "icon": "fluent-emoji-flat:man-running",
+     "x": 660,
+     "y": 420,
+     "width": 170,
+     "height": 170,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "run2",
+     "icon": "fluent-emoji-flat:man-running",
+     "x": 1090,
+     "y": 420,
+     "width": 170,
+     "height": 170,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "rn",
+     "x": 778,
+     "y": 330,
+     "text": "Runners on foot",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "c1",
+     "x": 300,
+     "y": 850,
+     "width": 360,
+     "height": 130,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Land",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "c2",
+     "x": 780,
+     "y": 850,
+     "width": 360,
+     "height": 130,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Revenue",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "c3",
+     "x": 1260,
+     "y": 850,
+     "width": 360,
+     "height": 130,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Information",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 LAND AND REVENUE",
+   "heading": "Two great kinds of land",
+   "say": [
+    "The Sultanate territory was made of Khalisa lands and Iqta lands.",
+    "Khalisa was crown land.",
+    "Its revenue paid for the court and the royal household.",
+    "Iqta was a revenue assignment given to officials."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "terr",
+     "x": 660,
+     "y": 270,
+     "width": 600,
+     "height": 120,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Sultanate territory",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 760,
+     "y": 400,
+     "width": 300,
+     "height": 100,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -300,
+       100
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 0,
+     "start": {
+      "id": "terr"
+     },
+     "end": {
+      "id": "kh"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1160,
+     "y": 400,
+     "width": 300,
+     "height": 100,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       300,
+       100
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 0,
+     "start": {
+      "id": "terr"
+     },
+     "end": {
+      "id": "iq"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "kh",
+     "x": 200,
+     "y": 510,
+     "width": 520,
+     "height": 130,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Khalisa",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "iq",
+     "x": 1200,
+     "y": 510,
+     "width": 520,
+     "height": 130,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Iqta",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "cr",
+     "icon": "fluent-emoji-flat:crown",
+     "x": 200,
+     "y": 700,
+     "width": 160,
+     "height": 160,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "crl",
+     "x": 419,
+     "y": 750,
+     "text": "Crown land",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a3",
+     "x": 460,
+     "y": 820,
+     "width": 0,
+     "height": 70,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       70
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "court",
+     "x": 180,
+     "y": 900,
+     "width": 260,
+     "height": 100,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Court",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "house",
+     "x": 500,
+     "y": 900,
+     "width": 320,
+     "height": 100,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Household",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a4",
+     "x": 1460,
+     "y": 660,
+     "width": 0,
+     "height": 200,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       200
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "iq"
+     },
+     "end": {
+      "id": "off"
+     }
+    },
+    {
+     "type": "text",
+     "id": "rev",
+     "x": 1571,
+     "y": 740,
+     "text": "Revenue",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "off",
+     "x": 1220,
+     "y": 880,
+     "width": 480,
+     "height": 120,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Officials",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "scr",
+     "icon": "fluent-emoji-flat:scroll",
+     "x": 1160,
+     "y": 690,
+     "width": 150,
+     "height": 150,
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 LAND AND REVENUE",
+   "heading": "Grants and protected towns",
+   "say": [
+    "Inam meant grants given to religious men.",
+    "A Mahrousa was a protected town.",
+    "Later, the Mughals gave a revenue-free grant called Madad-i-Mash.",
+    "It went to saints, religious institutions and mashaikhs."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "inam",
+     "x": 120,
+     "y": 290,
+     "width": 500,
+     "height": 140,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Inam",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "bag",
+     "icon": "fluent-emoji-flat:money-bag",
+     "x": 270,
+     "y": 460,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "rm",
+     "x": 142,
+     "y": 690,
+     "text": "Grants to religious men",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "wall",
+     "x": 1040,
+     "y": 540,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -120
+      ],
+      [
+       60,
+       -120
+      ],
+      [
+       60,
+       -80
+      ],
+      [
+       120,
+       -80
+      ],
+      [
+       120,
+       -120
+      ],
+      [
+       180,
+       -120
+      ],
+      [
+       180,
+       -80
+      ],
+      [
+       240,
+       -80
+      ],
+      [
+       240,
+       -120
+      ],
+      [
+       300,
+       -120
+      ],
+      [
+       300,
+       -80
+      ],
+      [
+       360,
+       -80
+      ],
+      [
+       360,
+       -120
+      ],
+      [
+       420,
+       -120
+      ],
+      [
+       420,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "twn",
+     "icon": "fluent-emoji-flat:houses",
+     "x": 1550,
+     "y": 370,
+     "width": 190,
+     "height": 190,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "mah",
+     "x": 1136,
+     "y": 580,
+     "text": "Mahrousa",
+     "fontSize": 52,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "pt",
+     "x": 1111,
+     "y": 660,
+     "text": "Protected town",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "mm",
+     "x": 160,
+     "y": 810,
+     "width": 620,
+     "height": 150,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Madad-i-Mash",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "mg",
+     "x": 283,
+     "y": 750,
+     "text": "Mughal, revenue-free",
+     "fontSize": 34,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "b1",
+     "x": 790,
+     "y": 885,
+     "width": 200,
+     "height": 85,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       200,
+       -85
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "mm"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "b2",
+     "x": 790,
+     "y": 885,
+     "width": 200,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       200,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "mm"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "b3",
+     "x": 790,
+     "y": 885,
+     "width": 200,
+     "height": 85,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       200,
+       85
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "mm"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "s1",
+     "x": 1010,
+     "y": 740,
+     "width": 620,
+     "height": 80,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Saints",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "s2",
+     "x": 1010,
+     "y": 845,
+     "width": 620,
+     "height": 80,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Religious institutions",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "s3",
+     "x": 1010,
+     "y": 950,
+     "width": 620,
+     "height": 70,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Mashaikhs",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 LAND AND REVENUE",
+   "heading": "Iltutmish's silver coin",
+   "say": [
+    "Money also matters here.",
+    "The tanka was a silver coin.",
+    "It was the silver coin of Sultan Iltutmish."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "bag",
+     "icon": "fluent-emoji-flat:money-bag",
+     "x": 180,
+     "y": 450,
+     "width": 240,
+     "height": 240,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "cn0",
+     "icon": "fluent-emoji-flat:coin",
+     "x": 180,
+     "y": 750,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    },
+    {
+     "type": "arrow",
+     "id": "a0",
+     "x": 470,
+     "y": 640,
+     "width": 180,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       180,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "coin",
+     "x": 690,
+     "y": 330,
+     "width": 540,
+     "height": 540,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "inner",
+     "x": 750,
+     "y": 390,
+     "width": 420,
+     "height": 420,
+     "strokeColor": "#a5d8ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "tk",
+     "x": 861,
+     "y": 560,
+     "text": "TANKA",
+     "fontSize": 72,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "sil",
+     "x": 815,
+     "y": 920,
+     "text": "Silver coin",
+     "fontSize": 48,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 1240,
+     "y": 600,
+     "width": 180,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       180,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "cr",
+     "icon": "fluent-emoji-flat:crown",
+     "x": 1520,
+     "y": 320,
+     "width": 200,
+     "height": 200,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "ilt",
+     "x": 1440,
+     "y": 540,
+     "width": 380,
+     "height": 130,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Iltutmish",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 THE POST",
+   "heading": "Two kinds of post",
+   "say": [
+    "Now to the post.",
+    "Ibn Battuta tells us the horse post was called Ulaq.",
+    "The foot post was called Dawa."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "env",
+     "icon": "fluent-emoji-flat:envelope-with-arrow",
+     "x": 850,
+     "y": 280,
+     "width": 220,
+     "height": 220,
+     "step": 0
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 840,
+     "y": 430,
+     "width": 260,
+     "height": 100,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -260,
+       100
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "end": {
+      "id": "ul"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "ul",
+     "x": 160,
+     "y": 550,
+     "width": 640,
+     "height": 150,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Ulaq : horse post",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "hor",
+     "icon": "fluent-emoji-flat:horse",
+     "x": 340,
+     "y": 740,
+     "width": 260,
+     "height": 260,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "ib",
+     "x": 281,
+     "y": 300,
+     "text": "Told by Ibn Battuta",
+     "fontSize": 38,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1080,
+     "y": 430,
+     "width": 260,
+     "height": 100,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       260,
+       100
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "end": {
+      "id": "dw"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "dw",
+     "x": 1120,
+     "y": 550,
+     "width": 640,
+     "height": 150,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Dawa : foot post",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "run",
+     "icon": "fluent-emoji-flat:man-running",
+     "x": 1310,
+     "y": 740,
+     "width": 260,
+     "height": 260,
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 THE POST",
+   "heading": "How the foot post worked",
+   "say": [
+    "In the Dawa, runners were placed every third of a mile.",
+    "Surprisingly, this foot post was quicker than the horse post.",
+    "It was often used to bring the fruits of Khurasan to India."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "road",
+     "x": 150,
+     "y": 710,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1620,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "p0",
+     "x": 200,
+     "y": 560,
+     "width": 110,
+     "height": 110,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "r0",
+     "icon": "fluent-emoji-flat:man-running",
+     "x": 195,
+     "y": 400,
+     "width": 130,
+     "height": 130,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "p1",
+     "x": 590,
+     "y": 560,
+     "width": 110,
+     "height": 110,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "r1",
+     "icon": "fluent-emoji-flat:man-running",
+     "x": 585,
+     "y": 400,
+     "width": 130,
+     "height": 130,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "p2",
+     "x": 980,
+     "y": 560,
+     "width": 110,
+     "height": 110,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "r2",
+     "icon": "fluent-emoji-flat:man-running",
+     "x": 975,
+     "y": 400,
+     "width": 130,
+     "height": 130,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "p3",
+     "x": 1370,
+     "y": 560,
+     "width": 110,
+     "height": 110,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "r3",
+     "icon": "fluent-emoji-flat:man-running",
+     "x": 1365,
+     "y": 400,
+     "width": 130,
+     "height": 130,
+     "step": 0
+    },
+    {
+     "type": "arrow",
+     "id": "h0",
+     "x": 320,
+     "y": 615,
+     "width": 260,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       260,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 0,
+     "start": {
+      "id": "p0"
+     },
+     "end": {
+      "id": "p1"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "h1",
+     "x": 710,
+     "y": 615,
+     "width": 260,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       260,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 0,
+     "start": {
+      "id": "p1"
+     },
+     "end": {
+      "id": "p2"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "h2",
+     "x": 1100,
+     "y": 615,
+     "width": 260,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       260,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 0,
+     "start": {
+      "id": "p2"
+     },
+     "end": {
+      "id": "p3"
+     }
+    },
+    {
+     "type": "text",
+     "id": "third",
+     "x": 460,
+     "y": 300,
+     "text": "A runner every third of a mile",
+     "fontSize": 46,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "fast",
+     "x": 180,
+     "y": 790,
+     "width": 640,
+     "height": 140,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Quicker than horses",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "hor",
+     "icon": "fluent-emoji-flat:horse",
+     "x": 870,
+     "y": 780,
+     "width": 170,
+     "height": 170,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "mg",
+     "icon": "fluent-emoji-flat:mango",
+     "x": 1570,
+     "y": 420,
+     "width": 180,
+     "height": 180,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "fr",
+     "x": 1140,
+     "y": 790,
+     "width": 640,
+     "height": 140,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Fruits of Khurasan",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "to",
+     "x": 1293,
+     "y": 950,
+     "text": "carried to India",
+     "fontSize": 38,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 THE POST",
+   "heading": "Ghiyasuddin's improvement",
+   "say": [
+    "Ghiyasuddin Tughlaq improved the postal system.",
+    "He did so with runners.",
+    "He also used horsemen."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "cr",
+     "icon": "fluent-emoji-flat:person-with-crown",
+     "x": 860,
+     "y": 270,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "gh",
+     "x": 600,
+     "y": 500,
+     "width": 720,
+     "height": 140,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Ghiyasuddin Tughlaq",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "imp",
+     "x": 754,
+     "y": 680,
+     "text": "Improved the post",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 590,
+     "y": 580,
+     "width": 200,
+     "height": 170,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -200,
+       170
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "gh"
+     },
+     "end": {
+      "id": "ru"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "ru",
+     "x": 160,
+     "y": 770,
+     "width": 520,
+     "height": 110,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Runners",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "run",
+     "icon": "fluent-emoji-flat:man-running",
+     "x": 320,
+     "y": 890,
+     "width": 130,
+     "height": 130,
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1330,
+     "y": 580,
+     "width": 200,
+     "height": 170,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       200,
+       170
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "gh"
+     },
+     "end": {
+      "id": "ho"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "ho",
+     "x": 1240,
+     "y": 770,
+     "width": 520,
+     "height": 110,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Horsemen",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "hor",
+     "icon": "fluent-emoji-flat:horse-racing",
+     "x": 1430,
+     "y": 890,
+     "width": 130,
+     "height": 130,
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 NEWS AND SPIES",
+   "heading": "The Sultan's eyes and ears",
+   "say": [
+    "The state also gathered information.",
+    "Barids and munhiyans were news writers and secret spies.",
+    "Every day, they sent market reports to Alauddin."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "eye",
+     "icon": "fluent-emoji-flat:magnifying-glass-tilted-left",
+     "x": 180,
+     "y": 280,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "inf",
+     "x": 630,
+     "y": 330,
+     "text": "Information for the state",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "ba",
+     "x": 150,
+     "y": 540,
+     "width": 500,
+     "height": 140,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Barids",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "mu",
+     "x": 150,
+     "y": 780,
+     "width": 500,
+     "height": 140,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Munhiyans",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "nw",
+     "x": 157,
+     "y": 940,
+     "text": "News writers, secret spies",
+     "fontSize": 34,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "det",
+     "icon": "fluent-emoji-flat:detective",
+     "x": 710,
+     "y": 620,
+     "width": 220,
+     "height": 220,
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 960,
+     "y": 730,
+     "width": 400,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       400,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "rep",
+     "x": 1024,
+     "y": 650,
+     "text": "Daily reports",
+     "fontSize": 38,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "np",
+     "icon": "fluent-emoji-flat:newspaper",
+     "x": 1075,
+     "y": 780,
+     "width": 170,
+     "height": 170,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "cr",
+     "icon": "fluent-emoji-flat:crown",
+     "x": 1480,
+     "y": 430,
+     "width": 200,
+     "height": 200,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "al",
+     "x": 1390,
+     "y": 660,
+     "width": 420,
+     "height": 150,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Alauddin",
+      "fontSize": 50,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "mk",
+     "x": 1485,
+     "y": 850,
+     "text": "Market news",
+     "fontSize": 38,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "LAND AND NEWS",
+   "subtitle": "Revenue, runners and spies",
+   "say": [
+    "Khalisa, Iqta and Inam tell us where revenue went.",
+    "Ulaq, Dawa and the spies tell us how news moved.",
+    "A ruler needed both money and information."
+   ]
+  }
+ ]
+}
