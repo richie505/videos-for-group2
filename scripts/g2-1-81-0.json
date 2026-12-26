@@ -1,0 +1,3039 @@
+{
+ "id": "g2-1-81-0",
+ "topic": "Age of Discovery and the Sea Route to India – Vasco Da Gama; Motives of European Expansion",
+ "title": "World History II – Industrial, Russian and Chinese Revolutions; Ancient Firsts",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "World History",
+   "title": "REVOLUTIONS AND FIRSTS",
+   "subtitle": "Industry, Russia, Asia and ancient firsts",
+   "highlight": [],
+   "say": [
+    "A shuttle, a spinning jenny and a railway line all belong to one great story.",
+    "Today we travel from British factories to Russia, Asia and the ancient world."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 INDUSTRIAL REVOLUTION",
+   "heading": "Why did Britain come first?",
+   "say": [
+    "The Industrial Revolution began first in Britain.",
+    "Britain had coal and iron, and it had steam power.",
+    "Colonies supplied regular raw materials, and rivers and canals were navigable.",
+    "Its social and political order was favourable.",
+    "Capitalist practice and scientific inventions also helped.",
+    "Railways, from 1825 to 1830, sustained the revolution rather than starting it."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "brit",
+     "x": 760,
+     "y": 500,
+     "width": 400,
+     "height": 220,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "BRITAIN FIRST",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "coal",
+     "x": 120,
+     "y": 270,
+     "width": 440,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Coal and iron",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "steam",
+     "x": 740,
+     "y": 260,
+     "width": 440,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Steam power",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 500,
+     "y": 410,
+     "width": 300,
+     "height": 120,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       300,
+       120
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "coal"
+     },
+     "end": {
+      "id": "brit"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 960,
+     "y": 390,
+     "width": 0,
+     "height": 110,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       110
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "steam"
+     },
+     "end": {
+      "id": "brit"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "raw",
+     "x": 1360,
+     "y": 270,
+     "width": 460,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Colonies: raw materials",
+      "fontSize": 32,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "riv",
+     "x": 1360,
+     "y": 550,
+     "width": 460,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Rivers and canals",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a3",
+     "x": 1360,
+     "y": 390,
+     "width": 240,
+     "height": 150,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -240,
+       150
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "raw"
+     },
+     "end": {
+      "id": "brit"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a4",
+     "x": 1360,
+     "y": 620,
+     "width": 200,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -200,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "riv"
+     },
+     "end": {
+      "id": "brit"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "soc",
+     "x": 100,
+     "y": 550,
+     "width": 460,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Favourable order",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a5",
+     "x": 560,
+     "y": 620,
+     "width": 200,
+     "height": 5,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       200,
+       -5
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "soc"
+     },
+     "end": {
+      "id": "brit"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "cap",
+     "x": 100,
+     "y": 820,
+     "width": 460,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Capitalist practice",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "sci",
+     "x": 740,
+     "y": 840,
+     "width": 440,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Inventions",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a6",
+     "x": 480,
+     "y": 820,
+     "width": 330,
+     "height": 130,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       330,
+       -130
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 4,
+     "start": {
+      "id": "cap"
+     },
+     "end": {
+      "id": "brit"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a7",
+     "x": 960,
+     "y": 840,
+     "width": 0,
+     "height": 120,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -120
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 4,
+     "start": {
+      "id": "sci"
+     },
+     "end": {
+      "id": "brit"
+     }
+    },
+    {
+     "type": "image",
+     "id": "loco",
+     "icon": "fluent-emoji-flat:locomotive",
+     "x": 1420,
+     "y": 750,
+     "width": 180,
+     "height": 180,
+     "step": 5
+    },
+    {
+     "type": "text",
+     "id": "rl",
+     "x": 1300,
+     "y": 945,
+     "text": "Railways 1825-30: sustained",
+     "fontSize": 34,
+     "strokeColor": "#ffd43b",
+     "step": 5
+    },
+    {
+     "type": "line",
+     "id": "track",
+     "x": 1280,
+     "y": 930,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       540,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 5
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 INDUSTRIAL REVOLUTION",
+   "heading": "The factory system",
+   "say": [
+    "Under the factory system, production moved under one roof in towns.",
+    "This ruined the old guilds of craftsmen.",
+    "Merchant capitalists gained control.",
+    "So cottage industry gave way to the factory system.",
+    "It led to working class movements.",
+    "It also left the towns overcrowded."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "roof",
+     "x": 650,
+     "y": 420,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       300,
+       -150
+      ],
+      [
+       600,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "fac",
+     "x": 680,
+     "y": 420,
+     "width": 540,
+     "height": 250,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Production under one roof",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "fi",
+     "icon": "fluent-emoji-flat:factory",
+     "x": 1240,
+     "y": 270,
+     "width": 180,
+     "height": 180,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "gui",
+     "x": 100,
+     "y": 330,
+     "width": 400,
+     "height": 160,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Guilds ruined",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "x1",
+     "x": 90,
+     "y": 320,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       420,
+       180
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "mer",
+     "x": 1450,
+     "y": 470,
+     "width": 380,
+     "height": 180,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Merchants in control",
+      "fontSize": 30,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 1450,
+     "y": 560,
+     "width": 220,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -220,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "mer"
+     },
+     "end": {
+      "id": "fac"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "cot",
+     "x": 100,
+     "y": 790,
+     "width": 460,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Cottage industry",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "fsys",
+     "x": 760,
+     "y": 790,
+     "width": 420,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Factory system",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 570,
+     "y": 865,
+     "width": 180,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       180,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "cot"
+     },
+     "end": {
+      "id": "fsys"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "wrk",
+     "x": 1340,
+     "y": 740,
+     "width": 480,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Working class movements",
+      "fontSize": 30,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a3",
+     "x": 1180,
+     "y": 840,
+     "width": 160,
+     "height": 30,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       160,
+       -30
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 4,
+     "start": {
+      "id": "fsys"
+     },
+     "end": {
+      "id": "wrk"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "town",
+     "x": 1340,
+     "y": 900,
+     "width": 480,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 5,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Overcrowded towns",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a4",
+     "x": 1180,
+     "y": 900,
+     "width": 160,
+     "height": 50,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       160,
+       50
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 5,
+     "start": {
+      "id": "fsys"
+     },
+     "end": {
+      "id": "town"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 INDUSTRIAL REVOLUTION",
+   "heading": "Cotton inventions",
+   "say": [
+    "Four cotton inventions are worth remembering in order.",
+    "In 1733 came Kay's flying shuttle.",
+    "In 1764 came Hargreaves' spinning jenny.",
+    "In 1769 came Arkwright's water frame.",
+    "And in 1779 came Crompton's mule."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "road",
+     "x": 100,
+     "y": 640,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1720,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 6,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "th",
+     "icon": "fluent-emoji-flat:thread",
+     "x": 860,
+     "y": 270,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "d1",
+     "x": 250,
+     "y": 610,
+     "width": 60,
+     "height": 60,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "c1",
+     "x": 100,
+     "y": 720,
+     "width": 400,
+     "height": 200,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Flying shuttle: Kay",
+      "fontSize": 28,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "y1",
+     "x": 210,
+     "y": 520,
+     "text": "1733",
+     "fontSize": 56,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "d2",
+     "x": 690,
+     "y": 610,
+     "width": 60,
+     "height": 60,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "c2",
+     "x": 520,
+     "y": 340,
+     "width": 400,
+     "height": 180,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Jenny: Hargreaves",
+      "fontSize": 30,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "y2",
+     "x": 650,
+     "y": 690,
+     "text": "1764",
+     "fontSize": 56,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "d3",
+     "x": 1130,
+     "y": 610,
+     "width": 60,
+     "height": 60,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "c3",
+     "x": 960,
+     "y": 720,
+     "width": 420,
+     "height": 200,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Water frame: Arkwright",
+      "fontSize": 28,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "y3",
+     "x": 1090,
+     "y": 520,
+     "text": "1769",
+     "fontSize": 56,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    },
+    {
+     "type": "ellipse",
+     "id": "d4",
+     "x": 1600,
+     "y": 610,
+     "width": 60,
+     "height": 60,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4
+    },
+    {
+     "type": "rectangle",
+     "id": "c4",
+     "x": 1420,
+     "y": 340,
+     "width": 400,
+     "height": 180,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Mule: Crompton",
+      "fontSize": 32,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "y4",
+     "x": 1560,
+     "y": 690,
+     "text": "1779",
+     "fontSize": 56,
+     "strokeColor": "#ffd43b",
+     "step": 4
+    },
+    {
+     "type": "line",
+     "id": "l1",
+     "x": 280,
+     "y": 680,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       40
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "l2",
+     "x": 720,
+     "y": 520,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       90
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "l3",
+     "x": 1160,
+     "y": 680,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       40
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "line",
+     "id": "l4",
+     "x": 1630,
+     "y": 520,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       90
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 4
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 RUSSIAN REVOLUTION",
+   "heading": "Russia, 1917: two revolutions",
+   "say": [
+    "In 1917, the February Revolution began in Petrograd, also called Saint Petersburg.",
+    "A Provisional Government was formed in February or March.",
+    "Prince Lvov headed it first.",
+    "Alexander Kerensky then headed it from July to October.",
+    "The Bolshevik October Revolution overthrew the Provisional Government.",
+    "It was 25 October in the Julian calendar, which is 7 November 1917 in the Gregorian."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "feb",
+     "x": 100,
+     "y": 300,
+     "width": 480,
+     "height": 200,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "February Revolution",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "pg",
+     "x": 130,
+     "y": 530,
+     "text": "Petrograd (St Petersburg)",
+     "fontSize": 34,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "prov",
+     "x": 720,
+     "y": 300,
+     "width": 500,
+     "height": 200,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Provisional Govt",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 580,
+     "y": 400,
+     "width": 140,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       140,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "feb"
+     },
+     "end": {
+      "id": "prov"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "lv",
+     "x": 1400,
+     "y": 270,
+     "width": 400,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "label": {
+      "text": "Prince Lvov",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1220,
+     "y": 370,
+     "width": 180,
+     "height": 20,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       180,
+       -20
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "prov"
+     },
+     "end": {
+      "id": "lv"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "ker",
+     "x": 1400,
+     "y": 500,
+     "width": 400,
+     "height": 160,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "label": {
+      "text": "Kerensky",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "kd",
+     "x": 1490,
+     "y": 680,
+     "text": "July to Oct",
+     "fontSize": 34,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    },
+    {
+     "type": "arrow",
+     "id": "a3",
+     "x": 1600,
+     "y": 420,
+     "width": 0,
+     "height": 80,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       80
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "lv"
+     },
+     "end": {
+      "id": "ker"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "oct",
+     "x": 720,
+     "y": 740,
+     "width": 500,
+     "height": 220,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "October Revolution",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a4",
+     "x": 970,
+     "y": 500,
+     "width": 0,
+     "height": 240,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       240
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 4,
+     "start": {
+      "id": "prov"
+     },
+     "end": {
+      "id": "oct"
+     },
+     "label": {
+      "text": "overthrown",
+      "fontSize": 28
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "jul",
+     "x": 100,
+     "y": 780,
+     "width": 460,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 5,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "25 Oct (Julian)",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "gre",
+     "x": 1360,
+     "y": 780,
+     "width": 460,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 5,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "7 Nov (Gregorian)",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a5",
+     "x": 560,
+     "y": 850,
+     "width": 160,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       160,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 5,
+     "start": {
+      "id": "jul"
+     },
+     "end": {
+      "id": "oct"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a6",
+     "x": 1220,
+     "y": 850,
+     "width": 140,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       140,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 5,
+     "start": {
+      "id": "oct"
+     },
+     "end": {
+      "id": "gre"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 RUSSIAN REVOLUTION",
+   "heading": "Lenin, the parties and the farms",
+   "say": [
+    "Lenin is called the Father of the Revolution.",
+    "Russia's was the first Marxist revolution.",
+    "The Bolsheviks were Lenin's small and disciplined party.",
+    "The Mensheviks wanted a party open to all, as in Germany.",
+    "Later, under Stalin's collectivisation, collective farms were called kolkhoz.",
+    "State farms were called sovkhoz."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "len",
+     "x": 760,
+     "y": 260,
+     "width": 400,
+     "height": 200,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "LENIN",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "fat",
+     "x": 720,
+     "y": 490,
+     "text": "Father of the Revolution",
+     "fontSize": 36,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "mar",
+     "x": 1280,
+     "y": 330,
+     "text": "First Marxist revolution",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "u1",
+     "x": 1280,
+     "y": 390,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       500,
+       0
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 5,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "bol",
+     "x": 100,
+     "y": 560,
+     "width": 640,
+     "height": 170,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Bolsheviks: small, disciplined",
+      "fontSize": 32,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "men",
+     "x": 1180,
+     "y": 560,
+     "width": 640,
+     "height": 170,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Mensheviks: open to all",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "ger",
+     "x": 1340,
+     "y": 750,
+     "text": "as in Germany",
+     "fontSize": 32,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "kol",
+     "x": 100,
+     "y": 850,
+     "width": 640,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Kolkhoz: collective farm",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "tr",
+     "icon": "fluent-emoji-flat:tractor",
+     "x": 860,
+     "y": 800,
+     "width": 200,
+     "height": 200,
+     "step": 4
+    },
+    {
+     "type": "rectangle",
+     "id": "sov",
+     "x": 1180,
+     "y": 850,
+     "width": 640,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 5,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Sovkhoz: state farm",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 EUROPE AND ASIA",
+   "heading": "Crimea, and blood and iron",
+   "say": [
+    "The Crimean War of 1853 to 1856 was Russia against Ottoman Turkey.",
+    "Britain, France and Sardinia fought on the Turkish side.",
+    "In 1862, Bismarck spoke of blood and iron.",
+    "He said the day's problems would not be settled by speeches and resolutions."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "rus",
+     "x": 100,
+     "y": 320,
+     "width": 460,
+     "height": 200,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Russia",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "tur",
+     "x": 1020,
+     "y": 320,
+     "width": 460,
+     "height": 200,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Ottoman Turkey",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "sw",
+     "icon": "fluent-emoji-flat:crossed-swords",
+     "x": 690,
+     "y": 330,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "cw",
+     "x": 580,
+     "y": 260,
+     "text": "Crimean War 1853-56",
+     "fontSize": 42,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "br",
+     "x": 1520,
+     "y": 270,
+     "width": 300,
+     "height": 100,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Britain",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "fr",
+     "x": 1520,
+     "y": 400,
+     "width": 300,
+     "height": 100,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "France",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "sa",
+     "x": 1520,
+     "y": 530,
+     "width": 300,
+     "height": 100,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Sardinia",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "bis",
+     "x": 100,
+     "y": 720,
+     "width": 440,
+     "height": 230,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "label": {
+      "text": "Bismarck, 1862",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "bi",
+     "x": 680,
+     "y": 760,
+     "width": 520,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Blood and iron",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 540,
+     "y": 835,
+     "width": 140,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       140,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "bis"
+     },
+     "end": {
+      "id": "bi"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "sp",
+     "x": 1340,
+     "y": 760,
+     "width": 480,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Speeches, resolutions",
+      "fontSize": 32,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "x1",
+     "x": 1340,
+     "y": 760,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       480,
+       150
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 5,
+     "step": 3
+    },
+    {
+     "type": "line",
+     "id": "x2",
+     "x": 1340,
+     "y": 910,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       480,
+       -150
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 5,
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 EUROPE AND ASIA",
+   "heading": "China: from Boxers to open door",
+   "say": [
+    "In China, the Boxer Rebellion lasted from 1899 to 1901, peaking in 1900.",
+    "The 1911 Revolution, called Xinhai, ended the Qing dynasty.",
+    "The Republic of China followed in 1912.",
+    "In 1973, Zhou Enlai proposed the four modernisations.",
+    "These were agriculture, industry, science and technology, and the military.",
+    "In 1978, Deng Xiaoping began the open door policy and economic reforms."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "riv",
+     "x": 100,
+     "y": 520,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       420,
+       -40
+      ],
+      [
+       860,
+       30
+      ],
+      [
+       1280,
+       -30
+      ],
+      [
+       1720,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 8,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "box",
+     "x": 100,
+     "y": 270,
+     "width": 420,
+     "height": 170,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Boxer Rebellion",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "b0",
+     "x": 150,
+     "y": 550,
+     "text": "1899-1901, peak 1900",
+     "fontSize": 32,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "xin",
+     "x": 700,
+     "y": 270,
+     "width": 440,
+     "height": 170,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Xinhai: Qing ends",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "x11",
+     "x": 850,
+     "y": 550,
+     "text": "1911",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "rep",
+     "x": 1360,
+     "y": 270,
+     "width": 460,
+     "height": 170,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Republic of China",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "r12",
+     "x": 1530,
+     "y": 550,
+     "text": "1912",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 1140,
+     "y": 355,
+     "width": 220,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       220,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "xin"
+     },
+     "end": {
+      "id": "rep"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "zh",
+     "x": 100,
+     "y": 680,
+     "width": 440,
+     "height": 160,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "label": {
+      "text": "Zhou Enlai 1973",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "m1",
+     "x": 600,
+     "y": 640,
+     "width": 300,
+     "height": 100,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Agriculture",
+      "fontSize": 32,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "m2",
+     "x": 600,
+     "y": 760,
+     "width": 300,
+     "height": 100,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Industry",
+      "fontSize": 32,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "m3",
+     "x": 600,
+     "y": 880,
+     "width": 300,
+     "height": 100,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Sci and tech",
+      "fontSize": 32,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "m4",
+     "x": 940,
+     "y": 760,
+     "width": 260,
+     "height": 100,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Military",
+      "fontSize": 32,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "dg",
+     "x": 1360,
+     "y": 700,
+     "width": 460,
+     "height": 200,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 5,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Deng: open door",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "d78",
+     "x": 1500,
+     "y": 930,
+     "text": "1978",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 5
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 EUROPE AND ASIA",
+   "heading": "Japan: shoguns to Meiji",
+   "say": [
+    "In Japan, the Tokugawa family held the shogunate from 1603 to 1867.",
+    "There were over 250 domains, under lords called daimyo.",
+    "These lords were kept in the capital Edo, which is today's Tokyo.",
+    "In 1853, the American Commodore Matthew Perry arrived.",
+    "He was sent to force Japan to open to foreign trade and diplomatic relations.",
+    "His arrival came before the Meiji Restoration."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "cas",
+     "icon": "fluent-emoji-flat:japanese-castle",
+     "x": 110,
+     "y": 260,
+     "width": 240,
+     "height": 240,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "tok",
+     "x": 420,
+     "y": 300,
+     "width": 620,
+     "height": 170,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Tokugawa 1603-1867",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "dai",
+     "x": 100,
+     "y": 600,
+     "width": 440,
+     "height": 170,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "250+ domains: daimyo",
+      "fontSize": 30,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 620,
+     "y": 470,
+     "width": 300,
+     "height": 130,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -300,
+       130
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "tok"
+     },
+     "end": {
+      "id": "dai"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "edo",
+     "x": 620,
+     "y": 640,
+     "width": 420,
+     "height": 190,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "label": {
+      "text": "Edo (Tokyo)",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 540,
+     "y": 690,
+     "width": 90,
+     "height": 20,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       90,
+       20
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "dai"
+     },
+     "end": {
+      "id": "edo"
+     }
+    },
+    {
+     "type": "image",
+     "id": "sh",
+     "icon": "fluent-emoji-flat:ship",
+     "x": 1500,
+     "y": 260,
+     "width": 240,
+     "height": 240,
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "per",
+     "x": 1160,
+     "y": 320,
+     "width": 320,
+     "height": 160,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Perry 1853",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "op",
+     "x": 1180,
+     "y": 590,
+     "width": 640,
+     "height": 180,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Open to trade and diplomacy",
+      "fontSize": 32,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a3",
+     "x": 1320,
+     "y": 480,
+     "width": 100,
+     "height": 110,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       100,
+       110
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 4,
+     "start": {
+      "id": "per"
+     },
+     "end": {
+      "id": "op"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "mei",
+     "x": 760,
+     "y": 880,
+     "width": 560,
+     "height": 130,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 5,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Meiji Restoration",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a4",
+     "x": 1420,
+     "y": 770,
+     "width": 130,
+     "height": 140,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -130,
+       140
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 5,
+     "start": {
+      "id": "op"
+     },
+     "end": {
+      "id": "mei"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 EUROPE AND ASIA",
+   "heading": "Nazi security forces",
+   "say": [
+    "Now, the Nazi security forces.",
+    "The Gestapo was the secret state police, and the SS were protection squads.",
+    "The SA were the Storm Troopers.",
+    "There were also the criminal police and the Security Service, called the SD."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "nz",
+     "x": 710,
+     "y": 280,
+     "width": 500,
+     "height": 200,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "Nazi security forces",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "ge",
+     "x": 100,
+     "y": 600,
+     "width": 480,
+     "height": 200,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Gestapo: secret police",
+      "fontSize": 30,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "ss",
+     "x": 720,
+     "y": 620,
+     "width": 480,
+     "height": 200,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "SS: protection squads",
+      "fontSize": 30,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 760,
+     "y": 450,
+     "width": 340,
+     "height": 150,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -340,
+       150
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "nz"
+     },
+     "end": {
+      "id": "ge"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 960,
+     "y": 480,
+     "width": 0,
+     "height": 140,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       140
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "nz"
+     },
+     "end": {
+      "id": "ss"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "sa",
+     "x": 1340,
+     "y": 600,
+     "width": 480,
+     "height": 200,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "SA: Storm Troopers",
+      "fontSize": 32,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a3",
+     "x": 1160,
+     "y": 450,
+     "width": 340,
+     "height": 150,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       340,
+       150
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "nz"
+     },
+     "end": {
+      "id": "sa"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "cp",
+     "x": 360,
+     "y": 880,
+     "width": 480,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Criminal police",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "sd",
+     "x": 1080,
+     "y": 880,
+     "width": 480,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "SD: Security Service",
+      "fontSize": 32,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a4",
+     "x": 800,
+     "y": 470,
+     "width": 160,
+     "height": 410,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -160,
+       410
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "nz"
+     },
+     "end": {
+      "id": "cp"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a5",
+     "x": 1120,
+     "y": 470,
+     "width": 170,
+     "height": 410,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       170,
+       410
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "nz"
+     },
+     "end": {
+      "id": "sd"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 ANCIENT AND ART FIRSTS",
+   "heading": "Firsts in writing and art",
+   "say": [
+    "The first proper writing system was Sumerian cuneiform, from Mesopotamia.",
+    "It came before Egyptian hieroglyphs, while the Indus script remains undeciphered.",
+    "The Mona Lisa is by Leonardo da Vinci, of the Italian Renaissance.",
+    "Leonardo also painted The Last Supper, in 1495.",
+    "Michelangelo painted the Sistine Chapel ceiling, finished in 1512."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "cu",
+     "x": 100,
+     "y": 290,
+     "width": 560,
+     "height": 190,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Sumerian cuneiform",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "mes",
+     "x": 220,
+     "y": 510,
+     "text": "Mesopotamia",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "sc",
+     "icon": "fluent-emoji-flat:scroll",
+     "x": 700,
+     "y": 280,
+     "width": 190,
+     "height": 190,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "eg",
+     "x": 960,
+     "y": 300,
+     "width": 400,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Hieroglyphs later",
+      "fontSize": 32,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 900,
+     "y": 380,
+     "width": 60,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       60,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "end": {
+      "id": "eg"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "in",
+     "x": 1420,
+     "y": 300,
+     "width": 400,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Indus: unread",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "fp",
+     "icon": "fluent-emoji-flat:framed-picture",
+     "x": 250,
+     "y": 610,
+     "width": 220,
+     "height": 220,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "ml",
+     "x": 100,
+     "y": 860,
+     "width": 520,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Mona Lisa: Leonardo",
+      "fontSize": 32,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "ls",
+     "x": 700,
+     "y": 860,
+     "width": 520,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Last Supper: 1495",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "tb",
+     "x": 760,
+     "y": 760,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       400,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 6,
+     "step": 3
+    },
+    {
+     "type": "line",
+     "id": "tl",
+     "x": 800,
+     "y": 760,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       70
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "line",
+     "id": "tr",
+     "x": 1120,
+     "y": 760,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       70
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "line",
+     "id": "arch",
+     "x": 1340,
+     "y": 800,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       30,
+       -130
+      ],
+      [
+       120,
+       -200
+      ],
+      [
+       220,
+       -220
+      ],
+      [
+       320,
+       -200
+      ],
+      [
+       410,
+       -130
+      ],
+      [
+       440,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 5,
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "mich",
+     "x": 1430,
+     "y": 720,
+     "text": "Michelangelo",
+     "fontSize": 42,
+     "strokeColor": "#ffd43b",
+     "step": 4
+    },
+    {
+     "type": "rectangle",
+     "id": "sis",
+     "x": 1300,
+     "y": 860,
+     "width": 520,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Sistine ceiling: 1512",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "KEEP LINKING",
+   "subtitle": "Dates, people and causes together",
+   "say": [
+    "Factories, revolutions, reforms and paintings each left a date and a name behind.",
+    "Revise them in pairs, and ask what changed in people's lives each time."
+   ]
+  }
+ ]
+}
