@@ -1,0 +1,1380 @@
+{
+ "id": "g2-1-53-3",
+ "topic": "Sultanate Economy – Kharaj, Jizya, Zakat, Khams; Agriculture, Towns, Trade and Craft",
+ "title": "Land Revenue Demand",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Indian History",
+   "title": "LAND REVENUE DEMAND",
+   "subtitle": "What the Sultan took from the harvest",
+   "highlight": [],
+   "say": [
+    "Imagine a peasant standing beside a freshly cut harvest.",
+    "How much of that crop did the Delhi Sultanate ask for?"
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 THE DEMAND",
+   "say": [
+    "Picture the harvest as one whole heap of grain.",
+    "Now divide it into three equal parts.",
+    "Peasants usually paid one third to the state.",
+    "The remaining two parts stayed with them."
+   ],
+   "heading": "The usual share",
+   "elements": [
+    {
+     "type": "image",
+     "id": "sheaf",
+     "icon": "fluent-emoji-flat:sheaf-of-rice",
+     "x": 150,
+     "y": 450,
+     "width": 260,
+     "height": 260,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "harv",
+     "x": 170,
+     "y": 740,
+     "text": "The harvest",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "p0",
+     "x": 620,
+     "y": 440,
+     "width": 360,
+     "height": 260,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "p1",
+     "x": 1010,
+     "y": 440,
+     "width": 360,
+     "height": 260,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "p2",
+     "x": 1400,
+     "y": 440,
+     "width": 360,
+     "height": 260,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "third",
+     "x": 700,
+     "y": 540,
+     "text": "1/3",
+     "fontSize": 72,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "br",
+     "x": 620,
+     "y": 740,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       40
+      ],
+      [
+       360,
+       40
+      ],
+      [
+       360,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "st",
+     "x": 640,
+     "y": 820,
+     "text": "State's usual share",
+     "fontSize": 36,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "br2",
+     "x": 1010,
+     "y": 740,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       40
+      ],
+      [
+       750,
+       40
+      ],
+      [
+       750,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "pe",
+     "x": 1200,
+     "y": 820,
+     "text": "Peasant keeps the rest",
+     "fontSize": 36,
+     "strokeColor": "#8ce99a",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "cap",
+     "x": 850,
+     "y": 310,
+     "text": "Usual land revenue demand",
+     "fontSize": 48,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 THE DEMAND",
+   "say": [
+    "Under the usual rule, one third went to the state.",
+    "Then came Alauddin Khalji.",
+    "He raised the demand to one half of the produce.",
+    "This land tax, called kharaj, now stood at fifty per cent."
+   ],
+   "heading": "Alauddin raises the demand",
+   "elements": [
+    {
+     "type": "text",
+     "id": "u",
+     "x": 240,
+     "y": 300,
+     "text": "Usual",
+     "fontSize": 48,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "u1",
+     "x": 200,
+     "y": 390,
+     "width": 300,
+     "height": 180,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "1/3",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "u2",
+     "x": 200,
+     "y": 570,
+     "width": 300,
+     "height": 360,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "2/3 left",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "crown",
+     "icon": "fluent-emoji-flat:crown",
+     "x": 880,
+     "y": 330,
+     "width": 180,
+     "height": 180,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "al",
+     "x": 790,
+     "y": 540,
+     "text": "Alauddin Khalji",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "go",
+     "x": 600,
+     "y": 650,
+     "width": 720,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       720,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "h1",
+     "x": 1420,
+     "y": 390,
+     "width": 300,
+     "height": 270,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "1/2",
+      "fontSize": 64,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "h2",
+     "x": 1420,
+     "y": 660,
+     "width": 300,
+     "height": 270,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "1/2 left",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "kh",
+     "x": 820,
+     "y": 720,
+     "text": "Kharaj 50%",
+     "fontSize": 56,
+     "strokeColor": "#ffa94d",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "pr",
+     "x": 790,
+     "y": 820,
+     "text": "half of the produce",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "al2",
+     "x": 1450,
+     "y": 300,
+     "text": "Alauddin",
+     "fontSize": 48,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 ALAUDDIN'S SYSTEM",
+   "say": [
+    "First, he had the land measured.",
+    "Next, the revenue was collected directly.",
+    "He also fixed the prices of grain.",
+    "And he paid his soldiers in cash."
+   ],
+   "heading": "How Alauddin ran it",
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "f",
+     "x": 80,
+     "y": 300,
+     "width": 800,
+     "height": 300,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "fl",
+     "x": 110,
+     "y": 320,
+     "text": "Land was measured",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "rul",
+     "icon": "fluent-emoji-flat:straight-ruler",
+     "x": 380,
+     "y": 400,
+     "width": 160,
+     "height": 160,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "m",
+     "x": 130,
+     "y": 570,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       700,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "m1",
+     "x": 130,
+     "y": 550,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       40
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "m2",
+     "x": 830,
+     "y": 550,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       40
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "pz",
+     "x": 1040,
+     "y": 300,
+     "width": 300,
+     "height": 140,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Peasant",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "tr",
+     "x": 1540,
+     "y": 300,
+     "width": 300,
+     "height": 140,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Treasury",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "dir",
+     "x": 1340,
+     "y": 370,
+     "width": 200,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       200,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "pz"
+     },
+     "end": {
+      "id": "tr"
+     }
+    },
+    {
+     "type": "text",
+     "id": "dt",
+     "x": 1270,
+     "y": 480,
+     "text": "Collected directly",
+     "fontSize": 44,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "bal",
+     "icon": "fluent-emoji-flat:balance-scale",
+     "x": 180,
+     "y": 680,
+     "width": 200,
+     "height": 200,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "fix",
+     "x": 420,
+     "y": 700,
+     "width": 460,
+     "height": 180,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Fixed grain prices",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "helm",
+     "icon": "fluent-emoji-flat:military-helmet",
+     "x": 1060,
+     "y": 680,
+     "width": 200,
+     "height": 200,
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "cash",
+     "x": 1320,
+     "y": 700,
+     "width": 480,
+     "height": 180,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "Soldiers paid in cash",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "bag",
+     "icon": "fluent-emoji-flat:money-bag",
+     "x": 1490,
+     "y": 540,
+     "width": 140,
+     "height": 140,
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 ALAUDDIN'S SYSTEM",
+   "say": [
+    "Why would a Sultan care so much about an army's costs and market prices?",
+    "Alauddin's price controlled markets give us the clue.",
+    "They show that military needs shaped economic policy."
+   ],
+   "heading": "Why control prices?",
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "army",
+     "x": 100,
+     "y": 430,
+     "width": 460,
+     "height": 330,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "sw",
+     "icon": "fluent-emoji-flat:crossed-swords",
+     "x": 230,
+     "y": 460,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "an",
+     "x": 160,
+     "y": 690,
+     "text": "Military needs",
+     "fontSize": 44,
+     "strokeColor": "#ff8787",
+     "step": 0
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 580,
+     "y": 595,
+     "width": 160,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       160,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "army"
+     },
+     "end": {
+      "id": "mk"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "mk",
+     "x": 760,
+     "y": 430,
+     "width": 460,
+     "height": 330,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "sc",
+     "icon": "fluent-emoji-flat:balance-scale",
+     "x": 890,
+     "y": 460,
+     "width": 200,
+     "height": 200,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "mt",
+     "x": 800,
+     "y": 690,
+     "text": "Price control",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1240,
+     "y": 595,
+     "width": 160,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       160,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "mk"
+     },
+     "end": {
+      "id": "ec"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "ec",
+     "x": 1420,
+     "y": 430,
+     "width": 400,
+     "height": 330,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "bg",
+     "icon": "fluent-emoji-flat:money-bag",
+     "x": 1520,
+     "y": 460,
+     "width": 200,
+     "height": 200,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "et",
+     "x": 1440,
+     "y": 690,
+     "text": "Economic policy",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "concl",
+     "x": 480,
+     "y": 880,
+     "text": "The army shaped the economy",
+     "fontSize": 56,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 LAND AND FAMINE",
+   "say": [
+    "Land itself was grouped into categories.",
+    "Khalisa was the crown land.",
+    "Iqta was land assigned in place of salary.",
+    "Inam meant grants made for religious purposes."
+   ],
+   "heading": "Three kinds of land",
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "land",
+     "x": 660,
+     "y": 280,
+     "width": 600,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Land categories",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "t",
+     "x": 960,
+     "y": 440,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       70
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "t2",
+     "x": 340,
+     "y": 510,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1240,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "d1",
+     "x": 340,
+     "y": 510,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       80
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "k",
+     "x": 100,
+     "y": 610,
+     "width": 480,
+     "height": 200,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Khalisa",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "cr",
+     "icon": "fluent-emoji-flat:crown",
+     "x": 270,
+     "y": 830,
+     "width": 140,
+     "height": 140,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "kt",
+     "x": 420,
+     "y": 870,
+     "text": "Crown land",
+     "fontSize": 36,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "d2",
+     "x": 960,
+     "y": 510,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       80
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "i",
+     "x": 720,
+     "y": 610,
+     "width": 480,
+     "height": 200,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Iqta",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "it",
+     "x": 740,
+     "y": 880,
+     "text": "Assigned in place of salary",
+     "fontSize": 32,
+     "strokeColor": "#74c0fc",
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "d3",
+     "x": 1580,
+     "y": 510,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       80
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "n",
+     "x": 1340,
+     "y": 610,
+     "width": 480,
+     "height": 200,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "Inam",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "nt",
+     "x": 1420,
+     "y": 880,
+     "text": "Religious grants",
+     "fontSize": 40,
+     "strokeColor": "#8ce99a",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 LAND AND FAMINE",
+   "say": [
+    "Now meet Muhammad bin Tughlaq.",
+    "He turned to the Doab region.",
+    "There he raised the taxes.",
+    "Sadly, this happened during a famine."
+   ],
+   "heading": "A tax rise in hard times",
+   "elements": [
+    {
+     "type": "text",
+     "id": "nm",
+     "x": 100,
+     "y": 290,
+     "text": "Muhammad bin Tughlaq",
+     "fontSize": 56,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "r1",
+     "x": 130,
+     "y": 400,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       130,
+       160
+      ],
+      [
+       90,
+       300
+      ],
+      [
+       230,
+       440
+      ],
+      [
+       240,
+       580
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 5,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "r2",
+     "x": 640,
+     "y": 400,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -20,
+       170
+      ],
+      [
+       90,
+       310
+      ],
+      [
+       60,
+       450
+      ],
+      [
+       240,
+       580
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 5,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "do",
+     "x": 370,
+     "y": 520,
+     "text": "Doab",
+     "fontSize": 64,
+     "strokeColor": "#8ce99a",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "up",
+     "icon": "fluent-emoji-flat:money-bag",
+     "x": 1000,
+     "y": 420,
+     "width": 200,
+     "height": 200,
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "ta",
+     "x": 1280,
+     "y": 640,
+     "width": 0,
+     "height": 240,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -240
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "tx",
+     "x": 1340,
+     "y": 480,
+     "text": "Taxes raised",
+     "fontSize": 52,
+     "strokeColor": "#ff8787",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "sun",
+     "icon": "fluent-emoji-flat:sun",
+     "x": 1000,
+     "y": 720,
+     "width": 200,
+     "height": 200,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "fm",
+     "x": 1280,
+     "y": 790,
+     "text": "During a famine",
+     "fontSize": 52,
+     "strokeColor": "#ffa94d",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 LAND AND FAMINE",
+   "say": [
+    "Yet he was also the first Sultan to organise famine relief.",
+    "He gave taccavi loans, also called sondhar, to extend cultivation.",
+    "Relief included loans and direct help for people.",
+    "It also included a camp called Swargadwari."
+   ],
+   "heading": "Organised famine relief",
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "first",
+     "x": 460,
+     "y": 270,
+     "width": 1000,
+     "height": 140,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "First Sultan to organise famine relief",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "seed",
+     "icon": "fluent-emoji-flat:seedling",
+     "x": 270,
+     "y": 440,
+     "width": 180,
+     "height": 180,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "tac",
+     "x": 80,
+     "y": 700,
+     "width": 560,
+     "height": 190,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Taccavi loans",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "sd",
+     "x": 100,
+     "y": 920,
+     "text": "Also called sondhar",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "fd",
+     "icon": "fluent-emoji-flat:pot-of-food",
+     "x": 870,
+     "y": 480,
+     "width": 180,
+     "height": 180,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "rel",
+     "x": 720,
+     "y": 700,
+     "width": 480,
+     "height": 190,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Relief",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "tent",
+     "icon": "fluent-emoji-flat:tent",
+     "x": 1480,
+     "y": 480,
+     "width": 180,
+     "height": 180,
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "sw",
+     "x": 1280,
+     "y": 700,
+     "width": 560,
+     "height": 190,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "Swargadwari camp",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "cul",
+     "x": 160,
+     "y": 640,
+     "text": "Extend cultivation",
+     "fontSize": 36,
+     "strokeColor": "#8ce99a",
+     "step": 1
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "FAIR SHARE?",
+   "subtitle": "Revenue, army and relief",
+   "say": [
+    "So remember the usual one third, and Alauddin's one half.",
+    "Remember that army needs shaped his economic policy.",
+    "And remember Muhammad bin Tughlaq, for both a harsh tax and famine relief."
+   ]
+  }
+ ]
+}
