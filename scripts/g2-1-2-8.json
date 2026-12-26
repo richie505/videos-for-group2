@@ -1,0 +1,3046 @@
+{
+ "id": "g2-1-2-8",
+ "topic": "Ivc Town Planning – Grid Layout, Citadel and Lower Town, Drainage, Great Bath, Granaries",
+ "title": "Lothal – Port Town, Dockyard and the Maritime Heritage Complex",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Indian History",
+   "title": "LOTHAL, THE PORT TOWN",
+   "subtitle": "Dockyard and the Maritime Heritage Complex",
+   "highlight": [
+    "Gujarat"
+   ],
+   "say": [
+    "Picture a brick basin where ships came in with the tide, thousands of years ago.",
+    "This is Lothal, the port town of the Indus Valley Civilisation."
+   ]
+  },
+  {
+   "kind": "map",
+   "chapter": "01 THE PORT TOWN",
+   "heading": "Where is Lothal?",
+   "view": "india",
+   "say": [
+    "Lothal lies in the Ahmedabad area of Gujarat, in western India."
+   ],
+   "pins": [
+    {
+     "place": "Lothal, Ahmedabad",
+     "label": "Lothal",
+     "sub": "GUJARAT",
+     "detail": "Port town of the Indus Valley Civilisation",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 THE PORT TOWN",
+   "heading": "River, gulf and port",
+   "say": [
+    "It stands on the Bhogava river, which is a tributary of the Sabarmati.",
+    "The town is near the Gulf of Khambhat, which opens to the sea.",
+    "So Lothal served as the port city of the civilisation.",
+    "It is often called Mini Harappa."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "l1",
+     "x": 120,
+     "y": 330,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       220,
+       70
+      ],
+      [
+       330,
+       200
+      ],
+      [
+       520,
+       260
+      ],
+      [
+       640,
+       380
+      ],
+      [
+       820,
+       420
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 6,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t2",
+     "x": 187,
+     "y": 270,
+     "text": "Bhogava river",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t3",
+     "x": 101,
+     "y": 640,
+     "text": "tributary of the Sabarmati",
+     "fontSize": 32,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "e4",
+     "x": 1330,
+     "y": 600,
+     "width": 500,
+     "height": 380,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "label": {
+      "text": "Gulf of Khambhat",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "l5",
+     "x": 940,
+     "y": 750,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       130,
+       60
+      ],
+      [
+       260,
+       40
+      ],
+      [
+       390,
+       70
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 6,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "l6",
+     "x": 1400,
+     "y": 930,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       60,
+       14
+      ],
+      [
+       120,
+       0
+      ],
+      [
+       180,
+       14
+      ],
+      [
+       240,
+       0
+      ],
+      [
+       300,
+       14
+      ],
+      [
+       360,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "r7",
+     "x": 780,
+     "y": 440,
+     "width": 380,
+     "height": 190,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "LOTHAL",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i8",
+     "icon": "fluent-emoji-flat:ship",
+     "x": 1050,
+     "y": 262,
+     "width": 120,
+     "height": 120,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t9",
+     "x": 841,
+     "y": 385,
+     "text": "Port city",
+     "fontSize": 40,
+     "strokeColor": "#8ce99a",
+     "step": 2
+    },
+    {
+     "type": "diamond",
+     "id": "d10",
+     "x": 1360,
+     "y": 260,
+     "width": 440,
+     "height": 200,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "label": {
+      "text": "Mini Harappa",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a11",
+     "x": 1340,
+     "y": 380,
+     "width": -170,
+     "height": 90,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -170,
+       90
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 THE PORT TOWN",
+   "heading": "A different way to build houses",
+   "say": [
+    "Lothal's houses had a special feature.",
+    "Their entrances opened straight onto the main street.",
+    "In other Indus cities, doors opened onto the side lanes instead."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "t12",
+     "x": 401,
+     "y": 270,
+     "text": "Lothal",
+     "fontSize": 48,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "r13",
+     "x": 130,
+     "y": 420,
+     "width": 260,
+     "height": 220,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "line",
+     "id": "l14",
+     "x": 110,
+     "y": 420,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       150,
+       -90
+      ],
+      [
+       300,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "r15",
+     "x": 570,
+     "y": 420,
+     "width": 260,
+     "height": 220,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "line",
+     "id": "l16",
+     "x": 550,
+     "y": 420,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       150,
+       -90
+      ],
+      [
+       300,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "r17",
+     "x": 220,
+     "y": 540,
+     "width": 80,
+     "height": 100,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r18",
+     "x": 660,
+     "y": 540,
+     "width": 80,
+     "height": 100,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r19",
+     "x": 100,
+     "y": 760,
+     "width": 760,
+     "height": 130,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "MAIN STREET",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a20",
+     "x": 260,
+     "y": 650,
+     "width": 0,
+     "height": 100,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       100
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a21",
+     "x": 700,
+     "y": 650,
+     "width": 0,
+     "height": 100,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       100
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "l22",
+     "x": 960,
+     "y": 280,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       720
+      ]
+     ],
+     "strokeColor": "#a5d8ff",
+     "strokeWidth": 2,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t23",
+     "x": 1262,
+     "y": 270,
+     "text": "Other cities",
+     "fontSize": 48,
+     "strokeColor": "#74c0fc",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "r24",
+     "x": 1060,
+     "y": 420,
+     "width": 260,
+     "height": 300,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "line",
+     "id": "l25",
+     "x": 1040,
+     "y": 420,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       150,
+       -90
+      ],
+      [
+       300,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "r26",
+     "x": 1560,
+     "y": 420,
+     "width": 260,
+     "height": 300,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "line",
+     "id": "l27",
+     "x": 1540,
+     "y": 420,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       150,
+       -90
+      ],
+      [
+       300,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "r28",
+     "x": 1270,
+     "y": 530,
+     "width": 50,
+     "height": 110,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r29",
+     "x": 1560,
+     "y": 530,
+     "width": 50,
+     "height": 110,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "t30",
+     "x": 1351,
+     "y": 780,
+     "text": "side lane",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "a31",
+     "x": 1325,
+     "y": 585,
+     "width": 75,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       75,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "a32",
+     "x": 1555,
+     "y": 585,
+     "width": -75,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -75,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t33",
+     "x": 1242,
+     "y": 920,
+     "text": "Doors face the lanes",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 THE TIDAL DOCK",
+   "heading": "The dockyard",
+   "say": [
+    "The most famous structure here is the dockyard.",
+    "It was a basin lined with bricks.",
+    "It measured two hundred and eighteen metres by thirty seven metres.",
+    "Sluice gates helped to manage the water.",
+    "It is described as the world's earliest tidal dock."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "r34",
+     "x": 300,
+     "y": 470,
+     "width": 1200,
+     "height": 320,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "t35",
+     "x": 777,
+     "y": 500,
+     "text": "DOCKYARD",
+     "fontSize": 56,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "i36",
+     "icon": "fluent-emoji-flat:ship",
+     "x": 620,
+     "y": 590,
+     "width": 170,
+     "height": 170,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "r37",
+     "x": 300,
+     "y": 800,
+     "width": 116,
+     "height": 50,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r38",
+     "x": 420,
+     "y": 800,
+     "width": 116,
+     "height": 50,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r39",
+     "x": 540,
+     "y": 800,
+     "width": 116,
+     "height": 50,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r40",
+     "x": 660,
+     "y": 800,
+     "width": 116,
+     "height": 50,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r41",
+     "x": 780,
+     "y": 800,
+     "width": 116,
+     "height": 50,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r42",
+     "x": 900,
+     "y": 800,
+     "width": 116,
+     "height": 50,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r43",
+     "x": 1020,
+     "y": 800,
+     "width": 116,
+     "height": 50,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r44",
+     "x": 1140,
+     "y": 800,
+     "width": 116,
+     "height": 50,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r45",
+     "x": 1260,
+     "y": 800,
+     "width": 116,
+     "height": 50,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r46",
+     "x": 1380,
+     "y": 800,
+     "width": 116,
+     "height": 50,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "t47",
+     "x": 732,
+     "y": 865,
+     "text": "brick-lined basin",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "l48",
+     "x": 300,
+     "y": 420,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1200,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "l49",
+     "x": 300,
+     "y": 400,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       40
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "l50",
+     "x": 1500,
+     "y": 400,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       40
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t51",
+     "x": 779,
+     "y": 350,
+     "text": "218 m long",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "l52",
+     "x": 250,
+     "y": 470,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       320
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "l53",
+     "x": 230,
+     "y": 470,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       40,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "l54",
+     "x": 230,
+     "y": 790,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       40,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t55",
+     "x": 102,
+     "y": 600,
+     "text": "37 m",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "r56",
+     "x": 1510,
+     "y": 550,
+     "width": 50,
+     "height": 170,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "line",
+     "id": "l57",
+     "x": 1535,
+     "y": 480,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       70
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 6,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "t58",
+     "x": 1585,
+     "y": 500,
+     "text": "Sluice gate",
+     "fontSize": 38,
+     "strokeColor": "#ff8787",
+     "step": 3
+    },
+    {
+     "type": "line",
+     "id": "l59",
+     "x": 1580,
+     "y": 640,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       60,
+       18
+      ],
+      [
+       120,
+       0
+      ],
+      [
+       180,
+       18
+      ],
+      [
+       240,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "t60",
+     "x": 544,
+     "y": 940,
+     "text": "World's earliest tidal dock",
+     "fontSize": 48,
+     "strokeColor": "#8ce99a",
+     "step": 4
+    },
+    {
+     "type": "line",
+     "id": "l61",
+     "x": 940,
+     "y": 690,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       60,
+       16
+      ],
+      [
+       120,
+       0
+      ],
+      [
+       180,
+       16
+      ],
+      [
+       240,
+       0
+      ],
+      [
+       300,
+       16
+      ],
+      [
+       360,
+       0
+      ],
+      [
+       420,
+       16
+      ],
+      [
+       480,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 4
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 THE TIDAL DOCK",
+   "heading": "Warehouse beside the trade",
+   "say": [
+    "Lothal also had a warehouse for its goods.",
+    "It stood on a raised platform.",
+    "Seals and sealings were found with it."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "r62",
+     "x": 560,
+     "y": 370,
+     "width": 800,
+     "height": 300,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "WAREHOUSE",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "l63",
+     "x": 520,
+     "y": 370,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       440,
+       -100
+      ],
+      [
+       880,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "r64",
+     "x": 400,
+     "y": 675,
+     "width": 1120,
+     "height": 110,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Raised platform",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "l65",
+     "x": 160,
+     "y": 800,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1600,
+       0
+      ]
+     ],
+     "strokeColor": "#a5d8ff",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t66",
+     "x": 854,
+     "y": 830,
+     "text": "ground level",
+     "fontSize": 32,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "r67",
+     "x": 140,
+     "y": 480,
+     "width": 110,
+     "height": 110,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r68",
+     "x": 280,
+     "y": 480,
+     "width": 110,
+     "height": 110,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "e69",
+     "x": 170,
+     "y": 510,
+     "width": 50,
+     "height": 50,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "e70",
+     "x": 310,
+     "y": 510,
+     "width": 50,
+     "height": 50,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t71",
+     "x": 215,
+     "y": 630,
+     "text": "Seals",
+     "fontSize": 40,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "e72",
+     "x": 1500,
+     "y": 480,
+     "width": 120,
+     "height": 110,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "e73",
+     "x": 1650,
+     "y": 480,
+     "width": 120,
+     "height": 110,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t74",
+     "x": 1552,
+     "y": 630,
+     "text": "Sealings",
+     "fontSize": 40,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 WHAT WAS FOUND",
+   "heading": "Discovery and digging",
+   "say": [
+    "Lothal was discovered in nineteen fifty four.",
+    "It was excavated from nineteen fifty five to nineteen sixty.",
+    "The work was led by the archaeologist S R Rao."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "l75",
+     "x": 120,
+     "y": 760,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1680,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 8,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "e76",
+     "x": 330,
+     "y": 725,
+     "width": 70,
+     "height": 70,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t77",
+     "x": 295,
+     "y": 620,
+     "text": "1954",
+     "fontSize": 64,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t78",
+     "x": 255,
+     "y": 830,
+     "text": "Discovered",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "i79",
+     "icon": "fluent-emoji-flat:calendar",
+     "x": 290,
+     "y": 380,
+     "width": 160,
+     "height": 160,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l80",
+     "x": 860,
+     "y": 720,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -40
+      ],
+      [
+       640,
+       -40
+      ],
+      [
+       640,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 5,
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "e81",
+     "x": 825,
+     "y": 725,
+     "width": 70,
+     "height": 70,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "e82",
+     "x": 1465,
+     "y": 725,
+     "width": 70,
+     "height": 70,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t83",
+     "x": 798,
+     "y": 830,
+     "text": "1955",
+     "fontSize": 56,
+     "strokeColor": "#8ce99a",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t84",
+     "x": 1438,
+     "y": 830,
+     "text": "1960",
+     "fontSize": 56,
+     "strokeColor": "#8ce99a",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t85",
+     "x": 1081,
+     "y": 830,
+     "text": "Excavated",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "i86",
+     "icon": "fluent-emoji-flat:pick",
+     "x": 900,
+     "y": 420,
+     "width": 170,
+     "height": 170,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "r87",
+     "x": 1110,
+     "y": 450,
+     "width": 520,
+     "height": 130,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "S.R. Rao",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 WHAT WAS FOUND",
+   "heading": "Clues to daily life and craft",
+   "say": [
+    "The excavation turned up rice husk.",
+    "Fire altars were found too.",
+    "There was also a factory for making beads.",
+    "An ivory scale was among the finds."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "e88",
+     "x": 130,
+     "y": 290,
+     "width": 420,
+     "height": 420,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "i89",
+     "icon": "fluent-emoji-flat:sheaf-of-rice",
+     "x": 250,
+     "y": 390,
+     "width": 180,
+     "height": 180,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t90",
+     "x": 231,
+     "y": 750,
+     "text": "Rice husk",
+     "fontSize": 44,
+     "strokeColor": "#8ce99a",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "r91",
+     "x": 600,
+     "y": 290,
+     "width": 330,
+     "height": 420,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "image",
+     "id": "i92",
+     "icon": "fluent-emoji-flat:fire",
+     "x": 675,
+     "y": 370,
+     "width": 180,
+     "height": 180,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "r93",
+     "x": 650,
+     "y": 590,
+     "width": 230,
+     "height": 70,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "t94",
+     "x": 632,
+     "y": 750,
+     "text": "Fire altars",
+     "fontSize": 44,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "r95",
+     "x": 990,
+     "y": 290,
+     "width": 380,
+     "height": 420,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "e96",
+     "x": 1030,
+     "y": 400,
+     "width": 80,
+     "height": 80,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "e97",
+     "x": 1135,
+     "y": 490,
+     "width": 80,
+     "height": 80,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "e98",
+     "x": 1240,
+     "y": 400,
+     "width": 80,
+     "height": 80,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "l99",
+     "x": 1020,
+     "y": 620,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       320,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t100",
+     "x": 1035,
+     "y": 750,
+     "text": "Bead factory",
+     "fontSize": 44,
+     "strokeColor": "#74c0fc",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "r101",
+     "x": 1440,
+     "y": 290,
+     "width": 370,
+     "height": 420,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "image",
+     "id": "i102",
+     "icon": "fluent-emoji-flat:straight-ruler",
+     "x": 1535,
+     "y": 400,
+     "width": 180,
+     "height": 180,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "t103",
+     "x": 1492,
+     "y": 750,
+     "text": "Ivory scale",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    },
+    {
+     "type": "line",
+     "id": "l104",
+     "x": 130,
+     "y": 860,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1680,
+       0
+      ]
+     ],
+     "strokeColor": "#a5d8ff",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "t105",
+     "x": 585,
+     "y": 910,
+     "text": "Food, ritual, craft and measurement",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 WHAT WAS FOUND",
+   "heading": "Links with the sea",
+   "say": [
+    "A button seal from the Persian Gulf was found here.",
+    "One seal shows a ship on it.",
+    "There is also a ship made of terracotta, which is baked clay."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "e106",
+     "x": 180,
+     "y": 350,
+     "width": 360,
+     "height": 360,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "e107",
+     "x": 280,
+     "y": 450,
+     "width": 160,
+     "height": 160,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t108",
+     "x": 215,
+     "y": 750,
+     "text": "Persian Gulf",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t109",
+     "x": 251,
+     "y": 820,
+     "text": "button seal",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "r110",
+     "x": 760,
+     "y": 350,
+     "width": 400,
+     "height": 360,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "image",
+     "id": "i111",
+     "icon": "fluent-emoji-flat:sailboat",
+     "x": 860,
+     "y": 430,
+     "width": 200,
+     "height": 200,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t112",
+     "x": 791,
+     "y": 750,
+     "text": "Ship on a seal",
+     "fontSize": 44,
+     "strokeColor": "#74c0fc",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "i113",
+     "icon": "fluent-emoji-flat:ship",
+     "x": 1430,
+     "y": 420,
+     "width": 240,
+     "height": 240,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "l114",
+     "x": 1340,
+     "y": 680,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       80,
+       60
+      ],
+      [
+       340,
+       60
+      ],
+      [
+       420,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 6,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t115",
+     "x": 1368,
+     "y": 780,
+     "text": "Terracotta ship",
+     "fontSize": 44,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t116",
+     "x": 1451,
+     "y": 850,
+     "text": "baked clay",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "l117",
+     "x": 160,
+     "y": 950,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       64,
+       20
+      ],
+      [
+       128,
+       0
+      ],
+      [
+       192,
+       20
+      ],
+      [
+       256,
+       0
+      ],
+      [
+       320,
+       20
+      ],
+      [
+       384,
+       0
+      ],
+      [
+       448,
+       20
+      ],
+      [
+       512,
+       0
+      ],
+      [
+       576,
+       20
+      ],
+      [
+       640,
+       0
+      ],
+      [
+       704,
+       20
+      ],
+      [
+       768,
+       0
+      ],
+      [
+       832,
+       20
+      ],
+      [
+       896,
+       0
+      ],
+      [
+       960,
+       20
+      ],
+      [
+       1024,
+       0
+      ],
+      [
+       1088,
+       20
+      ],
+      [
+       1152,
+       0
+      ],
+      [
+       1216,
+       20
+      ],
+      [
+       1280,
+       0
+      ],
+      [
+       1344,
+       20
+      ],
+      [
+       1408,
+       0
+      ],
+      [
+       1472,
+       20
+      ],
+      [
+       1536,
+       0
+      ],
+      [
+       1600,
+       20
+      ],
+      [
+       1664,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 WHAT WAS FOUND",
+   "heading": "Play, stories and burials",
+   "say": [
+    "Other finds include a copper dog and a game set like chess.",
+    "A painted jar seems to tell the story of the cunning fox.",
+    "Archaeologists also found three double burials."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "r118",
+     "x": 130,
+     "y": 290,
+     "width": 380,
+     "height": 460,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "image",
+     "id": "i119",
+     "icon": "fluent-emoji-flat:dog",
+     "x": 220,
+     "y": 380,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t120",
+     "x": 210,
+     "y": 650,
+     "text": "Copper dog",
+     "fontSize": 40,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "r121",
+     "x": 550,
+     "y": 290,
+     "width": 380,
+     "height": 460,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "image",
+     "id": "i122",
+     "icon": "fluent-emoji-flat:chess-pawn",
+     "x": 640,
+     "y": 380,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t123",
+     "x": 652,
+     "y": 650,
+     "text": "Game set",
+     "fontSize": 40,
+     "strokeColor": "#74c0fc",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "i124",
+     "icon": "fluent-emoji-flat:amphora",
+     "x": 990,
+     "y": 380,
+     "width": 230,
+     "height": 230,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "i125",
+     "icon": "fluent-emoji-flat:fox",
+     "x": 1210,
+     "y": 330,
+     "width": 150,
+     "height": 150,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t126",
+     "x": 1029,
+     "y": 650,
+     "text": "Painted jar",
+     "fontSize": 40,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t127",
+     "x": 1000,
+     "y": 710,
+     "text": "cunning fox story",
+     "fontSize": 32,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "r128",
+     "x": 1410,
+     "y": 300,
+     "width": 420,
+     "height": 150,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "e129",
+     "x": 1500,
+     "y": 345,
+     "width": 60,
+     "height": 60,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "e130",
+     "x": 1680,
+     "y": 345,
+     "width": 60,
+     "height": 60,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "r131",
+     "x": 1410,
+     "y": 500,
+     "width": 420,
+     "height": 150,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "e132",
+     "x": 1500,
+     "y": 545,
+     "width": 60,
+     "height": 60,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "e133",
+     "x": 1680,
+     "y": 545,
+     "width": 60,
+     "height": 60,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "r134",
+     "x": 1410,
+     "y": 700,
+     "width": 420,
+     "height": 150,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "e135",
+     "x": 1500,
+     "y": 745,
+     "width": 60,
+     "height": 60,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "e136",
+     "x": 1680,
+     "y": 745,
+     "width": 60,
+     "height": 60,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t137",
+     "x": 1444,
+     "y": 920,
+     "text": "3 double burials",
+     "fontSize": 40,
+     "strokeColor": "#ff8787",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 MARITIME HERITAGE",
+   "heading": "National Maritime Heritage Complex",
+   "say": [
+    "Today, a National Maritime Heritage Complex is being built at Lothal.",
+    "It comes under the Ministry of Ports, Shipping and Waterways.",
+    "The Union Cabinet gave its approval in October two thousand and twenty four."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "l138",
+     "x": 500,
+     "y": 400,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       460,
+       -120
+      ],
+      [
+       920,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 5,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "r139",
+     "x": 520,
+     "y": 420,
+     "width": 880,
+     "height": 80,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Maritime Heritage Complex",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r140",
+     "x": 560,
+     "y": 510,
+     "width": 70,
+     "height": 250,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r141",
+     "x": 750,
+     "y": 510,
+     "width": 70,
+     "height": 250,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r142",
+     "x": 940,
+     "y": 510,
+     "width": 70,
+     "height": 250,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r143",
+     "x": 1130,
+     "y": 510,
+     "width": 70,
+     "height": 250,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r144",
+     "x": 1320,
+     "y": 510,
+     "width": 70,
+     "height": 250,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r145",
+     "x": 500,
+     "y": 770,
+     "width": 920,
+     "height": 60,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "t146",
+     "x": 630,
+     "y": 860,
+     "text": "being built at Lothal, Gujarat",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "i147",
+     "icon": "fluent-emoji-flat:anchor",
+     "x": 200,
+     "y": 480,
+     "width": 220,
+     "height": 220,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "r148",
+     "x": 130,
+     "y": 920,
+     "width": 1020,
+     "height": 90,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Ministry of Ports, Shipping and Waterways",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i149",
+     "icon": "fluent-emoji-flat:calendar",
+     "x": 1600,
+     "y": 440,
+     "width": 190,
+     "height": 190,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t150",
+     "x": 1584,
+     "y": 660,
+     "text": "Oct 2024",
+     "fontSize": 48,
+     "strokeColor": "#8ce99a",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "r151",
+     "x": 1190,
+     "y": 920,
+     "width": 640,
+     "height": 90,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Union Cabinet approval",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 MARITIME HERITAGE",
+   "heading": "Phase one B",
+   "say": [
+    "Phase one B of the complex adds two things.",
+    "The first is a set of eight new galleries.",
+    "The second is a lighthouse museum."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "r152",
+     "x": 700,
+     "y": 270,
+     "width": 520,
+     "height": 110,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Phase 1B",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a153",
+     "x": 780,
+     "y": 390,
+     "width": -280,
+     "height": 90,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -280,
+       90
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "r154",
+     "x": 130,
+     "y": 500,
+     "width": 180,
+     "height": 160,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "1",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r155",
+     "x": 350,
+     "y": 500,
+     "width": 180,
+     "height": 160,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "2",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r156",
+     "x": 570,
+     "y": 500,
+     "width": 180,
+     "height": 160,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "3",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r157",
+     "x": 790,
+     "y": 500,
+     "width": 180,
+     "height": 160,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "4",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r158",
+     "x": 130,
+     "y": 700,
+     "width": 180,
+     "height": 160,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "5",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r159",
+     "x": 350,
+     "y": 700,
+     "width": 180,
+     "height": 160,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "6",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r160",
+     "x": 570,
+     "y": 700,
+     "width": 180,
+     "height": 160,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "7",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r161",
+     "x": 790,
+     "y": 700,
+     "width": 180,
+     "height": 160,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "8",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t162",
+     "x": 352,
+     "y": 920,
+     "text": "Eight galleries",
+     "fontSize": 48,
+     "strokeColor": "#74c0fc",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a163",
+     "x": 1140,
+     "y": 390,
+     "width": 240,
+     "height": 90,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       240,
+       90
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "l164",
+     "x": 1400,
+     "y": 880,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       60,
+       -300
+      ],
+      [
+       180,
+       -300
+      ],
+      [
+       240,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 5,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "r165",
+     "x": 1460,
+     "y": 500,
+     "width": 120,
+     "height": 75,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "line",
+     "id": "l166",
+     "x": 1445,
+     "y": 500,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       75,
+       -60
+      ],
+      [
+       150,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "l167",
+     "x": 1610,
+     "y": 535,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       180,
+       -50
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "l168",
+     "x": 1610,
+     "y": 545,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       180,
+       50
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "l169",
+     "x": 1430,
+     "y": 535,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -150,
+       -10
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t170",
+     "x": 1296,
+     "y": 920,
+     "text": "Lighthouse museum",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "SEA LINKS",
+   "subtitle": "Lothal, the port that met the tide",
+   "say": [
+    "Lothal shows how a town could build its life around water and trade.",
+    "Remember the dock, the finds, and the new heritage complex that tells its story."
+   ]
+  }
+ ]
+}
