@@ -1,0 +1,1433 @@
+{
+ "id": "g2-1-30-5",
+ "topic": "Mauryan Administration – Central, Provincial, Local; Espionage, Judiciary, Revenue",
+ "title": "Provinces and Settlement Units",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Indian History",
+   "title": "MAURYAN PROVINCES",
+   "subtitle": "Capitals, rulers and settlement units",
+   "highlight": [],
+   "say": [
+    "How do you govern an empire that stretches in every direction?",
+    "The Mauryas divided it into provinces and smaller settlement units."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 PROVINCES",
+   "heading": "Five provinces, five capitals",
+   "say": [
+    "In the centre lay Magadha, with its capital at Pataliputra.",
+    "In the north was Uttarapatha, ruled from Taxila.",
+    "In the west was Avantipatha, with its capital at Ujjain.",
+    "In the south was Dakshinapatha, with its capital at Suvarnagiri.",
+    "In the east was Kalinga, with its capital at Tosali."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "mag",
+     "x": 740,
+     "y": 545,
+     "width": 440,
+     "height": 190,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "Magadha",
+      "fontSize": 50,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e1",
+     "x": 827,
+     "y": 750,
+     "text": "Pataliputra",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "n",
+     "x": 720,
+     "y": 260,
+     "width": 480,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Uttarapatha",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e2",
+     "x": 1238,
+     "y": 300,
+     "text": "Capital: Taxila",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "e3",
+     "x": 960,
+     "y": 545,
+     "width": 0,
+     "height": 155,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -155
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "mag"
+     },
+     "end": {
+      "id": "n"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "w",
+     "x": 100,
+     "y": 575,
+     "width": 450,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Avantipatha",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e4",
+     "x": 143,
+     "y": 725,
+     "text": "Capital: Ujjain",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "e5",
+     "x": 740,
+     "y": 640,
+     "width": 190,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -190,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "mag"
+     },
+     "end": {
+      "id": "w"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "s",
+     "x": 720,
+     "y": 890,
+     "width": 480,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Dakshinapatha",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e6",
+     "x": 1258,
+     "y": 928,
+     "text": "Capital: Suvarnagiri",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    },
+    {
+     "type": "arrow",
+     "id": "e7",
+     "x": 960,
+     "y": 815,
+     "width": 0,
+     "height": 75,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       75
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3,
+     "end": {
+      "id": "s"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "ea",
+     "x": 1370,
+     "y": 575,
+     "width": 450,
+     "height": 130,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Kalinga",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e8",
+     "x": 1414,
+     "y": 725,
+     "text": "Capital: Tosali",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 4
+    },
+    {
+     "type": "arrow",
+     "id": "e9",
+     "x": 1180,
+     "y": 640,
+     "width": 190,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       190,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 4,
+     "start": {
+      "id": "mag"
+     },
+     "end": {
+      "id": "ea"
+     }
+    },
+    {
+     "type": "image",
+     "id": "e10",
+     "icon": "fluent-emoji-flat:classical-building",
+     "x": 170,
+     "y": 290,
+     "width": 170,
+     "height": 170,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "e11",
+     "icon": "fluent-emoji-flat:compass",
+     "x": 1660,
+     "y": 300,
+     "width": 140,
+     "height": 140,
+     "step": 4
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 PROVINCES",
+   "heading": "Four first, then a fifth",
+   "say": [
+    "Under Chandragupta, the empire had four provinces.",
+    "These were the north, west, south and central provinces.",
+    "Later, Ashoka added a fifth province, Kalinga, in the east."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "e12",
+     "icon": "fluent-emoji-flat:person-with-crown",
+     "x": 150,
+     "y": 290,
+     "width": 180,
+     "height": 180,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e13",
+     "x": 375,
+     "y": 350,
+     "text": "Chandragupta: 4 provinces",
+     "fontSize": 56,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "e14",
+     "x": 100,
+     "y": 560,
+     "width": 300,
+     "height": 170,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "North",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e15",
+     "x": 430,
+     "y": 560,
+     "width": 300,
+     "height": 170,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "West",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e16",
+     "x": 760,
+     "y": 560,
+     "width": 300,
+     "height": 170,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "South",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e17",
+     "x": 1090,
+     "y": 560,
+     "width": 300,
+     "height": 170,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Centre",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "e18",
+     "x": 100,
+     "y": 770,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       30
+      ],
+      [
+       1290,
+       30
+      ],
+      [
+       1290,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e19",
+     "x": 539,
+     "y": 830,
+     "text": "the original four",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e20",
+     "x": 1450,
+     "y": 610,
+     "text": "+",
+     "fontSize": 72,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "e21",
+     "x": 1540,
+     "y": 545,
+     "width": 300,
+     "height": 200,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Kalinga",
+      "fontSize": 50,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e22",
+     "x": 1495,
+     "y": 830,
+     "text": "added by Ashoka",
+     "fontSize": 40,
+     "strokeColor": "#8ce99a",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "e23",
+     "icon": "fluent-emoji-flat:crown",
+     "x": 1610,
+     "y": 340,
+     "width": 160,
+     "height": 160,
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 PROVINCES",
+   "heading": "Suvarnagiri, the southern capital",
+   "say": [
+    "Suvarnagiri deserves special attention, as the southern capital.",
+    "From here, the Mauryas ruled the Deccan.",
+    "Andhra was also ruled from Suvarnagiri."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "e24",
+     "x": 140,
+     "y": 900,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       190,
+       -260
+      ],
+      [
+       290,
+       -180
+      ],
+      [
+       430,
+       -400
+      ],
+      [
+       580,
+       -200
+      ],
+      [
+       660,
+       -260
+      ],
+      [
+       840,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "e25",
+     "icon": "fluent-emoji-flat:castle",
+     "x": 470,
+     "y": 290,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e26",
+     "x": 391,
+     "y": 930,
+     "text": "Suvarnagiri",
+     "fontSize": 56,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "de",
+     "x": 1270,
+     "y": 330,
+     "width": 500,
+     "height": 200,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "label": {
+      "text": "Deccan",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e27",
+     "x": 800,
+     "y": 430,
+     "width": 470,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       470,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "end": {
+      "id": "de"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "an",
+     "x": 1270,
+     "y": 720,
+     "width": 500,
+     "height": 200,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "label": {
+      "text": "Andhra",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e28",
+     "x": 900,
+     "y": 610,
+     "width": 390,
+     "height": 180,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       390,
+       180
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "end": {
+      "id": "an"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 RULERS",
+   "heading": "Who ran the provinces?",
+   "say": [
+    "A province was ruled by a Kumara, which means a prince, or by a viceroy.",
+    "The ruler was assisted by officers called Mahamatras.",
+    "The districts were known as Vish or Ahara."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "p",
+     "x": 660,
+     "y": 260,
+     "width": 600,
+     "height": 130,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Province",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "k",
+     "x": 100,
+     "y": 470,
+     "width": 520,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Kumara (prince)",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e29",
+     "x": 684,
+     "y": 515,
+     "text": "or",
+     "fontSize": 48,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "v",
+     "x": 800,
+     "y": 470,
+     "width": 420,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Viceroy",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e30",
+     "x": 800,
+     "y": 390,
+     "width": 350,
+     "height": 80,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -350,
+       80
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 0,
+     "start": {
+      "id": "p"
+     },
+     "end": {
+      "id": "k"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e31",
+     "x": 990,
+     "y": 390,
+     "width": 15,
+     "height": 80,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       15,
+       80
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 0,
+     "start": {
+      "id": "p"
+     },
+     "end": {
+      "id": "v"
+     }
+    },
+    {
+     "type": "image",
+     "id": "e32",
+     "icon": "fluent-emoji-flat:person-with-crown",
+     "x": 270,
+     "y": 265,
+     "width": 160,
+     "height": 160,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "m",
+     "x": 1360,
+     "y": 470,
+     "width": 460,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Mahamatras",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e33",
+     "x": 1371,
+     "y": 640,
+     "text": "officers who assisted",
+     "fontSize": 38,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "e34",
+     "x": 1360,
+     "y": 540,
+     "width": 140,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -140,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "m"
+     },
+     "end": {
+      "id": "v"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e35",
+     "x": 590,
+     "y": 760,
+     "text": "Districts: Vish or Ahara",
+     "fontSize": 56,
+     "strokeColor": "#8ce99a",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "e36",
+     "x": 240,
+     "y": 870,
+     "width": 420,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "District",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e37",
+     "x": 750,
+     "y": 870,
+     "width": 420,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "District",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e38",
+     "x": 1260,
+     "y": 870,
+     "width": 420,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "District",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 SETTLEMENTS",
+   "heading": "How big was each unit?",
+   "say": [
+    "The Arthashastra lists settlement units by the number of villages.",
+    "The largest, the Sthaniya, covered eight hundred villages.",
+    "The Dronamukha covered four hundred villages.",
+    "The Kharvatika covered two hundred villages.",
+    "The smallest, the Sangrahana, had just ten villages."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "e39",
+     "x": 264,
+     "y": 265,
+     "text": "Arthashastra units, largest first",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "e40",
+     "icon": "fluent-emoji-flat:scroll",
+     "x": 1650,
+     "y": 260,
+     "width": 150,
+     "height": 150,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e41",
+     "x": 194,
+     "y": 445,
+     "text": "Sthaniya",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "e42",
+     "x": 560,
+     "y": 420,
+     "width": 900,
+     "height": 100,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "e43",
+     "x": 1500,
+     "y": 448,
+     "text": "800 villages",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e44",
+     "x": 168,
+     "y": 595,
+     "text": "Dronamukha",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "e45",
+     "x": 560,
+     "y": 570,
+     "width": 450,
+     "height": 100,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "e46",
+     "x": 1050,
+     "y": 598,
+     "text": "400 villages",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e47",
+     "x": 168,
+     "y": 745,
+     "text": "Kharvatika",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "e48",
+     "x": 560,
+     "y": 720,
+     "width": 225,
+     "height": 100,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "e49",
+     "x": 825,
+     "y": 748,
+     "text": "200 villages",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "e50",
+     "x": 168,
+     "y": 895,
+     "text": "Sangrahana",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 4
+    },
+    {
+     "type": "rectangle",
+     "id": "e51",
+     "x": 560,
+     "y": 870,
+     "width": 25,
+     "height": 100,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "e52",
+     "x": 625,
+     "y": 898,
+     "text": "10 villages",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 4
+    },
+    {
+     "type": "line",
+     "id": "e53",
+     "x": 520,
+     "y": 390,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       620
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 0
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 SETTLEMENTS",
+   "heading": "A simple way to remember",
+   "say": [
+    "Start at eight hundred and halve it to get four hundred.",
+    "Halve it once more to get two hundred.",
+    "Then jump down to the Sangrahana, with ten villages."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "a",
+     "x": 100,
+     "y": 400,
+     "width": 360,
+     "height": 200,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "800",
+      "fontSize": 72,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e54",
+     "x": 183,
+     "y": 630,
+     "text": "Sthaniya",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "b",
+     "x": 570,
+     "y": 440,
+     "width": 320,
+     "height": 160,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "400",
+      "fontSize": 64,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e55",
+     "x": 609,
+     "y": 630,
+     "text": "Dronamukha",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "arrow",
+     "id": "e56",
+     "x": 460,
+     "y": 520,
+     "width": 110,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       110,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 0,
+     "start": {
+      "id": "a"
+     },
+     "end": {
+      "id": "b"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "c",
+     "x": 1000,
+     "y": 470,
+     "width": 280,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "200",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e57",
+     "x": 1019,
+     "y": 630,
+     "text": "Kharvatika",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "e58",
+     "x": 890,
+     "y": 535,
+     "width": 110,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       110,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "b"
+     },
+     "end": {
+      "id": "c"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "d",
+     "x": 1500,
+     "y": 490,
+     "width": 220,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "10",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e59",
+     "x": 1489,
+     "y": 630,
+     "text": "Sangrahana",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "e60",
+     "x": 1280,
+     "y": 545,
+     "width": 220,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       220,
+       0
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "c"
+     },
+     "end": {
+      "id": "d"
+     }
+    },
+    {
+     "type": "image",
+     "id": "e61",
+     "icon": "fluent-emoji-flat:houses",
+     "x": 180,
+     "y": 760,
+     "width": 220,
+     "height": 220,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "e62",
+     "icon": "fluent-emoji-flat:house-with-garden",
+     "x": 1040,
+     "y": 770,
+     "width": 200,
+     "height": 200,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "e63",
+     "icon": "fluent-emoji-flat:hut",
+     "x": 1530,
+     "y": 790,
+     "width": 170,
+     "height": 170,
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "WELL GOVERNED",
+   "subtitle": "Provinces, districts and villages",
+   "say": [
+    "A large empire was managed through capitals, rulers, districts and village units.",
+    "Revise the five capitals and the four village numbers.",
+    "Think about why order at each level mattered."
+   ]
+  }
+ ]
+}
