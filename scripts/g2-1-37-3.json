@@ -1,0 +1,1615 @@
+{
+ "id": "g2-1-37-3",
+ "topic": "Gupta Society and Economy – Varna and Jati, Position of Women, Fa-hien's Account, Trade Decline",
+ "title": "Guilds and the Dashpur (Mandsaur) Inscription",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Indian History",
+   "title": "GUILDS AND DASHPUR",
+   "subtitle": "Gupta guilds and a silk weavers' record",
+   "highlight": [],
+   "say": [
+    "A group of silk weavers once built a temple and had its story written down.",
+    "That record opens a window on the guilds of Gupta India."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 THE GUILDS",
+   "heading": "Shrenis: guilds that ran themselves",
+   "say": [
+    "Guilds were called shrenis.",
+    "They were autonomous bodies of artisans and merchants.",
+    "Each guild had its own rules.",
+    "It also had its own seals.",
+    "And it even held judicial powers."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "hub",
+     "x": 660,
+     "y": 270,
+     "width": 600,
+     "height": 140,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Shreni = Guild",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "art",
+     "x": 150,
+     "y": 500,
+     "width": 520,
+     "height": 170,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "label": {
+      "text": "Artisans",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "mer",
+     "x": 1250,
+     "y": 500,
+     "width": 520,
+     "height": 170,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "label": {
+      "text": "Merchants",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "h",
+     "icon": "fluent-emoji-flat:hammer",
+     "x": 330,
+     "y": 690,
+     "width": 130,
+     "height": 130,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "m",
+     "icon": "fluent-emoji-flat:money-bag",
+     "x": 1445,
+     "y": 690,
+     "width": 130,
+     "height": 130,
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 760,
+     "y": 420,
+     "width": 270,
+     "height": 75,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -270,
+       75
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "hub"
+     },
+     "end": {
+      "id": "art"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1160,
+     "y": 420,
+     "width": 270,
+     "height": 75,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       270,
+       75
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "hub"
+     },
+     "end": {
+      "id": "mer"
+     }
+    },
+    {
+     "type": "text",
+     "id": "auto",
+     "x": 785,
+     "y": 450,
+     "text": "Autonomous",
+     "fontSize": 54,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "rules",
+     "x": 110,
+     "y": 860,
+     "width": 500,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Own rules",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "sc",
+     "icon": "fluent-emoji-flat:scroll",
+     "x": 750,
+     "y": 540,
+     "width": 150,
+     "height": 150,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "seals",
+     "x": 710,
+     "y": 860,
+     "width": 500,
+     "height": 140,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Own seals",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "stamp",
+     "x": 1000,
+     "y": 570,
+     "width": 150,
+     "height": 150,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "label": {
+      "text": "SEAL",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "jud",
+     "x": 1310,
+     "y": 860,
+     "width": 500,
+     "height": 140,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Judicial powers",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "sca",
+     "icon": "fluent-emoji-flat:balance-scale",
+     "x": 885,
+     "y": 710,
+     "width": 130,
+     "height": 130,
+     "step": 4
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 THE GUILDS",
+   "heading": "Guards and banking",
+   "say": [
+    "A guild was not only a workshop circle.",
+    "Some guilds maintained their own armed bodies.",
+    "Guilds also worked as banks.",
+    "They took deposits from people.",
+    "And they lent money."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "g",
+     "x": 710,
+     "y": 270,
+     "width": 500,
+     "height": 130,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "The Guild",
+      "fontSize": 50,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "sh",
+     "icon": "fluent-emoji-flat:shield",
+     "x": 330,
+     "y": 450,
+     "width": 240,
+     "height": 240,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "arm",
+     "x": 150,
+     "y": 730,
+     "width": 600,
+     "height": 150,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Own armed bodies",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "some",
+     "x": 300,
+     "y": 910,
+     "text": "in some guilds",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a0",
+     "x": 710,
+     "y": 350,
+     "width": 260,
+     "height": 90,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -260,
+       90
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "g"
+     }
+    },
+    {
+     "type": "image",
+     "id": "bk",
+     "icon": "fluent-emoji-flat:bank",
+     "x": 1350,
+     "y": 450,
+     "width": 240,
+     "height": 240,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "bank",
+     "x": 1170,
+     "y": 730,
+     "width": 600,
+     "height": 150,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Banking",
+      "fontSize": 50,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a3",
+     "x": 1210,
+     "y": 350,
+     "width": 250,
+     "height": 90,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       250,
+       90
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "g"
+     }
+    },
+    {
+     "type": "image",
+     "id": "coin",
+     "icon": "fluent-emoji-flat:coin",
+     "x": 900,
+     "y": 630,
+     "width": 140,
+     "height": 140,
+     "step": 3
+    },
+    {
+     "type": "arrow",
+     "id": "d1",
+     "x": 790,
+     "y": 580,
+     "width": 370,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       370,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "dt",
+     "x": 875,
+     "y": 520,
+     "text": "Deposits in",
+     "fontSize": 36,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    },
+    {
+     "type": "arrow",
+     "id": "l1",
+     "x": 1160,
+     "y": 800,
+     "width": 370,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -370,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "lt",
+     "x": 885,
+     "y": 830,
+     "text": "Loans out",
+     "fontSize": 36,
+     "strokeColor": "#74c0fc",
+     "step": 4
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 THE GUILDS",
+   "heading": "Two names to remember",
+   "say": [
+    "Two names matter here.",
+    "The head of a guild was called the Sreshthi, or Setti.",
+    "The caravan trader was called the Sarthavaha.",
+    "Keep them apart: one leads the guild, the other leads the caravan trade."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "div",
+     "x": 960,
+     "y": 280,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       540
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "q1",
+     "x": 330,
+     "y": 280,
+     "width": 300,
+     "height": 110,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "Head",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "q2",
+     "x": 1290,
+     "y": 280,
+     "width": 300,
+     "height": 110,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "Trader",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "p",
+     "icon": "fluent-emoji-flat:crown",
+     "x": 395,
+     "y": 440,
+     "width": 180,
+     "height": 180,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "sr",
+     "x": 150,
+     "y": 660,
+     "width": 660,
+     "height": 160,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Sreshthi / Setti",
+      "fontSize": 54,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "ca",
+     "icon": "fluent-emoji-flat:camel",
+     "x": 1240,
+     "y": 430,
+     "width": 200,
+     "height": 200,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "ca2",
+     "icon": "fluent-emoji-flat:two-hump-camel",
+     "x": 1500,
+     "y": 450,
+     "width": 180,
+     "height": 180,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "road",
+     "x": 1080,
+     "y": 640,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       200,
+       -15
+      ],
+      [
+       420,
+       10
+      ],
+      [
+       700,
+       -10
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "sa",
+     "x": 1110,
+     "y": 660,
+     "width": 660,
+     "height": 160,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Sarthavaha",
+      "fontSize": 54,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "k1",
+     "x": 230,
+     "y": 890,
+     "width": 500,
+     "height": 110,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Leads the guild",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "k2",
+     "x": 1190,
+     "y": 890,
+     "width": 500,
+     "height": 110,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Caravan trader",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 DASHPUR RECORD",
+   "heading": "The Dashpur (Mandsaur) inscription",
+   "say": [
+    "Now to the Dashpur inscription, also known as the Mandsaur inscription.",
+    "It belongs to the time of Kumaragupta the First.",
+    "It names his governor, Bandhuvarman.",
+    "And it records a guild of silk weavers.",
+    "These weavers had come from Lata."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "slab",
+     "x": 660,
+     "y": 290,
+     "width": 600,
+     "height": 230,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Dashpur / Mandsaur",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "ins",
+     "x": 815,
+     "y": 545,
+     "text": "Inscription",
+     "fontSize": 48,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "king",
+     "x": 100,
+     "y": 300,
+     "width": 440,
+     "height": 150,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Kumaragupta I",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "cr",
+     "icon": "fluent-emoji-flat:crown",
+     "x": 250,
+     "y": 470,
+     "width": 140,
+     "height": 140,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "gov",
+     "x": 1380,
+     "y": 300,
+     "width": 440,
+     "height": 150,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Bandhuvarman",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "gt",
+     "x": 1500,
+     "y": 480,
+     "text": "Governor",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 540,
+     "y": 375,
+     "width": 115,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       115,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "king"
+     },
+     "end": {
+      "id": "slab"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1380,
+     "y": 375,
+     "width": 115,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -115,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "gov"
+     },
+     "end": {
+      "id": "slab"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "weav",
+     "x": 1060,
+     "y": 760,
+     "width": 640,
+     "height": 180,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Silk weavers' guild",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "th",
+     "icon": "fluent-emoji-flat:thread",
+     "x": 880,
+     "y": 780,
+     "width": 140,
+     "height": 140,
+     "step": 3
+    },
+    {
+     "type": "arrow",
+     "id": "a3",
+     "x": 1100,
+     "y": 625,
+     "width": 250,
+     "height": 125,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       250,
+       125
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3,
+     "end": {
+      "id": "weav"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "lata",
+     "x": 160,
+     "y": 765,
+     "width": 360,
+     "height": 170,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "label": {
+      "text": "Lata",
+      "fontSize": 54,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a4",
+     "x": 530,
+     "y": 850,
+     "width": 330,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       330,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 4,
+     "start": {
+      "id": "lata"
+     },
+     "label": {
+      "text": "came from",
+      "fontSize": 30
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 DASHPUR RECORD",
+   "heading": "A Sun temple, built and repaired",
+   "say": [
+    "The silk weavers' guild built a temple to the Sun.",
+    "The temple was built in the year 436 to 437 of the Common Era.",
+    "The same guild repaired it in 473.",
+    "So one guild cared for one temple across many years."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "base",
+     "x": 660,
+     "y": 720,
+     "width": 600,
+     "height": 70,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "body",
+     "x": 760,
+     "y": 540,
+     "width": 400,
+     "height": 180,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Sun temple",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "roof",
+     "x": 730,
+     "y": 540,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       230,
+       -200
+      ],
+      [
+       460,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "sun",
+     "icon": "fluent-emoji-flat:sun",
+     "x": 1420,
+     "y": 290,
+     "width": 220,
+     "height": 220,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "temple",
+     "icon": "fluent-emoji-flat:hindu-temple",
+     "x": 260,
+     "y": 300,
+     "width": 240,
+     "height": 240,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "time",
+     "x": 160,
+     "y": 890,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1600,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "d1",
+     "x": 380,
+     "y": 865,
+     "width": 50,
+     "height": 50,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "y1",
+     "x": 290,
+     "y": 940,
+     "text": "436–37 CE",
+     "fontSize": 50,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "b1",
+     "x": 340,
+     "y": 810,
+     "text": "Built",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "d2",
+     "x": 1500,
+     "y": 865,
+     "width": 50,
+     "height": 50,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "y2",
+     "x": 1440,
+     "y": 940,
+     "text": "473 CE",
+     "fontSize": 50,
+     "strokeColor": "#8ce99a",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "b2",
+     "x": 1450,
+     "y": 810,
+     "text": "Repaired",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "span",
+     "x": 460,
+     "y": 890,
+     "width": 1010,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1010,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "sp",
+     "x": 790,
+     "y": 925,
+     "text": "Same guild",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 SILK AND PRAISE",
+   "heading": "The world's first advertisement?",
+   "say": [
+    "The inscription also praises silk cloth.",
+    "Because of this praise, it is called the oldest example of advertisement in India.",
+    "It is even described as the world's first advertisement.",
+    "Its composer was Vatsabhatti.",
+    "In it, he calls Dashpur by another name, Pashchimapur."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "cloth",
+     "x": 150,
+     "y": 300,
+     "width": 620,
+     "height": 260,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Praise of silk cloth",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "dress",
+     "icon": "fluent-emoji-flat:sari",
+     "x": 330,
+     "y": 600,
+     "width": 240,
+     "height": 240,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "mega",
+     "icon": "fluent-emoji-flat:megaphone",
+     "x": 850,
+     "y": 310,
+     "width": 220,
+     "height": 220,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "ad",
+     "x": 1140,
+     "y": 300,
+     "width": 640,
+     "height": 150,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Oldest ad in India",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 775,
+     "y": 420,
+     "width": 70,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       70,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "cloth"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "world",
+     "x": 1140,
+     "y": 500,
+     "width": 640,
+     "height": 150,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "World's first ad",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "globe",
+     "icon": "fluent-emoji-flat:globe-showing-asia-australia",
+     "x": 900,
+     "y": 560,
+     "width": 160,
+     "height": 160,
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "vat",
+     "x": 700,
+     "y": 800,
+     "width": 500,
+     "height": 170,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "label": {
+      "text": "Vatsabhatti",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "fe",
+     "icon": "fluent-emoji-flat:feather",
+     "x": 520,
+     "y": 810,
+     "width": 150,
+     "height": 150,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "comp",
+     "x": 870,
+     "y": 740,
+     "text": "Composer",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "pash",
+     "x": 1330,
+     "y": 800,
+     "width": 480,
+     "height": 170,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Pashchimapur",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "eq",
+     "x": 1410,
+     "y": 740,
+     "text": "Dashpur =",
+     "fontSize": 40,
+     "strokeColor": "#ffd43b",
+     "step": 4
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1205,
+     "y": 885,
+     "width": 120,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       120,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 4,
+     "start": {
+      "id": "vat"
+     },
+     "end": {
+      "id": "pash"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 SILK AND PRAISE",
+   "heading": "Quick recall",
+   "say": [
+    "Let us join the exam clue together.",
+    "Dashpur, or Mandsaur, goes with Kumaragupta the First.",
+    "Its guild fact is silk weavers and a Sun temple.",
+    "And Vatsabhatti is the poet behind the words."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "h",
+     "x": 760,
+     "y": 280,
+     "text": "Record to guild fact",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "r1",
+     "x": 130,
+     "y": 420,
+     "width": 600,
+     "height": 200,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Dashpur / Mandsaur",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "k",
+     "x": 270,
+     "y": 650,
+     "text": "Kumaragupta I",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "r2",
+     "x": 1160,
+     "y": 420,
+     "width": 640,
+     "height": 200,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Silk weavers",
+      "fontSize": 50,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "sun",
+     "icon": "fluent-emoji-flat:sun",
+     "x": 1280,
+     "y": 660,
+     "width": 150,
+     "height": 150,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "te",
+     "icon": "fluent-emoji-flat:hindu-temple",
+     "x": 1520,
+     "y": 660,
+     "width": 150,
+     "height": 150,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "st",
+     "x": 1340,
+     "y": 840,
+     "text": "Sun temple",
+     "fontSize": 44,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 745,
+     "y": 520,
+     "width": 400,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       400,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "r1"
+     },
+     "end": {
+      "id": "r2"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "v",
+     "x": 660,
+     "y": 820,
+     "width": 520,
+     "height": 170,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "label": {
+      "text": "Vatsabhatti",
+      "fontSize": 50,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "fe",
+     "icon": "fluent-emoji-flat:feather",
+     "x": 470,
+     "y": 830,
+     "width": 140,
+     "height": 140,
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "SILK GUILDS",
+   "subtitle": "Rules, banks and a Sun temple",
+   "say": [
+    "Guilds made goods, handled money and settled their own affairs.",
+    "One weavers' guild also left words that still speak for its silk.",
+    "Think about how much a single inscription can tell us."
+   ]
+  }
+ ]
+}
