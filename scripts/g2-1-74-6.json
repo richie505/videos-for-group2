@@ -1,0 +1,1605 @@
+{
+ "id": "g2-1-74-6",
+ "topic": "Kabir, Guru Nanak, Chaitanya, Mirabai, Tukaram, Namdeva, Surdas, Tulsidas",
+ "title": "Saint → Region and Guru Links",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Indian History",
+   "title": "SAINTS AND THEIR LANDS",
+   "subtitle": "Bhakti saints, regions and guru links",
+   "highlight": [
+    "Gujarat",
+    "Uttar Pradesh",
+    "West Bengal",
+    "Maharashtra",
+    "Rajasthan"
+   ],
+   "say": [
+    "One saint came from a Telugu family, yet his region is Gujarat.",
+    "Let us place the Bhakti saints on the map of India."
+   ]
+  },
+  {
+   "kind": "map",
+   "chapter": "01 SAINTS ON THE MAP",
+   "heading": "Where the saints belong",
+   "view": "india",
+   "say": [
+    "Every saint here is linked with a region.",
+    "Vallabhacharya is placed in Gujarat.",
+    "Tulsidas belongs to Uttar Pradesh.",
+    "Chaitanya belongs to Bengal.",
+    "Chaitanya is also linked with Puri.",
+    "Tukaram belongs to Maharashtra.",
+    "Mirabai belongs to Rajasthan.",
+    "Kabir and Ravidas are linked with Varanasi."
+   ],
+   "pins": [
+    {
+     "place": "Gujarat, Gujarat",
+     "label": "Vallabhacharya",
+     "sub": "Gujarat",
+     "detail": "Region of Vallabhacharya",
+     "at": 1
+    },
+    {
+     "place": "Uttar Pradesh, Uttar Pradesh",
+     "label": "Tulsidas",
+     "sub": "Uttar Pradesh",
+     "detail": "Region of Tulsidas",
+     "at": 2
+    },
+    {
+     "place": "West Bengal, West Bengal",
+     "label": "Chaitanya",
+     "sub": "West Bengal",
+     "detail": "Chaitanya's region is Bengal",
+     "at": 3
+    },
+    {
+     "place": "Puri, Puri",
+     "label": "Chaitanya at Puri",
+     "sub": "Odisha",
+     "detail": "Chaitanya is also linked with Puri",
+     "at": 4
+    },
+    {
+     "place": "Maharashtra, Maharashtra",
+     "label": "Tukaram",
+     "sub": "Maharashtra",
+     "detail": "Region of Tukaram",
+     "at": 5
+    },
+    {
+     "place": "Rajasthan, Rajasthan",
+     "label": "Mirabai",
+     "sub": "Rajasthan",
+     "detail": "Region of Mirabai",
+     "at": 6
+    },
+    {
+     "place": "Varanasi, Varanasi",
+     "label": "Kabir and Ravidas",
+     "sub": "Uttar Pradesh",
+     "detail": "Both are linked with Varanasi",
+     "at": 7
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 SAINTS ON THE MAP",
+   "heading": "Vallabhacharya: links to remember",
+   "say": [
+    "Vallabhacharya needs a closer look.",
+    "His region on this list is Gujarat.",
+    "But he came from a Telugu Brahmin family.",
+    "He is also linked with the court of Krishnadevaraya."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "vc",
+     "x": 660,
+     "y": 520,
+     "width": 600,
+     "height": 200,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Vallabhacharya",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "p",
+     "icon": "fluent-emoji-flat:person-with-crown",
+     "x": 120,
+     "y": 800,
+     "width": 190,
+     "height": 190,
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "gj",
+     "x": 120,
+     "y": 300,
+     "width": 480,
+     "height": 170,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Gujarat",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "gjt",
+     "x": 190,
+     "y": 500,
+     "text": "His region",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 660,
+     "y": 550,
+     "width": -60,
+     "height": -110,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -60,
+       -110
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "vc"
+     },
+     "end": {
+      "id": "gj"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "tf",
+     "x": 1320,
+     "y": 300,
+     "width": 500,
+     "height": 170,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Telugu Brahmin",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "tft",
+     "x": 1480,
+     "y": 500,
+     "text": "His family",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1260,
+     "y": 550,
+     "width": 60,
+     "height": -110,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       60,
+       -110
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "vc"
+     },
+     "end": {
+      "id": "tf"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "kd",
+     "x": 560,
+     "y": 860,
+     "width": 800,
+     "height": 150,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "Court of Krishnadevaraya",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a3",
+     "x": 960,
+     "y": 720,
+     "width": 0,
+     "height": 140,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       140
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "vc"
+     },
+     "end": {
+      "id": "kd"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 SAINTS ON THE MAP",
+   "heading": "Quick recall: saint and region",
+   "say": [
+    "Now let us recall the pairs once more.",
+    "Vallabhacharya goes with Gujarat, and Tulsidas with Uttar Pradesh.",
+    "Chaitanya goes with Bengal and Puri, and Tukaram with Maharashtra.",
+    "Mirabai goes with Rajasthan, and Kabir and Ravidas with Varanasi."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "road",
+     "x": 100,
+     "y": 640,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       430,
+       -15
+      ],
+      [
+       860,
+       15
+      ],
+      [
+       1290,
+       -15
+      ],
+      [
+       1720,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 5,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "s1",
+     "x": 100,
+     "y": 290,
+     "width": 520,
+     "height": 120,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Vallabhacharya",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r1",
+     "x": 100,
+     "y": 430,
+     "width": 520,
+     "height": 110,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Gujarat",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "s2",
+     "x": 700,
+     "y": 290,
+     "width": 520,
+     "height": 120,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Tulsidas",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r2",
+     "x": 700,
+     "y": 430,
+     "width": 520,
+     "height": 110,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Uttar Pradesh",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "s3",
+     "x": 1300,
+     "y": 290,
+     "width": 520,
+     "height": 120,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Chaitanya",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r3",
+     "x": 1300,
+     "y": 430,
+     "width": 520,
+     "height": 110,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Bengal and Puri",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "s4",
+     "x": 100,
+     "y": 730,
+     "width": 520,
+     "height": 120,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Tukaram",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r4",
+     "x": 100,
+     "y": 870,
+     "width": 520,
+     "height": 110,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Maharashtra",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "s5",
+     "x": 700,
+     "y": 730,
+     "width": 520,
+     "height": 120,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "Mirabai",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r5",
+     "x": 700,
+     "y": 870,
+     "width": 520,
+     "height": 110,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "Rajasthan",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "s6",
+     "x": 1300,
+     "y": 730,
+     "width": 520,
+     "height": 120,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "Kabir and Ravidas",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r6",
+     "x": 1300,
+     "y": 870,
+     "width": 520,
+     "height": 110,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "Varanasi",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 NAMES TO REMEMBER",
+   "heading": "Three Bhakti proponents",
+   "say": [
+    "Next, remember three proponents of Bhakti.",
+    "The first is Tukaram.",
+    "The second is Tyagaraja.",
+    "The third is Vallabhacharya."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "lamp",
+     "icon": "fluent-emoji-flat:diya-lamp",
+     "x": 860,
+     "y": 260,
+     "width": 190,
+     "height": 190,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "top",
+     "x": 640,
+     "y": 480,
+     "width": 640,
+     "height": 160,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Bhakti proponents",
+      "fontSize": 50,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "a",
+     "x": 100,
+     "y": 800,
+     "width": 460,
+     "height": 170,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Tukaram",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b",
+     "x": 730,
+     "y": 800,
+     "width": 460,
+     "height": 170,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Tyagaraja",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "c",
+     "x": 1360,
+     "y": 800,
+     "width": 460,
+     "height": 170,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "Vallabhacharya",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "x1",
+     "x": 720,
+     "y": 640,
+     "width": -390,
+     "height": 160,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -390,
+       160
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "top"
+     },
+     "end": {
+      "id": "a"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "x2",
+     "x": 960,
+     "y": 640,
+     "width": 0,
+     "height": 160,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       160
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "top"
+     },
+     "end": {
+      "id": "b"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "x3",
+     "x": 1200,
+     "y": 640,
+     "width": 390,
+     "height": 160,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       390,
+       160
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "top"
+     },
+     "end": {
+      "id": "c"
+     }
+    },
+    {
+     "type": "image",
+     "id": "n1",
+     "icon": "fluent-emoji-flat:sparkles",
+     "x": 240,
+     "y": 380,
+     "width": 180,
+     "height": 180,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "n2",
+     "icon": "fluent-emoji-flat:banjo",
+     "x": 1500,
+     "y": 380,
+     "width": 180,
+     "height": 180,
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 NAMES TO REMEMBER",
+   "heading": "Do not confuse: Nagarjuna",
+   "say": [
+    "One more name appears beside them, Nagarjuna.",
+    "Nagarjuna was a Buddhist thinker.",
+    "He belonged to the Madhyamika school of thought."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "n",
+     "x": 120,
+     "y": 500,
+     "width": 560,
+     "height": 220,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Nagarjuna",
+      "fontSize": 64,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "books",
+     "icon": "fluent-emoji-flat:books",
+     "x": 290,
+     "y": 770,
+     "width": 220,
+     "height": 220,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "note",
+     "x": 190,
+     "y": 380,
+     "text": "Remember this name",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "bt",
+     "x": 1060,
+     "y": 300,
+     "width": 700,
+     "height": 220,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Buddhist thinker",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 680,
+     "y": 560,
+     "width": 380,
+     "height": -150,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       380,
+       -150
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "n"
+     },
+     "end": {
+      "id": "bt"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "md",
+     "x": 1060,
+     "y": 720,
+     "width": 700,
+     "height": 220,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Madhyamika",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 680,
+     "y": 660,
+     "width": 380,
+     "height": 170,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       380,
+       170
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "n"
+     },
+     "end": {
+      "id": "md"
+     }
+    },
+    {
+     "type": "image",
+     "id": "lotus",
+     "icon": "fluent-emoji-flat:lotus",
+     "x": 820,
+     "y": 830,
+     "width": 160,
+     "height": 160,
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 NAMES TO REMEMBER",
+   "heading": "Andhra parallels to Kabir",
+   "say": [
+    "Andhra Pradesh has its own parallels to Kabir.",
+    "One of them is Vemana.",
+    "The other is Potuluri Veerabrahmam."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "k",
+     "x": 660,
+     "y": 290,
+     "width": 600,
+     "height": 240,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Kabir",
+      "fontSize": 72,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "ap",
+     "x": 790,
+     "y": 940,
+     "text": "Andhra Pradesh",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "v",
+     "x": 140,
+     "y": 700,
+     "width": 620,
+     "height": 200,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Vemana",
+      "fontSize": 60,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 730,
+     "y": 500,
+     "width": -280,
+     "height": 200,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -280,
+       200
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "k"
+     },
+     "end": {
+      "id": "v"
+     }
+    },
+    {
+     "type": "image",
+     "id": "q1",
+     "icon": "fluent-emoji-flat:writing-hand",
+     "x": 250,
+     "y": 390,
+     "width": 200,
+     "height": 200,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "p",
+     "x": 1100,
+     "y": 700,
+     "width": 720,
+     "height": 200,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Potuluri Veerabrahmam",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1190,
+     "y": 500,
+     "width": 270,
+     "height": 200,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       270,
+       200
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "k"
+     },
+     "end": {
+      "id": "p"
+     }
+    },
+    {
+     "type": "image",
+     "id": "q2",
+     "icon": "fluent-emoji-flat:scroll",
+     "x": 1470,
+     "y": 390,
+     "width": 200,
+     "height": 200,
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 LIVING LEGACY",
+   "heading": "Languages grew richer",
+   "say": [
+    "The Bhakti saints also left a rich legacy in language.",
+    "They enriched Hindi and Bengali.",
+    "They also enriched Marathi and Gujarati."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "trunk",
+     "x": 960,
+     "y": 1010,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -330
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 14,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "root1",
+     "x": 960,
+     "y": 1010,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -200,
+       8
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 5,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "root2",
+     "x": 960,
+     "y": 1010,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       200,
+       8
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 5,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "crown",
+     "x": 650,
+     "y": 480,
+     "width": 620,
+     "height": 200,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Bhakti saints",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "h",
+     "x": 160,
+     "y": 300,
+     "width": 440,
+     "height": 170,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Hindi",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "be",
+     "x": 1320,
+     "y": 300,
+     "width": 440,
+     "height": 170,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Bengali",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 700,
+     "y": 520,
+     "width": -130,
+     "height": -90,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -130,
+       -90
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "crown"
+     },
+     "end": {
+      "id": "h"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1220,
+     "y": 520,
+     "width": 130,
+     "height": -90,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       130,
+       -90
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "crown"
+     },
+     "end": {
+      "id": "be"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "ma",
+     "x": 160,
+     "y": 700,
+     "width": 440,
+     "height": 170,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Marathi",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "gu",
+     "x": 1320,
+     "y": 700,
+     "width": 440,
+     "height": 170,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Gujarati",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a3",
+     "x": 700,
+     "y": 640,
+     "width": -130,
+     "height": 90,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -130,
+       90
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "crown"
+     },
+     "end": {
+      "id": "ma"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a4",
+     "x": 1220,
+     "y": 640,
+     "width": 130,
+     "height": 90,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       130,
+       90
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "crown"
+     },
+     "end": {
+      "id": "gu"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 LIVING LEGACY",
+   "heading": "Two awakenings",
+   "say": [
+    "Their influence went beyond language.",
+    "They stirred the Maratha awakening.",
+    "They also stirred the Sikh awakening."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "sun",
+     "icon": "fluent-emoji-flat:sunrise-over-mountains",
+     "x": 830,
+     "y": 270,
+     "width": 260,
+     "height": 260,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "src",
+     "x": 640,
+     "y": 600,
+     "width": 640,
+     "height": 180,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Bhakti saints",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "m",
+     "x": 100,
+     "y": 800,
+     "width": 600,
+     "height": 200,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Maratha awakening",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 640,
+     "y": 720,
+     "width": -240,
+     "height": 80,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -240,
+       80
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "src"
+     },
+     "end": {
+      "id": "m"
+     }
+    },
+    {
+     "type": "image",
+     "id": "f1",
+     "icon": "fluent-emoji-flat:fire",
+     "x": 290,
+     "y": 520,
+     "width": 200,
+     "height": 200,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "s",
+     "x": 1220,
+     "y": 800,
+     "width": 600,
+     "height": 200,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Sikh awakening",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1280,
+     "y": 720,
+     "width": 240,
+     "height": 80,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       240,
+       80
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "src"
+     },
+     "end": {
+      "id": "s"
+     }
+    },
+    {
+     "type": "image",
+     "id": "f2",
+     "icon": "fluent-emoji-flat:sparkles",
+     "x": 1420,
+     "y": 520,
+     "width": 200,
+     "height": 200,
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "REMEMBER",
+   "subtitle": "Saint, region and legacy",
+   "say": [
+    "A saint may belong to one region, yet touch many people.",
+    "Link each name to its place, and the page stays with you."
+   ]
+  }
+ ]
+}
