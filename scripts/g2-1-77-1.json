@@ -1,0 +1,2495 @@
+{
+ "id": "g2-1-77-1",
+ "topic": "Sufism - Doctrines, Khanqah, Sama; Silsilas - Chishti, Suhrawardi, Qadiri, Naqshbandi",
+ "title": "Sufi Terms, Doctrines, Stages and Practices",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Indian History",
+   "title": "THE SUFI PATH",
+   "subtitle": "Terms, doctrines, stages and practices",
+   "highlight": [],
+   "say": [
+    "A teacher, a disciple, a kitchen and a night of holy song.",
+    "These take us into the world of the Sufis."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 WORDS AND ROOTS",
+   "heading": "Where the Sufis came from",
+   "say": [
+    "The word Sufi comes from suf, which means coarse wool.",
+    "Some also link it to the words safa and sophia.",
+    "Sufism took shape in Persia, that is Iran, and in Iraq.",
+    "It came to India even before Turkish rule.",
+    "It absorbed ideas from Neo Platonism, Christianity, Buddhism, Vedanta and Yoga."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "yarn",
+     "icon": "fluent-emoji-flat:yarn",
+     "x": 100,
+     "y": 270,
+     "width": 190,
+     "height": 190,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "suf",
+     "x": 330,
+     "y": 280,
+     "width": 480,
+     "height": 170,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "SUF: coarse wool",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "safa",
+     "x": 860,
+     "y": 300,
+     "text": "also linked: safa",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "soph",
+     "x": 860,
+     "y": 370,
+     "text": "also linked: sophia",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "home",
+     "x": 100,
+     "y": 540,
+     "width": 530,
+     "height": 190,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "label": {
+      "text": "Persia and Iraq",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "india",
+     "x": 800,
+     "y": 560,
+     "width": 340,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "India",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "go",
+     "x": 640,
+     "y": 635,
+     "width": 150,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       150,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "home"
+     },
+     "end": {
+      "id": "india"
+     }
+    },
+    {
+     "type": "text",
+     "id": "early",
+     "x": 620,
+     "y": 740,
+     "text": "before Turkish rule",
+     "fontSize": 34,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "n1",
+     "x": 1340,
+     "y": 270,
+     "width": 480,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Neo-Platonism",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "n2",
+     "x": 1340,
+     "y": 410,
+     "width": 480,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Christianity",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "n3",
+     "x": 1340,
+     "y": 550,
+     "width": 480,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Buddhism",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "n4",
+     "x": 1340,
+     "y": 690,
+     "width": 480,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Vedanta",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "n5",
+     "x": 1340,
+     "y": 830,
+     "width": 480,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Yoga",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "absorbed",
+     "x": 820,
+     "y": 900,
+     "text": "Ideas Sufism absorbed",
+     "fontSize": 36,
+     "strokeColor": "#ffa94d",
+     "step": 4
+    },
+    {
+     "type": "arrow",
+     "id": "abs",
+     "x": 1260,
+     "y": 920,
+     "width": 60,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       60,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 4
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 WORDS AND ROOTS",
+   "heading": "The people of the order",
+   "say": [
+    "The teacher and spiritual guide is the pir, shaikh or murshid.",
+    "His disciple or student is the murid.",
+    "The bond between them is called piri muridi.",
+    "The pir nominates a khalifa, a successor who carries on the order.",
+    "The order is the silsila, a spiritual chain from master to disciple."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "teach",
+     "icon": "fluent-emoji-flat:man-teacher",
+     "x": 100,
+     "y": 260,
+     "width": 160,
+     "height": 160,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "pir",
+     "x": 100,
+     "y": 450,
+     "width": 480,
+     "height": 170,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Pir / Shaikh / Murshid",
+      "fontSize": 30,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "murid",
+     "x": 1240,
+     "y": 450,
+     "width": 480,
+     "height": 170,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Murid: disciple",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "bond",
+     "x": 590,
+     "y": 535,
+     "width": 640,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       640,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "pir"
+     },
+     "end": {
+      "id": "murid"
+     }
+    },
+    {
+     "type": "text",
+     "id": "bt",
+     "x": 760,
+     "y": 470,
+     "text": "Piri-Muridi",
+     "fontSize": 52,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "diamond",
+     "id": "khal",
+     "x": 100,
+     "y": 720,
+     "width": 480,
+     "height": 230,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3,
+     "label": {
+      "text": "Khalifa",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "nom",
+     "x": 340,
+     "y": 630,
+     "width": 0,
+     "height": 80,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       80
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "pir"
+     },
+     "end": {
+      "id": "khal"
+     }
+    },
+    {
+     "type": "text",
+     "id": "nt",
+     "x": 610,
+     "y": 810,
+     "text": "nominated successor",
+     "fontSize": 34,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    },
+    {
+     "type": "ellipse",
+     "id": "c1",
+     "x": 1020,
+     "y": 790,
+     "width": 240,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 4,
+     "label": {
+      "text": "master",
+      "fontSize": 30,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "c2",
+     "x": 1300,
+     "y": 790,
+     "width": 260,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 4,
+     "label": {
+      "text": "disciple",
+      "fontSize": 30,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "c3",
+     "x": 1600,
+     "y": 790,
+     "width": 240,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 4,
+     "label": {
+      "text": "next",
+      "fontSize": 30,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "l1",
+     "x": 1265,
+     "y": 865,
+     "width": 30,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       30,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 4,
+     "start": {
+      "id": "c1"
+     },
+     "end": {
+      "id": "c2"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "l2",
+     "x": 1565,
+     "y": 865,
+     "width": 30,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       30,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 4,
+     "start": {
+      "id": "c2"
+     },
+     "end": {
+      "id": "c3"
+     }
+    },
+    {
+     "type": "text",
+     "id": "sil",
+     "x": 1150,
+     "y": 700,
+     "text": "Silsila: the chain",
+     "fontSize": 44,
+     "strokeColor": "#ffa94d",
+     "step": 4
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 WORDS AND ROOTS",
+   "heading": "Life in the khanqah",
+   "say": [
+    "The khanqah was a hospice where disciples lived and trained.",
+    "It also fed travellers and the poor.",
+    "Sama was a musical assembly meant to produce ecstasy, and raqs means dance.",
+    "Zikr is the remembrance of God, and chilla is a forty day retreat.",
+    "A wali, plural auliya, is a friend of God, a title and not an order.",
+    "Urs marks a saint's death anniversary, seen as his union with God."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "roof",
+     "x": 100,
+     "y": 430,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       330,
+       -160
+      ],
+      [
+       660,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "house",
+     "x": 140,
+     "y": 440,
+     "width": 580,
+     "height": 180,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Khanqah: hospice",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "food",
+     "icon": "fluent-emoji-flat:pot-of-food",
+     "x": 150,
+     "y": 660,
+     "width": 150,
+     "height": 150,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "fed",
+     "x": 330,
+     "y": 710,
+     "text": "food for travellers and poor",
+     "fontSize": 34,
+     "strokeColor": "#8ce99a",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "drum",
+     "icon": "fluent-emoji-flat:drum",
+     "x": 860,
+     "y": 270,
+     "width": 150,
+     "height": 150,
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "sama",
+     "x": 1040,
+     "y": 260,
+     "width": 360,
+     "height": 170,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "label": {
+      "text": "Sama",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "raqs",
+     "x": 1450,
+     "y": 320,
+     "text": "Raqs = dance",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "zikr",
+     "x": 860,
+     "y": 500,
+     "width": 460,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Zikr: remembrance",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "chilla",
+     "x": 1360,
+     "y": 500,
+     "width": 460,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Chilla: 40 days",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "wali",
+     "x": 100,
+     "y": 830,
+     "width": 640,
+     "height": 180,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 4,
+     "label": {
+      "text": "Wali / Auliya",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "title",
+     "x": 780,
+     "y": 890,
+     "text": "a title, not an order",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 4
+    },
+    {
+     "type": "image",
+     "id": "candle",
+     "icon": "fluent-emoji-flat:candle",
+     "x": 1250,
+     "y": 700,
+     "width": 150,
+     "height": 150,
+     "step": 5
+    },
+    {
+     "type": "rectangle",
+     "id": "urs",
+     "x": 1420,
+     "y": 710,
+     "width": 400,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 5,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Urs",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "union",
+     "x": 1290,
+     "y": 900,
+     "text": "union with God",
+     "fontSize": 44,
+     "strokeColor": "#ffa94d",
+     "step": 5
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 WORDS AND ROOTS",
+   "heading": "Inner goal, writings and a trap",
+   "say": [
+    "Fana means the annihilation of the self in God.",
+    "Baqa means subsistence in God.",
+    "Malfuzat are conversations of saints, Maktubat are their letters, and Tazkira are biographies.",
+    "Ulema, scholars of Islamic law, is not a Sufi term."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "fana",
+     "x": 200,
+     "y": 270,
+     "width": 560,
+     "height": 240,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "Fana: self ends",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "baqa",
+     "x": 1160,
+     "y": 270,
+     "width": 560,
+     "height": 240,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "label": {
+      "text": "Baqa: in God",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "fb",
+     "x": 780,
+     "y": 390,
+     "width": 360,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       360,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "fana"
+     },
+     "end": {
+      "id": "baqa"
+     }
+    },
+    {
+     "type": "image",
+     "id": "scroll",
+     "icon": "fluent-emoji-flat:scroll",
+     "x": 100,
+     "y": 620,
+     "width": 140,
+     "height": 140,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "m1",
+     "x": 290,
+     "y": 600,
+     "width": 440,
+     "height": 170,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Malfuzat: talks",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "m2",
+     "x": 760,
+     "y": 600,
+     "width": 440,
+     "height": 170,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Maktubat: letters",
+      "fontSize": 32,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "m3",
+     "x": 1230,
+     "y": 600,
+     "width": 590,
+     "height": 170,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Tazkira: biographies",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "diamond",
+     "id": "ulema",
+     "x": 300,
+     "y": 810,
+     "width": 520,
+     "height": 200,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3,
+     "label": {
+      "text": "Ulema",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "law",
+     "x": 880,
+     "y": 860,
+     "text": "scholars of Islamic law",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "not",
+     "x": 880,
+     "y": 930,
+     "text": "NOT a Sufi term",
+     "fontSize": 48,
+     "strokeColor": "#ff8787",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 SUFIS IN INDIA",
+   "heading": "Early voice and lasting gift",
+   "say": [
+    "The first prominent Sufi in India was Ali Hujwiri, also called Abul Hasan or Data Ganj Bakhsh.",
+    "He wrote the book Kashf ul Mahjub.",
+    "In Kashmir, devotional Sufi music is known as Sufi Kalam.",
+    "Sufis gave Islam a tolerant face that spoke the people's own languages.",
+    "Their khanqahs became welfare centres open to all."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "ali",
+     "x": 100,
+     "y": 270,
+     "width": 620,
+     "height": 160,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Ali Hujwiri",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "alias",
+     "x": 100,
+     "y": 460,
+     "text": "Abul Hasan",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "alias2",
+     "x": 100,
+     "y": 520,
+     "text": "Data Ganj Bakhsh",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "obook",
+     "icon": "fluent-emoji-flat:open-book",
+     "x": 860,
+     "y": 270,
+     "width": 180,
+     "height": 180,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "kashf",
+     "x": 1100,
+     "y": 330,
+     "text": "Kashf-ul-Mahjub",
+     "fontSize": 56,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "wr",
+     "x": 730,
+     "y": 350,
+     "width": 110,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       110,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "flute",
+     "icon": "fluent-emoji-flat:flute",
+     "x": 100,
+     "y": 650,
+     "width": 160,
+     "height": 160,
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "kalam",
+     "x": 300,
+     "y": 620,
+     "width": 520,
+     "height": 220,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "label": {
+      "text": "Sufi Kalam",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "kas",
+     "x": 420,
+     "y": 870,
+     "text": "Kashmir",
+     "fontSize": 44,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "tol",
+     "x": 980,
+     "y": 540,
+     "width": 840,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Tolerant, vernacular face",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "wel",
+     "x": 980,
+     "y": 780,
+     "width": 840,
+     "height": 170,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Khanqahs: welfare for all",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "tw",
+     "x": 1400,
+     "y": 700,
+     "width": 0,
+     "height": 70,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       70
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 4,
+     "start": {
+      "id": "tol"
+     },
+     "end": {
+      "id": "wel"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 DOCTRINES AND PATH",
+   "heading": "Two views of unity",
+   "say": [
+    "Wahdat ul Wujud means Unity of Being, where Haq and Khalq are one.",
+    "It is linked with Ibn Arabi, and was followed by Chishtis and Qadiris.",
+    "Wahdat ush Shuhud means Unity of Appearance.",
+    "It is linked with Ahmad Sirhindi of the Naqshbandi order."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "wuj",
+     "x": 100,
+     "y": 270,
+     "width": 740,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Wahdat-ul-Wujud",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "ub",
+     "x": 300,
+     "y": 450,
+     "text": "Unity of Being",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "haq",
+     "x": 220,
+     "y": 530,
+     "width": 260,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "Haq",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "khalq",
+     "x": 500,
+     "y": 530,
+     "width": 260,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "Khalq",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "one",
+     "x": 430,
+     "y": 700,
+     "text": "are one",
+     "fontSize": 36,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "ibn",
+     "x": 300,
+     "y": 790,
+     "text": "Ibn Arabi",
+     "fontSize": 56,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "chq",
+     "x": 180,
+     "y": 890,
+     "width": 600,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Chishtis, Qadiris",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "div",
+     "x": 960,
+     "y": 270,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       740
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "shu",
+     "x": 1080,
+     "y": 270,
+     "width": 740,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Wahdat-ush-Shuhud",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "ua",
+     "x": 1240,
+     "y": 450,
+     "text": "Unity of Appearance",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "eye",
+     "icon": "fluent-emoji-flat:eye",
+     "x": 1350,
+     "y": 540,
+     "width": 200,
+     "height": 200,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "sir",
+     "x": 1240,
+     "y": 790,
+     "text": "Ahmad Sirhindi",
+     "fontSize": 56,
+     "strokeColor": "#ffa94d",
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "naq",
+     "x": 1150,
+     "y": 890,
+     "width": 600,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Naqshbandi",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 DOCTRINES AND PATH",
+   "heading": "Ten stages of the path",
+   "say": [
+    "The Sufi path has ten stages, called maqamat.",
+    "It begins with Tauba or repentance, then Wara and Zuhd.",
+    "Next come Faqr, meaning poverty, and Sabr, meaning patience.",
+    "Then follow Shukr, Khauf and Raja.",
+    "The last two are Tawakkul and finally Riza.",
+    "Namaz, the daily prayer, is not a stage."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "ten",
+     "x": 120,
+     "y": 300,
+     "text": "10 maqamat",
+     "fontSize": 72,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "path",
+     "x": 90,
+     "y": 1000,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1750,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "s0",
+     "x": 90,
+     "y": 880,
+     "width": 168,
+     "height": 100,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Tauba",
+      "fontSize": 28,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "s1",
+     "x": 265,
+     "y": 820,
+     "width": 168,
+     "height": 100,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Wara",
+      "fontSize": 28,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "s2",
+     "x": 440,
+     "y": 760,
+     "width": 168,
+     "height": 100,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Zuhd",
+      "fontSize": 28,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "s3",
+     "x": 615,
+     "y": 700,
+     "width": 168,
+     "height": 100,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Faqr",
+      "fontSize": 28,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "s4",
+     "x": 790,
+     "y": 640,
+     "width": 168,
+     "height": 100,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Sabr",
+      "fontSize": 28,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "s5",
+     "x": 965,
+     "y": 580,
+     "width": 168,
+     "height": 100,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Shukr",
+      "fontSize": 28,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "s6",
+     "x": 1140,
+     "y": 520,
+     "width": 168,
+     "height": 100,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Khauf",
+      "fontSize": 28,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "s7",
+     "x": 1315,
+     "y": 460,
+     "width": 168,
+     "height": 100,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Raja",
+      "fontSize": 28,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "s8",
+     "x": 1490,
+     "y": 400,
+     "width": 168,
+     "height": 100,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Tawakkul",
+      "fontSize": 28,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "s9",
+     "x": 1665,
+     "y": 340,
+     "width": 168,
+     "height": 100,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Riza",
+      "fontSize": 28,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "rep",
+     "x": 100,
+     "y": 750,
+     "text": "repentance",
+     "fontSize": 32,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "pov",
+     "x": 560,
+     "y": 640,
+     "text": "poverty",
+     "fontSize": 32,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "pat",
+     "x": 790,
+     "y": 560,
+     "text": "patience",
+     "fontSize": 32,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "last",
+     "x": 1680,
+     "y": 270,
+     "text": "last",
+     "fontSize": 36,
+     "strokeColor": "#ffa94d",
+     "step": 4
+    },
+    {
+     "type": "rectangle",
+     "id": "nam",
+     "x": 640,
+     "y": 270,
+     "width": 640,
+     "height": 130,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 5,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Namaz: not a stage",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 DOCTRINES AND PATH",
+   "heading": "Within the Sharia or outside",
+   "say": [
+    "Orders that stayed within the Sharia are called ba shara.",
+    "These are the Chishti, Suhrawardi, Qadiri, Naqshbandi and Firdausi orders.",
+    "Those outside it are called be shara, such as the Qalandars and Madaris."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "root",
+     "x": 760,
+     "y": 260,
+     "width": 400,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "Sufi orders",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "ba",
+     "x": 260,
+     "y": 500,
+     "width": 520,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Ba-shara: within",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 800,
+     "y": 400,
+     "width": 260,
+     "height": 90,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -260,
+       90
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 0,
+     "start": {
+      "id": "root"
+     },
+     "end": {
+      "id": "ba"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "o1",
+     "x": 100,
+     "y": 700,
+     "width": 400,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Chishti",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "o2",
+     "x": 530,
+     "y": 700,
+     "width": 400,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Suhrawardi",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "o3",
+     "x": 100,
+     "y": 850,
+     "width": 400,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Qadiri",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "o4",
+     "x": 530,
+     "y": 850,
+     "width": 400,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Naqshbandi",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "o5",
+     "x": 960,
+     "y": 850,
+     "width": 300,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Firdausi",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "be",
+     "x": 1240,
+     "y": 500,
+     "width": 540,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Be-shara: outside",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1130,
+     "y": 400,
+     "width": 260,
+     "height": 90,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       260,
+       90
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "root"
+     },
+     "end": {
+      "id": "be"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "q",
+     "x": 1320,
+     "y": 700,
+     "width": 460,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Qalandars",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "m",
+     "x": 1320,
+     "y": 850,
+     "width": 460,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Madaris",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 PRACTICES",
+   "heading": "Practices and yoga",
+   "say": [
+    "Sufi practice included meditation and breath control.",
+    "Also severe ascetic exercises in lonely places, and holy songs for ecstasy.",
+    "The Hatha yoga work Amritakund was translated into Arabic and Persian in the thirteenth century.",
+    "The Chishtis adopted yogic postures and breath control, and so did the Shattaris.",
+    "Yogic practice became vital in every order except the Naqshbandis."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "lotus",
+     "icon": "fluent-emoji-flat:person-in-lotus-position",
+     "x": 100,
+     "y": 270,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "med",
+     "x": 330,
+     "y": 340,
+     "text": "Meditation, breath control",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "asc",
+     "x": 100,
+     "y": 520,
+     "width": 700,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Severe austerity, alone",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "song",
+     "x": 100,
+     "y": 690,
+     "width": 700,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Holy songs: ecstasy",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "book",
+     "icon": "fluent-emoji-flat:books",
+     "x": 960,
+     "y": 270,
+     "width": 160,
+     "height": 160,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "amr",
+     "x": 1160,
+     "y": 270,
+     "width": 660,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Amritakund",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "tr",
+     "x": 1000,
+     "y": 450,
+     "text": "into Arabic and Persian, 13th c.",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "chi",
+     "x": 920,
+     "y": 560,
+     "width": 420,
+     "height": 190,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3,
+     "label": {
+      "text": "Chishtis",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "sha",
+     "x": 1400,
+     "y": 560,
+     "width": 420,
+     "height": 190,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3,
+     "label": {
+      "text": "Shattaris",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "yp",
+     "x": 1080,
+     "y": 780,
+     "text": "postures and breathing",
+     "fontSize": 36,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "naq",
+     "x": 900,
+     "y": 870,
+     "width": 920,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Every order except Naqshbandis",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 PRACTICES",
+   "heading": "Scholar, song and shrine",
+   "say": [
+    "Alberuni, in his Kitab ul Hind, compared Sufi ideas with Patanjali's Yoga Sutra and the Gita.",
+    "Devotional music was seen as a way to God.",
+    "Muinuddin Chishti stands for this, and the Chishtis made sama central.",
+    "Ziyarat means pilgrimage to the dargahs, the tombs of Sufi saints."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "alb",
+     "x": 100,
+     "y": 270,
+     "width": 500,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Alberuni",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "kit",
+     "x": 160,
+     "y": 440,
+     "text": "Kitab-ul-Hind",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "ys",
+     "x": 760,
+     "y": 270,
+     "width": 500,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Yoga Sutra",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "gita",
+     "x": 1340,
+     "y": 270,
+     "width": 480,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Gita",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "c",
+     "x": 610,
+     "y": 340,
+     "width": 140,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       140,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 0,
+     "start": {
+      "id": "alb"
+     },
+     "end": {
+      "id": "ys"
+     }
+    },
+    {
+     "type": "text",
+     "id": "cmp",
+     "x": 760,
+     "y": 440,
+     "text": "compared with Sufi ideas",
+     "fontSize": 36,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "note",
+     "icon": "fluent-emoji-flat:musical-notes",
+     "x": 100,
+     "y": 560,
+     "width": 180,
+     "height": 180,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "way",
+     "x": 320,
+     "y": 620,
+     "text": "Music: a way to God",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "mui",
+     "x": 100,
+     "y": 810,
+     "width": 680,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Muinuddin Chishti",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "sam",
+     "x": 820,
+     "y": 860,
+     "text": "sama central",
+     "fontSize": 44,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "dome",
+     "x": 1310,
+     "y": 720,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       30,
+       -90
+      ],
+      [
+       110,
+       -150
+      ],
+      [
+       200,
+       -180
+      ],
+      [
+       290,
+       -150
+      ],
+      [
+       370,
+       -90
+      ],
+      [
+       400,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 4,
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "tomb",
+     "x": 1290,
+     "y": 730,
+     "width": 440,
+     "height": 160,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Dargah",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "ziy",
+     "x": 1300,
+     "y": 930,
+     "text": "Ziyarat: pilgrimage",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "THE PATH",
+   "subtitle": "Teacher, khanqah, song and stages",
+   "say": [
+    "From coarse wool to holy song, the Sufi path welcomed many.",
+    "Remember the chain of teacher and disciple, moving towards God."
+   ]
+  }
+ ]
+}
