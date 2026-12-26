@@ -1,0 +1,2174 @@
+{
+ "id": "g2-1-51-1",
+ "topic": "Sultanate Central Administration – Sultan, Wazir, Diwans, Nobility, Theory of Kingship",
+ "title": "Central Departments (Diwans) and Officials",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Indian History",
+   "title": "SULTANATE DIWANS",
+   "subtitle": "Central departments and officials",
+   "highlight": [],
+   "say": [
+    "How did a Sultan run an empire?",
+    "Through departments called Diwans, and a set of trusted officials."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 TOP OF THE LADDER",
+   "heading": "Who stood below the Sultan?",
+   "say": [
+    "Picture a ladder of power, with the Sultan at the very top.",
+    "Just below him stood the Naib, the most powerful post after the Sultan.",
+    "In practice, the Naib controlled all the departments.",
+    "The Wazir came next in rank."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "cr",
+     "icon": "fluent-emoji-flat:crown",
+     "x": 200,
+     "y": 280,
+     "width": 180,
+     "height": 180,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "sul",
+     "x": 760,
+     "y": 270,
+     "width": 400,
+     "height": 130,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Sultan",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "cr2",
+     "icon": "fluent-emoji-flat:person-with-crown",
+     "x": 1400,
+     "y": 270,
+     "width": 180,
+     "height": 180,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "naib",
+     "x": 710,
+     "y": 500,
+     "width": 500,
+     "height": 140,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Naib",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 960,
+     "y": 405,
+     "width": 0,
+     "height": 90,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       90
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "sul"
+     },
+     "end": {
+      "id": "naib"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t1",
+     "x": 1260,
+     "y": 545,
+     "text": "Most powerful after Sultan",
+     "fontSize": 36,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "d1",
+     "x": 170,
+     "y": 810,
+     "width": 330,
+     "height": 120,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Department",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "d2",
+     "x": 580,
+     "y": 810,
+     "width": 330,
+     "height": 120,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Department",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "d3",
+     "x": 1010,
+     "y": 810,
+     "width": 330,
+     "height": 120,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Department",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "c1",
+     "x": 780,
+     "y": 645,
+     "width": 420,
+     "height": 160,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -420,
+       160
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "naib"
+     },
+     "end": {
+      "id": "d1"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "c2",
+     "x": 900,
+     "y": 645,
+     "width": 150,
+     "height": 160,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -150,
+       160
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "naib"
+     },
+     "end": {
+      "id": "d2"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "c3",
+     "x": 1040,
+     "y": 645,
+     "width": 130,
+     "height": 160,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       130,
+       160
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "naib"
+     },
+     "end": {
+      "id": "d3"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t2",
+     "x": 180,
+     "y": 570,
+     "text": "Controlled all of them",
+     "fontSize": 36,
+     "strokeColor": "#74c0fc",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "waz",
+     "x": 1450,
+     "y": 800,
+     "width": 360,
+     "height": 140,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Wazir: next",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1215,
+     "y": 620,
+     "width": 330,
+     "height": 175,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       330,
+       175
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "naib"
+     },
+     "end": {
+      "id": "waz"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 TOP OF THE LADDER",
+   "heading": "The Wizarat: the Wazir's office",
+   "say": [
+    "The Wazir headed the Wizarat.",
+    "It followed the Persian and Abbasid model.",
+    "The Wizarat reached its heyday under the Tughlaqs.",
+    "Firoz had a famous wazir, Khan-i-Jahan Maqbul."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "wz",
+     "x": 690,
+     "y": 520,
+     "width": 540,
+     "height": 200,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Wizarat",
+      "fontSize": 72,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "w0",
+     "x": 751,
+     "y": 750,
+     "text": "Office of the Wazir",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "pa",
+     "x": 110,
+     "y": 300,
+     "width": 500,
+     "height": 150,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Persian-Abbasid",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "pm",
+     "x": 250,
+     "y": 470,
+     "text": "The model",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "pa1",
+     "x": 615,
+     "y": 420,
+     "width": 110,
+     "height": 95,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       110,
+       95
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "pa"
+     },
+     "end": {
+      "id": "wz"
+     }
+    },
+    {
+     "type": "line",
+     "id": "base",
+     "x": 150,
+     "y": 990,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1620,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "hill",
+     "x": 150,
+     "y": 990,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       350,
+       -30
+      ],
+      [
+       650,
+       -70
+      ],
+      [
+       900,
+       -120
+      ],
+      [
+       1150,
+       -190
+      ],
+      [
+       1350,
+       -90
+      ],
+      [
+       1600,
+       -40
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "hy",
+     "x": 1324,
+     "y": 710,
+     "text": "Heyday: Tughlaqs",
+     "fontSize": 40,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "st",
+     "icon": "fluent-emoji-flat:scroll",
+     "x": 1330,
+     "y": 290,
+     "width": 160,
+     "height": 160,
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "kj",
+     "x": 1230,
+     "y": 480,
+     "width": 590,
+     "height": 130,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Khan-i-Jahan Maqbul",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "fz",
+     "x": 1386,
+     "y": 630,
+     "text": "Wazir of Firoz",
+     "fontSize": 36,
+     "strokeColor": "#ffa94d",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 THE CORE DIWANS",
+   "heading": "Money and the army",
+   "say": [
+    "The Diwan-i-Wizarat, under the Wazir, existed from the start.",
+    "It handled finance, revenue, accounts and the allotment of iqtas.",
+    "The Diwan-i-Arz looked after military and defence, under the Ariz-i-Mumalik.",
+    "It managed recruitment, inspection and pay of soldiers.",
+    "Balban founded it, as the first separate army department."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "wi",
+     "x": 110,
+     "y": 270,
+     "width": 760,
+     "height": 140,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Diwan-i-Wizarat",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "wh",
+     "x": 210,
+     "y": 430,
+     "text": "Head: Wazir  |  From the start",
+     "fontSize": 34,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "mb",
+     "icon": "fluent-emoji-flat:money-bag",
+     "x": 130,
+     "y": 520,
+     "width": 170,
+     "height": 170,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "f0",
+     "x": 390,
+     "y": 500,
+     "width": 460,
+     "height": 95,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Finance",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "f1",
+     "x": 390,
+     "y": 620,
+     "width": 460,
+     "height": 95,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Revenue",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "f2",
+     "x": 390,
+     "y": 740,
+     "width": 460,
+     "height": 95,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Accounts",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "f3",
+     "x": 390,
+     "y": 860,
+     "width": 460,
+     "height": 95,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Iqta allotment",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "mid",
+     "x": 960,
+     "y": 270,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       740
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "az",
+     "x": 1050,
+     "y": 270,
+     "width": 760,
+     "height": 140,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Diwan-i-Arz",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "ah",
+     "x": 1243,
+     "y": 430,
+     "text": "Head: Ariz-i-Mumalik",
+     "fontSize": 34,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "sw",
+     "icon": "fluent-emoji-flat:crossed-swords",
+     "x": 1070,
+     "y": 520,
+     "width": 170,
+     "height": 170,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "m0",
+     "x": 1330,
+     "y": 500,
+     "width": 460,
+     "height": 95,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Recruitment",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "m1",
+     "x": 1330,
+     "y": 620,
+     "width": 460,
+     "height": 95,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Inspection",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "m2",
+     "x": 1330,
+     "y": 740,
+     "width": 460,
+     "height": 95,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Pay",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "bal",
+     "x": 1070,
+     "y": 890,
+     "width": 720,
+     "height": 110,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Founder: Balban",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 THE CORE DIWANS",
+   "heading": "Letters, faith and justice",
+   "say": [
+    "The Diwan-i-Insha handled royal correspondence and decrees.",
+    "Its head was the Dabir-i-Mumalik, also called Dabir-i-Khas.",
+    "The Diwan-i-Risalat dealt with religious affairs, and grants to mosques and madrasas.",
+    "Its head was the chief Sadr, the Sadr-us-Sudur.",
+    "Both departments arose early.",
+    "The Diwan-i-Qaza gave justice, under the Qazi-ul-Quzat."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "in",
+     "x": 90,
+     "y": 270,
+     "width": 530,
+     "height": 120,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Diwan-i-Insha",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "en",
+     "icon": "fluent-emoji-flat:envelope",
+     "x": 275,
+     "y": 420,
+     "width": 160,
+     "height": 160,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "i1",
+     "x": 167,
+     "y": 610,
+     "text": "Letters and decrees",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "i2",
+     "x": 206,
+     "y": 700,
+     "text": "Dabir-i-Mumalik\n(Dabir-i-Khas)",
+     "fontSize": 36,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "ri",
+     "x": 695,
+     "y": 270,
+     "width": 530,
+     "height": 120,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Diwan-i-Risalat",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "mq",
+     "icon": "fluent-emoji-flat:mosque",
+     "x": 880,
+     "y": 420,
+     "width": 160,
+     "height": 160,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "r1",
+     "x": 792,
+     "y": 610,
+     "text": "Grants to mosques\nand madrasas",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "r2",
+     "x": 817,
+     "y": 730,
+     "text": "Sadr-us-Sudur",
+     "fontSize": 40,
+     "strokeColor": "#ffa94d",
+     "step": 3
+    },
+    {
+     "type": "line",
+     "id": "e1",
+     "x": 150,
+     "y": 880,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       30
+      ],
+      [
+       1010,
+       30
+      ],
+      [
+       1010,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 4,
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "ea",
+     "x": 479,
+     "y": 940,
+     "text": "Both arose early",
+     "fontSize": 40,
+     "strokeColor": "#ffd43b",
+     "step": 4
+    },
+    {
+     "type": "rectangle",
+     "id": "qa",
+     "x": 1300,
+     "y": 270,
+     "width": 530,
+     "height": 120,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 5,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Diwan-i-Qaza",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "bs",
+     "icon": "fluent-emoji-flat:balance-scale",
+     "x": 1485,
+     "y": 420,
+     "width": 160,
+     "height": 160,
+     "step": 5
+    },
+    {
+     "type": "text",
+     "id": "q1",
+     "x": 1488,
+     "y": 610,
+     "text": "Justice",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 5
+    },
+    {
+     "type": "text",
+     "id": "q2",
+     "x": 1422,
+     "y": 700,
+     "text": "Qazi-ul-Quzat",
+     "fontSize": 40,
+     "strokeColor": "#ffa94d",
+     "step": 5
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 LATER DIWANS",
+   "heading": "Alauddin's two new offices",
+   "say": [
+    "Later rulers added new departments for new needs.",
+    "Alauddin founded the Diwan-i-Mustakhraj.",
+    "It recovered arrears, meaning unpaid revenue.",
+    "He also founded the Diwan-i-Riyasat.",
+    "It looked after commerce and market control."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "al",
+     "x": 710,
+     "y": 270,
+     "width": 500,
+     "height": 130,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "New needs",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "an",
+     "x": 754,
+     "y": 430,
+     "text": "Founder: Alauddin",
+     "fontSize": 44,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "mu",
+     "x": 130,
+     "y": 520,
+     "width": 700,
+     "height": 140,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Diwan-i-Mustakhraj",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 740,
+     "y": 385,
+     "width": 240,
+     "height": 125,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -240,
+       125
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "al"
+     },
+     "end": {
+      "id": "mu"
+     }
+    },
+    {
+     "type": "image",
+     "id": "rc",
+     "icon": "fluent-emoji-flat:receipt",
+     "x": 180,
+     "y": 730,
+     "width": 200,
+     "height": 200,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "ar",
+     "x": 430,
+     "y": 760,
+     "width": 420,
+     "height": 140,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Arrears recovery",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "ry",
+     "x": 1090,
+     "y": 520,
+     "width": 700,
+     "height": 140,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Diwan-i-Riyasat",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1180,
+     "y": 385,
+     "width": 240,
+     "height": 125,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       240,
+       125
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "al"
+     },
+     "end": {
+      "id": "ry"
+     }
+    },
+    {
+     "type": "image",
+     "id": "sc",
+     "icon": "fluent-emoji-flat:shopping-cart",
+     "x": 1110,
+     "y": 730,
+     "width": 200,
+     "height": 200,
+     "step": 4
+    },
+    {
+     "type": "rectangle",
+     "id": "mk",
+     "x": 1370,
+     "y": 760,
+     "width": 440,
+     "height": 140,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Market control",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "cm",
+     "x": 1502,
+     "y": 930,
+     "text": "Commerce",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 4
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 LATER DIWANS",
+   "heading": "Farms, slaves and pensions",
+   "say": [
+    "Muhammad bin Tughlaq set up the Diwan-i-Amir-i-Kohi for agriculture.",
+    "Firoz created the Diwan-i-Bandagan to look after slaves.",
+    "Firoz also had the Diwan-i-Istihqaq, which dealt with pensions."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "road",
+     "x": 100,
+     "y": 640,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1720,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 6,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "iko",
+     "icon": "fluent-emoji-flat:sheaf-of-rice",
+     "x": 270,
+     "y": 300,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "wko",
+     "x": 225,
+     "y": 540,
+     "text": "Agriculture",
+     "fontSize": 48,
+     "strokeColor": "#8ce99a",
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "pko",
+     "x": 350,
+     "y": 620,
+     "width": 40,
+     "height": 40,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "ko",
+     "x": 100,
+     "y": 710,
+     "width": 540,
+     "height": 130,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Diwan-i-Amir-i-Kohi",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "fko",
+     "x": 161,
+     "y": 880,
+     "text": "Muhammad bin Tughlaq",
+     "fontSize": 38,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "ibn",
+     "icon": "fluent-emoji-flat:chains",
+     "x": 870,
+     "y": 300,
+     "width": 200,
+     "height": 200,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "wbn",
+     "x": 891,
+     "y": 540,
+     "text": "Slaves",
+     "fontSize": 48,
+     "strokeColor": "#74c0fc",
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "pbn",
+     "x": 950,
+     "y": 620,
+     "width": 40,
+     "height": 40,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "bn",
+     "x": 700,
+     "y": 710,
+     "width": 540,
+     "height": 130,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Diwan-i-Bandagan",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "fbn",
+     "x": 918,
+     "y": 880,
+     "text": "Firoz",
+     "fontSize": 38,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "iis",
+     "icon": "fluent-emoji-flat:coin",
+     "x": 1470,
+     "y": 300,
+     "width": 200,
+     "height": 200,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "wis",
+     "x": 1464,
+     "y": 540,
+     "text": "Pensions",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "pis",
+     "x": 1550,
+     "y": 620,
+     "width": 40,
+     "height": 40,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "is",
+     "x": 1300,
+     "y": 710,
+     "width": 540,
+     "height": 130,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Diwan-i-Istihqaq",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "fis",
+     "x": 1518,
+     "y": 880,
+     "text": "Firoz",
+     "fontSize": 38,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 KEY OFFICIALS",
+   "heading": "Eyes, household and court",
+   "say": [
+    "Several officials served close to the throne.",
+    "The Barid-i-Mumalik handled news and intelligence.",
+    "The Wakil-i-Dar managed the royal household and court.",
+    "The Amir-i-Hajib was the master of ceremonies, and handled petitions."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "th",
+     "x": 760,
+     "y": 270,
+     "width": 400,
+     "height": 140,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Throne",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "cw",
+     "icon": "fluent-emoji-flat:crown",
+     "x": 560,
+     "y": 260,
+     "width": 150,
+     "height": 150,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "ba",
+     "x": 100,
+     "y": 540,
+     "width": 540,
+     "height": 140,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Barid-i-Mumalik",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "aba",
+     "x": 800,
+     "y": 415,
+     "width": 430,
+     "height": 120,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -430,
+       120
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "th"
+     },
+     "end": {
+      "id": "ba"
+     }
+    },
+    {
+     "type": "image",
+     "id": "iba",
+     "icon": "fluent-emoji-flat:newspaper",
+     "x": 280,
+     "y": 720,
+     "width": 160,
+     "height": 160,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "tba",
+     "x": 245,
+     "y": 910,
+     "text": "News and\nintelligence",
+     "fontSize": 38,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "wk",
+     "x": 690,
+     "y": 540,
+     "width": 540,
+     "height": 140,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Wakil-i-Dar",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "awk",
+     "x": 960,
+     "y": 415,
+     "width": 0,
+     "height": 120,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       120
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "th"
+     },
+     "end": {
+      "id": "wk"
+     }
+    },
+    {
+     "type": "image",
+     "id": "iwk",
+     "icon": "fluent-emoji-flat:door",
+     "x": 870,
+     "y": 720,
+     "width": 160,
+     "height": 160,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "twk",
+     "x": 803,
+     "y": 910,
+     "text": "Royal household\nand court",
+     "fontSize": 38,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "hj",
+     "x": 1280,
+     "y": 540,
+     "width": 540,
+     "height": 140,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Amir-i-Hajib",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "ahj",
+     "x": 1120,
+     "y": 415,
+     "width": 430,
+     "height": 120,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       430,
+       120
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "th"
+     },
+     "end": {
+      "id": "hj"
+     }
+    },
+    {
+     "type": "image",
+     "id": "ihj",
+     "icon": "fluent-emoji-flat:scroll",
+     "x": 1460,
+     "y": 720,
+     "width": 160,
+     "height": 160,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "thj",
+     "x": 1414,
+     "y": 910,
+     "text": "Ceremonies\nand petitions",
+     "fontSize": 38,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 KEY OFFICIALS",
+   "heading": "Decrees, accounts and justice",
+   "say": [
+    "The Khareetadar despatched the royal decrees.",
+    "The Mushrif-i-Mumalik was the Accountant-General.",
+    "The Mustaufi-i-Mumalik was the Auditor-General.",
+    "The Qazi-ul-Quzat was the Chief Justice."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "bkh",
+     "x": 110,
+     "y": 280,
+     "width": 800,
+     "height": 330,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "image",
+     "id": "ikh",
+     "icon": "fluent-emoji-flat:envelope-with-arrow",
+     "x": 150,
+     "y": 370,
+     "width": 160,
+     "height": 160,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "kh",
+     "x": 350,
+     "y": 330,
+     "width": 520,
+     "height": 120,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Khareetadar",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "wkh",
+     "x": 401,
+     "y": 500,
+     "text": "Sends royal decrees",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "bms",
+     "x": 1000,
+     "y": 280,
+     "width": 800,
+     "height": 330,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "image",
+     "id": "ims",
+     "icon": "fluent-emoji-flat:ledger",
+     "x": 1040,
+     "y": 370,
+     "width": 160,
+     "height": 160,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "ms",
+     "x": 1240,
+     "y": 330,
+     "width": 520,
+     "height": 120,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Mushrif-i-Mumalik",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "wms",
+     "x": 1302,
+     "y": 500,
+     "text": "Accountant-General",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "bmf",
+     "x": 110,
+     "y": 650,
+     "width": 800,
+     "height": 330,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "image",
+     "id": "imf",
+     "icon": "fluent-emoji-flat:receipt",
+     "x": 150,
+     "y": 740,
+     "width": 160,
+     "height": 160,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "mf",
+     "x": 350,
+     "y": 700,
+     "width": 520,
+     "height": 120,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Mustaufi-i-Mumalik",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "wmf",
+     "x": 445,
+     "y": 870,
+     "text": "Auditor-General",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "bqz",
+     "x": 1000,
+     "y": 650,
+     "width": 800,
+     "height": 330,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "image",
+     "id": "iqz",
+     "icon": "fluent-emoji-flat:balance-scale",
+     "x": 1040,
+     "y": 740,
+     "width": 160,
+     "height": 160,
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "qz",
+     "x": 1240,
+     "y": 700,
+     "width": 520,
+     "height": 120,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Qazi-ul-Quzat",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "wqz",
+     "x": 1357,
+     "y": 870,
+     "text": "Chief Justice",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 KEY OFFICIALS",
+   "heading": "Exam trap: Mir Bakshi",
+   "say": [
+    "Here is a common trap to watch.",
+    "Mir Bakshi was a Mughal office.",
+    "It did not exist under the Khaljis."
+   ],
+   "elements": [
+    {
+     "type": "diamond",
+     "id": "wn",
+     "x": 790,
+     "y": 270,
+     "width": 340,
+     "height": 260,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "wi",
+     "icon": "fluent-emoji-flat:warning",
+     "x": 880,
+     "y": 320,
+     "width": 160,
+     "height": 160,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "mb",
+     "x": 660,
+     "y": 590,
+     "width": 600,
+     "height": 140,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Mir Bakshi",
+      "fontSize": 60,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "mg",
+     "x": 150,
+     "y": 830,
+     "width": 620,
+     "height": 140,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Mughal office: yes",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 750,
+     "y": 735,
+     "width": 200,
+     "height": 90,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -200,
+       90
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "mb"
+     },
+     "end": {
+      "id": "mg"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "kj",
+     "x": 1150,
+     "y": 830,
+     "width": 620,
+     "height": 140,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Under Khaljis: no",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "cr",
+     "icon": "fluent-emoji-flat:crown",
+     "x": 170,
+     "y": 370,
+     "width": 200,
+     "height": 200,
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1170,
+     "y": 735,
+     "width": 200,
+     "height": 90,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       200,
+       90
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "mb"
+     },
+     "end": {
+      "id": "kj"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "REMEMBER",
+   "subtitle": "Each Diwan had its own work",
+   "say": [
+    "The Sultan ruled through many hands, each with a clear duty.",
+    "Match every Diwan with its work and its founder.",
+    "Then the whole system falls into place."
+   ]
+  }
+ ]
+}
