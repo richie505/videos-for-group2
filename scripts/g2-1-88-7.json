@@ -1,0 +1,882 @@
+{
+ "id": "g2-1-88-7",
+ "topic": "Advent of Europeans in Andhra – Portuguese, Dutch, French and English",
+ "title": "Shipbuilding – Narasapuram",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Indian History",
+   "title": "SHIPS OF NARASAPURAM",
+   "subtitle": "A shipbuilding centre of coastal Andhra",
+   "highlight": [
+    "Andhra Pradesh"
+   ],
+   "say": [
+    "Before a ship can sail, someone has to build it.",
+    "On the coast of Andhra, one great place for that was Narasapuram."
+   ]
+  },
+  {
+   "kind": "map",
+   "chapter": "01 THE PLACE",
+   "heading": "Where is Narasapuram?",
+   "view": "ap",
+   "pins": [
+    {
+     "place": "Narasapuram, West Godavari",
+     "label": "Narasapuram",
+     "sub": "ANDHRA PRADESH",
+     "detail": "Also written Narsapur",
+     "at": 1
+    }
+   ],
+   "say": [
+    "Let us first find it on the map of Andhra Pradesh.",
+    "The town is called Narasapuram, also written as Narsapur.",
+    "It is in West Godavari, in the delta of the Godavari river."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 THE PLACE",
+   "heading": "A town in the Godavari delta",
+   "elements": [
+    {
+     "type": "text",
+     "id": "river",
+     "x": 100,
+     "y": 330,
+     "text": "Godavari river",
+     "fontSize": 48,
+     "strokeColor": "#74c0fc",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "bankA",
+     "x": 100,
+     "y": 540,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       250,
+       10
+      ],
+      [
+       500,
+       0
+      ],
+      [
+       700,
+       -90
+      ],
+      [
+       960,
+       -200
+      ],
+      [
+       1250,
+       -240
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 5,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "bankB",
+     "x": 100,
+     "y": 640,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       250,
+       10
+      ],
+      [
+       500,
+       0
+      ],
+      [
+       700,
+       80
+      ],
+      [
+       960,
+       190
+      ],
+      [
+       1250,
+       240
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 5,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "isle",
+     "x": 800,
+     "y": 590,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       230,
+       -90
+      ],
+      [
+       450,
+       -120
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "isle2",
+     "x": 800,
+     "y": 590,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       230,
+       90
+      ],
+      [
+       450,
+       120
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "delta",
+     "x": 560,
+     "y": 270,
+     "text": "Godavari delta",
+     "fontSize": 56,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "coast",
+     "x": 1420,
+     "y": 270,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -30,
+       150
+      ],
+      [
+       20,
+       300
+      ],
+      [
+       -25,
+       450
+      ],
+      [
+       10,
+       600
+      ],
+      [
+       -20,
+       740
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "sea",
+     "x": 1540,
+     "y": 590,
+     "text": "SEA",
+     "fontSize": 64,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "wave",
+     "icon": "fluent-emoji-flat:water-wave",
+     "x": 1540,
+     "y": 700,
+     "width": 150,
+     "height": 150,
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "town",
+     "x": 1110,
+     "y": 740,
+     "width": 70,
+     "height": 70,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "tname",
+     "x": 760,
+     "y": 880,
+     "text": "Narasapuram",
+     "fontSize": 56,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "dist",
+     "x": 760,
+     "y": 955,
+     "text": "West Godavari",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "to",
+     "x": 1000,
+     "y": 872,
+     "width": 116,
+     "height": -66,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       116,
+       -66
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2
+    }
+   ],
+   "say": [
+    "Picture the Godavari river coming down towards the sea.",
+    "Near the coast it spreads out into a delta.",
+    "Narasapuram belongs to this delta region, within West Godavari."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 SHIPBUILDING",
+   "heading": "Its great age",
+   "elements": [
+    {
+     "type": "line",
+     "id": "axis",
+     "x": 140,
+     "y": 800,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1640,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 5,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "t1",
+     "x": 360,
+     "y": 775,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       50
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "t2",
+     "x": 860,
+     "y": 775,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       50
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "t3",
+     "x": 1360,
+     "y": 775,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       50
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "c16",
+     "x": 410,
+     "y": 850,
+     "width": 400,
+     "height": 120,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "16th century",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "c17",
+     "x": 910,
+     "y": 850,
+     "width": 400,
+     "height": 120,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "17th century",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "ship",
+     "icon": "fluent-emoji-flat:ship",
+     "x": 170,
+     "y": 300,
+     "width": 250,
+     "height": 250,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "chief",
+     "x": 500,
+     "y": 320,
+     "width": 920,
+     "height": 200,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Chief shipbuilding centre",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "of",
+     "x": 750,
+     "y": 560,
+     "text": "of coastal Andhra",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "hammer",
+     "icon": "fluent-emoji-flat:hammer-and-wrench",
+     "x": 1540,
+     "y": 320,
+     "width": 220,
+     "height": 220,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "note",
+     "x": 470,
+     "y": 680,
+     "text": "Ships were built here",
+     "fontSize": 52,
+     "strokeColor": "#8ce99a",
+     "step": 2
+    }
+   ],
+   "say": [
+    "Go back to the sixteenth and seventeenth centuries.",
+    "In those years, Narasapuram was the chief shipbuilding centre of coastal Andhra.",
+    "So when you think of building ships on this coast, think of this town first."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 SHIPBUILDING",
+   "heading": "Two natural advantages",
+   "elements": [
+    {
+     "type": "text",
+     "id": "h1",
+     "x": 200,
+     "y": 280,
+     "text": "Good timber",
+     "fontSize": 60,
+     "strokeColor": "#8ce99a",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "tr1",
+     "icon": "fluent-emoji-flat:deciduous-tree",
+     "x": 110,
+     "y": 390,
+     "width": 240,
+     "height": 240,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "tr2",
+     "icon": "fluent-emoji-flat:evergreen-tree",
+     "x": 390,
+     "y": 390,
+     "width": 240,
+     "height": 240,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "wood",
+     "icon": "fluent-emoji-flat:wood",
+     "x": 250,
+     "y": 700,
+     "width": 240,
+     "height": 240,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "wl",
+     "x": 200,
+     "y": 960,
+     "text": "Wood for building",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "div",
+     "x": 800,
+     "y": 270,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       740
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "h2",
+     "x": 980,
+     "y": 280,
+     "text": "Sheltered river mouth",
+     "fontSize": 60,
+     "strokeColor": "#74c0fc",
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "landA",
+     "x": 880,
+     "y": 520,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       300,
+       10
+      ],
+      [
+       480,
+       -40
+      ],
+      [
+       600,
+       -110
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 6,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "landB",
+     "x": 880,
+     "y": 760,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       300,
+       -10
+      ],
+      [
+       480,
+       40
+      ],
+      [
+       600,
+       110
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 6,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "sea",
+     "x": 1600,
+     "y": 620,
+     "text": "Sea",
+     "fontSize": 56,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "wv",
+     "icon": "fluent-emoji-flat:water-wave",
+     "x": 1600,
+     "y": 710,
+     "width": 150,
+     "height": 150,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "boat",
+     "icon": "fluent-emoji-flat:sailboat",
+     "x": 1030,
+     "y": 550,
+     "width": 180,
+     "height": 180,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "calm",
+     "x": 920,
+     "y": 900,
+     "text": "A protected spot",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    }
+   ],
+   "say": [
+    "The town had two clear advantages, and the first was good timber.",
+    "Timber is the wood that a shipbuilder needs.",
+    "The second advantage was a sheltered river mouth, where the river meets the sea.",
+    "Sheltered means protected, so ships had a safe spot there."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 SHIPBUILDING",
+   "heading": "Why ships were built here",
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "a",
+     "x": 100,
+     "y": 300,
+     "width": 500,
+     "height": 170,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Good timber",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b",
+     "x": 100,
+     "y": 740,
+     "width": 500,
+     "height": 170,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Sheltered mouth",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "mid",
+     "x": 800,
+     "y": 480,
+     "width": 420,
+     "height": 260,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Narasapuram",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "ab",
+     "x": 610,
+     "y": 390,
+     "width": 230,
+     "height": 130,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       230,
+       130
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "a"
+     },
+     "end": {
+      "id": "mid"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "bb",
+     "x": 610,
+     "y": 820,
+     "width": 230,
+     "height": -130,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       230,
+       -130
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "b"
+     },
+     "end": {
+      "id": "mid"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "cc",
+     "x": 1230,
+     "y": 610,
+     "width": 170,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       170,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "mid"
+     },
+     "end": {
+      "id": "out"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "out",
+     "x": 1410,
+     "y": 490,
+     "width": 420,
+     "height": 240,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Shipbuilding",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "sh",
+     "icon": "fluent-emoji-flat:ship",
+     "x": 1500,
+     "y": 770,
+     "width": 240,
+     "height": 240,
+     "step": 2
+    }
+   ],
+   "say": [
+    "Now join the two advantages together.",
+    "Narasapuram had the wood to build with and a sheltered mouth beside it.",
+    "That is how to remember why it became such an important shipbuilding centre."
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "NARASAPURAM",
+   "subtitle": "Good timber and a sheltered river mouth",
+   "say": [
+    "Remember one town, two centuries and two advantages.",
+    "Narasapuram, the sixteenth and seventeenth centuries, good timber and a sheltered river mouth.",
+    "A place grows great when nature and skilled work come together."
+   ]
+  }
+ ]
+}
