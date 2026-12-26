@@ -1,0 +1,1627 @@
+{
+ "id": "g2-1-19-7",
+ "topic": "Vedic Religion, Ritual and Philosophy; the Six Orthodox Schools",
+ "title": "Upanishadic Philosophy",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Indian History",
+   "title": "UPANISHADIC PHILOSOPHY",
+   "subtitle": "Brahman, Atman, Karma and Moksha",
+   "highlight": [],
+   "say": [
+    "When you say the word I, what exactly do you mean?",
+    "Let us see how the Upanishads answered questions like this."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 SELF AND REALITY",
+   "heading": "Who am I?",
+   "say": [
+    "You may point to your body, or think of your mind.",
+    "But the Upanishads speak of the Atman, which means the self.",
+    "This self is not the body.",
+    "And this self is not the mind either."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "person",
+     "icon": "fluent-emoji-flat:person",
+     "x": 200,
+     "y": 400,
+     "width": 260,
+     "height": 260,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "you",
+     "x": 198,
+     "y": 690,
+     "text": "You say: I",
+     "fontSize": 48,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "brain",
+     "icon": "fluent-emoji-flat:brain",
+     "x": 500,
+     "y": 300,
+     "width": 160,
+     "height": 160,
+     "step": 0
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 620,
+     "y": 600,
+     "width": 260,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       260,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "atman",
+     "x": 900,
+     "y": 420,
+     "width": 420,
+     "height": 360,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "label": {
+      "text": "ATMAN",
+      "fontSize": 60,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "self",
+     "x": 899,
+     "y": 820,
+     "text": "Atman = the self",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "body",
+     "x": 1450,
+     "y": 300,
+     "width": 340,
+     "height": 150,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Body",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "x1",
+     "x": 1460,
+     "y": 310,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       320,
+       130
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 6,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "nb",
+     "x": 1501,
+     "y": 475,
+     "text": "not the self",
+     "fontSize": 36,
+     "strokeColor": "#ff8787",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "mind",
+     "x": 1450,
+     "y": 680,
+     "width": 340,
+     "height": 150,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Mind",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "x2",
+     "x": 1460,
+     "y": 690,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       320,
+       130
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 6,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "nm",
+     "x": 1501,
+     "y": 855,
+     "text": "not the self",
+     "fontSize": 36,
+     "strokeColor": "#ff8787",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 SELF AND REALITY",
+   "heading": "Brahman: the ultimate reality",
+   "say": [
+    "Now look beyond the single person, to the whole cosmos.",
+    "The Upanishads call the ultimate reality Brahman.",
+    "Brahman is the cosmic principle."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "sky",
+     "x": 120,
+     "y": 290,
+     "width": 1000,
+     "height": 700,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "s1",
+     "icon": "fluent-emoji-flat:sun",
+     "x": 260,
+     "y": 390,
+     "width": 150,
+     "height": 150,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "s2",
+     "icon": "fluent-emoji-flat:crescent-moon",
+     "x": 850,
+     "y": 400,
+     "width": 130,
+     "height": 130,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "s3",
+     "icon": "fluent-emoji-flat:globe-showing-asia-australia",
+     "x": 540,
+     "y": 760,
+     "width": 170,
+     "height": 170,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "cos",
+     "x": 444,
+     "y": 340,
+     "text": "the whole cosmos",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "br",
+     "x": 390,
+     "y": 490,
+     "width": 460,
+     "height": 240,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "label": {
+      "text": "BRAHMAN",
+      "fontSize": 60,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 1150,
+     "y": 610,
+     "width": 160,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       160,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "d1",
+     "x": 1340,
+     "y": 380,
+     "width": 480,
+     "height": 180,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Ultimate reality",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "d2",
+     "x": 1340,
+     "y": 680,
+     "width": 480,
+     "height": 180,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Cosmic principle",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1580,
+     "y": 570,
+     "width": 0,
+     "height": 100,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       100
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "d1"
+     },
+     "end": {
+      "id": "d2"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 SELF AND REALITY",
+   "heading": "Atman is Brahman",
+   "say": [
+    "Then comes the boldest idea of all.",
+    "The self within and the ultimate reality are one.",
+    "In short, Atman is Brahman.",
+    "Remember this line for the exam."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "at",
+     "x": 140,
+     "y": 420,
+     "width": 500,
+     "height": 400,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "Atman",
+      "fontSize": 60,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "br",
+     "x": 1280,
+     "y": 420,
+     "width": 500,
+     "height": 400,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "Brahman",
+      "fontSize": 60,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "l",
+     "x": 217,
+     "y": 850,
+     "text": "the self within",
+     "fontSize": 42,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "r",
+     "x": 1345,
+     "y": 850,
+     "text": "ultimate reality",
+     "fontSize": 42,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 660,
+     "y": 620,
+     "width": 190,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       190,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "at"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1260,
+     "y": 620,
+     "width": 190,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -190,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "br"
+     }
+    },
+    {
+     "type": "diamond",
+     "id": "eq",
+     "x": 860,
+     "y": 490,
+     "width": 200,
+     "height": 260,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "label": {
+      "text": "=",
+      "fontSize": 72,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "big",
+     "x": 643,
+     "y": 300,
+     "text": "ATMAN IS BRAHMAN",
+     "fontSize": 72,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "u",
+     "x": 580,
+     "y": 400,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       760,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 6,
+     "step": 3
+    },
+    {
+     "type": "image",
+     "id": "key",
+     "icon": "fluent-emoji-flat:key",
+     "x": 870,
+     "y": 790,
+     "width": 180,
+     "height": 180,
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 ACTION AND REBIRTH",
+   "heading": "Karma and Samsara",
+   "say": [
+    "Next comes Karma, which links action with consequence.",
+    "What you do is tied to what follows.",
+    "Samsara means rebirth, or transmigration from one life to another.",
+    "Transmigration appears first in the Brihadaranyaka Upanishad."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "k",
+     "x": 438,
+     "y": 290,
+     "text": "KARMA",
+     "fontSize": 60,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "act",
+     "x": 100,
+     "y": 440,
+     "width": 340,
+     "height": 170,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Action",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "con",
+     "x": 660,
+     "y": 440,
+     "width": 340,
+     "height": 170,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Consequence",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 455,
+     "y": 525,
+     "width": 190,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       190,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 0,
+     "start": {
+      "id": "act"
+     },
+     "end": {
+      "id": "con"
+     }
+    },
+    {
+     "type": "line",
+     "id": "chain",
+     "x": 270,
+     "y": 620,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       100
+      ],
+      [
+       560,
+       100
+      ],
+      [
+       560,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "tie",
+     "x": 293,
+     "y": 750,
+     "text": "action and result are tied",
+     "fontSize": 36,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "s",
+     "x": 1344,
+     "y": 290,
+     "text": "SAMSARA",
+     "fontSize": 60,
+     "strokeColor": "#8ce99a",
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "l1",
+     "x": 1340,
+     "y": 390,
+     "width": 250,
+     "height": 130,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "label": {
+      "text": "Birth",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "l2",
+     "x": 1590,
+     "y": 570,
+     "width": 240,
+     "height": 130,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "label": {
+      "text": "Death",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "l3",
+     "x": 1100,
+     "y": 570,
+     "width": 250,
+     "height": 130,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "label": {
+      "text": "Rebirth",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "c1",
+     "x": 1590,
+     "y": 475,
+     "width": 110,
+     "height": 90,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       110,
+       90
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "l1"
+     },
+     "end": {
+      "id": "l2"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "c2",
+     "x": 1590,
+     "y": 690,
+     "width": 360,
+     "height": 30,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -360,
+       30
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "l2"
+     },
+     "end": {
+      "id": "l3"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "c3",
+     "x": 1230,
+     "y": 565,
+     "width": 110,
+     "height": 90,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       110,
+       -90
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "l3"
+     },
+     "end": {
+      "id": "l1"
+     }
+    },
+    {
+     "type": "image",
+     "id": "scr",
+     "icon": "fluent-emoji-flat:scroll",
+     "x": 180,
+     "y": 830,
+     "width": 170,
+     "height": 170,
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "bri",
+     "x": 420,
+     "y": 840,
+     "width": 1340,
+     "height": 160,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Transmigration: first in Brihadaranyaka",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 ACTION AND REBIRTH",
+   "heading": "Moksha: liberation",
+   "say": [
+    "The way out is Moksha, which means liberation.",
+    "Moksha is not a term found in the Vedic Samhitas.",
+    "It is first discussed in the Upanishads."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "wheel",
+     "x": 120,
+     "y": 380,
+     "width": 520,
+     "height": 520,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "Samsara",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "out",
+     "x": 660,
+     "y": 640,
+     "width": 420,
+     "height": 160,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       420,
+       -160
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 0,
+     "start": {
+      "id": "wheel"
+     },
+     "label": {
+      "text": "liberation",
+      "fontSize": 30
+     }
+    },
+    {
+     "type": "image",
+     "id": "dove",
+     "icon": "fluent-emoji-flat:dove",
+     "x": 1130,
+     "y": 330,
+     "width": 220,
+     "height": 220,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "mk",
+     "x": 1121,
+     "y": 580,
+     "text": "MOKSHA",
+     "fontSize": 72,
+     "strokeColor": "#8ce99a",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "sam",
+     "x": 760,
+     "y": 780,
+     "width": 480,
+     "height": 180,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Vedic Samhitas",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "x",
+     "x": 780,
+     "y": 790,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       440,
+       160
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 6,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "no",
+     "x": 861,
+     "y": 710,
+     "text": "term not found",
+     "fontSize": 36,
+     "strokeColor": "#ff8787",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "up",
+     "x": 1340,
+     "y": 780,
+     "width": 480,
+     "height": 180,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Upanishads",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "yes",
+     "x": 1382,
+     "y": 710,
+     "text": "first discussed here",
+     "fontSize": 36,
+     "strokeColor": "#8ce99a",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "books",
+     "icon": "fluent-emoji-flat:books",
+     "x": 1560,
+     "y": 340,
+     "width": 200,
+     "height": 200,
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 A NEW APPROACH",
+   "heading": "Philosophy over ritual",
+   "say": [
+    "The main theme of the Upanishads is philosophy.",
+    "They are anti-ritualistic in spirit.",
+    "They criticised sacrifice performed mechanically, without thought."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "beam",
+     "x": 360,
+     "y": 450,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1200,
+       -90
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 6,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "post",
+     "x": 960,
+     "y": 405,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       500
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 6,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "base",
+     "x": 760,
+     "y": 905,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       400,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 6,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "phil",
+     "x": 1340,
+     "y": 380,
+     "width": 440,
+     "height": 190,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Philosophy",
+      "fontSize": 54,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "main",
+     "x": 1444,
+     "y": 600,
+     "text": "main theme",
+     "fontSize": 42,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "br",
+     "icon": "fluent-emoji-flat:brain",
+     "x": 1470,
+     "y": 690,
+     "width": 190,
+     "height": 190,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "rit",
+     "x": 140,
+     "y": 470,
+     "width": 440,
+     "height": 190,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Ritual",
+      "fontSize": 54,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "anti",
+     "x": 175,
+     "y": 690,
+     "text": "anti-ritualistic",
+     "fontSize": 42,
+     "strokeColor": "#ff8787",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "fire",
+     "icon": "fluent-emoji-flat:fire",
+     "x": 260,
+     "y": 780,
+     "width": 180,
+     "height": 180,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "mech",
+     "x": 500,
+     "y": 930,
+     "width": 920,
+     "height": 90,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Criticised: mechanical sacrifice",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 A NEW APPROACH",
+   "heading": "Meditation, guru and knowledge",
+   "say": [
+    "Instead, they stressed meditation.",
+    "They also stressed the relationship between the guru and the disciple.",
+    "And they saw ignorance as the cause of sorrow."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "med",
+     "icon": "fluent-emoji-flat:person-in-lotus-position",
+     "x": 180,
+     "y": 360,
+     "width": 260,
+     "height": 260,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "m",
+     "x": 110,
+     "y": 660,
+     "width": 400,
+     "height": 130,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Meditation",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "guru",
+     "icon": "fluent-emoji-flat:man-teacher",
+     "x": 710,
+     "y": 330,
+     "width": 240,
+     "height": 240,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "dis",
+     "icon": "fluent-emoji-flat:student",
+     "x": 1070,
+     "y": 400,
+     "width": 200,
+     "height": 200,
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "g1",
+     "x": 960,
+     "y": 470,
+     "width": 100,
+     "height": 30,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       100,
+       30
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "g2",
+     "x": 1060,
+     "y": 560,
+     "width": 100,
+     "height": 30,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -100,
+       -30
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "gd",
+     "x": 660,
+     "y": 660,
+     "width": 680,
+     "height": 130,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Guru and disciple",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "ig",
+     "x": 300,
+     "y": 860,
+     "width": 480,
+     "height": 140,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Ignorance",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "cause",
+     "x": 800,
+     "y": 930,
+     "width": 320,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       320,
+       0
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "ig"
+     },
+     "end": {
+      "id": "so"
+     },
+     "label": {
+      "text": "causes",
+      "fontSize": 30
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "so",
+     "x": 1140,
+     "y": 860,
+     "width": 480,
+     "height": 140,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Sorrow",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "cry",
+     "icon": "fluent-emoji-flat:crying-face",
+     "x": 1580,
+     "y": 400,
+     "width": 200,
+     "height": 200,
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 A NEW APPROACH",
+   "heading": "A universal approach",
+   "say": [
+    "Their basic approach is universal.",
+    "They do not reject other schools of thought.",
+    "Nor do they reject other scriptures."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "uni",
+     "x": 640,
+     "y": 450,
+     "width": 640,
+     "height": 380,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "Universal",
+      "fontSize": 60,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "gl",
+     "icon": "fluent-emoji-flat:globe-showing-asia-australia",
+     "x": 870,
+     "y": 260,
+     "width": 180,
+     "height": 180,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "ap",
+     "x": 573,
+     "y": 870,
+     "text": "basic approach of the Upanishads",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "sch",
+     "x": 100,
+     "y": 540,
+     "width": 400,
+     "height": 200,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Other schools",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 630,
+     "y": 640,
+     "width": 115,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -115,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "uni"
+     },
+     "end": {
+      "id": "sch"
+     }
+    },
+    {
+     "type": "text",
+     "id": "n1",
+     "x": 168,
+     "y": 770,
+     "text": "not rejected",
+     "fontSize": 40,
+     "strokeColor": "#8ce99a",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "scr",
+     "x": 1420,
+     "y": 540,
+     "width": 400,
+     "height": 200,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Other scriptures",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1290,
+     "y": 640,
+     "width": 115,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       115,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "uni"
+     },
+     "end": {
+      "id": "scr"
+     }
+    },
+    {
+     "type": "text",
+     "id": "n2",
+     "x": 1488,
+     "y": 770,
+     "text": "not rejected",
+     "fontSize": 40,
+     "strokeColor": "#8ce99a",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "b",
+     "icon": "fluent-emoji-flat:books",
+     "x": 1530,
+     "y": 300,
+     "width": 200,
+     "height": 200,
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "LOOK WITHIN",
+   "subtitle": "Atman is Brahman",
+   "say": [
+    "The Upanishads turned attention from mechanical sacrifice to meditation and understanding.",
+    "If ignorance causes sorrow, then knowing yourself truly matters.",
+    "So ask again, who is the I within you?"
+   ]
+  }
+ ]
+}
