@@ -1,0 +1,1761 @@
+{
+ "id": "g2-1-45-2",
+ "topic": "Slave / Mamluk Dynasty - Aibak, Iltutmish, Razia, Balban",
+ "title": "Qutbuddin Aibak (1206-1210)",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Indian History",
+   "title": "QUTBUDDIN AIBAK",
+   "subtitle": "Slave or Mamluk Dynasty, 1206 to 1210",
+   "highlight": [],
+   "say": [
+    "A boy was once sold as a slave, and later became a ruler.",
+    "This is Qutbuddin Aibak, who ruled from 1206 to 1210."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 SLAVE TO GENERAL",
+   "heading": "A journey through three stages",
+   "say": [
+    "Aibak was born in Turkestan.",
+    "He was sold to the Qazi of Nishapur.",
+    "Later, he became a slave of Muhammad Ghori."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "born",
+     "x": 110,
+     "y": 470,
+     "width": 420,
+     "height": 240,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Turkestan",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "born_t",
+     "x": 240,
+     "y": 740,
+     "text": "Birthplace",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "chain",
+     "icon": "fluent-emoji-flat:chains",
+     "x": 235,
+     "y": 280,
+     "width": 170,
+     "height": 170,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "qazi",
+     "x": 750,
+     "y": 480,
+     "width": 420,
+     "height": 220,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Qazi of Nishapur",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "qazi_t",
+     "x": 880,
+     "y": 740,
+     "text": "Sold to him",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "money",
+     "icon": "fluent-emoji-flat:money-bag",
+     "x": 875,
+     "y": 280,
+     "width": 170,
+     "height": 170,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "ghori",
+     "x": 1390,
+     "y": 480,
+     "width": 420,
+     "height": 220,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Muhammad Ghori",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "ghori_t",
+     "x": 1520,
+     "y": 740,
+     "text": "New master",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "crown1",
+     "icon": "fluent-emoji-flat:crown",
+     "x": 1515,
+     "y": 280,
+     "width": 170,
+     "height": 170,
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 535,
+     "y": 590,
+     "width": 205,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       205,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "born"
+     },
+     "end": {
+      "id": "qazi"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1175,
+     "y": 590,
+     "width": 205,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       205,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "qazi"
+     },
+     "end": {
+      "id": "ghori"
+     }
+    },
+    {
+     "type": "line",
+     "id": "road",
+     "x": 110,
+     "y": 860,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       300,
+       30
+      ],
+      [
+       600,
+       -10
+      ],
+      [
+       900,
+       35
+      ],
+      [
+       1200,
+       0
+      ],
+      [
+       1700,
+       25
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "road_t",
+     "x": 640,
+     "y": 930,
+     "text": "The road of a young slave",
+     "fontSize": 44,
+     "strokeColor": "#8ce99a",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 SLAVE TO GENERAL",
+   "heading": "Rising step by step",
+   "say": [
+    "Under Ghori, he became Amir-i-Akhur, which means Master of Stables.",
+    "From there, he rose to become a general.",
+    "In 1192 came the Second Battle of Tarain.",
+    "After it, Aibak served as Ghori's representative."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "s1",
+     "x": 110,
+     "y": 760,
+     "width": 500,
+     "height": 200,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Amir-i-Akhur",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "s1t",
+     "x": 170,
+     "y": 700,
+     "text": "Master of Stables",
+     "fontSize": 42,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "horse",
+     "icon": "fluent-emoji-flat:horse",
+     "x": 260,
+     "y": 480,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "s2",
+     "x": 710,
+     "y": 610,
+     "width": 460,
+     "height": 350,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "General",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "castle",
+     "icon": "fluent-emoji-flat:castle",
+     "x": 840,
+     "y": 380,
+     "width": 200,
+     "height": 200,
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "u1",
+     "x": 560,
+     "y": 690,
+     "width": 140,
+     "height": 60,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       140,
+       -60
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "tar",
+     "x": 1270,
+     "y": 270,
+     "width": 520,
+     "height": 220,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Tarain II",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "tar_t",
+     "x": 1100,
+     "y": 300,
+     "text": "1192",
+     "fontSize": 64,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "s3",
+     "x": 1270,
+     "y": 610,
+     "width": 540,
+     "height": 350,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "Ghori's representative",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "u2",
+     "x": 1180,
+     "y": 720,
+     "width": 80,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       80,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "s2"
+     },
+     "end": {
+      "id": "s3"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "u3",
+     "x": 1530,
+     "y": 500,
+     "width": 0,
+     "height": 100,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       100
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "image",
+     "id": "crown2",
+     "icon": "fluent-emoji-flat:crown",
+     "x": 1485,
+     "y": 835,
+     "width": 110,
+     "height": 110,
+     "step": 3
+    },
+    {
+     "type": "line",
+     "id": "steps",
+     "x": 90,
+     "y": 990,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1740,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 TITLES",
+   "heading": "Two famous titles",
+   "say": [
+    "Aibak was known as Lakh Bakhsh, meaning the giver of lakhs.",
+    "He was also called Quran Khwan, or Quran Khan.",
+    "This title praised him as a reciter of the Quran."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "aib",
+     "x": 760,
+     "y": 280,
+     "width": 400,
+     "height": 180,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Aibak",
+      "fontSize": 54,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "lakh",
+     "x": 140,
+     "y": 560,
+     "width": 700,
+     "height": 200,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Lakh Bakhsh",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "lakh_t",
+     "x": 300,
+     "y": 790,
+     "text": "Giver of lakhs",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "c1",
+     "icon": "fluent-emoji-flat:money-bag",
+     "x": 200,
+     "y": 860,
+     "width": 140,
+     "height": 140,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "c2",
+     "icon": "fluent-emoji-flat:coin",
+     "x": 420,
+     "y": 860,
+     "width": 140,
+     "height": 140,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "c3",
+     "icon": "fluent-emoji-flat:coin",
+     "x": 620,
+     "y": 860,
+     "width": 140,
+     "height": 140,
+     "step": 0
+    },
+    {
+     "type": "arrow",
+     "id": "t1",
+     "x": 780,
+     "y": 430,
+     "width": 230,
+     "height": 125,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -230,
+       125
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 0,
+     "start": {
+      "id": "aib"
+     },
+     "end": {
+      "id": "lakh"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "qk",
+     "x": 1080,
+     "y": 560,
+     "width": 700,
+     "height": 200,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Quran Khwan",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "qk_alt",
+     "x": 1260,
+     "y": 790,
+     "text": "or Quran Khan",
+     "fontSize": 48,
+     "strokeColor": "#8ce99a",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "t2",
+     "x": 1140,
+     "y": 430,
+     "width": 230,
+     "height": 125,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       230,
+       125
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "aib"
+     },
+     "end": {
+      "id": "qk"
+     }
+    },
+    {
+     "type": "image",
+     "id": "bk",
+     "icon": "fluent-emoji-flat:green-book",
+     "x": 1340,
+     "y": 860,
+     "width": 150,
+     "height": 150,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "rec",
+     "x": 1520,
+     "y": 915,
+     "text": "Reciter",
+     "fontSize": 48,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "und",
+     "x": 1100,
+     "y": 985,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       660,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 4,
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 TITLES",
+   "heading": "Do not mix up this title",
+   "say": [
+    "One more title often appears with these: Zil-i-Ilahi.",
+    "Remember, Zil-i-Ilahi was Balban's title, not Aibak's."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "zil",
+     "x": 610,
+     "y": 280,
+     "width": 700,
+     "height": 190,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Zil-i-Ilahi",
+      "fontSize": 60,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "q",
+     "icon": "fluent-emoji-flat:crown",
+     "x": 1400,
+     "y": 285,
+     "width": 180,
+     "height": 180,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "aib2",
+     "x": 170,
+     "y": 660,
+     "width": 540,
+     "height": 240,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Aibak",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "bal",
+     "x": 1210,
+     "y": 660,
+     "width": 540,
+     "height": 240,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Balban",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "no",
+     "x": 760,
+     "y": 475,
+     "width": 310,
+     "height": 180,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -310,
+       180
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "zil"
+     },
+     "end": {
+      "id": "aib2"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "yes",
+     "x": 1160,
+     "y": 475,
+     "width": 310,
+     "height": 180,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       310,
+       180
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "zil"
+     },
+     "end": {
+      "id": "bal"
+     }
+    },
+    {
+     "type": "text",
+     "id": "nt",
+     "x": 300,
+     "y": 930,
+     "text": "Not his title",
+     "fontSize": 48,
+     "strokeColor": "#ff8787",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "yt",
+     "x": 1380,
+     "y": 930,
+     "text": "His title",
+     "fontSize": 48,
+     "strokeColor": "#8ce99a",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "x1",
+     "x": 470,
+     "y": 520,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       80,
+       80
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 8,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "x2",
+     "x": 550,
+     "y": 520,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -80,
+       80
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 8,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "tick",
+     "x": 1370,
+     "y": 560,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       35,
+       40
+      ],
+      [
+       110,
+       -50
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 8,
+     "step": 1
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 CAPITAL AND BUILDINGS",
+   "heading": "Lahore and the first mosque",
+   "say": [
+    "Aibak's capital was Lahore.",
+    "In Delhi, he built the Quwwat-ul-Islam mosque.",
+    "It was the first mosque in Delhi.",
+    "He also began the famous Qutb Minar."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "lah",
+     "x": 110,
+     "y": 520,
+     "width": 430,
+     "height": 200,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Lahore",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "cap",
+     "x": 250,
+     "y": 750,
+     "text": "Capital",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "cas",
+     "icon": "fluent-emoji-flat:castle",
+     "x": 235,
+     "y": 280,
+     "width": 180,
+     "height": 180,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "mos",
+     "icon": "fluent-emoji-flat:mosque",
+     "x": 760,
+     "y": 300,
+     "width": 260,
+     "height": 260,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "qui",
+     "x": 640,
+     "y": 600,
+     "width": 540,
+     "height": 180,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Quwwat-ul-Islam",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "del",
+     "x": 850,
+     "y": 820,
+     "text": "Delhi",
+     "fontSize": 48,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "diamond",
+     "id": "first",
+     "x": 670,
+     "y": 880,
+     "width": 480,
+     "height": 130,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "First",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "first_t",
+     "x": 1180,
+     "y": 925,
+     "text": "in Delhi",
+     "fontSize": 36,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "m1",
+     "x": 1450,
+     "y": 900,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       55,
+       -560
+      ],
+      [
+       145,
+       -560
+      ],
+      [
+       200,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 3
+    },
+    {
+     "type": "line",
+     "id": "m2",
+     "x": 1470,
+     "y": 720,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       165,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 3
+    },
+    {
+     "type": "line",
+     "id": "m3",
+     "x": 1488,
+     "y": 540,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       128,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 3
+    },
+    {
+     "type": "line",
+     "id": "m4",
+     "x": 1500,
+     "y": 420,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       104,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 3
+    },
+    {
+     "type": "line",
+     "id": "m5",
+     "x": 1505,
+     "y": 340,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       45,
+       -60
+      ],
+      [
+       90,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 4,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "qm",
+     "x": 1410,
+     "y": 930,
+     "text": "Qutb Minar",
+     "fontSize": 52,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "beg",
+     "x": 1670,
+     "y": 620,
+     "text": "Begun",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 CAPITAL AND BUILDINGS",
+   "heading": "Ajmer and a patron's pen",
+   "say": [
+    "In Ajmer, he built the Adhai Din ka Jhonpra.",
+    "Aibak also gave patronage to Hasan Nizami."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "base",
+     "x": 120,
+     "y": 800,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       800,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "p1",
+     "x": 160,
+     "y": 800,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -360
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 6,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "p2",
+     "x": 400,
+     "y": 800,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -360
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 6,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "p3",
+     "x": 640,
+     "y": 800,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -360
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 6,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "p4",
+     "x": 880,
+     "y": 800,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -360
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 6,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "a1",
+     "x": 160,
+     "y": 440,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       60,
+       -80
+      ],
+      [
+       120,
+       -105
+      ],
+      [
+       180,
+       -80
+      ],
+      [
+       240,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 5,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "a2",
+     "x": 400,
+     "y": 440,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       60,
+       -80
+      ],
+      [
+       120,
+       -105
+      ],
+      [
+       180,
+       -80
+      ],
+      [
+       240,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 5,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "a3",
+     "x": 640,
+     "y": 440,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       60,
+       -80
+      ],
+      [
+       120,
+       -105
+      ],
+      [
+       180,
+       -80
+      ],
+      [
+       240,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 5,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "adh",
+     "x": 220,
+     "y": 840,
+     "text": "Adhai Din ka Jhonpra",
+     "fontSize": 50,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "ajm",
+     "x": 450,
+     "y": 930,
+     "text": "Ajmer",
+     "fontSize": 48,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "pat",
+     "x": 1120,
+     "y": 300,
+     "width": 520,
+     "height": 200,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Aibak",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "sup",
+     "x": 1380,
+     "y": 505,
+     "width": 0,
+     "height": 145,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       145
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "pat"
+     },
+     "end": {
+      "id": "niz"
+     }
+    },
+    {
+     "type": "text",
+     "id": "patt",
+     "x": 1420,
+     "y": 550,
+     "text": "patronage",
+     "fontSize": 40,
+     "strokeColor": "#8ce99a",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "niz",
+     "x": 1120,
+     "y": 660,
+     "width": 520,
+     "height": 190,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Hasan Nizami",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "scr",
+     "icon": "fluent-emoji-flat:scroll",
+     "x": 1290,
+     "y": 875,
+     "width": 140,
+     "height": 140,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "cr",
+     "icon": "fluent-emoji-flat:crown",
+     "x": 1670,
+     "y": 320,
+     "width": 150,
+     "height": 150,
+     "step": 1
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 THE LAST RIDE",
+   "heading": "A game of chaugan, 1210",
+   "say": [
+    "In 1210, at Lahore, Aibak was playing chaugan, which is polo.",
+    "He fell from his horse and died.",
+    "He was buried near Anarkali Bazaar."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "yr",
+     "x": 110,
+     "y": 270,
+     "width": 420,
+     "height": 150,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "1210, Lahore",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "hr",
+     "icon": "fluent-emoji-flat:horse",
+     "x": 220,
+     "y": 540,
+     "width": 260,
+     "height": 260,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "stick",
+     "x": 470,
+     "y": 560,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       120,
+       280
+      ],
+      [
+       170,
+       265
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 7,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "ball",
+     "x": 660,
+     "y": 810,
+     "width": 80,
+     "height": 80,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "ch",
+     "x": 180,
+     "y": 900,
+     "text": "Chaugan (polo)",
+     "fontSize": 50,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "ground",
+     "x": 100,
+     "y": 985,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1720,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "diamond",
+     "id": "fall",
+     "x": 760,
+     "y": 430,
+     "width": 420,
+     "height": 280,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Fall",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "ft",
+     "x": 830,
+     "y": 750,
+     "text": "from horse",
+     "fontSize": 44,
+     "strokeColor": "#ff8787",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "f1",
+     "x": 550,
+     "y": 610,
+     "width": 200,
+     "height": 30,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       200,
+       -30
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 1,
+     "end": {
+      "id": "fall"
+     }
+    },
+    {
+     "type": "image",
+     "id": "hs",
+     "icon": "fluent-emoji-flat:headstone",
+     "x": 1450,
+     "y": 420,
+     "width": 260,
+     "height": 260,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "an",
+     "x": 1300,
+     "y": 730,
+     "width": 540,
+     "height": 170,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Anarkali Bazaar",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "bur",
+     "x": 1455,
+     "y": 920,
+     "text": "Buried near",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "f2",
+     "x": 1190,
+     "y": 570,
+     "width": 230,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       230,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "fall"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "AIBAK",
+   "subtitle": "Slave, general, ruler",
+   "say": [
+    "Aibak's journey began in slavery and reached the throne.",
+    "Think of his generosity, his buildings, and that sudden fall at Lahore."
+   ]
+  }
+ ]
+}
