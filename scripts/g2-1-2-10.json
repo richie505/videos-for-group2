@@ -1,0 +1,1166 @@
+{
+ "id": "g2-1-2-10",
+ "topic": "Ivc Town Planning – Grid Layout, Citadel and Lower Town, Drainage, Great Bath, Granaries",
+ "title": "Not a Harappan Site – Odd-one-out",
+ "scenes": [
+  {
+   "kicker": "Indian History",
+   "title": "THE ODD ONE OUT",
+   "subtitle": "Sites that are not Harappan",
+   "highlight": [
+    "Uttar Pradesh"
+   ],
+   "say": [
+    "One name in a list of sites can quietly trap you.",
+    "Let us learn to spot which sites are not Harappan."
+   ],
+   "kind": "title"
+  },
+  {
+   "chapter": "01 THE TRAP",
+   "heading": "Harappan or not?",
+   "say": [
+    "Imagine an exam question that lists several ancient sites.",
+    "You must sort them into Harappan and non-Harappan sites.",
+    "Two names to keep outside the Harappan group are Sohgaura and Pataliputra."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "paper",
+     "x": 120,
+     "y": 290,
+     "width": 560,
+     "height": 660,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "q",
+     "x": 200,
+     "y": 330,
+     "text": "Exam question",
+     "fontSize": 52,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l1",
+     "x": 200,
+     "y": 460,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       400,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l2",
+     "x": 200,
+     "y": 560,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       400,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l3",
+     "x": 200,
+     "y": 660,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       400,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l4",
+     "x": 200,
+     "y": 760,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       400,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "mag",
+     "icon": "fluent-emoji-flat:magnifying-glass-tilted-left",
+     "x": 430,
+     "y": 730,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "har",
+     "x": 960,
+     "y": 290,
+     "width": 780,
+     "height": 260,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "hart",
+     "x": 1180,
+     "y": 395,
+     "text": "Harappan",
+     "fontSize": 64,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "non",
+     "x": 960,
+     "y": 640,
+     "width": 780,
+     "height": 340,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "nont",
+     "x": 1130,
+     "y": 670,
+     "text": "Not Harappan",
+     "fontSize": 60,
+     "strokeColor": "#ff8787",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 690,
+     "y": 500,
+     "width": 260,
+     "height": 80,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       260,
+       -80
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "paper"
+     },
+     "end": {
+      "id": "har"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 690,
+     "y": 700,
+     "width": 260,
+     "height": 100,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       260,
+       100
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "paper"
+     },
+     "end": {
+      "id": "non"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "s1",
+     "x": 1000,
+     "y": 780,
+     "width": 340,
+     "height": 150,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "label": {
+      "text": "Sohgaura",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "s2",
+     "x": 1370,
+     "y": 780,
+     "width": 340,
+     "height": 150,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "label": {
+      "text": "Pataliputra",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ],
+   "kind": "draw"
+  },
+  {
+   "chapter": "02 SOHGAURA",
+   "heading": "Where is Sohgaura?",
+   "say": [
+    "Sohgaura lies in the Gorakhpur district of Uttar Pradesh.",
+    "It stands on the river Rapti.",
+    "It is not a Harappan site."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "up",
+     "x": 120,
+     "y": 290,
+     "width": 1150,
+     "height": 690,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "upt",
+     "x": 170,
+     "y": 320,
+     "text": "Uttar Pradesh",
+     "fontSize": 56,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "gk",
+     "x": 170,
+     "y": 420,
+     "text": "Gorakhpur district",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "dot",
+     "x": 560,
+     "y": 600,
+     "width": 70,
+     "height": 70,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "sg",
+     "x": 400,
+     "y": 500,
+     "text": "Sohgaura",
+     "fontSize": 60,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "r1",
+     "x": 180,
+     "y": 880,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       180,
+       -90
+      ],
+      [
+       330,
+       -60
+      ],
+      [
+       470,
+       -170
+      ],
+      [
+       650,
+       -130
+      ],
+      [
+       800,
+       -220
+      ],
+      [
+       1040,
+       -250
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 6,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "r2",
+     "x": 190,
+     "y": 920,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       180,
+       -90
+      ],
+      [
+       330,
+       -60
+      ],
+      [
+       470,
+       -170
+      ],
+      [
+       650,
+       -130
+      ],
+      [
+       800,
+       -220
+      ],
+      [
+       1040,
+       -250
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 6,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "rap",
+     "x": 900,
+     "y": 780,
+     "text": "River Rapti",
+     "fontSize": 48,
+     "strokeColor": "#74c0fc",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "wave",
+     "icon": "fluent-emoji-flat:water-wave",
+     "x": 1060,
+     "y": 850,
+     "width": 120,
+     "height": 120,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "cross",
+     "icon": "fluent-emoji-flat:cross-mark",
+     "x": 1450,
+     "y": 380,
+     "width": 240,
+     "height": 240,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "nh",
+     "x": 1350,
+     "y": 700,
+     "width": 460,
+     "height": 180,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Not Harappan",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ],
+   "kind": "draw"
+  },
+  {
+   "chapter": "02 SOHGAURA",
+   "heading": "The Mauryan copper plate",
+   "say": [
+    "So what was found at Sohgaura?",
+    "It is known for a copper plate from the Mauryan era.",
+    "The plate is about famine granaries.",
+    "So Sohgaura is a Mauryan copper plate site."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "qm",
+     "icon": "fluent-emoji-flat:red-question-mark",
+     "x": 150,
+     "y": 300,
+     "width": 220,
+     "height": 220,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "qt",
+     "x": 130,
+     "y": 560,
+     "text": "What was found?",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "plate",
+     "x": 620,
+     "y": 310,
+     "width": 720,
+     "height": 400,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "h1",
+     "x": 650,
+     "y": 340,
+     "width": 30,
+     "height": 30,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "h2",
+     "x": 1280,
+     "y": 340,
+     "width": 30,
+     "height": 30,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "cp",
+     "x": 830,
+     "y": 380,
+     "text": "Copper plate",
+     "fontSize": 56,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "me",
+     "x": 850,
+     "y": 480,
+     "text": "Mauryan era",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "w1",
+     "x": 720,
+     "y": 590,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       520,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "w2",
+     "x": 720,
+     "y": 640,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       520,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 390,
+     "y": 480,
+     "width": 210,
+     "height": 20,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       210,
+       20
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "end": {
+      "id": "plate"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "gran",
+     "x": 1460,
+     "y": 520,
+     "width": 330,
+     "height": 300,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "line",
+     "id": "roof",
+     "x": 1430,
+     "y": 520,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       195,
+       -180
+      ],
+      [
+       390,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "rice",
+     "icon": "fluent-emoji-flat:sheaf-of-rice",
+     "x": 1545,
+     "y": 570,
+     "width": 160,
+     "height": 160,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "gt",
+     "x": 1450,
+     "y": 850,
+     "text": "Famine granaries",
+     "fontSize": 40,
+     "strokeColor": "#8ce99a",
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1350,
+     "y": 560,
+     "width": 100,
+     "height": 80,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       100,
+       80
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "plate"
+     },
+     "end": {
+      "id": "gran"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "sum",
+     "x": 420,
+     "y": 850,
+     "width": 940,
+     "height": 140,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Sohgaura = Mauryan copper plate site",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ],
+   "kind": "draw"
+  },
+  {
+   "chapter": "03 AVOID THE MIX UP",
+   "heading": "Watch the names",
+   "say": [
+    "Here is where students can slip.",
+    "The name Sohgaura sounds close to the name Surkotada.",
+    "Do not let the similar sound decide your answer.",
+    "Remember that Sohgaura means a Mauryan copper plate."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "warn",
+     "icon": "fluent-emoji-flat:warning",
+     "x": 850,
+     "y": 270,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "a",
+     "x": 150,
+     "y": 500,
+     "width": 620,
+     "height": 220,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Sohgaura",
+      "fontSize": 68,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b",
+     "x": 1150,
+     "y": 500,
+     "width": 620,
+     "height": 220,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Surkotada",
+      "fontSize": 68,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "close",
+     "x": 805,
+     "y": 560,
+     "text": "sounds close",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "z",
+     "x": 800,
+     "y": 640,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       50,
+       -30
+      ],
+      [
+       100,
+       30
+      ],
+      [
+       150,
+       -30
+      ],
+      [
+       200,
+       30
+      ],
+      [
+       250,
+       -30
+      ],
+      [
+       320,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "x1",
+     "x": 890,
+     "y": 730,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       140,
+       100
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 8,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "x2",
+     "x": 1030,
+     "y": 730,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -140,
+       100
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 8,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "dont",
+     "x": 650,
+     "y": 860,
+     "text": "Sound alone can mislead",
+     "fontSize": 48,
+     "strokeColor": "#ff8787",
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "d",
+     "x": 460,
+     "y": 730,
+     "width": 0,
+     "height": 120,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       120
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "a"
+     },
+     "end": {
+      "id": "tag"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "tag",
+     "x": 150,
+     "y": 860,
+     "width": 450,
+     "height": 130,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Mauryan plate",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ],
+   "kind": "draw"
+  },
+  {
+   "chapter": "03 AVOID THE MIX UP",
+   "heading": "Your odd-one-out list",
+   "say": [
+    "Now put the two odd ones side by side.",
+    "Sohgaura is not Harappan, and its clue is the Mauryan copper plate.",
+    "Pataliputra is also not a Harappan site.",
+    "If either name appears among Harappan sites, pick it as the odd one out."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "c1",
+     "x": 150,
+     "y": 290,
+     "width": 750,
+     "height": 500,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "c2",
+     "x": 1020,
+     "y": 290,
+     "width": 750,
+     "height": 500,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "n1",
+     "x": 360,
+     "y": 330,
+     "text": "Sohgaura",
+     "fontSize": 64,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "sc",
+     "icon": "fluent-emoji-flat:scroll",
+     "x": 420,
+     "y": 450,
+     "width": 200,
+     "height": 200,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "k1",
+     "x": 290,
+     "y": 690,
+     "text": "Mauryan copper plate",
+     "fontSize": 40,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "n2",
+     "x": 1200,
+     "y": 330,
+     "text": "Pataliputra",
+     "fontSize": 64,
+     "strokeColor": "#74c0fc",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "bd",
+     "icon": "fluent-emoji-flat:classical-building",
+     "x": 1290,
+     "y": 450,
+     "width": 200,
+     "height": 200,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "k2",
+     "x": 1220,
+     "y": 690,
+     "text": "Not Harappan",
+     "fontSize": 48,
+     "strokeColor": "#ff8787",
+     "step": 2
+    },
+    {
+     "type": "diamond",
+     "id": "odd",
+     "x": 560,
+     "y": 820,
+     "width": 800,
+     "height": 200,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "label": {
+      "text": "Odd one out",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e1",
+     "x": 420,
+     "y": 800,
+     "width": 190,
+     "height": 90,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       190,
+       90
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "c1"
+     },
+     "end": {
+      "id": "odd"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e2",
+     "x": 1500,
+     "y": 800,
+     "width": 190,
+     "height": 90,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -190,
+       90
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "c2"
+     },
+     "end": {
+      "id": "odd"
+     }
+    }
+   ],
+   "kind": "draw"
+  },
+  {
+   "title": "SPOT IT",
+   "subtitle": "Sohgaura and Pataliputra",
+   "say": [
+    "Similar names can hide very different stories.",
+    "So pause, recall the clue, and then choose.",
+    "Sohgaura and Pataliputra are not Harappan."
+   ],
+   "kind": "closing"
+  }
+ ]
+}
