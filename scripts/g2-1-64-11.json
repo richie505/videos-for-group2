@@ -1,0 +1,1610 @@
+{
+ "id": "g2-1-64-11",
+ "topic": "Mughal Administration – Mansabdari, Jagirdari and the Jagirdari Crisis",
+ "title": "Provincial, District and Village Officials",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Indian History",
+   "title": "MUGHAL LOCAL OFFICIALS",
+   "subtitle": "Province, district and village",
+   "highlight": [],
+   "say": [
+    "Who actually ran the Mughal empire, far away from the emperor?",
+    "Let us meet the officials of the province, the district and the village."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 THE PROVINCE",
+   "heading": "Two heads for one province",
+   "say": [
+    "Picture a province where the man who keeps order does not control the money.",
+    "The Subedar, also called sipahsalar or nazim, was the governor.",
+    "His work was law and order.",
+    "The provincial Diwan looked after revenue and finance.",
+    "The Diwan was independent of the Subedar, and so worked as a check on him."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "prov",
+     "x": 660,
+     "y": 260,
+     "width": 600,
+     "height": 130,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "THE PROVINCE",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "castle",
+     "icon": "fluent-emoji-flat:castle",
+     "x": 200,
+     "y": 255,
+     "width": 150,
+     "height": 150,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "bag",
+     "icon": "fluent-emoji-flat:money-bag",
+     "x": 1570,
+     "y": 255,
+     "width": 150,
+     "height": 150,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "sub",
+     "x": 160,
+     "y": 500,
+     "width": 620,
+     "height": 220,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "SUBEDAR: Governor",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "alias",
+     "x": 270,
+     "y": 745,
+     "text": "also: sipahsalar or nazim",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 720,
+     "y": 390,
+     "width": 200,
+     "height": 110,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -200,
+       110
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "prov"
+     },
+     "end": {
+      "id": "sub"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "law",
+     "x": 220,
+     "y": 850,
+     "width": 500,
+     "height": 120,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Law and order",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 470,
+     "y": 800,
+     "width": 0,
+     "height": 50,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       50
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "diw",
+     "x": 1140,
+     "y": 500,
+     "width": 620,
+     "height": 220,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "DIWAN: Money",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "rev",
+     "x": 1250,
+     "y": 745,
+     "text": "revenue and finance",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    },
+    {
+     "type": "arrow",
+     "id": "a3",
+     "x": 1200,
+     "y": 390,
+     "width": 200,
+     "height": 110,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       200,
+       110
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "prov"
+     },
+     "end": {
+      "id": "diw"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "chk",
+     "x": 1140,
+     "y": 610,
+     "width": 360,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -360,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 4,
+     "start": {
+      "id": "diw"
+     },
+     "end": {
+      "id": "sub"
+     },
+     "label": {
+      "text": "check",
+      "fontSize": 30
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "ind",
+     "x": 1160,
+     "y": 850,
+     "width": 580,
+     "height": 120,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Independent of Subedar",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 THE PROVINCE",
+   "heading": "Pay, soldiers and news",
+   "say": [
+    "The Bakhshi handled military pay.",
+    "He also looked after army musters and news.",
+    "The Diwan-i-Tan dealt with salaries, called tankhwah.",
+    "The same officer also handled the assignment of jagirs."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "bak",
+     "x": 110,
+     "y": 270,
+     "width": 740,
+     "height": 140,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "BAKHSHI",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "coin",
+     "icon": "fluent-emoji-flat:coin",
+     "x": 180,
+     "y": 470,
+     "width": 180,
+     "height": 180,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "mp",
+     "x": 400,
+     "y": 535,
+     "text": "Military pay",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "sword",
+     "icon": "fluent-emoji-flat:crossed-swords",
+     "x": 180,
+     "y": 690,
+     "width": 180,
+     "height": 180,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "mu",
+     "x": 400,
+     "y": 755,
+     "text": "Army musters",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "news",
+     "icon": "fluent-emoji-flat:scroll",
+     "x": 180,
+     "y": 880,
+     "width": 130,
+     "height": 130,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "nw",
+     "x": 400,
+     "y": 920,
+     "text": "News",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "div",
+     "x": 960,
+     "y": 270,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       740
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "tan",
+     "x": 1070,
+     "y": 270,
+     "width": 740,
+     "height": 140,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "DIWAN-I-TAN",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "bag",
+     "icon": "fluent-emoji-flat:money-bag",
+     "x": 1130,
+     "y": 480,
+     "width": 200,
+     "height": 200,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "sal",
+     "x": 1370,
+     "y": 530,
+     "text": "Salaries",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "tk",
+     "x": 1370,
+     "y": 600,
+     "text": "(tankhwah)",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "field",
+     "icon": "fluent-emoji-flat:sheaf-of-rice",
+     "x": 1130,
+     "y": 750,
+     "width": 200,
+     "height": 200,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "jg",
+     "x": 1370,
+     "y": 800,
+     "text": "Jagir",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "jg2",
+     "x": 1370,
+     "y": 870,
+     "text": "assignments",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 THE PROVINCE",
+   "heading": "Keepers of order",
+   "say": [
+    "The Faujdar served in the Sarkar, as military commander and keeper of law and order.",
+    "The Kotwal was the city police officer.",
+    "He also looked after markets and kept a watch on newcomers.",
+    "The Muhtasib looked after public morals."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "fau",
+     "x": 100,
+     "y": 270,
+     "width": 520,
+     "height": 130,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "FAUJDAR",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "shield",
+     "icon": "fluent-emoji-flat:shield",
+     "x": 260,
+     "y": 450,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "f1",
+     "x": 190,
+     "y": 700,
+     "text": "Sarkar level",
+     "fontSize": 40,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "f2",
+     "x": 160,
+     "y": 780,
+     "text": "Military command",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "f3",
+     "x": 190,
+     "y": 850,
+     "text": "Law and order",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "kot",
+     "x": 700,
+     "y": 270,
+     "width": 520,
+     "height": 130,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "KOTWAL",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "cop",
+     "icon": "fluent-emoji-flat:police-officer",
+     "x": 860,
+     "y": 450,
+     "width": 200,
+     "height": 200,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "k1",
+     "x": 830,
+     "y": 700,
+     "text": "City police",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "shop",
+     "icon": "fluent-emoji-flat:convenience-store",
+     "x": 760,
+     "y": 790,
+     "width": 140,
+     "height": 140,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "k2",
+     "x": 930,
+     "y": 840,
+     "text": "Markets",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "eye",
+     "icon": "fluent-emoji-flat:eyes",
+     "x": 760,
+     "y": 933,
+     "width": 90,
+     "height": 90,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "k3",
+     "x": 890,
+     "y": 945,
+     "text": "Newcomers",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "muh",
+     "x": 1300,
+     "y": 270,
+     "width": 520,
+     "height": 130,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "MUHTASIB",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "scale",
+     "icon": "fluent-emoji-flat:balance-scale",
+     "x": 1460,
+     "y": 450,
+     "width": 200,
+     "height": 200,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "m1",
+     "x": 1420,
+     "y": 700,
+     "text": "Public morals",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 THE SARKAR",
+   "heading": "Step down to the Sarkar",
+   "say": [
+    "Now step down to the Sarkar, the district.",
+    "The Amalguzar, or amil, was the revenue collector in charge of a district.",
+    "The Bitikchi was the accountant for land records and revenue papers.",
+    "The Potdar, also called Khazanadar, was the treasurer."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "sar",
+     "x": 610,
+     "y": 260,
+     "width": 700,
+     "height": 130,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "SARKAR (district)",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "am",
+     "x": 100,
+     "y": 520,
+     "width": 500,
+     "height": 140,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "AMALGUZAR",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 700,
+     "y": 390,
+     "width": 350,
+     "height": 130,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -350,
+       130
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "sar"
+     },
+     "end": {
+      "id": "am"
+     }
+    },
+    {
+     "type": "image",
+     "id": "coin",
+     "icon": "fluent-emoji-flat:coin",
+     "x": 260,
+     "y": 700,
+     "width": 180,
+     "height": 180,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "am1",
+     "x": 150,
+     "y": 910,
+     "text": "Revenue collector",
+     "fontSize": 42,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "am2",
+     "x": 250,
+     "y": 970,
+     "text": "(amil)",
+     "fontSize": 38,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "bit",
+     "x": 710,
+     "y": 520,
+     "width": 500,
+     "height": 140,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "BITIKCHI",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 960,
+     "y": 390,
+     "width": 0,
+     "height": 130,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       130
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "sar"
+     },
+     "end": {
+      "id": "bit"
+     }
+    },
+    {
+     "type": "image",
+     "id": "book",
+     "icon": "fluent-emoji-flat:ledger",
+     "x": 870,
+     "y": 700,
+     "width": 180,
+     "height": 180,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "b1",
+     "x": 810,
+     "y": 910,
+     "text": "Accountant",
+     "fontSize": 42,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "b2",
+     "x": 720,
+     "y": 970,
+     "text": "land and revenue papers",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "pot",
+     "x": 1320,
+     "y": 520,
+     "width": 500,
+     "height": 140,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "POTDAR",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a3",
+     "x": 1220,
+     "y": 390,
+     "width": 350,
+     "height": 130,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       350,
+       130
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "sar"
+     },
+     "end": {
+      "id": "pot"
+     }
+    },
+    {
+     "type": "image",
+     "id": "bag",
+     "icon": "fluent-emoji-flat:money-bag",
+     "x": 1480,
+     "y": 700,
+     "width": 180,
+     "height": 180,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "p1",
+     "x": 1470,
+     "y": 910,
+     "text": "Treasurer",
+     "fontSize": 42,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "p2",
+     "x": 1420,
+     "y": 970,
+     "text": "(Khazanadar)",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 PARGANA AND VILLAGE",
+   "heading": "The Pargana: records and action",
+   "say": [
+    "Below the Sarkar came the Pargana.",
+    "Here the Qanungo was the hereditary keeper of land records.",
+    "He was also the head of the patwaris.",
+    "The Shiqdar was the executive and police officer of the Pargana."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "sar",
+     "x": 710,
+     "y": 255,
+     "width": 500,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "SARKAR",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "par",
+     "x": 660,
+     "y": 450,
+     "width": 600,
+     "height": 120,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "PARGANA",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a0",
+     "x": 960,
+     "y": 365,
+     "width": 0,
+     "height": 85,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       85
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 0,
+     "start": {
+      "id": "sar"
+     },
+     "end": {
+      "id": "par"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "qan",
+     "x": 100,
+     "y": 620,
+     "width": 640,
+     "height": 130,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "QANUNGO",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 660,
+     "y": 530,
+     "width": 240,
+     "height": 90,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -240,
+       90
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "par"
+     },
+     "end": {
+      "id": "qan"
+     }
+    },
+    {
+     "type": "image",
+     "id": "scroll",
+     "icon": "fluent-emoji-flat:scroll",
+     "x": 130,
+     "y": 790,
+     "width": 170,
+     "height": 170,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "q1",
+     "x": 340,
+     "y": 800,
+     "text": "Hereditary keeper",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "q2",
+     "x": 340,
+     "y": 860,
+     "text": "of land records",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "head",
+     "x": 340,
+     "y": 930,
+     "width": 440,
+     "height": 90,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Head of patwaris",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "shi",
+     "x": 1180,
+     "y": 620,
+     "width": 640,
+     "height": 130,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "SHIQDAR",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1260,
+     "y": 530,
+     "width": 240,
+     "height": 90,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       240,
+       90
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "par"
+     },
+     "end": {
+      "id": "shi"
+     }
+    },
+    {
+     "type": "image",
+     "id": "cop",
+     "icon": "fluent-emoji-flat:police-officer",
+     "x": 1260,
+     "y": 790,
+     "width": 200,
+     "height": 200,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "s1",
+     "x": 1500,
+     "y": 840,
+     "text": "Executive and",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "s2",
+     "x": 1500,
+     "y": 900,
+     "text": "police officer",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 PARGANA AND VILLAGE",
+   "heading": "Finally, the village",
+   "say": [
+    "At last we reach the village.",
+    "The Patwari was the village accountant and land-record officer.",
+    "The Muqaddam was the village headman.",
+    "He also collected revenue."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "ground",
+     "x": 100,
+     "y": 990,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1720,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "h1",
+     "icon": "fluent-emoji-flat:house",
+     "x": 760,
+     "y": 790,
+     "width": 190,
+     "height": 190,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "h2",
+     "icon": "fluent-emoji-flat:house-with-garden",
+     "x": 960,
+     "y": 790,
+     "width": 190,
+     "height": 190,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "tree",
+     "icon": "fluent-emoji-flat:deciduous-tree",
+     "x": 860,
+     "y": 560,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "vil",
+     "x": 710,
+     "y": 270,
+     "width": 500,
+     "height": 120,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "THE VILLAGE",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "pat",
+     "x": 110,
+     "y": 450,
+     "width": 600,
+     "height": 140,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "PATWARI",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "p1",
+     "x": 170,
+     "y": 640,
+     "text": "Village accountant",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "p2",
+     "x": 170,
+     "y": 710,
+     "text": "Land-record officer",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "book",
+     "icon": "fluent-emoji-flat:ledger",
+     "x": 310,
+     "y": 800,
+     "width": 170,
+     "height": 170,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "muq",
+     "x": 1210,
+     "y": 450,
+     "width": 600,
+     "height": 140,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "MUQADDAM",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "m1",
+     "x": 1340,
+     "y": 640,
+     "text": "Village headman",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "m2",
+     "x": 1320,
+     "y": 710,
+     "text": "Collected revenue",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    },
+    {
+     "type": "image",
+     "id": "coin",
+     "icon": "fluent-emoji-flat:coin",
+     "x": 1420,
+     "y": 800,
+     "width": 170,
+     "height": 170,
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 PARGANA AND VILLAGE",
+   "heading": "Follow the land records",
+   "say": [
+    "Notice how land records appear at every level below the province.",
+    "The Patwari was the land-record officer in the village.",
+    "The Qanungo, head of the patwaris, kept records in the Pargana.",
+    "The Bitikchi handled land records and revenue papers in the Sarkar."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "book",
+     "icon": "fluent-emoji-flat:ledger",
+     "x": 100,
+     "y": 270,
+     "width": 170,
+     "height": 170,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "mag",
+     "icon": "fluent-emoji-flat:magnifying-glass-tilted-left",
+     "x": 1620,
+     "y": 255,
+     "width": 150,
+     "height": 150,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t0",
+     "x": 520,
+     "y": 300,
+     "text": "Land records at three levels",
+     "fontSize": 52,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "v",
+     "x": 110,
+     "y": 780,
+     "width": 500,
+     "height": 200,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Village: Patwari",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "p",
+     "x": 710,
+     "y": 600,
+     "width": 500,
+     "height": 200,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Pargana: Qanungo",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "s",
+     "x": 1310,
+     "y": 420,
+     "width": 500,
+     "height": 200,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Sarkar: Bitikchi",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 480,
+     "y": 780,
+     "width": 230,
+     "height": 80,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       230,
+       -80
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "v"
+     },
+     "end": {
+      "id": "p"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1080,
+     "y": 600,
+     "width": 230,
+     "height": 80,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       230,
+       -80
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "p"
+     },
+     "end": {
+      "id": "s"
+     }
+    },
+    {
+     "type": "text",
+     "id": "n1",
+     "x": 220,
+     "y": 710,
+     "text": "land records",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "n2",
+     "x": 800,
+     "y": 850,
+     "text": "head of patwaris",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "n3",
+     "x": 1390,
+     "y": 660,
+     "text": "revenue papers",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "KNOW WHO",
+   "subtitle": "Every level had its own officials",
+   "say": [
+    "From the Subedar to the Muqaddam, each official had a clear duty.",
+    "Remember the check too: the Diwan was independent of the Subedar.",
+    "Which officer would you meet first in your own village?"
+   ]
+  }
+ ]
+}
