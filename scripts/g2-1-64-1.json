@@ -1,0 +1,1341 @@
+{
+ "id": "g2-1-64-1",
+ "topic": "Mughal Administration – Mansabdari, Jagirdari and the Jagirdari Crisis",
+ "title": "Zat, Sawar, Classes and Later Changes",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Indian History",
+   "title": "ZAT AND SAWAR",
+   "subtitle": "Mansabdar ranks, classes and changes",
+   "highlight": [],
+   "say": [
+    "A Mughal mansabdar carried not one number, but two.",
+    "What did each number tell us about him?"
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 ZAT AND SAWAR",
+   "heading": "Two numbers, two meanings",
+   "say": [
+    "The mansabdar's position was shown by two ranks, called zat and sawar.",
+    "Zat was his personal rank.",
+    "It fixed his status in the hierarchy, and also his salary.",
+    "Sawar was the number of cavalrymen, or horsemen, he had to maintain."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "noble",
+     "x": 760,
+     "y": 270,
+     "width": 400,
+     "height": 170,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Mansabdar",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "zat",
+     "x": 180,
+     "y": 540,
+     "width": 560,
+     "height": 170,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "ZAT",
+      "fontSize": 72,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 780,
+     "y": 400,
+     "width": 320,
+     "height": 130,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -320,
+       130
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "noble"
+     },
+     "end": {
+      "id": "zat"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t1",
+     "x": 274,
+     "y": 740,
+     "text": "Personal rank",
+     "fontSize": 52,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "i1",
+     "icon": "fluent-emoji-flat:ladder",
+     "x": 180,
+     "y": 830,
+     "width": 150,
+     "height": 150,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t2",
+     "x": 370,
+     "y": 840,
+     "text": "Status in hierarchy",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t3",
+     "x": 370,
+     "y": 920,
+     "text": "and salary",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "saw",
+     "x": 1180,
+     "y": 540,
+     "width": 560,
+     "height": 170,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "SAWAR",
+      "fontSize": 72,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1140,
+     "y": 400,
+     "width": 320,
+     "height": 130,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       320,
+       130
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "noble"
+     },
+     "end": {
+      "id": "saw"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i2",
+     "icon": "fluent-emoji-flat:horse",
+     "x": 1180,
+     "y": 830,
+     "width": 160,
+     "height": 160,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "t4",
+     "x": 1380,
+     "y": 845,
+     "text": "Horsemen to",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "t5",
+     "x": 1380,
+     "y": 920,
+     "text": "be maintained",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 ZAT AND SAWAR",
+   "heading": "Chehra is not a rank",
+   "say": [
+    "Do not confuse these ranks with the chehra.",
+    "The chehra was a descriptive roll, not a rank.",
+    "The two ranks were only zat and sawar."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "i1",
+     "icon": "fluent-emoji-flat:scroll",
+     "x": 330,
+     "y": 300,
+     "width": 240,
+     "height": 240,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "che",
+     "x": 180,
+     "y": 600,
+     "width": 540,
+     "height": 160,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Chehra",
+      "fontSize": 64,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t1",
+     "x": 221,
+     "y": 800,
+     "text": "Descriptive roll",
+     "fontSize": 52,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t2",
+     "x": 296,
+     "y": 900,
+     "text": "NOT a rank",
+     "fontSize": 56,
+     "strokeColor": "#ff8787",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "div",
+     "x": 960,
+     "y": 280,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       720
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t3",
+     "x": 1189,
+     "y": 320,
+     "text": "The two ranks",
+     "fontSize": 56,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "z",
+     "x": 1130,
+     "y": 460,
+     "width": 520,
+     "height": 170,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Zat",
+      "fontSize": 64,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "s",
+     "x": 1130,
+     "y": 720,
+     "width": 520,
+     "height": 170,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Sawar",
+      "fontSize": 64,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 ZAT AND SAWAR",
+   "heading": "Who were the nobles?",
+   "say": [
+    "The nobles were called umara.",
+    "These were mansabdars holding one thousand zat or above.",
+    "So the test for the umara was the zat rank."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "i1",
+     "icon": "fluent-emoji-flat:crown",
+     "x": 290,
+     "y": 290,
+     "width": 230,
+     "height": 230,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "u",
+     "x": 180,
+     "y": 570,
+     "width": 460,
+     "height": 180,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Umara",
+      "fontSize": 72,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t0",
+     "x": 278,
+     "y": 790,
+     "text": "The nobles",
+     "fontSize": 48,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "base",
+     "x": 900,
+     "y": 980,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       860,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "low",
+     "x": 960,
+     "y": 780,
+     "width": 300,
+     "height": 190,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Below",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "high",
+     "x": 1360,
+     "y": 480,
+     "width": 340,
+     "height": 490,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Umara",
+      "fontSize": 60,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "th",
+     "x": 860,
+     "y": 480,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       470,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t1",
+     "x": 852,
+     "y": 400,
+     "text": "1,000 zat or above",
+     "fontSize": 48,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "zb",
+     "x": 660,
+     "y": 860,
+     "width": 180,
+     "height": 100,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Zat",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t2",
+     "x": 1360,
+     "y": 330,
+     "text": "Zat decides",
+     "fontSize": 56,
+     "strokeColor": "#8ce99a",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 THREE CLASSES",
+   "heading": "Compare sawar with zat",
+   "say": [
+    "Mansabdars were divided into three classes, by comparing sawar with zat.",
+    "In the first class, sawar was equal to zat.",
+    "In the second class, sawar was half of zat or more, but not equal.",
+    "In the third class, sawar was less than half of zat."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "an",
+     "x": 132,
+     "y": 280,
+     "text": "First class",
+     "fontSize": 52,
+     "strokeColor": "#8ce99a",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "bn",
+     "x": 788,
+     "y": 280,
+     "text": "Second class",
+     "fontSize": 52,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "cn",
+     "x": 1472,
+     "y": 280,
+     "text": "Third class",
+     "fontSize": 52,
+     "strokeColor": "#ff8787",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "az",
+     "x": 140,
+     "y": 460,
+     "width": 130,
+     "height": 400,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "as",
+     "x": 320,
+     "y": 460,
+     "width": 130,
+     "height": 400,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "azl",
+     "x": 172,
+     "y": 885,
+     "text": "Zat",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "asl",
+     "x": 330,
+     "y": 885,
+     "text": "Sawar",
+     "fontSize": 40,
+     "strokeColor": "#8ce99a",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "ar",
+     "x": 169,
+     "y": 955,
+     "text": "Sawar = zat",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "bz",
+     "x": 810,
+     "y": 460,
+     "width": 130,
+     "height": 400,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "bs",
+     "x": 990,
+     "y": 610,
+     "width": 130,
+     "height": 250,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "bzl",
+     "x": 842,
+     "y": 885,
+     "text": "Zat",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "bsl",
+     "x": 1000,
+     "y": 885,
+     "text": "Sawar",
+     "fontSize": 40,
+     "strokeColor": "#8ce99a",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "br",
+     "x": 828,
+     "y": 955,
+     "text": "Half or more",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "cz",
+     "x": 1480,
+     "y": 460,
+     "width": 130,
+     "height": 400,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "cs",
+     "x": 1660,
+     "y": 740,
+     "width": 130,
+     "height": 120,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "czl",
+     "x": 1512,
+     "y": 885,
+     "text": "Zat",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "csl",
+     "x": 1670,
+     "y": 885,
+     "text": "Sawar",
+     "fontSize": 40,
+     "strokeColor": "#8ce99a",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "cr",
+     "x": 1476,
+     "y": 955,
+     "text": "Less than half",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 THREE CLASSES",
+   "heading": "The ceiling rule",
+   "say": [
+    "One rule held for these three classes.",
+    "The sawar rank could not exceed the zat rank.",
+    "Think of zat as the ceiling, and sawar as staying under it, or touching it."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "c1",
+     "x": 180,
+     "y": 300,
+     "width": 420,
+     "height": 120,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "First",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "c2",
+     "x": 750,
+     "y": 300,
+     "width": 420,
+     "height": 120,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Second",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "c3",
+     "x": 1320,
+     "y": 300,
+     "width": 420,
+     "height": 120,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Third",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t1",
+     "x": 502,
+     "y": 480,
+     "text": "Sawar could NOT exceed zat",
+     "fontSize": 64,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "ceil",
+     "x": 200,
+     "y": 640,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1520,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 8,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "z",
+     "x": 814,
+     "y": 575,
+     "text": "Zat ceiling",
+     "fontSize": 48,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "s1",
+     "x": 320,
+     "y": 645,
+     "width": 180,
+     "height": 335,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "s2",
+     "x": 870,
+     "y": 760,
+     "width": 180,
+     "height": 220,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "s3",
+     "x": 1420,
+     "y": 880,
+     "width": 180,
+     "height": 100,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "m1",
+     "x": 530,
+     "y": 780,
+     "text": "touches",
+     "fontSize": 44,
+     "strokeColor": "#8ce99a",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "m2",
+     "x": 1080,
+     "y": 830,
+     "text": "under",
+     "fontSize": 44,
+     "strokeColor": "#8ce99a",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "m3",
+     "x": 1630,
+     "y": 900,
+     "text": "under",
+     "fontSize": 40,
+     "strokeColor": "#8ce99a",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 LATER RULES",
+   "heading": "The horse rule",
+   "say": [
+    "Next comes the horse rule.",
+    "For every ten sawars, there had to be twenty horses.",
+    "That means two horses for each horseman."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "ten",
+     "x": 180,
+     "y": 420,
+     "width": 520,
+     "height": 260,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "10 sawars",
+      "fontSize": 72,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "twenty",
+     "x": 1220,
+     "y": 420,
+     "width": 520,
+     "height": 260,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "20 horses",
+      "fontSize": 72,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 720,
+     "y": 550,
+     "width": 480,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       480,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "ten"
+     },
+     "end": {
+      "id": "twenty"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i1",
+     "icon": "fluent-emoji-flat:horse",
+     "x": 1250,
+     "y": 720,
+     "width": 200,
+     "height": 200,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "i2",
+     "icon": "fluent-emoji-flat:horse",
+     "x": 1510,
+     "y": 720,
+     "width": 200,
+     "height": 200,
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "one",
+     "x": 250,
+     "y": 790,
+     "width": 380,
+     "height": 160,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "1 horseman",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "two",
+     "x": 780,
+     "y": 790,
+     "width": 380,
+     "height": 160,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "2 horses",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 645,
+     "y": 870,
+     "width": 120,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       120,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "one"
+     },
+     "end": {
+      "id": "two"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 LATER RULES",
+   "heading": "Du-aspa sih-aspa",
+   "say": [
+    "A later change was called du-aspa sih-aspa.",
+    "It came under the emperor Jahangir.",
+    "Under it, a part of the sawar rank was counted double.",
+    "The zat rank, however, was not raised."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "t0",
+     "x": 744,
+     "y": 280,
+     "text": "A later change",
+     "fontSize": 56,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "i1",
+     "icon": "fluent-emoji-flat:person-with-crown",
+     "x": 170,
+     "y": 400,
+     "width": 220,
+     "height": 220,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t1",
+     "x": 148,
+     "y": 660,
+     "text": "Jahangir",
+     "fontSize": 60,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "p1",
+     "x": 600,
+     "y": 500,
+     "width": 300,
+     "height": 150,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Sawar",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "p2",
+     "x": 900,
+     "y": 500,
+     "width": 300,
+     "height": 150,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Part",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t2",
+     "x": 768,
+     "y": 400,
+     "text": "Sawar rank",
+     "fontSize": 48,
+     "strokeColor": "#8ce99a",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "x2",
+     "x": 900,
+     "y": 780,
+     "width": 300,
+     "height": 150,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Part x 2",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 1050,
+     "y": 665,
+     "width": 0,
+     "height": 100,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       100
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "p2"
+     },
+     "end": {
+      "id": "x2"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t3",
+     "x": 450,
+     "y": 830,
+     "text": "Counted double",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "z",
+     "x": 1400,
+     "y": 500,
+     "width": 320,
+     "height": 430,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "Zat",
+      "fontSize": 72,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t4",
+     "x": 1406,
+     "y": 400,
+     "text": "Not raised",
+     "fontSize": 56,
+     "strokeColor": "#ff8787",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "TWO RANKS",
+   "subtitle": "Zat for status, sawar for horsemen",
+   "say": [
+    "Zat spoke of the man's place, and sawar spoke of his horsemen.",
+    "When you see two numbers, ask how they compare.",
+    "That comparison tells you the class."
+   ]
+  }
+ ]
+}
