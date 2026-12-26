@@ -1,0 +1,1563 @@
+{
+ "id": "g2-1-49-2",
+ "topic": "Timur's Invasion; Sayyid and Lodi Dynasties; First Battle of Panipat, 1526",
+ "title": "Timur's Invasion, 1398",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Indian History",
+   "title": "TIMUR'S INVASION",
+   "subtitle": "Delhi, 1398, and what came after",
+   "highlight": [
+    "Delhi"
+   ],
+   "say": [
+    "In December 1398, Delhi was sacked for three days.",
+    "Who was the invader, and what did he leave behind?"
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 THE CONQUEROR",
+   "heading": "Who was Timur?",
+   "say": [
+    "The invader was Timur, a Turkish conqueror of the 14th century.",
+    "You may also see him called Taimur, or Tamerlane.",
+    "He was born in 1336, at a place called Kesh.",
+    "He claimed to be a descendant of Chengiz."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "horse",
+     "icon": "fluent-emoji-flat:horse",
+     "x": 180,
+     "y": 330,
+     "width": 260,
+     "height": 260,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "timur",
+     "x": 620,
+     "y": 400,
+     "width": 520,
+     "height": 180,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "TIMUR",
+      "fontSize": 72,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "turk",
+     "x": 650,
+     "y": 310,
+     "text": "14th-century Turkish conqueror",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "ground",
+     "x": 140,
+     "y": 620,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       170,
+       -12
+      ],
+      [
+       340,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "n1",
+     "x": 1340,
+     "y": 300,
+     "width": 400,
+     "height": 130,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Taimur",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "n2",
+     "x": 1340,
+     "y": 540,
+     "width": 400,
+     "height": 130,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Tamerlane",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 1140,
+     "y": 450,
+     "width": 205,
+     "height": 75,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       205,
+       -75
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "timur"
+     },
+     "end": {
+      "id": "n1"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1140,
+     "y": 530,
+     "width": 205,
+     "height": 70,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       205,
+       70
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "timur"
+     },
+     "end": {
+      "id": "n2"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "born",
+     "x": 250,
+     "y": 790,
+     "width": 520,
+     "height": 170,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Born 1336, Kesh",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a3",
+     "x": 720,
+     "y": 580,
+     "width": 160,
+     "height": 210,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -160,
+       210
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "timur"
+     },
+     "end": {
+      "id": "born"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "claim",
+     "x": 1100,
+     "y": 790,
+     "width": 600,
+     "height": 170,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "Claimed: from Chengiz",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a4",
+     "x": 1040,
+     "y": 580,
+     "width": 270,
+     "height": 210,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       270,
+       210
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "timur"
+     },
+     "end": {
+      "id": "claim"
+     }
+    },
+    {
+     "type": "image",
+     "id": "crown",
+     "icon": "fluent-emoji-flat:crown",
+     "x": 850,
+     "y": 800,
+     "width": 150,
+     "height": 150,
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 THE INVASION",
+   "heading": "1398: the road to Delhi",
+   "say": [
+    "In the year 1398, Timur marched into India.",
+    "On 30 September 1398, he crossed the river Indus.",
+    "His path then led to Multan and Bhatnair.",
+    "From there, he moved on to Delhi."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "start",
+     "x": 100,
+     "y": 560,
+     "width": 300,
+     "height": 150,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Timur, 1398",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "horse",
+     "icon": "fluent-emoji-flat:horse",
+     "x": 150,
+     "y": 330,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "river",
+     "x": 560,
+     "y": 260,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -50,
+       150
+      ],
+      [
+       30,
+       300
+      ],
+      [
+       -40,
+       450
+      ],
+      [
+       20,
+       600
+      ],
+      [
+       -20,
+       750
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 8,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "indus",
+     "x": 610,
+     "y": 280,
+     "text": "River Indus",
+     "fontSize": 44,
+     "strokeColor": "#74c0fc",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "date",
+     "x": 610,
+     "y": 350,
+     "text": "30 Sept 1398",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 410,
+     "y": 635,
+     "width": 285,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       285,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "start"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "multan",
+     "x": 700,
+     "y": 560,
+     "width": 280,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Multan",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "bhat",
+     "x": 1110,
+     "y": 760,
+     "width": 300,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Bhatnair",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 950,
+     "y": 690,
+     "width": 185,
+     "height": 100,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       185,
+       100
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "multan"
+     },
+     "end": {
+      "id": "bhat"
+     }
+    },
+    {
+     "type": "diamond",
+     "id": "delhi",
+     "x": 1500,
+     "y": 470,
+     "width": 300,
+     "height": 220,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "DELHI",
+      "fontSize": 54,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a3",
+     "x": 1350,
+     "y": 780,
+     "width": 200,
+     "height": 135,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       200,
+       -135
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "bhat"
+     },
+     "end": {
+      "id": "delhi"
+     }
+    },
+    {
+     "type": "image",
+     "id": "castle",
+     "icon": "fluent-emoji-flat:castle",
+     "x": 1550,
+     "y": 260,
+     "width": 180,
+     "height": 180,
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 THE INVASION",
+   "heading": "Delhi is sacked",
+   "say": [
+    "Delhi was then sacked for three days.",
+    "This happened in December 1398.",
+    "The Sultan then was Nasiruddin Mahmud Shah Tughlaq.",
+    "Some books print his name as Nasiruddin Mohammad Tughlaq.",
+    "He was the last of the Tughlaq rulers."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "wall",
+     "x": 100,
+     "y": 720,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -250
+      ],
+      [
+       70,
+       -250
+      ],
+      [
+       70,
+       -200
+      ],
+      [
+       150,
+       -200
+      ],
+      [
+       150,
+       -250
+      ],
+      [
+       230,
+       -250
+      ],
+      [
+       230,
+       -200
+      ],
+      [
+       310,
+       -200
+      ],
+      [
+       310,
+       -250
+      ],
+      [
+       380,
+       -250
+      ],
+      [
+       380,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "f1",
+     "icon": "fluent-emoji-flat:fire",
+     "x": 130,
+     "y": 300,
+     "width": 140,
+     "height": 140,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "f2",
+     "icon": "fluent-emoji-flat:fire",
+     "x": 320,
+     "y": 300,
+     "width": 140,
+     "height": 140,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "dname",
+     "x": 215,
+     "y": 590,
+     "text": "DELHI",
+     "fontSize": 52,
+     "strokeColor": "#ff8787",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "d1",
+     "x": 560,
+     "y": 330,
+     "width": 220,
+     "height": 150,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Day 1",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "d2",
+     "x": 820,
+     "y": 330,
+     "width": 220,
+     "height": 150,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Day 2",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "d3",
+     "x": 1080,
+     "y": 330,
+     "width": 220,
+     "height": 150,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Day 3",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "dec",
+     "x": 1410,
+     "y": 330,
+     "width": 400,
+     "height": 150,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "December 1398",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "sultan",
+     "x": 300,
+     "y": 790,
+     "width": 1320,
+     "height": 160,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Sultan: Nasiruddin Mahmud Shah Tughlaq",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "crown",
+     "icon": "fluent-emoji-flat:crown",
+     "x": 100,
+     "y": 800,
+     "width": 140,
+     "height": 140,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "alt",
+     "x": 500,
+     "y": 700,
+     "text": "Also printed: Nasiruddin Mohammad Tughlaq",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "last",
+     "x": 950,
+     "y": 540,
+     "width": 560,
+     "height": 110,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 4,
+     "label": {
+      "text": "Last Tughlaq ruler",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 THE AFTERMATH",
+   "heading": "A new dynasty in Delhi",
+   "say": [
+    "Timur's blow left the Tughlaqs badly weakened.",
+    "They lingered on only until 1412 to 1414.",
+    "Then came the Sayyid dynasty.",
+    "It was begun by Khizr Khan, in 1414."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "road",
+     "x": 100,
+     "y": 720,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       420,
+       -15
+      ],
+      [
+       860,
+       10
+      ],
+      [
+       1300,
+       -10
+      ],
+      [
+       1720,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 6,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "t1",
+     "x": 140,
+     "y": 400,
+     "width": 480,
+     "height": 170,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Tughlaqs weakened",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "castle",
+     "icon": "fluent-emoji-flat:castle",
+     "x": 290,
+     "y": 790,
+     "width": 190,
+     "height": 190,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "m1",
+     "x": 380,
+     "y": 590,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       110
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "t2",
+     "x": 730,
+     "y": 400,
+     "width": 420,
+     "height": 170,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Till 1412-14",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "m2",
+     "x": 940,
+     "y": 590,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       110
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "t3",
+     "x": 1300,
+     "y": 380,
+     "width": 500,
+     "height": 200,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Sayyids",
+      "fontSize": 64,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 1160,
+     "y": 485,
+     "width": 130,
+     "height": 5,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       130,
+       -5
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "t2"
+     },
+     "end": {
+      "id": "t3"
+     }
+    },
+    {
+     "type": "image",
+     "id": "crown",
+     "icon": "fluent-emoji-flat:crown",
+     "x": 1470,
+     "y": 260,
+     "width": 110,
+     "height": 110,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "kk",
+     "x": 1330,
+     "y": 800,
+     "width": 440,
+     "height": 160,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "Khizr Khan, 1414",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1550,
+     "y": 580,
+     "width": 0,
+     "height": 210,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       210
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "t3"
+     },
+     "end": {
+      "id": "kk"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 THE AFTERMATH",
+   "heading": "The kingdom breaks apart",
+   "say": [
+    "The invasion had another major effect.",
+    "The Tughlaq state broke into regional kingdoms.",
+    "One of these was Jaunpur.",
+    "Malwa and Gujarat were also among them."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "state",
+     "x": 680,
+     "y": 290,
+     "width": 560,
+     "height": 170,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Tughlaq state",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "swords",
+     "icon": "fluent-emoji-flat:crossed-swords",
+     "x": 380,
+     "y": 290,
+     "width": 170,
+     "height": 170,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "crack",
+     "x": 960,
+     "y": 480,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -35,
+       45
+      ],
+      [
+       25,
+       85
+      ],
+      [
+       -20,
+       130
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 6,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "reg",
+     "x": 1330,
+     "y": 350,
+     "text": "Regional kingdoms",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "j",
+     "x": 140,
+     "y": 720,
+     "width": 460,
+     "height": 220,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Jaunpur",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 700,
+     "y": 460,
+     "width": 270,
+     "height": 260,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -270,
+       260
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "state"
+     },
+     "end": {
+      "id": "j"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "m",
+     "x": 730,
+     "y": 720,
+     "width": 460,
+     "height": 220,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "Malwa",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "g",
+     "x": 1320,
+     "y": 720,
+     "width": 460,
+     "height": 220,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "Gujarat",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1080,
+     "y": 465,
+     "width": 60,
+     "height": 250,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -60,
+       250
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "state"
+     },
+     "end": {
+      "id": "m"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a3",
+     "x": 1220,
+     "y": 460,
+     "width": 270,
+     "height": 260,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       270,
+       260
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "state"
+     },
+     "end": {
+      "id": "g"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 THE AFTERMATH",
+   "heading": "Looking ahead to 1526",
+   "say": [
+    "A much bigger change was still to come.",
+    "The Mughal Empire arrived later, with Babur, in 1526.",
+    "So remember the order: Tughlaqs, Timur, Sayyids, and later the Mughals."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "road",
+     "x": 100,
+     "y": 560,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       430,
+       -20
+      ],
+      [
+       860,
+       15
+      ],
+      [
+       1290,
+       -15
+      ],
+      [
+       1720,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 8,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "hour",
+     "icon": "fluent-emoji-flat:hourglass-not-done",
+     "x": 850,
+     "y": 280,
+     "width": 220,
+     "height": 220,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "mug",
+     "x": 1180,
+     "y": 290,
+     "width": 600,
+     "height": 180,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Mughals: Babur, 1526",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "flag",
+     "x": 1480,
+     "y": 480,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       60
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "o1",
+     "x": 100,
+     "y": 740,
+     "width": 340,
+     "height": 160,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Tughlaqs",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "o2",
+     "x": 560,
+     "y": 740,
+     "width": 340,
+     "height": 160,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Timur, 1398",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "o3",
+     "x": 1020,
+     "y": 740,
+     "width": 340,
+     "height": 160,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Sayyids, 1414",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "o4",
+     "x": 1480,
+     "y": 740,
+     "width": 340,
+     "height": 160,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Mughals",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 450,
+     "y": 820,
+     "width": 100,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       100,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "o1"
+     },
+     "end": {
+      "id": "o2"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 910,
+     "y": 820,
+     "width": 100,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       100,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "o2"
+     },
+     "end": {
+      "id": "o3"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a3",
+     "x": 1370,
+     "y": 820,
+     "width": 100,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       100,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "o3"
+     },
+     "end": {
+      "id": "o4"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "REMEMBER 1398",
+   "subtitle": "One invasion, a broken Sultanate",
+   "say": [
+    "Three days in Delhi came to mark the fall of an old order.",
+    "Recall the Indus, Multan, Bhatnair and then Delhi.",
+    "Then recall the Sayyids and the regional kingdoms that followed."
+   ]
+  }
+ ]
+}
