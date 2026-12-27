@@ -1,0 +1,1645 @@
+{
+ "id": "g2-2-89-11",
+ "topic": "Parliamentary Devices – Question Hour, Zero Hour, Motions (adjournment, No-confidence, Censure, Calling Attention)",
+ "title": "Disruptions and Suspension Rules",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Indian Polity",
+   "title": "SUSPENSION RULES",
+   "subtitle": "How each House handles disruption",
+   "highlight": [],
+   "say": [
+    "In 2012, one minute of running Parliament cost about 2.5 lakh rupees.",
+    "So what can be done when a member disrupts the House?"
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 LOK SABHA",
+   "heading": "Three rules in the Lok Sabha",
+   "say": [
+    "Let us begin with the Lok Sabha, the first of the two Houses here.",
+    "Its first rule on this page is Rule 373.",
+    "Then comes Rule 374, which is a step higher.",
+    "The third is Rule 374 A, which deals with grave disorder."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "bld",
+     "icon": "fluent-emoji-flat:classical-building",
+     "x": 150,
+     "y": 300,
+     "width": 240,
+     "height": 240,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "ls",
+     "x": 130,
+     "y": 580,
+     "text": "LOK SABHA",
+     "fontSize": 52,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "ground",
+     "x": 100,
+     "y": 960,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1720,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "s1",
+     "x": 560,
+     "y": 760,
+     "width": 380,
+     "height": 200,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Rule 373",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t1",
+     "x": 640,
+     "y": 690,
+     "text": "Withdraw",
+     "fontSize": 40,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "s2",
+     "x": 960,
+     "y": 580,
+     "width": 380,
+     "height": 380,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Rule 374",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t2",
+     "x": 1040,
+     "y": 510,
+     "text": "Suspension",
+     "fontSize": 40,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "s3",
+     "x": 1360,
+     "y": 400,
+     "width": 420,
+     "height": 560,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Rule 374A",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t3",
+     "x": 1440,
+     "y": 325,
+     "text": "Grave disorder",
+     "fontSize": 40,
+     "strokeColor": "#ff8787",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 LOK SABHA",
+   "heading": "Rule 373: withdraw for the day",
+   "say": [
+    "Under Rule 373, the Speaker gives an order to the member.",
+    "The member is told to withdraw from the House.",
+    "This applies for that day."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "spk",
+     "x": 150,
+     "y": 430,
+     "width": 380,
+     "height": 180,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "SPEAKER",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "mega",
+     "icon": "fluent-emoji-flat:megaphone",
+     "x": 240,
+     "y": 660,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 550,
+     "y": 520,
+     "width": 300,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       300,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 0,
+     "start": {
+      "id": "spk"
+     },
+     "end": {
+      "id": "mem"
+     }
+    },
+    {
+     "type": "text",
+     "id": "ord",
+     "x": 640,
+     "y": 450,
+     "text": "orders",
+     "fontSize": 40,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "mem",
+     "x": 870,
+     "y": 420,
+     "width": 340,
+     "height": 200,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "Member",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1230,
+     "y": 520,
+     "width": 260,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       260,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "mem"
+     }
+    },
+    {
+     "type": "text",
+     "id": "wd",
+     "x": 1250,
+     "y": 450,
+     "text": "withdraw",
+     "fontSize": 40,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "frame",
+     "x": 1520,
+     "y": 330,
+     "width": 260,
+     "height": 440,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "image",
+     "id": "door",
+     "icon": "fluent-emoji-flat:door",
+     "x": 1540,
+     "y": 440,
+     "width": 220,
+     "height": 220,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "day",
+     "x": 750,
+     "y": 830,
+     "width": 620,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Out for the day",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "cal",
+     "icon": "fluent-emoji-flat:tear-off-calendar",
+     "x": 1440,
+     "y": 820,
+     "width": 160,
+     "height": 160,
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 LOK SABHA",
+   "heading": "Rule 374: suspension by House motion",
+   "say": [
+    "Rule 374 works through a motion of the House.",
+    "When the House adopts it, the member is suspended.",
+    "The suspension can run up to the rest of the session."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "seat00",
+     "x": 130,
+     "y": 330,
+     "width": 70,
+     "height": 70,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "seat01",
+     "x": 240,
+     "y": 330,
+     "width": 70,
+     "height": 70,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "seat02",
+     "x": 350,
+     "y": 330,
+     "width": 70,
+     "height": 70,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "seat03",
+     "x": 460,
+     "y": 330,
+     "width": 70,
+     "height": 70,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "seat10",
+     "x": 130,
+     "y": 430,
+     "width": 70,
+     "height": 70,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "seat11",
+     "x": 240,
+     "y": 430,
+     "width": 70,
+     "height": 70,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "seat12",
+     "x": 350,
+     "y": 430,
+     "width": 70,
+     "height": 70,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "seat13",
+     "x": 460,
+     "y": 430,
+     "width": 70,
+     "height": 70,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "seat20",
+     "x": 130,
+     "y": 530,
+     "width": 70,
+     "height": 70,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "seat21",
+     "x": 240,
+     "y": 530,
+     "width": 70,
+     "height": 70,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "seat22",
+     "x": 350,
+     "y": 530,
+     "width": 70,
+     "height": 70,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "seat23",
+     "x": 460,
+     "y": 530,
+     "width": 70,
+     "height": 70,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "house",
+     "x": 240,
+     "y": 630,
+     "text": "The House",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 580,
+     "y": 460,
+     "width": 110,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       110,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "mot",
+     "x": 710,
+     "y": 370,
+     "width": 380,
+     "height": 180,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "MOTION",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1110,
+     "y": 460,
+     "width": 250,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       250,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "mot"
+     },
+     "end": {
+      "id": "sus"
+     }
+    },
+    {
+     "type": "text",
+     "id": "ad",
+     "x": 1160,
+     "y": 390,
+     "text": "adopted",
+     "fontSize": 40,
+     "strokeColor": "#8ce99a",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "sus",
+     "x": 1380,
+     "y": 370,
+     "width": 420,
+     "height": 180,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Suspended",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "sess",
+     "x": 200,
+     "y": 780,
+     "width": 1520,
+     "height": 100,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "part",
+     "x": 780,
+     "y": 780,
+     "width": 940,
+     "height": 100,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Up to the rest of the session",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "st",
+     "x": 200,
+     "y": 910,
+     "text": "Session starts",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "mo",
+     "x": 700,
+     "y": 720,
+     "text": "motion adopted",
+     "fontSize": 36,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "en",
+     "x": 1500,
+     "y": 910,
+     "text": "Session ends",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 LOK SABHA",
+   "heading": "Rule 374A: automatic suspension",
+   "say": [
+    "Rule 374 A is meant for cases of grave disorder.",
+    "Here, the suspension is automatic.",
+    "It lasts for five sittings, or for the rest of the session."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "warn",
+     "icon": "fluent-emoji-flat:warning",
+     "x": 150,
+     "y": 320,
+     "width": 220,
+     "height": 220,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "grave",
+     "x": 430,
+     "y": 340,
+     "width": 500,
+     "height": 180,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Grave disorder",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 950,
+     "y": 430,
+     "width": 280,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       280,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "grave"
+     },
+     "end": {
+      "id": "auto"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "auto",
+     "x": 1250,
+     "y": 340,
+     "width": 520,
+     "height": 180,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "AUTOMATIC",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "au",
+     "x": 1300,
+     "y": 550,
+     "text": "suspension applies",
+     "fontSize": 40,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "d0",
+     "x": 100,
+     "y": 690,
+     "width": 140,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "1",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "d1",
+     "x": 270,
+     "y": 690,
+     "width": 140,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "2",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "d2",
+     "x": 440,
+     "y": 690,
+     "width": 140,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "3",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "d3",
+     "x": 610,
+     "y": 690,
+     "width": 140,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "4",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "d4",
+     "x": 780,
+     "y": 690,
+     "width": 140,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "5",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "five",
+     "x": 330,
+     "y": 880,
+     "text": "5 sittings",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "or",
+     "x": 990,
+     "y": 735,
+     "text": "OR",
+     "fontSize": 56,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "rest",
+     "x": 1130,
+     "y": 690,
+     "width": 660,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Rest of the session",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 RAJYA SABHA",
+   "heading": "Rule 255: the Chairman directs",
+   "say": [
+    "Now we move to the Rajya Sabha, where the Chairman acts.",
+    "Under Rule 255, the Chairman directs a member to withdraw.",
+    "Again, the withdrawal is for the day."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "bld",
+     "icon": "fluent-emoji-flat:classical-building",
+     "x": 130,
+     "y": 330,
+     "width": 240,
+     "height": 240,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "rs",
+     "x": 100,
+     "y": 610,
+     "text": "RAJYA SABHA",
+     "fontSize": 48,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "ch",
+     "x": 480,
+     "y": 370,
+     "width": 400,
+     "height": 180,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "CHAIRMAN",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 900,
+     "y": 460,
+     "width": 420,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       420,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "ch"
+     },
+     "end": {
+      "id": "mem"
+     }
+    },
+    {
+     "type": "text",
+     "id": "r255",
+     "x": 990,
+     "y": 390,
+     "text": "Rule 255",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "mem",
+     "x": 1340,
+     "y": 360,
+     "width": 360,
+     "height": 200,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "label": {
+      "text": "Member",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1520,
+     "y": 580,
+     "width": 0,
+     "height": 170,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       170
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "mem"
+     },
+     "end": {
+      "id": "out"
+     }
+    },
+    {
+     "type": "text",
+     "id": "wd",
+     "x": 1560,
+     "y": 640,
+     "text": "withdraws",
+     "fontSize": 36,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "out",
+     "x": 1300,
+     "y": 770,
+     "width": 460,
+     "height": 180,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "For the day",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "cal",
+     "icon": "fluent-emoji-flat:tear-off-calendar",
+     "x": 1060,
+     "y": 780,
+     "width": 170,
+     "height": 170,
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 RAJYA SABHA",
+   "heading": "Rule 256: a motion again",
+   "say": [
+    "Rule 256 provides for suspension by a motion of the House.",
+    "Such a suspension cannot go beyond the session."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "mot",
+     "x": 160,
+     "y": 340,
+     "width": 520,
+     "height": 200,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "House motion",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "r",
+     "x": 300,
+     "y": 580,
+     "text": "Rule 256",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 700,
+     "y": 440,
+     "width": 400,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       400,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 0,
+     "start": {
+      "id": "mot"
+     },
+     "end": {
+      "id": "sus"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "sus",
+     "x": 1120,
+     "y": 340,
+     "width": 520,
+     "height": 200,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Suspension",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "sess",
+     "x": 200,
+     "y": 740,
+     "width": 1200,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "This session",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "wall",
+     "x": 1440,
+     "y": 680,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       260
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 8,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "lim",
+     "x": 1480,
+     "y": 720,
+     "text": "Limit",
+     "fontSize": 48,
+     "strokeColor": "#ff8787",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "nx",
+     "x": 1480,
+     "y": 800,
+     "text": "not beyond",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "s0",
+     "x": 200,
+     "y": 900,
+     "text": "Suspension can stay inside this",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 RAJYA SABHA",
+   "heading": "Two Houses, side by side",
+   "say": [
+    "Now compare the two Houses together.",
+    "Rule 373 and Rule 255 are about withdrawal for the day.",
+    "Rule 374 and Rule 256 are suspensions by a House motion.",
+    "On this page, only the Lok Sabha has an automatic rule, 374 A."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "h1",
+     "x": 660,
+     "y": 270,
+     "text": "Lok Sabha",
+     "fontSize": 52,
+     "strokeColor": "#74c0fc",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "h2",
+     "x": 1340,
+     "y": 270,
+     "text": "Rajya Sabha",
+     "fontSize": 52,
+     "strokeColor": "#8ce99a",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "top",
+     "x": 100,
+     "y": 355,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1720,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "k1",
+     "x": 100,
+     "y": 430,
+     "text": "Out for the day",
+     "fontSize": 44,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "a1",
+     "x": 620,
+     "y": 390,
+     "width": 420,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "373",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b1",
+     "x": 1300,
+     "y": 390,
+     "width": 420,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "255",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "k2",
+     "x": 100,
+     "y": 630,
+     "text": "House motion",
+     "fontSize": 44,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "a2",
+     "x": 620,
+     "y": 590,
+     "width": 420,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "374",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b2",
+     "x": 1300,
+     "y": 590,
+     "width": 420,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "256",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "k3",
+     "x": 100,
+     "y": 850,
+     "text": "Automatic",
+     "fontSize": 44,
+     "strokeColor": "#ffa94d",
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "a3",
+     "x": 620,
+     "y": 810,
+     "width": 420,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "374A",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "b3",
+     "x": 1340,
+     "y": 855,
+     "text": "none listed",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 COST OF DISRUPTION",
+   "heading": "The price of a lost minute",
+   "say": [
+    "Why does disruption matter so much? Time in Parliament is costly.",
+    "In 2012, the Parliamentary Affairs Minister was Pawan Kumar Bansal.",
+    "He put the cost of running Parliament at about 2.5 lakh rupees per minute."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "watch",
+     "icon": "fluent-emoji-flat:stopwatch",
+     "x": 160,
+     "y": 330,
+     "width": 240,
+     "height": 240,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "bld",
+     "icon": "fluent-emoji-flat:classical-building",
+     "x": 160,
+     "y": 720,
+     "width": 240,
+     "height": 240,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "time",
+     "x": 130,
+     "y": 610,
+     "text": "Time costs",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "cal",
+     "icon": "fluent-emoji-flat:calendar",
+     "x": 620,
+     "y": 310,
+     "width": 160,
+     "height": 160,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "yr",
+     "x": 820,
+     "y": 355,
+     "text": "2012",
+     "fontSize": 72,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "who",
+     "x": 600,
+     "y": 520,
+     "width": 1160,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Pawan Kumar Bansal, Minister",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "cost",
+     "x": 600,
+     "y": 740,
+     "width": 900,
+     "height": 220,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Rs 2.5 lakh / minute",
+      "fontSize": 64,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "bag",
+     "icon": "fluent-emoji-flat:money-bag",
+     "x": 1560,
+     "y": 745,
+     "width": 220,
+     "height": 220,
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "ORDER",
+   "subtitle": "Withdraw, suspend, keep working",
+   "say": [
+    "Remember two actions, withdrawal for a day and suspension from the House.",
+    "Keep the rule numbers with their House.",
+    "Behind them all lies one fact, that every lost minute costs money."
+   ]
+  }
+ ]
+}
