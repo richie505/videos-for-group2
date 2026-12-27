@@ -1,0 +1,1563 @@
+{
+ "id": "g2-1-162-5",
+ "topic": "Andhra in the Civil Disobedience Movement and the Salt Satyagraha",
+ "title": "Places and Incidents in Andhra",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Indian History",
+   "title": "ANDHRA IN 1942",
+   "subtitle": "Places and incidents to remember",
+   "highlight": [
+    "Andhra Pradesh"
+   ],
+   "say": [
+    "A railway station in flames, and students facing police bullets.",
+    "This was Andhra in 1942. Let us visit each place."
+   ]
+  },
+  {
+   "kind": "map",
+   "chapter": "01 TENALI",
+   "heading": "Unrest across Andhra, 1942",
+   "view": "ap",
+   "say": [
+    "In August 1942, trouble broke out in many Andhra towns.",
+    "Our first and most important stop is Tenali, in Guntur district.",
+    "Later we move to Bhimavaram, in West Godavari.",
+    "We will also reach Kakinada, in East Godavari."
+   ],
+   "pins": [
+    {
+     "place": "Tenali, Guntur",
+     "label": "Tenali",
+     "sub": "ANDHRA PRADESH",
+     "detail": "Hartal and station fire, 12 August",
+     "at": 1
+    },
+    {
+     "place": "Bhimavaram, West Godavari",
+     "label": "Bhimavaram",
+     "sub": "ANDHRA PRADESH",
+     "detail": "Firing on 17 August",
+     "at": 2
+    },
+    {
+     "place": "Kakinada, East Godavari",
+     "label": "Kakinada",
+     "sub": "ANDHRA PRADESH",
+     "detail": "Lawyers demanded Gandhi's release",
+     "at": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 TENALI",
+   "heading": "Tenali: the station set on fire",
+   "say": [
+    "On the twelfth of August 1942, Tenali observed a hartal, a total shutdown.",
+    "A crowd gathered in protest.",
+    "The crowd set fire to the railway station.",
+    "The booking office and the North Cabin were burnt.",
+    "The Madras to Puri passenger train was set on fire too."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "d",
+     "x": 100,
+     "y": 265,
+     "text": "Tenali, 12 August 1942",
+     "fontSize": 56,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "h",
+     "x": 100,
+     "y": 370,
+     "width": 420,
+     "height": 130,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Hartal",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "c",
+     "x": 100,
+     "y": 620,
+     "width": 420,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "label": {
+      "text": "Crowd",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a0",
+     "x": 310,
+     "y": 510,
+     "width": 0,
+     "height": 100,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       100
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "h"
+     },
+     "end": {
+      "id": "c"
+     }
+    },
+    {
+     "type": "line",
+     "id": "roof",
+     "x": 760,
+     "y": 450,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       250,
+       -110
+      ],
+      [
+       500,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "st",
+     "x": 790,
+     "y": 450,
+     "width": 440,
+     "height": 280,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "stl",
+     "x": 885,
+     "y": 480,
+     "text": "Railway station",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "bk",
+     "x": 820,
+     "y": 560,
+     "width": 180,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Booking",
+      "fontSize": 30,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "nc",
+     "x": 1020,
+     "y": 560,
+     "width": 190,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "N. Cabin",
+      "fontSize": 30,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "f1",
+     "icon": "fluent-emoji-flat:fire",
+     "x": 790,
+     "y": 765,
+     "width": 130,
+     "height": 130,
+     "step": 3
+    },
+    {
+     "type": "image",
+     "id": "f2",
+     "icon": "fluent-emoji-flat:fire",
+     "x": 1070,
+     "y": 765,
+     "width": 130,
+     "height": 130,
+     "step": 3
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 530,
+     "y": 685,
+     "width": 240,
+     "height": -80,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       240,
+       -80
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "c"
+     },
+     "end": {
+      "id": "st"
+     }
+    },
+    {
+     "type": "image",
+     "id": "loc",
+     "icon": "fluent-emoji-flat:locomotive",
+     "x": 1500,
+     "y": 520,
+     "width": 240,
+     "height": 240,
+     "step": 4
+    },
+    {
+     "type": "rectangle",
+     "id": "tr",
+     "x": 1370,
+     "y": 800,
+     "width": 450,
+     "height": 100,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Madras-Puri train",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "rail",
+     "x": 1340,
+     "y": 930,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       500,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 4
+    },
+    {
+     "type": "line",
+     "id": "rail2",
+     "x": 1340,
+     "y": 970,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       500,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 4
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 TENALI",
+   "heading": "Police firing at Tenali",
+   "say": [
+    "The police then opened fire.",
+    "About nine people are said to have died.",
+    "Local accounts speak of three deaths at the station.",
+    "They also count seven martyrs in all."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "p",
+     "x": 120,
+     "y": 300,
+     "width": 520,
+     "height": 150,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Police firing",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "pm",
+     "icon": "fluent-emoji-flat:man-police-officer",
+     "x": 260,
+     "y": 520,
+     "width": 240,
+     "height": 240,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "n",
+     "x": 850,
+     "y": 330,
+     "width": 420,
+     "height": 420,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "label": {
+      "text": "About 9 dead",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a",
+     "x": 660,
+     "y": 400,
+     "width": 200,
+     "height": 80,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       200,
+       80
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "p"
+     },
+     "end": {
+      "id": "n"
+     }
+    },
+    {
+     "type": "text",
+     "id": "la",
+     "x": 1420,
+     "y": 290,
+     "text": "Local accounts",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "s3",
+     "x": 1400,
+     "y": 380,
+     "width": 400,
+     "height": 200,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "3 at station",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "s7",
+     "x": 1400,
+     "y": 660,
+     "width": 400,
+     "height": 200,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "7 martyrs in all",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1270,
+     "y": 510,
+     "width": 120,
+     "height": -30,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       120,
+       -30
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "n"
+     },
+     "end": {
+      "id": "s3"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a3",
+     "x": 1220,
+     "y": 660,
+     "width": 170,
+     "height": 90,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       170,
+       90
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "n"
+     },
+     "end": {
+      "id": "s7"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t",
+     "x": 800,
+     "y": 900,
+     "text": "Tenali, Guntur district",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 FIRING AT TOWNS",
+   "heading": "Guntur and Bhimavaram",
+   "say": [
+    "Next day, the thirteenth, came firing at Guntur.",
+    "The place was near Hindu College.",
+    "The firing was on students.",
+    "At Bhimavaram, in West Godavari, firing came on the seventeenth.",
+    "There the Collectorate was attacked."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "g",
+     "x": 140,
+     "y": 265,
+     "text": "Guntur, 13 August",
+     "fontSize": 52,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "sc",
+     "icon": "fluent-emoji-flat:school",
+     "x": 160,
+     "y": 380,
+     "width": 240,
+     "height": 240,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "hc",
+     "x": 150,
+     "y": 650,
+     "text": "Hindu College",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "s1",
+     "icon": "fluent-emoji-flat:man-student",
+     "x": 580,
+     "y": 400,
+     "width": 200,
+     "height": 200,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "fg",
+     "x": 130,
+     "y": 790,
+     "width": 660,
+     "height": 130,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Firing on students",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "div",
+     "x": 960,
+     "y": 270,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       740
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "b",
+     "x": 1100,
+     "y": 265,
+     "text": "Bhimavaram, 17 August",
+     "fontSize": 52,
+     "strokeColor": "#ffa94d",
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "bf",
+     "x": 1130,
+     "y": 370,
+     "width": 620,
+     "height": 130,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Police firing",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "roof",
+     "x": 1150,
+     "y": 700,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       290,
+       -140
+      ],
+      [
+       580,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 4
+    },
+    {
+     "type": "rectangle",
+     "id": "col",
+     "x": 1170,
+     "y": 700,
+     "width": 540,
+     "height": 220,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Collectorate attacked",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "wg",
+     "x": 1250,
+     "y": 950,
+     "text": "West Godavari",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 4
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 FIRING AT TOWNS",
+   "heading": "Remember the firing order",
+   "say": [
+    "Now fix the order of the police firing in your mind.",
+    "First came Tenali, on the twelfth of August.",
+    "Then Guntur, on the thirteenth.",
+    "Last came Bhimavaram, on the seventeenth."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "t",
+     "x": 130,
+     "y": 480,
+     "width": 380,
+     "height": 380,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "label": {
+      "text": "Tenali",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "g",
+     "x": 770,
+     "y": 480,
+     "width": 380,
+     "height": 380,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "label": {
+      "text": "Guntur",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "b",
+     "x": 1400,
+     "y": 480,
+     "width": 420,
+     "height": 380,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "label": {
+      "text": "Bhimavaram",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "h",
+     "x": 630,
+     "y": 300,
+     "text": "Order of police firing",
+     "fontSize": 56,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "d1",
+     "x": 200,
+     "y": 900,
+     "text": "12 August",
+     "fontSize": 52,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "d2",
+     "x": 840,
+     "y": 900,
+     "text": "13 August",
+     "fontSize": 52,
+     "strokeColor": "#74c0fc",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "d3",
+     "x": 1490,
+     "y": 900,
+     "text": "17 August",
+     "fontSize": 52,
+     "strokeColor": "#8ce99a",
+     "step": 3
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 525,
+     "y": 670,
+     "width": 230,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       230,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "t"
+     },
+     "end": {
+      "id": "g"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1165,
+     "y": 670,
+     "width": 220,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       220,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "g"
+     },
+     "end": {
+      "id": "b"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 STATIONS AND POSTS",
+   "heading": "Chirala: march on the court",
+   "say": [
+    "Chirala, then in Guntur district, also rose on the twelfth.",
+    "Five hundred students came out on the streets.",
+    "They marched on the Sub-Magistrate's court.",
+    "Signal wires were also cut."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "c",
+     "x": 120,
+     "y": 265,
+     "text": "Chirala, 12 August",
+     "fontSize": 52,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "cd",
+     "x": 120,
+     "y": 340,
+     "text": "then in Guntur district",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "st",
+     "x": 130,
+     "y": 500,
+     "width": 420,
+     "height": 220,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "500 students",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "s1",
+     "icon": "fluent-emoji-flat:man-student",
+     "x": 150,
+     "y": 760,
+     "width": 180,
+     "height": 180,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "s2",
+     "icon": "fluent-emoji-flat:man-student",
+     "x": 350,
+     "y": 760,
+     "width": 180,
+     "height": 180,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "roof",
+     "x": 760,
+     "y": 490,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       230,
+       -110
+      ],
+      [
+       460,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "ct",
+     "x": 780,
+     "y": 490,
+     "width": 420,
+     "height": 250,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "c1",
+     "x": 850,
+     "y": 560,
+     "text": "Sub-Magistrate",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "c2",
+     "x": 935,
+     "y": 620,
+     "text": "court",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "a",
+     "x": 565,
+     "y": 610,
+     "width": 200,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       200,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "st"
+     },
+     "end": {
+      "id": "ct"
+     }
+    },
+    {
+     "type": "line",
+     "id": "pole",
+     "x": 1600,
+     "y": 450,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       420
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 5,
+     "step": 3
+    },
+    {
+     "type": "line",
+     "id": "cross",
+     "x": 1520,
+     "y": 490,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       160,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 5,
+     "step": 3
+    },
+    {
+     "type": "line",
+     "id": "w1",
+     "x": 1300,
+     "y": 520,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       100,
+       20
+      ],
+      [
+       140,
+       40
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "line",
+     "id": "w2",
+     "x": 1680,
+     "y": 490,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       60,
+       60
+      ],
+      [
+       70,
+       130
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "image",
+     "id": "sci",
+     "icon": "fluent-emoji-flat:scissors",
+     "x": 1340,
+     "y": 590,
+     "width": 150,
+     "height": 150,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "sg",
+     "x": 1400,
+     "y": 920,
+     "text": "Signal wires cut",
+     "fontSize": 48,
+     "strokeColor": "#ff8787",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 STATIONS AND POSTS",
+   "heading": "Three more towns",
+   "say": [
+    "At Bapatla, once part of Guntur district, protest turned on the railway.",
+    "The railway station there was attacked and burnt.",
+    "At Tadepalligudem, in West Godavari, the post office was burnt.",
+    "At Kakinada, in East Godavari, lawyers demanded Gandhi's release."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "h1",
+     "x": 100,
+     "y": 270,
+     "width": 500,
+     "height": 100,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Bapatla",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "st",
+     "icon": "fluent-emoji-flat:station",
+     "x": 230,
+     "y": 430,
+     "width": 240,
+     "height": 240,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "f",
+     "icon": "fluent-emoji-flat:fire",
+     "x": 280,
+     "y": 700,
+     "width": 140,
+     "height": 140,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t1",
+     "x": 110,
+     "y": 880,
+     "text": "Station attacked, burnt",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t1b",
+     "x": 110,
+     "y": 945,
+     "text": "Guntur, now Bapatla",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "h2",
+     "x": 710,
+     "y": 270,
+     "width": 500,
+     "height": 100,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Tadepalligudem",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "po",
+     "icon": "fluent-emoji-flat:post-office",
+     "x": 840,
+     "y": 430,
+     "width": 240,
+     "height": 240,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "f2",
+     "icon": "fluent-emoji-flat:fire",
+     "x": 890,
+     "y": 700,
+     "width": 140,
+     "height": 140,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t2",
+     "x": 790,
+     "y": 880,
+     "text": "Post office burnt",
+     "fontSize": 42,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t2b",
+     "x": 830,
+     "y": 945,
+     "text": "West Godavari",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "h3",
+     "x": 1320,
+     "y": 270,
+     "width": 500,
+     "height": 100,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Kakinada",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "sca",
+     "icon": "fluent-emoji-flat:balance-scale",
+     "x": 1450,
+     "y": 430,
+     "width": 240,
+     "height": 240,
+     "step": 3
+    },
+    {
+     "type": "image",
+     "id": "m",
+     "icon": "fluent-emoji-flat:megaphone",
+     "x": 1500,
+     "y": 700,
+     "width": 140,
+     "height": 140,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "t3",
+     "x": 1330,
+     "y": 880,
+     "text": "Lawyers: free Gandhi!",
+     "fontSize": 42,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "t3b",
+     "x": 1450,
+     "y": 945,
+     "text": "East Godavari",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    },
+    {
+     "type": "line",
+     "id": "s1",
+     "x": 655,
+     "y": 280,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       720
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "s2",
+     "x": 1265,
+     "y": 280,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       720
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 EXAM RECALL",
+   "heading": "Two points for the exam",
+   "say": [
+    "If asked which railway station was burnt in 1942, answer Tenali.",
+    "Tenali is the key name, though Bapatla station was also burnt.",
+    "For firing, recall Tenali, Guntur, then Bhimavaram."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "q",
+     "x": 460,
+     "y": 270,
+     "width": 1000,
+     "height": 150,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Station burnt in 1942?",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "a",
+     "x": 660,
+     "y": 520,
+     "width": 600,
+     "height": 150,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Tenali",
+      "fontSize": 64,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "ar",
+     "x": 960,
+     "y": 435,
+     "width": 0,
+     "height": 70,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       70
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "q"
+     },
+     "end": {
+      "id": "a"
+     }
+    },
+    {
+     "type": "image",
+     "id": "lo",
+     "icon": "fluent-emoji-flat:station",
+     "x": 240,
+     "y": 490,
+     "width": 220,
+     "height": 220,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "fi",
+     "icon": "fluent-emoji-flat:fire",
+     "x": 1460,
+     "y": 490,
+     "width": 220,
+     "height": 220,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "o",
+     "x": 160,
+     "y": 780,
+     "width": 1600,
+     "height": 160,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Firing: Tenali 12, Guntur 13, Bhimavaram 17",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "REMEMBER TENALI",
+   "subtitle": "Twelve, thirteen, seventeen August",
+   "say": [
+    "Each of these towns paid a price in 1942.",
+    "Students, lawyers and crowds all stood up.",
+    "Picture the places, and the dates will stay with you."
+   ]
+  }
+ ]
+}
