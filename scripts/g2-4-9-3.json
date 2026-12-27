@@ -1,0 +1,1970 @@
+{
+ "id": "g2-4-9-3",
+ "topic": "Folding, Faulting, Mountain Building; Isostasy",
+ "title": "Diastrophism – Endogenic and Exogenic Forces",
+ "scenes": [
+  {
+   "kind": "title",
+   "say": [
+    "Picture a mountain slowly rising, while rain slowly wears it away.",
+    "Two very different kinds of forces are at work."
+   ],
+   "kicker": "Geography",
+   "title": "DIASTROPHISM",
+   "subtitle": "Endogenic and exogenic forces",
+   "highlight": []
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 TWO FORCES",
+   "say": [
+    "The Earth's surface is shaped by two kinds of forces.",
+    "Endogenic forces come from inside the Earth.",
+    "Exogenic forces work through weathering, erosion and deposition."
+   ],
+   "heading": "Forces that shape the land",
+   "elements": [
+    {
+     "type": "line",
+     "id": "ground",
+     "x": 100,
+     "y": 620,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       350,
+       0
+      ],
+      [
+       560,
+       -240
+      ],
+      [
+       690,
+       -90
+      ],
+      [
+       810,
+       -200
+      ],
+      [
+       1040,
+       0
+      ],
+      [
+       1720,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 5,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "surf",
+     "x": 120,
+     "y": 560,
+     "text": "Earth's surface",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "core",
+     "x": 560,
+     "y": 760,
+     "width": 800,
+     "height": 240,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "label": {
+      "text": "INSIDE THE EARTH",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "u1",
+     "x": 700,
+     "y": 755,
+     "width": 0,
+     "height": 110,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -110
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 7,
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "u2",
+     "x": 960,
+     "y": 745,
+     "width": 0,
+     "height": 105,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -105
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 7,
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "u3",
+     "x": 1220,
+     "y": 755,
+     "width": 0,
+     "height": 110,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -110
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 7,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "endo",
+     "x": 1420,
+     "y": 840,
+     "text": "ENDOGENIC",
+     "fontSize": 60,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "rain",
+     "icon": "fluent-emoji-flat:cloud-with-rain",
+     "x": 1300,
+     "y": 270,
+     "width": 180,
+     "height": 180,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "wave",
+     "icon": "fluent-emoji-flat:water-wave",
+     "x": 1560,
+     "y": 450,
+     "width": 160,
+     "height": 160,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "exo",
+     "x": 1500,
+     "y": 300,
+     "text": "EXOGENIC",
+     "fontSize": 60,
+     "strokeColor": "#74c0fc",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "exo2",
+     "x": 100,
+     "y": 300,
+     "text": "Weathering, erosion, deposition",
+     "fontSize": 40,
+     "strokeColor": "#74c0fc",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 TWO FORCES",
+   "say": [
+    "It begins with the Earth's internal heat.",
+    "This heat drives the dynamics of the mantle.",
+    "The mantle dynamics lead to plate movement.",
+    "Plate movement brings diastrophism and volcanism.",
+    "Earthquakes are also endogenic."
+   ],
+   "heading": "Endogenic: powered from inside",
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "heat",
+     "x": 90,
+     "y": 400,
+     "width": 330,
+     "height": 240,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "Internal heat",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "fire",
+     "icon": "fluent-emoji-flat:fire",
+     "x": 180,
+     "y": 660,
+     "width": 150,
+     "height": 150,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "mantle",
+     "x": 540,
+     "y": 430,
+     "width": 340,
+     "height": 180,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Mantle dynamics",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 430,
+     "y": 520,
+     "width": 100,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       100,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 1,
+     "start": {
+      "id": "heat"
+     },
+     "end": {
+      "id": "mantle"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "plate",
+     "x": 1000,
+     "y": 430,
+     "width": 340,
+     "height": 180,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Plate movement",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 890,
+     "y": 520,
+     "width": 100,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       100,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 2,
+     "start": {
+      "id": "mantle"
+     },
+     "end": {
+      "id": "plate"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "dia",
+     "x": 1470,
+     "y": 300,
+     "width": 360,
+     "height": 170,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Diastrophism",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "volc",
+     "x": 1470,
+     "y": 580,
+     "width": 360,
+     "height": 170,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Volcanism",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a3",
+     "x": 1350,
+     "y": 480,
+     "width": 110,
+     "height": 80,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       110,
+       -80
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 3,
+     "start": {
+      "id": "plate"
+     },
+     "end": {
+      "id": "dia"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a4",
+     "x": 1350,
+     "y": 560,
+     "width": 110,
+     "height": 80,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       110,
+       80
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 3,
+     "start": {
+      "id": "plate"
+     },
+     "end": {
+      "id": "volc"
+     }
+    },
+    {
+     "type": "image",
+     "id": "vimg",
+     "icon": "fluent-emoji-flat:volcano",
+     "x": 1560,
+     "y": 790,
+     "width": 200,
+     "height": 200,
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "quake",
+     "x": 620,
+     "y": 820,
+     "width": 680,
+     "height": 150,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Earthquakes: endogenic",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "seis",
+     "x": 100,
+     "y": 940,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       90,
+       0
+      ],
+      [
+       130,
+       -70
+      ],
+      [
+       180,
+       60
+      ],
+      [
+       230,
+       -100
+      ],
+      [
+       280,
+       80
+      ],
+      [
+       320,
+       0
+      ],
+      [
+       460,
+       0
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 4,
+     "step": 4
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 TWO FORCES",
+   "say": [
+    "Exogenic forces act through three processes.",
+    "First comes weathering.",
+    "Then there is erosion.",
+    "And finally, deposition."
+   ],
+   "heading": "Exogenic: work at the surface",
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "top",
+     "x": 610,
+     "y": 270,
+     "width": 700,
+     "height": 130,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "EXOGENIC FORCES",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "w",
+     "x": 150,
+     "y": 520,
+     "width": 440,
+     "height": 200,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "label": {
+      "text": "Weathering",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "b1",
+     "x": 760,
+     "y": 410,
+     "width": 300,
+     "height": 105,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -300,
+       105
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 1,
+     "start": {
+      "id": "top"
+     },
+     "end": {
+      "id": "w"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i1",
+     "icon": "fluent-emoji-flat:rock",
+     "x": 270,
+     "y": 780,
+     "width": 200,
+     "height": 200,
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "er",
+     "x": 740,
+     "y": 520,
+     "width": 440,
+     "height": 200,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "label": {
+      "text": "Erosion",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "b2",
+     "x": 960,
+     "y": 410,
+     "width": 0,
+     "height": 100,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       100
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 2,
+     "start": {
+      "id": "top"
+     },
+     "end": {
+      "id": "er"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i2",
+     "icon": "fluent-emoji-flat:water-wave",
+     "x": 860,
+     "y": 780,
+     "width": 200,
+     "height": 200,
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "dp",
+     "x": 1330,
+     "y": 520,
+     "width": 440,
+     "height": 200,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "label": {
+      "text": "Deposition",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "b3",
+     "x": 1160,
+     "y": 410,
+     "width": 300,
+     "height": 105,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       300,
+       105
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 3,
+     "start": {
+      "id": "top"
+     },
+     "end": {
+      "id": "dp"
+     }
+    },
+    {
+     "type": "line",
+     "id": "pile",
+     "x": 1340,
+     "y": 980,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       110,
+       -90
+      ],
+      [
+       210,
+       -160
+      ],
+      [
+       320,
+       -80
+      ],
+      [
+       420,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 5,
+     "step": 3
+    },
+    {
+     "type": "line",
+     "id": "layer",
+     "x": 1420,
+     "y": 920,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       260,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 4,
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 DIASTROPHISM",
+   "say": [
+    "Diastrophism means all processes that move, raise or build up the crust.",
+    "It includes orogeny and epeirogeny.",
+    "It also includes earthquakes and plate tectonics.",
+    "But a term called heterogenic is not one of them."
+   ],
+   "heading": "What counts as diastrophism?",
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "d",
+     "x": 560,
+     "y": 270,
+     "width": 800,
+     "height": 220,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "DIASTROPHISM",
+      "fontSize": 54,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "mv",
+     "x": 110,
+     "y": 330,
+     "text": "Move the crust",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "rs",
+     "x": 1440,
+     "y": 330,
+     "text": "Raise or build it",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "o",
+     "x": 100,
+     "y": 640,
+     "width": 360,
+     "height": 150,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Orogeny",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "ep",
+     "x": 530,
+     "y": 640,
+     "width": 360,
+     "height": 150,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Epeirogeny",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "c1",
+     "x": 700,
+     "y": 470,
+     "width": 380,
+     "height": 160,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -380,
+       160
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 1,
+     "start": {
+      "id": "d"
+     },
+     "end": {
+      "id": "o"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "c2",
+     "x": 870,
+     "y": 500,
+     "width": 130,
+     "height": 130,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -130,
+       130
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 1,
+     "start": {
+      "id": "d"
+     },
+     "end": {
+      "id": "ep"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "eq",
+     "x": 1030,
+     "y": 640,
+     "width": 360,
+     "height": 150,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Earthquakes",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "pt",
+     "x": 1460,
+     "y": 640,
+     "width": 370,
+     "height": 150,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Plate tectonics",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "c3",
+     "x": 1050,
+     "y": 500,
+     "width": 130,
+     "height": 130,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       130,
+       130
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 2,
+     "start": {
+      "id": "d"
+     },
+     "end": {
+      "id": "eq"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "c4",
+     "x": 1220,
+     "y": 470,
+     "width": 380,
+     "height": 160,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       380,
+       160
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 2,
+     "start": {
+      "id": "d"
+     },
+     "end": {
+      "id": "pt"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "het",
+     "x": 660,
+     "y": 870,
+     "width": 600,
+     "height": 130,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Heterogenic",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "x1",
+     "x": 580,
+     "y": 880,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       60,
+       100
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 8,
+     "step": 3
+    },
+    {
+     "type": "line",
+     "id": "x2",
+     "x": 640,
+     "y": 880,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -60,
+       100
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 8,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "not",
+     "x": 1300,
+     "y": 910,
+     "text": "Not one of them",
+     "fontSize": 44,
+     "strokeColor": "#ff8787",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 TWO BUILDERS",
+   "say": [
+    "Orogeny means mountain building.",
+    "It works through horizontal forces, also called tangential forces.",
+    "These forces push sideways and cause folding.",
+    "The folding is severe and lies in narrow belts."
+   ],
+   "heading": "Orogeny: building mountains",
+   "elements": [
+    {
+     "type": "text",
+     "id": "t",
+     "x": 710,
+     "y": 270,
+     "text": "OROGENY",
+     "fontSize": 72,
+     "strokeColor": "#8ce99a",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "m",
+     "icon": "fluent-emoji-flat:snow-capped-mountain",
+     "x": 180,
+     "y": 270,
+     "width": 220,
+     "height": 220,
+     "step": 0
+    },
+    {
+     "type": "arrow",
+     "id": "h1",
+     "x": 130,
+     "y": 720,
+     "width": 460,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       460,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 9,
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "h2",
+     "x": 1790,
+     "y": 720,
+     "width": 460,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -460,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 9,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "hl",
+     "x": 140,
+     "y": 620,
+     "text": "Horizontal force",
+     "fontSize": 44,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "hr",
+     "x": 1400,
+     "y": 620,
+     "text": "Tangential force",
+     "fontSize": 44,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "f1",
+     "x": 660,
+     "y": 720,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       80,
+       -200
+      ],
+      [
+       160,
+       0
+      ],
+      [
+       240,
+       -260
+      ],
+      [
+       320,
+       0
+      ],
+      [
+       400,
+       -200
+      ],
+      [
+       480,
+       0
+      ],
+      [
+       600,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 6,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "f2",
+     "x": 660,
+     "y": 810,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       80,
+       -160
+      ],
+      [
+       160,
+       0
+      ],
+      [
+       240,
+       -200
+      ],
+      [
+       320,
+       0
+      ],
+      [
+       400,
+       -160
+      ],
+      [
+       480,
+       0
+      ],
+      [
+       600,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 6,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "fo",
+     "x": 860,
+     "y": 850,
+     "text": "Folding",
+     "fontSize": 56,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "belt",
+     "x": 660,
+     "y": 940,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       30
+      ],
+      [
+       600,
+       30
+      ],
+      [
+       600,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "nb",
+     "x": 700,
+     "y": 975,
+     "text": "Severe folding, narrow belt",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 TWO BUILDERS",
+   "say": [
+    "Epeirogeny means continental building.",
+    "It works through vertical forces, also called radial forces.",
+    "These forces uplift or warp large areas.",
+    "Even the uplift or warping of whole continents is epeirogeny."
+   ],
+   "heading": "Epeirogeny: building continents",
+   "elements": [
+    {
+     "type": "text",
+     "id": "t",
+     "x": 700,
+     "y": 270,
+     "text": "EPEIROGENY",
+     "fontSize": 72,
+     "strokeColor": "#74c0fc",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "gl",
+     "icon": "fluent-emoji-flat:globe-showing-asia-australia",
+     "x": 1580,
+     "y": 270,
+     "width": 220,
+     "height": 220,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "flat",
+     "x": 140,
+     "y": 700,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1640,
+       0
+      ]
+     ],
+     "strokeColor": "#a5d8ff",
+     "strokeWidth": 2,
+     "step": 0
+    },
+    {
+     "type": "arrow",
+     "id": "v1",
+     "x": 500,
+     "y": 900,
+     "width": 0,
+     "height": 180,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -180
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 9,
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "v2",
+     "x": 960,
+     "y": 900,
+     "width": 0,
+     "height": 300,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -300
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 9,
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "v3",
+     "x": 1420,
+     "y": 900,
+     "width": 0,
+     "height": 180,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -180
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 9,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "vl",
+     "x": 130,
+     "y": 840,
+     "text": "Vertical force",
+     "fontSize": 44,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "vr",
+     "x": 1520,
+     "y": 840,
+     "text": "Radial force",
+     "fontSize": 44,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "dome",
+     "x": 140,
+     "y": 700,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       240,
+       -90
+      ],
+      [
+       500,
+       -160
+      ],
+      [
+       820,
+       -190
+      ],
+      [
+       1140,
+       -160
+      ],
+      [
+       1400,
+       -90
+      ],
+      [
+       1640,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 7,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "up",
+     "x": 180,
+     "y": 450,
+     "text": "Uplift or warping",
+     "fontSize": 48,
+     "strokeColor": "#74c0fc",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "lg",
+     "x": 1440,
+     "y": 510,
+     "text": "Large areas",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "wc",
+     "x": 610,
+     "y": 930,
+     "width": 700,
+     "height": 90,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Whole continents",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 TWO BUILDERS",
+   "say": [
+    "So, compare the two.",
+    "Orogenic movements build mountains with horizontal forces and folding.",
+    "Epeirogenic movements build continents with vertical forces."
+   ],
+   "heading": "Side by side",
+   "elements": [
+    {
+     "type": "line",
+     "id": "mid",
+     "x": 960,
+     "y": 270,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       740
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "o",
+     "x": 180,
+     "y": 290,
+     "width": 600,
+     "height": 140,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Orogenic",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e",
+     "x": 1140,
+     "y": 290,
+     "width": 600,
+     "height": 140,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Epeirogenic",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "o1",
+     "x": 180,
+     "y": 500,
+     "width": 600,
+     "height": 120,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Mountain building",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "o2",
+     "x": 180,
+     "y": 660,
+     "width": 600,
+     "height": 120,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Horizontal forces",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "o3",
+     "x": 180,
+     "y": 820,
+     "width": 600,
+     "height": 120,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Folding",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i1",
+     "icon": "fluent-emoji-flat:snow-capped-mountain",
+     "x": 800,
+     "y": 520,
+     "width": 130,
+     "height": 130,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "e1",
+     "x": 1140,
+     "y": 500,
+     "width": 600,
+     "height": 120,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Continent building",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e2",
+     "x": 1140,
+     "y": 660,
+     "width": 600,
+     "height": 120,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Vertical forces",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e3",
+     "x": 1140,
+     "y": 820,
+     "width": 600,
+     "height": 120,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Uplift or warping",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i2",
+     "icon": "fluent-emoji-flat:globe-showing-asia-australia",
+     "x": 990,
+     "y": 720,
+     "width": 130,
+     "height": 130,
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 SLOW AND SUDDEN",
+   "say": [
+    "Movements also differ in their speed.",
+    "Orogeny and epeirogeny are the slow diastrophic movements.",
+    "Earthquakes and volcanism are sudden endogenic movements.",
+    "These sudden movements are treated separately."
+   ],
+   "heading": "Slow or sudden?",
+   "elements": [
+    {
+     "type": "line",
+     "id": "road",
+     "x": 120,
+     "y": 640,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1680,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 8,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "sp",
+     "x": 760,
+     "y": 270,
+     "text": "Speed of movement",
+     "fontSize": 48,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "sn",
+     "icon": "fluent-emoji-flat:snail",
+     "x": 300,
+     "y": 370,
+     "width": 200,
+     "height": 200,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "sl",
+     "x": 560,
+     "y": 440,
+     "text": "SLOW",
+     "fontSize": 72,
+     "strokeColor": "#8ce99a",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "o",
+     "x": 120,
+     "y": 720,
+     "width": 360,
+     "height": 140,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Orogeny",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "ep",
+     "x": 520,
+     "y": 720,
+     "width": 360,
+     "height": 140,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Epeirogeny",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "zz",
+     "icon": "fluent-emoji-flat:high-voltage",
+     "x": 1120,
+     "y": 370,
+     "width": 200,
+     "height": 200,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "su",
+     "x": 1380,
+     "y": 440,
+     "text": "SUDDEN",
+     "fontSize": 72,
+     "strokeColor": "#ff8787",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "eq",
+     "x": 1040,
+     "y": 720,
+     "width": 360,
+     "height": 140,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Earthquakes",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "vo",
+     "x": 1440,
+     "y": 720,
+     "width": 360,
+     "height": 140,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Volcanism",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "sep",
+     "x": 960,
+     "y": 330,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       640
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 5,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "sepT",
+     "x": 1180,
+     "y": 920,
+     "text": "Treated separately",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "say": [
+    "Remember, forces from inside move and build the crust.",
+    "Forces at the surface weather, erode and deposit.",
+    "Mountains come from sideways pushes, and continents from vertical ones."
+   ],
+   "title": "INSIDE OUT",
+   "subtitle": "Endogenic builds, exogenic wears"
+  }
+ ]
+}
