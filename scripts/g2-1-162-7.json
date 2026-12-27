@@ -1,0 +1,865 @@
+{
+ "id": "g2-1-162-7",
+ "topic": "Andhra in the Civil Disobedience Movement and the Salt Satyagraha",
+ "title": "Background and the Communists",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Indian History",
+   "title": "BEFORE QUIT INDIA",
+   "subtitle": "Congress ministries and the Communists",
+   "highlight": [
+    "Andhra Pradesh"
+   ],
+   "say": [
+    "A war made the Congress ministries walk out of office.",
+    "Later, a lifted ban placed the Communists on a very different road."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 BEFORE 1942",
+   "heading": "Congress ministries resign",
+   "say": [
+    "Let us first look at the time before nineteen forty-two.",
+    "The Congress had ministries in office.",
+    "These Congress ministries resigned in October and November of nineteen thirty-nine.",
+    "The reason for their resignation was the war."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "road",
+     "x": 100,
+     "y": 930,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1700,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 6,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "m1",
+     "x": 420,
+     "y": 905,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       50
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 6,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "y42",
+     "x": 1500,
+     "y": 955,
+     "text": "1942",
+     "fontSize": 48,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "m2",
+     "x": 1560,
+     "y": 905,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       50
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 6,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "bef",
+     "x": 760,
+     "y": 955,
+     "text": "Before 1942",
+     "fontSize": 48,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "min",
+     "x": 140,
+     "y": 500,
+     "width": 520,
+     "height": 240,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Congress\nministries",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "bld",
+     "icon": "fluent-emoji-flat:classical-building",
+     "x": 300,
+     "y": 270,
+     "width": 200,
+     "height": 200,
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "go",
+     "x": 690,
+     "y": 620,
+     "width": 400,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       400,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "min"
+     },
+     "end": {
+      "id": "out"
+     }
+    },
+    {
+     "type": "text",
+     "id": "when",
+     "x": 705,
+     "y": 540,
+     "text": "Oct-Nov 1939",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "out",
+     "x": 1120,
+     "y": 500,
+     "width": 420,
+     "height": 240,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Resigned",
+      "fontSize": 64,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "door",
+     "icon": "fluent-emoji-flat:door",
+     "x": 1610,
+     "y": 520,
+     "width": 200,
+     "height": 200,
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "war",
+     "x": 1100,
+     "y": 270,
+     "width": 460,
+     "height": 160,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "label": {
+      "text": "Over the war",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "why",
+     "x": 1330,
+     "y": 435,
+     "width": 0,
+     "height": 60,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       60
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "war"
+     },
+     "end": {
+      "id": "out"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 THE COMMUNISTS",
+   "heading": "The ban is lifted",
+   "say": [
+    "Now turn to the Communist Party of India.",
+    "For a time, this party was under a ban.",
+    "That ban was lifted on the twenty-third of July, nineteen forty-two.",
+    "After this, the party took a clear position on the war."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "cpi",
+     "x": 150,
+     "y": 330,
+     "width": 700,
+     "height": 170,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Communist Party of India",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "ppl",
+     "icon": "fluent-emoji-flat:busts-in-silhouette",
+     "x": 370,
+     "y": 560,
+     "width": 220,
+     "height": 220,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "lock",
+     "icon": "fluent-emoji-flat:locked",
+     "x": 960,
+     "y": 330,
+     "width": 220,
+     "height": 220,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "banned",
+     "x": 940,
+     "y": 580,
+     "text": "Under a ban",
+     "fontSize": 44,
+     "strokeColor": "#ff8787",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "open",
+     "x": 1210,
+     "y": 440,
+     "width": 250,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       250,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "unl",
+     "icon": "fluent-emoji-flat:unlocked",
+     "x": 1520,
+     "y": 330,
+     "width": 220,
+     "height": 220,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "lifted",
+     "x": 1500,
+     "y": 580,
+     "text": "Ban lifted",
+     "fontSize": 44,
+     "strokeColor": "#8ce99a",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "date",
+     "x": 1180,
+     "y": 680,
+     "width": 620,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "23 July 1942",
+      "fontSize": 64,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "base",
+     "x": 150,
+     "y": 900,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1650,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "next",
+     "x": 560,
+     "y": 935,
+     "text": "A clear position on the war",
+     "fontSize": 52,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 THE COMMUNISTS",
+   "heading": "People's War",
+   "say": [
+    "The Communists now backed the British war effort.",
+    "They described the conflict as the People's War.",
+    "Because they backed the war, they also opposed the Quit India movement.",
+    "So one road supported the war, and turned away from Quit India."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "cpi",
+     "x": 130,
+     "y": 540,
+     "width": 400,
+     "height": 180,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Communists",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 545,
+     "y": 590,
+     "width": 380,
+     "height": -150,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       380,
+       -150
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 0,
+     "start": {
+      "id": "cpi"
+     },
+     "end": {
+      "id": "war"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "war",
+     "x": 940,
+     "y": 310,
+     "width": 620,
+     "height": 190,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Backed British\nwar effort",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "helm",
+     "icon": "fluent-emoji-flat:military-helmet",
+     "x": 1620,
+     "y": 310,
+     "width": 180,
+     "height": 180,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "pw",
+     "x": 960,
+     "y": 540,
+     "width": 580,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "label": {
+      "text": "\"People's War\"",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 545,
+     "y": 680,
+     "width": 380,
+     "height": 150,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       380,
+       150
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "cpi"
+     },
+     "end": {
+      "id": "qi"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "qi",
+     "x": 940,
+     "y": 750,
+     "width": 620,
+     "height": 190,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Opposed\nQuit India",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "no",
+     "icon": "fluent-emoji-flat:thumbs-down",
+     "x": 1620,
+     "y": 755,
+     "width": 180,
+     "height": 180,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "sum",
+     "x": 130,
+     "y": 940,
+     "text": "For the war, against Quit India",
+     "fontSize": 40,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 THE COMMUNISTS",
+   "heading": "Public support is lost",
+   "say": [
+    "This choice had a heavy cost for the party.",
+    "The Communists lost public support.",
+    "Remember the chain: ban lifted, war backed, Quit India opposed, support lost."
+   ],
+   "elements": [
+    {
+     "type": "diamond",
+     "id": "cost",
+     "x": 180,
+     "y": 310,
+     "width": 540,
+     "height": 300,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "The cost",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "c1",
+     "x": 740,
+     "y": 460,
+     "width": 260,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       260,
+       0
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "cost"
+     },
+     "end": {
+      "id": "lost"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "lost",
+     "x": 1020,
+     "y": 360,
+     "width": 560,
+     "height": 200,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Lost public\nsupport",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "chart",
+     "icon": "fluent-emoji-flat:chart-decreasing",
+     "x": 1620,
+     "y": 360,
+     "width": 200,
+     "height": 200,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "s1",
+     "x": 100,
+     "y": 740,
+     "width": 330,
+     "height": 180,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Ban\nlifted",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "k1",
+     "x": 445,
+     "y": 830,
+     "width": 100,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       100,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "s1"
+     },
+     "end": {
+      "id": "s2"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "s2",
+     "x": 560,
+     "y": 740,
+     "width": 330,
+     "height": 180,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "War\nbacked",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "k2",
+     "x": 905,
+     "y": 830,
+     "width": 100,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       100,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "s2"
+     },
+     "end": {
+      "id": "s3"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "s3",
+     "x": 1020,
+     "y": 740,
+     "width": 330,
+     "height": 180,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Quit India\nopposed",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "k3",
+     "x": 1365,
+     "y": 830,
+     "width": 100,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       100,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "s3"
+     },
+     "end": {
+      "id": "s4"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "s4",
+     "x": 1480,
+     "y": 740,
+     "width": 330,
+     "height": 180,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Support\nlost",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "TWO TURNS",
+   "subtitle": "Ministries out, Communists apart",
+   "say": [
+    "In nineteen thirty-nine, the war led the Congress ministries to resign.",
+    "In nineteen forty-two, the Communist Party backed the war and opposed Quit India.",
+    "Think about how one choice can change the trust of the people."
+   ]
+  }
+ ]
+}
