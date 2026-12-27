@@ -1,0 +1,2752 @@
+{
+ "id": "g2-4-22-6",
+ "topic": "Elements and Factors of Climate; World Climatic Classification (koeppen)",
+ "title": "Koeppen and Thornthwaite Classification",
+ "scenes": [
+  {
+   "kind": "title",
+   "say": [
+    "A hot desert, a rainy coast and a snowy peak.",
+    "How can one short code describe each of these climates?"
+   ],
+   "kicker": "Geography",
+   "title": "KOEPPEN AND THORNTHWAITE",
+   "subtitle": "Reading the codes of climate",
+   "highlight": []
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 TWO SCHEMES",
+   "heading": "Koeppen's scheme",
+   "say": [
+    "Wladimir Koeppen gave an empirical classification of climate.",
+    "It rests on two things, mean temperature and precipitation.",
+    "It is closely linked to natural vegetation.",
+    "His idea was that vegetation is the true index of climate."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "b1",
+     "x": 660,
+     "y": 270,
+     "width": 600,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Wladimir Koeppen",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i2",
+     "icon": "fluent-emoji-flat:thermometer",
+     "x": 200,
+     "y": 470,
+     "width": 200,
+     "height": 200,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t3",
+     "x": 124,
+     "y": 700,
+     "text": "Mean temperature",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "i4",
+     "icon": "fluent-emoji-flat:cloud-with-rain",
+     "x": 1520,
+     "y": 470,
+     "width": 200,
+     "height": 200,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t5",
+     "x": 1477,
+     "y": 700,
+     "text": "Precipitation",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a6",
+     "x": 450,
+     "y": 580,
+     "width": 320,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       320,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a7",
+     "x": 1470,
+     "y": 580,
+     "width": 320,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -320,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "b8",
+     "x": 800,
+     "y": 470,
+     "width": 320,
+     "height": 240,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "i9",
+     "icon": "fluent-emoji-flat:deciduous-tree",
+     "x": 875,
+     "y": 505,
+     "width": 170,
+     "height": 170,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t10",
+     "x": 762,
+     "y": 730,
+     "text": "Natural vegetation",
+     "fontSize": 40,
+     "strokeColor": "#8ce99a",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "b11",
+     "x": 460,
+     "y": 850,
+     "width": 1000,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "Vegetation is the true index of climate",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a12",
+     "x": 960,
+     "y": 790,
+     "width": 0,
+     "height": 50,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       50
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 TWO SCHEMES",
+   "heading": "Thornthwaite's scheme",
+   "say": [
+    "Thornthwaite proposed his scheme in 1931.",
+    "He revised it in 1948.",
+    "One key idea is precipitation effectiveness.",
+    "The other is thermal efficiency."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "b13",
+     "x": 660,
+     "y": 270,
+     "width": 600,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Thornthwaite",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "l14",
+     "x": 260,
+     "y": 520,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1400,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "b15",
+     "x": 520,
+     "y": 495,
+     "width": 50,
+     "height": 50,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t16",
+     "x": 492,
+     "y": 425,
+     "text": "1931",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t17",
+     "x": 466,
+     "y": 570,
+     "text": "Proposed",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "b18",
+     "x": 1350,
+     "y": 495,
+     "width": 50,
+     "height": 50,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t19",
+     "x": 1322,
+     "y": 425,
+     "text": "1948",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t20",
+     "x": 1306,
+     "y": 570,
+     "text": "Revised",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "i21",
+     "icon": "fluent-emoji-flat:droplet",
+     "x": 520,
+     "y": 660,
+     "width": 170,
+     "height": 170,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "b22",
+     "x": 300,
+     "y": 860,
+     "width": 620,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Precipitation effectiveness",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i23",
+     "icon": "fluent-emoji-flat:sun",
+     "x": 1230,
+     "y": 660,
+     "width": 170,
+     "height": 170,
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "b24",
+     "x": 1000,
+     "y": 860,
+     "width": 620,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "Thermal efficiency",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 KOEPPEN LETTERS",
+   "heading": "Main groups: A, B, C",
+   "say": [
+    "Koeppen marks each main climate group with a capital letter.",
+    "A is tropical humid, where even the coldest month is above 18 degrees Celsius.",
+    "B is the dry group, where evaporation is more than precipitation.",
+    "Within it, B S means steppe and B W means desert.",
+    "C is warm temperate, with the coldest month between minus 3 and 18 degrees."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "l25",
+     "x": 130,
+     "y": 1010,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1660,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "b26",
+     "x": 280,
+     "y": 270,
+     "width": 200,
+     "height": 170,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "A",
+      "fontSize": 72,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t27",
+     "x": 211,
+     "y": 480,
+     "text": "Tropical humid",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "i28",
+     "icon": "fluent-emoji-flat:palm-tree",
+     "x": 295,
+     "y": 560,
+     "width": 170,
+     "height": 170,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "b29",
+     "x": 130,
+     "y": 770,
+     "width": 500,
+     "height": 210,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t30",
+     "x": 258,
+     "y": 815,
+     "text": "Coldest month",
+     "fontSize": 34,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t31",
+     "x": 286,
+     "y": 890,
+     "text": "above 18°C",
+     "fontSize": 34,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "b32",
+     "x": 860,
+     "y": 270,
+     "width": 200,
+     "height": 170,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "B",
+      "fontSize": 72,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t33",
+     "x": 924,
+     "y": 480,
+     "text": "Dry",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "i34",
+     "icon": "fluent-emoji-flat:desert",
+     "x": 875,
+     "y": 560,
+     "width": 170,
+     "height": 170,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "b35",
+     "x": 710,
+     "y": 770,
+     "width": 500,
+     "height": 210,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t36",
+     "x": 782,
+     "y": 815,
+     "text": "Evaporation is more",
+     "fontSize": 34,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t37",
+     "x": 792,
+     "y": 890,
+     "text": "than precipitation",
+     "fontSize": 34,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t38",
+     "x": 784,
+     "y": 730,
+     "text": "BS steppe, BW desert",
+     "fontSize": 32,
+     "strokeColor": "#ffa94d",
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "b39",
+     "x": 1440,
+     "y": 270,
+     "width": 200,
+     "height": 170,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 4,
+     "label": {
+      "text": "C",
+      "fontSize": 72,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t40",
+     "x": 1371,
+     "y": 480,
+     "text": "Warm temperate",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 4
+    },
+    {
+     "type": "image",
+     "id": "i41",
+     "icon": "fluent-emoji-flat:sun-behind-cloud",
+     "x": 1455,
+     "y": 560,
+     "width": 170,
+     "height": 170,
+     "step": 4
+    },
+    {
+     "type": "rectangle",
+     "id": "b42",
+     "x": 1290,
+     "y": 770,
+     "width": 500,
+     "height": 210,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "t43",
+     "x": 1418,
+     "y": 815,
+     "text": "Coldest month",
+     "fontSize": 34,
+     "strokeColor": "#f1f3f5",
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "t44",
+     "x": 1446,
+     "y": 890,
+     "text": "-3 to 18°C",
+     "fontSize": 34,
+     "strokeColor": "#a5d8ff",
+     "step": 4
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 KOEPPEN LETTERS",
+   "heading": "Main groups: D, E, H",
+   "say": [
+    "D is the cold snow forest group, with the coldest month below minus 3 degrees.",
+    "Here, D f is humid continental, with no dry season and a severe winter.",
+    "D f c or D w is subarctic, with a very severe winter.",
+    "E is polar, where the warmest month stays below 10 degrees.",
+    "E T means tundra, and E F means ice cap.",
+    "H stands for highland climate, which is controlled by altitude."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "b45",
+     "x": 260,
+     "y": 260,
+     "width": 170,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "D",
+      "fontSize": 72,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t46",
+     "x": 169,
+     "y": 420,
+     "text": "Cold snow-forest",
+     "fontSize": 40,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t47",
+     "x": 134,
+     "y": 480,
+     "text": "Coldest month below -3°C",
+     "fontSize": 32,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "i48",
+     "icon": "fluent-emoji-flat:evergreen-tree",
+     "x": 270,
+     "y": 540,
+     "width": 150,
+     "height": 150,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "b49",
+     "x": 100,
+     "y": 720,
+     "width": 560,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Df: humid continental",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t50",
+     "x": 149,
+     "y": 855,
+     "text": "No dry season, severe winter",
+     "fontSize": 30,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "b51",
+     "x": 100,
+     "y": 905,
+     "width": 560,
+     "height": 100,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Dfc or Dw: subarctic",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t52",
+     "x": 722,
+     "y": 940,
+     "text": "Very severe winter",
+     "fontSize": 30,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "b53",
+     "x": 875,
+     "y": 260,
+     "width": 170,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "E",
+      "fontSize": 72,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t54",
+     "x": 905,
+     "y": 420,
+     "text": "Polar",
+     "fontSize": 40,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "t55",
+     "x": 749,
+     "y": 480,
+     "text": "Warmest month below 10°C",
+     "fontSize": 32,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "image",
+     "id": "i56",
+     "icon": "fluent-emoji-flat:snowflake",
+     "x": 885,
+     "y": 540,
+     "width": 150,
+     "height": 150,
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "b57",
+     "x": 720,
+     "y": 740,
+     "width": 230,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 4,
+     "label": {
+      "text": "ET tundra",
+      "fontSize": 32,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b58",
+     "x": 980,
+     "y": 740,
+     "width": 230,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 4,
+     "label": {
+      "text": "EF ice cap",
+      "fontSize": 32,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b59",
+     "x": 1490,
+     "y": 260,
+     "width": 170,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 5,
+     "label": {
+      "text": "H",
+      "fontSize": 72,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t60",
+     "x": 1487,
+     "y": 420,
+     "text": "Highland",
+     "fontSize": 40,
+     "strokeColor": "#ffd43b",
+     "step": 5
+    },
+    {
+     "type": "text",
+     "id": "t61",
+     "x": 1381,
+     "y": 480,
+     "text": "Controlled by altitude",
+     "fontSize": 32,
+     "strokeColor": "#f1f3f5",
+     "step": 5
+    },
+    {
+     "type": "line",
+     "id": "l62",
+     "x": 1300,
+     "y": 920,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       180,
+       -240
+      ],
+      [
+       260,
+       -150
+      ],
+      [
+       360,
+       -340
+      ],
+      [
+       540,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 5
+    },
+    {
+     "type": "arrow",
+     "id": "a63",
+     "x": 1785,
+     "y": 900,
+     "width": 0,
+     "height": 280,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -280
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 5
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 KOEPPEN LETTERS",
+   "heading": "Second and third letters",
+   "say": [
+    "A second letter adds the pattern of rain and season.",
+    "Small f means no dry season, and small m means monsoon.",
+    "Small w means a dry winter, and small s means a dry summer.",
+    "A third letter, small a, means a hot summer.",
+    "So C f a is the humid subtropical climate.",
+    "Likewise, A f is tropical wet, and A w is tropical wet and dry.",
+    "E T, as we saw, is tundra."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "b64",
+     "x": 420,
+     "y": 260,
+     "width": 260,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Group",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b65",
+     "x": 830,
+     "y": 260,
+     "width": 260,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Second",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a67",
+     "x": 695,
+     "y": 335,
+     "width": 120,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       120,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "b69",
+     "x": 140,
+     "y": 490,
+     "width": 370,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "f: no dry season",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b70",
+     "x": 560,
+     "y": 490,
+     "width": 370,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "m: monsoon",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b71",
+     "x": 990,
+     "y": 490,
+     "width": 370,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "w: dry winter",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b72",
+     "x": 1410,
+     "y": 490,
+     "width": 370,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "s: dry summer",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b66",
+     "x": 1240,
+     "y": 260,
+     "width": 260,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "Third",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a68",
+     "x": 1105,
+     "y": 335,
+     "width": 120,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       120,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "b73",
+     "x": 660,
+     "y": 640,
+     "width": 600,
+     "height": 100,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "a: hot summer",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b74",
+     "x": 560,
+     "y": 790,
+     "width": 800,
+     "height": 100,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 4,
+     "label": {
+      "text": "Cfa: humid subtropical",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b75",
+     "x": 140,
+     "y": 920,
+     "width": 600,
+     "height": 90,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 5,
+     "label": {
+      "text": "Af: tropical wet",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b76",
+     "x": 790,
+     "y": 920,
+     "width": 660,
+     "height": 90,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 5,
+     "label": {
+      "text": "Aw: tropical wet and dry",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b77",
+     "x": 1500,
+     "y": 920,
+     "width": 300,
+     "height": 90,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 6,
+     "label": {
+      "text": "ET: tundra",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 CODES IN INDIA",
+   "heading": "The dry west",
+   "say": [
+    "Now let us find these codes on the map of India.",
+    "B S h w is the semi-arid steppe climate.",
+    "It covers north-west Gujarat, and parts of western Rajasthan and Punjab.",
+    "B W h w is the hot desert climate.",
+    "It is found in extreme western Rajasthan."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "i78",
+     "icon": "fluent-emoji-flat:compass",
+     "x": 860,
+     "y": 270,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "b79",
+     "x": 1040,
+     "y": 520,
+     "width": 700,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "BShw: semi-arid steppe",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b80",
+     "x": 1040,
+     "y": 720,
+     "width": 700,
+     "height": 80,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "North-west Gujarat",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b81",
+     "x": 1040,
+     "y": 820,
+     "width": 700,
+     "height": 80,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Parts of western Rajasthan",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b82",
+     "x": 1040,
+     "y": 920,
+     "width": 700,
+     "height": 80,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Parts of Punjab",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b83",
+     "x": 180,
+     "y": 520,
+     "width": 700,
+     "height": 140,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "BWhw: hot desert",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i84",
+     "icon": "fluent-emoji-flat:cactus",
+     "x": 210,
+     "y": 760,
+     "width": 200,
+     "height": 200,
+     "step": 3
+    },
+    {
+     "type": "image",
+     "id": "i85",
+     "icon": "fluent-emoji-flat:desert",
+     "x": 650,
+     "y": 760,
+     "width": 200,
+     "height": 200,
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "b86",
+     "x": 180,
+     "y": 310,
+     "width": 520,
+     "height": 110,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 4,
+     "label": {
+      "text": "Extreme west Rajasthan",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a87",
+     "x": 440,
+     "y": 510,
+     "width": 0,
+     "height": 75,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -75
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 4
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 CODES IN INDIA",
+   "heading": "North and north-east",
+   "say": [
+    "C w g is the monsoon climate with a dry winter.",
+    "It spreads over the Ganga plain, eastern Rajasthan, northern Madhya Pradesh and most of north-east India.",
+    "D f c has a cold, humid winter and a short summer, as in Arunachal Pradesh.",
+    "E is the polar type of the high Himalaya.",
+    "It is found in Jammu and Kashmir, Himachal Pradesh and Uttarakhand."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "b88",
+     "x": 100,
+     "y": 270,
+     "width": 520,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Cwg",
+      "fontSize": 60,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t89",
+     "x": 161,
+     "y": 420,
+     "text": "Monsoon, dry winter",
+     "fontSize": 38,
+     "strokeColor": "#8ce99a",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "b90",
+     "x": 100,
+     "y": 500,
+     "width": 520,
+     "height": 90,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Ganga plain",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b91",
+     "x": 100,
+     "y": 620,
+     "width": 520,
+     "height": 90,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Eastern Rajasthan",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b92",
+     "x": 100,
+     "y": 740,
+     "width": 520,
+     "height": 90,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Northern Madhya Pradesh",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b93",
+     "x": 100,
+     "y": 860,
+     "width": 520,
+     "height": 90,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Most of north-east India",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b94",
+     "x": 700,
+     "y": 270,
+     "width": 500,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Dfc",
+      "fontSize": 60,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t95",
+     "x": 772,
+     "y": 420,
+     "text": "Cold humid winter",
+     "fontSize": 38,
+     "strokeColor": "#74c0fc",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t96",
+     "x": 825,
+     "y": 480,
+     "text": "Short summer",
+     "fontSize": 38,
+     "strokeColor": "#74c0fc",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "i97",
+     "icon": "fluent-emoji-flat:evergreen-tree",
+     "x": 850,
+     "y": 580,
+     "width": 200,
+     "height": 200,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "b98",
+     "x": 700,
+     "y": 860,
+     "width": 500,
+     "height": 90,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Arunachal Pradesh",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b99",
+     "x": 1300,
+     "y": 270,
+     "width": 500,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "E: polar type",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i100",
+     "icon": "fluent-emoji-flat:snow-capped-mountain",
+     "x": 1425,
+     "y": 420,
+     "width": 250,
+     "height": 250,
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "b101",
+     "x": 1300,
+     "y": 720,
+     "width": 500,
+     "height": 80,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 4,
+     "label": {
+      "text": "Jammu and Kashmir",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b102",
+     "x": 1300,
+     "y": 820,
+     "width": 500,
+     "height": 80,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 4,
+     "label": {
+      "text": "Himachal Pradesh",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b103",
+     "x": 1300,
+     "y": 920,
+     "width": 500,
+     "height": 80,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 4,
+     "label": {
+      "text": "Uttarakhand",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 ANDHRA PRADESH",
+   "heading": "Andhra Pradesh: location",
+   "say": [
+    "Andhra Pradesh lies between 12 degrees 41 minutes and 19 degrees 7 minutes north.",
+    "Its climate is mainly of the A w type.",
+    "That means tropical wet and dry."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "l104",
+     "x": 200,
+     "y": 340,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1100,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t105",
+     "x": 1406,
+     "y": 315,
+     "text": "19°07′ N",
+     "fontSize": 52,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l106",
+     "x": 200,
+     "y": 940,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1100,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t107",
+     "x": 1406,
+     "y": 915,
+     "text": "12°41′ N",
+     "fontSize": 52,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "diamond",
+     "id": "b108",
+     "x": 480,
+     "y": 400,
+     "width": 540,
+     "height": 480,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t109",
+     "x": 684,
+     "y": 570,
+     "text": "Andhra",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t110",
+     "x": 673,
+     "y": 630,
+     "text": "Pradesh",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "b111",
+     "x": 1360,
+     "y": 530,
+     "width": 380,
+     "height": 160,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Aw",
+      "fontSize": 80,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a112",
+     "x": 1050,
+     "y": 610,
+     "width": 290,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       290,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "i113",
+     "icon": "fluent-emoji-flat:cloud-with-rain",
+     "x": 1360,
+     "y": 720,
+     "width": 160,
+     "height": 160,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "i114",
+     "icon": "fluent-emoji-flat:sun",
+     "x": 1580,
+     "y": 720,
+     "width": 160,
+     "height": 160,
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 ANDHRA PRADESH",
+   "heading": "Climatic regions of the state",
+   "say": [
+    "Within the state, we can see different climatic regions.",
+    "There is a humid coast and a deltaic region.",
+    "Rayalaseema is semi-arid.",
+    "The hills have their own micro-climates, at Araku, Lambasingi and Horsley Hills."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "l115",
+     "x": 100,
+     "y": 1000,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1720,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t116",
+     "x": 645,
+     "y": 270,
+     "text": "One state, varied climates",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "i117",
+     "icon": "fluent-emoji-flat:water-wave",
+     "x": 1540,
+     "y": 540,
+     "width": 220,
+     "height": 220,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "b118",
+     "x": 1290,
+     "y": 800,
+     "width": 480,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Humid coast and delta",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i119",
+     "icon": "fluent-emoji-flat:cactus",
+     "x": 850,
+     "y": 540,
+     "width": 220,
+     "height": 220,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "b120",
+     "x": 720,
+     "y": 800,
+     "width": 480,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Semi-arid Rayalaseema",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "l121",
+     "x": 120,
+     "y": 740,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       160,
+       -260
+      ],
+      [
+       260,
+       -130
+      ],
+      [
+       380,
+       -300
+      ],
+      [
+       520,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 4,
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "b122",
+     "x": 120,
+     "y": 780,
+     "width": 520,
+     "height": 70,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "Araku",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b123",
+     "x": 120,
+     "y": 860,
+     "width": 520,
+     "height": 60,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "Lambasingi",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b124",
+     "x": 120,
+     "y": 930,
+     "width": 520,
+     "height": 60,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "Horsley Hills",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t125",
+     "x": 171,
+     "y": 360,
+     "text": "Hill micro-climates",
+     "fontSize": 40,
+     "strokeColor": "#8ce99a",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 ANDHRA PRADESH",
+   "heading": "Agro-climatic zones",
+   "say": [
+    "Finally, remember the agro-climatic zones.",
+    "Andhra Pradesh has six of them.",
+    "India as a whole has 15."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "i147",
+     "icon": "fluent-emoji-flat:seedling",
+     "x": 870,
+     "y": 270,
+     "width": 180,
+     "height": 180,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l148",
+     "x": 960,
+     "y": 500,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       490
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t149",
+     "x": 231,
+     "y": 400,
+     "text": "Andhra Pradesh: 6",
+     "fontSize": 48,
+     "strokeColor": "#8ce99a",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "b141",
+     "x": 180,
+     "y": 520,
+     "width": 160,
+     "height": 160,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "1",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b142",
+     "x": 370,
+     "y": 520,
+     "width": 160,
+     "height": 160,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "2",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b143",
+     "x": 560,
+     "y": 520,
+     "width": 160,
+     "height": 160,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "3",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b144",
+     "x": 180,
+     "y": 710,
+     "width": 160,
+     "height": 160,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "4",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b145",
+     "x": 370,
+     "y": 710,
+     "width": 160,
+     "height": 160,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "5",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b146",
+     "x": 560,
+     "y": 710,
+     "width": 160,
+     "height": 160,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "6",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t150",
+     "x": 1301,
+     "y": 400,
+     "text": "India: 15",
+     "fontSize": 48,
+     "strokeColor": "#74c0fc",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "b126",
+     "x": 1120,
+     "y": 520,
+     "width": 110,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "1",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b127",
+     "x": 1250,
+     "y": 520,
+     "width": 110,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "2",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b128",
+     "x": 1380,
+     "y": 520,
+     "width": 110,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "3",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b129",
+     "x": 1510,
+     "y": 520,
+     "width": 110,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "4",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b130",
+     "x": 1640,
+     "y": 520,
+     "width": 110,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "5",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b131",
+     "x": 1120,
+     "y": 650,
+     "width": 110,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "6",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b132",
+     "x": 1250,
+     "y": 650,
+     "width": 110,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "7",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b133",
+     "x": 1380,
+     "y": 650,
+     "width": 110,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "8",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b134",
+     "x": 1510,
+     "y": 650,
+     "width": 110,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "9",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b135",
+     "x": 1640,
+     "y": 650,
+     "width": 110,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "10",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b136",
+     "x": 1120,
+     "y": 780,
+     "width": 110,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "11",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b137",
+     "x": 1250,
+     "y": 780,
+     "width": 110,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "12",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b138",
+     "x": 1380,
+     "y": 780,
+     "width": 110,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "13",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b139",
+     "x": 1510,
+     "y": 780,
+     "width": 110,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "14",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b140",
+     "x": 1640,
+     "y": 780,
+     "width": 110,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "15",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "say": [
+    "Koeppen reads temperature and rain, while Thornthwaite looks at how effective they are.",
+    "Learn the letters one by one, and each code will tell its own story."
+   ],
+   "title": "READ THE CODE",
+   "subtitle": "One letter at a time"
+  }
+ ]
+}

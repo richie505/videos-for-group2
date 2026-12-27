@@ -1,0 +1,1283 @@
+{
+ "id": "g2-1-119-4",
+ "topic": "Government of India Act 1935 – Provisions, Provincial Autonomy, 1937 Elections and Congress Ministries",
+ "title": "Resignation of the Ministries, 1939",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Indian History",
+   "title": "MINISTRIES RESIGN, 1939",
+   "subtitle": "A war declaration and a protest",
+   "highlight": [],
+   "say": [
+    "Imagine your country being taken into a war, and nobody asks you.",
+    "In 1939, this led elected ministries to resign."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 WAR DECLARED",
+   "heading": "3 September 1939",
+   "say": [
+    "The date is the third of September, 1939.",
+    "The Viceroy of India was Lord Linlithgow.",
+    "He declared India a party to the war with Germany."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "cal",
+     "icon": "fluent-emoji-flat:spiral-calendar",
+     "x": 130,
+     "y": 290,
+     "width": 220,
+     "height": 220,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "date",
+     "x": 400,
+     "y": 320,
+     "width": 620,
+     "height": 150,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "label": {
+      "text": "3 September 1939",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "line",
+     "id": "road",
+     "x": 120,
+     "y": 570,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1680,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "crown",
+     "icon": "fluent-emoji-flat:crown",
+     "x": 330,
+     "y": 610,
+     "width": 180,
+     "height": 180,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "vic",
+     "x": 140,
+     "y": 800,
+     "width": 560,
+     "height": 180,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "label": {
+      "text": "Viceroy Linlithgow",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 700,
+     "y": 890,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       330,
+       0
+      ]
+     ],
+     "width": 330,
+     "height": 0,
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "vic"
+     },
+     "end": {
+      "id": "india"
+     }
+    },
+    {
+     "type": "text",
+     "id": "decl",
+     "x": 760,
+     "y": 820,
+     "text": "declares",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "india",
+     "x": 1030,
+     "y": 800,
+     "width": 260,
+     "height": 180,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "label": {
+      "text": "INDIA",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1290,
+     "y": 890,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       150,
+       0
+      ]
+     ],
+     "width": 150,
+     "height": 0,
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "india"
+     },
+     "end": {
+      "id": "war"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "war",
+     "x": 1440,
+     "y": 790,
+     "width": 390,
+     "height": 200,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "label": {
+      "text": "War with Germany",
+      "fontSize": 32,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "image",
+     "id": "helm",
+     "icon": "fluent-emoji-flat:military-helmet",
+     "x": 1520,
+     "y": 600,
+     "width": 180,
+     "height": 180,
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 WAR DECLARED",
+   "heading": "Indian leaders were not consulted",
+   "say": [
+    "He did this without consulting Indian leaders.",
+    "The decision for India was taken over their heads."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "vic",
+     "x": 660,
+     "y": 270,
+     "width": 600,
+     "height": 160,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "label": {
+      "text": "Viceroy's declaration",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "line",
+     "id": "wall",
+     "x": 160,
+     "y": 610,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1600,
+       0
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 6,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "noask",
+     "x": 710,
+     "y": 500,
+     "text": "NO CONSULTATION",
+     "fontSize": 56,
+     "strokeColor": "#ff8787",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "ban",
+     "icon": "fluent-emoji-flat:prohibited",
+     "x": 1340,
+     "y": 460,
+     "width": 130,
+     "height": 130,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "l1",
+     "x": 240,
+     "y": 720,
+     "width": 380,
+     "height": 160,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "label": {
+      "text": "Indian leaders",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "l2",
+     "x": 1300,
+     "y": 720,
+     "width": 380,
+     "height": 160,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "label": {
+      "text": "Indian leaders",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 960,
+     "y": 590,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       130
+      ]
+     ],
+     "width": 0,
+     "height": 130,
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "ind",
+     "x": 690,
+     "y": 730,
+     "width": 540,
+     "height": 200,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "label": {
+      "text": "Decision on India",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "over",
+     "x": 560,
+     "y": 950,
+     "text": "taken over the leaders' heads",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 THE RESIGNATIONS",
+   "heading": "The Congress ministries quit",
+   "say": [
+    "The Congress was running ministries in seven provinces.",
+    "These ministries resigned between October and November 1939.",
+    "They resigned in protest against this declaration of war."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "sc",
+     "icon": "fluent-emoji-flat:classical-building",
+     "x": 150,
+     "y": 270,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "cong",
+     "x": 440,
+     "y": 290,
+     "width": 1000,
+     "height": 150,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "label": {
+      "text": "Congress ministries in 7 provinces",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "p0",
+     "x": 130,
+     "y": 540,
+     "width": 190,
+     "height": 150,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "label": {
+      "text": "1",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "line",
+     "id": "rf0",
+     "x": 125,
+     "y": 540,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       100,
+       -60
+      ],
+      [
+       200,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "p1",
+     "x": 375,
+     "y": 540,
+     "width": 190,
+     "height": 150,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "label": {
+      "text": "2",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "line",
+     "id": "rf1",
+     "x": 370,
+     "y": 540,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       100,
+       -60
+      ],
+      [
+       200,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "p2",
+     "x": 620,
+     "y": 540,
+     "width": 190,
+     "height": 150,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "label": {
+      "text": "3",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "line",
+     "id": "rf2",
+     "x": 615,
+     "y": 540,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       100,
+       -60
+      ],
+      [
+       200,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "p3",
+     "x": 865,
+     "y": 540,
+     "width": 190,
+     "height": 150,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "label": {
+      "text": "4",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "line",
+     "id": "rf3",
+     "x": 860,
+     "y": 540,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       100,
+       -60
+      ],
+      [
+       200,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "p4",
+     "x": 1110,
+     "y": 540,
+     "width": 190,
+     "height": 150,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "label": {
+      "text": "5",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "line",
+     "id": "rf4",
+     "x": 1105,
+     "y": 540,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       100,
+       -60
+      ],
+      [
+       200,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "p5",
+     "x": 1355,
+     "y": 540,
+     "width": 190,
+     "height": 150,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "label": {
+      "text": "6",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "line",
+     "id": "rf5",
+     "x": 1350,
+     "y": 540,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       100,
+       -60
+      ],
+      [
+       200,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "p6",
+     "x": 1600,
+     "y": 540,
+     "width": 190,
+     "height": 150,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "label": {
+      "text": "7",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "line",
+     "id": "rf6",
+     "x": 1595,
+     "y": 540,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       100,
+       -60
+      ],
+      [
+       200,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "arrow",
+     "id": "down",
+     "x": 960,
+     "y": 710,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       90
+      ]
+     ],
+     "width": 0,
+     "height": 90,
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "res",
+     "x": 560,
+     "y": 810,
+     "width": 800,
+     "height": 150,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "label": {
+      "text": "RESIGNED: Oct to Nov 1939",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "image",
+     "id": "door",
+     "icon": "fluent-emoji-flat:door",
+     "x": 250,
+     "y": 790,
+     "width": 190,
+     "height": 190,
+     "step": 1
+    },
+    {
+     "type": "diamond",
+     "id": "why",
+     "x": 1460,
+     "y": 780,
+     "width": 360,
+     "height": 210,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "label": {
+      "text": "In protest",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "a3",
+     "x": 1360,
+     "y": 885,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       100,
+       0
+      ]
+     ],
+     "width": 100,
+     "height": 0,
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "res"
+     },
+     "end": {
+      "id": "why"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 WHAT FOLLOWED",
+   "heading": "Two League dates",
+   "say": [
+    "The League then marked a Day of Deliverance.",
+    "That day was the twenty second of December, 1939.",
+    "The Lahore Resolution followed on the twenty third of March, 1940."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "r1",
+     "x": 100,
+     "y": 640,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       420,
+       -30
+      ],
+      [
+       860,
+       30
+      ],
+      [
+       1300,
+       -30
+      ],
+      [
+       1720,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 5,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "meg",
+     "icon": "fluent-emoji-flat:megaphone",
+     "x": 330,
+     "y": 270,
+     "width": 190,
+     "height": 190,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "dod",
+     "x": 190,
+     "y": 780,
+     "width": 640,
+     "height": 160,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "label": {
+      "text": "League: Day of Deliverance",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "d1",
+     "x": 430,
+     "y": 570,
+     "width": 150,
+     "height": 130,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "label": {
+      "text": "1939",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t1",
+     "x": 290,
+     "y": 490,
+     "text": "22 December 1939",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "u1",
+     "x": 505,
+     "y": 700,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       80
+      ]
+     ],
+     "width": 0,
+     "height": 80,
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "d1"
+     },
+     "end": {
+      "id": "dod"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "d2",
+     "x": 1330,
+     "y": 570,
+     "width": 150,
+     "height": 130,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "label": {
+      "text": "1940",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t2",
+     "x": 1225,
+     "y": 490,
+     "text": "23 March 1940",
+     "fontSize": 44,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "lah",
+     "x": 1090,
+     "y": 780,
+     "width": 630,
+     "height": 160,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "label": {
+      "text": "Lahore Resolution",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "u2",
+     "x": 1405,
+     "y": 700,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       80
+      ]
+     ],
+     "width": 0,
+     "height": 80,
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "d2"
+     },
+     "end": {
+      "id": "lah"
+     }
+    },
+    {
+     "type": "image",
+     "id": "scr",
+     "icon": "fluent-emoji-flat:scroll",
+     "x": 1310,
+     "y": 270,
+     "width": 190,
+     "height": 190,
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 WHAT FOLLOWED",
+   "heading": "The chain of events",
+   "say": [
+    "First came the war declaration on the third of September.",
+    "Next, the Congress ministries resigned in October and November.",
+    "Then came the Day of Deliverance in December.",
+    "Finally, the Lahore Resolution came in March 1940."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "s1",
+     "x": 120,
+     "y": 310,
+     "width": 620,
+     "height": 190,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "label": {
+      "text": "War declared: 3 Sept 1939",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "image",
+     "id": "i1",
+     "icon": "fluent-emoji-flat:military-helmet",
+     "x": 880,
+     "y": 560,
+     "width": 160,
+     "height": 160,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "s2",
+     "x": 1180,
+     "y": 310,
+     "width": 640,
+     "height": 190,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "label": {
+      "text": "Ministries quit: Oct-Nov 1939",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 740,
+     "y": 405,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       440,
+       0
+      ]
+     ],
+     "width": 440,
+     "height": 0,
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "s1"
+     },
+     "end": {
+      "id": "s2"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "s3",
+     "x": 1180,
+     "y": 760,
+     "width": 640,
+     "height": 190,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "label": {
+      "text": "Deliverance Day: 22 Dec 1939",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1500,
+     "y": 500,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       260
+      ]
+     ],
+     "width": 0,
+     "height": 260,
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "s2"
+     },
+     "end": {
+      "id": "s3"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "s4",
+     "x": 120,
+     "y": 760,
+     "width": 620,
+     "height": 190,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "label": {
+      "text": "Lahore: 23 March 1940",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 3,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a3",
+     "x": 1180,
+     "y": 855,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -440,
+       0
+      ]
+     ],
+     "width": 440,
+     "height": 0,
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "s3"
+     },
+     "end": {
+      "id": "s4"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i2",
+     "icon": "fluent-emoji-flat:scroll",
+     "x": 330,
+     "y": 545,
+     "width": 170,
+     "height": 170,
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "REMEMBER 1939",
+   "subtitle": "War, resignation, then Lahore",
+   "say": [
+    "One declaration was made without consulting Indian leaders.",
+    "The Congress ministries answered by resigning.",
+    "Can you now place all four dates in order?"
+   ]
+  }
+ ]
+}
