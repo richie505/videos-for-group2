@@ -1,0 +1,2024 @@
+{
+ "id": "g2-4-5-8",
+ "topic": "Interior of the Earth – Crust, Mantle, Core; Discontinuities and Seismic Evidence",
+ "title": "Metamorphic Rocks",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Geography",
+   "title": "METAMORPHIC ROCKS",
+   "subtitle": "Rocks that change their form",
+   "highlight": [],
+   "say": [
+    "Today we study metamorphic rocks.",
+    "These are rocks that have changed their form."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 CHANGE OF FORM",
+   "heading": "From limestone to marble",
+   "say": [
+    "A piece of limestone can one day become marble.",
+    "The change needs heat and pressure.",
+    "The rock recrystallises and turns into a metamorphic rock.",
+    "The name itself points to a change of form."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "lime",
+     "x": 120,
+     "y": 480,
+     "width": 420,
+     "height": 260,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Limestone",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "lime1",
+     "x": 150,
+     "y": 530,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       360,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "lime2",
+     "x": 150,
+     "y": 690,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       360,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "shell",
+     "icon": "fluent-emoji-flat:spiral-shell",
+     "x": 250,
+     "y": 290,
+     "width": 160,
+     "height": 160,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "marble",
+     "x": 1380,
+     "y": 480,
+     "width": 420,
+     "height": 260,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Marble",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "gem",
+     "icon": "fluent-emoji-flat:classical-building",
+     "x": 1510,
+     "y": 290,
+     "width": 160,
+     "height": 160,
+     "step": 0
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 560,
+     "y": 610,
+     "width": 800,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       800,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 0,
+     "start": {
+      "id": "lime"
+     },
+     "end": {
+      "id": "marble"
+     }
+    },
+    {
+     "type": "image",
+     "id": "fire",
+     "icon": "fluent-emoji-flat:fire",
+     "x": 870,
+     "y": 740,
+     "width": 180,
+     "height": 180,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "heat",
+     "x": 894,
+     "y": 940,
+     "text": "Heat",
+     "fontSize": 60,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "p1",
+     "x": 960,
+     "y": 300,
+     "width": 0,
+     "height": 180,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       180
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "p2",
+     "x": 860,
+     "y": 330,
+     "width": 0,
+     "height": 150,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       150
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "p3",
+     "x": 1060,
+     "y": 330,
+     "width": 0,
+     "height": 150,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       150
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "press",
+     "x": 1110,
+     "y": 370,
+     "text": "Pressure",
+     "fontSize": 54,
+     "strokeColor": "#ff8787",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "rec",
+     "x": 775,
+     "y": 540,
+     "text": "Recrystallises",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "meta",
+     "x": 1340,
+     "y": 780,
+     "text": "Metamorphic rock",
+     "fontSize": 44,
+     "strokeColor": "#8ce99a",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "name",
+     "x": 100,
+     "y": 850,
+     "width": 620,
+     "height": 130,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Change of form",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 CHANGE OF FORM",
+   "heading": "Two families can feed it",
+   "say": [
+    "Metamorphic rocks come from both igneous and sedimentary rocks.",
+    "Granite is an example of an igneous rock.",
+    "Sandstone, limestone and shale are sedimentary rocks."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "ig",
+     "x": 120,
+     "y": 330,
+     "width": 540,
+     "height": 170,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Igneous",
+      "fontSize": 54,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "sed",
+     "x": 120,
+     "y": 780,
+     "width": 540,
+     "height": 170,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Sedimentary",
+      "fontSize": 54,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "met",
+     "x": 1200,
+     "y": 470,
+     "width": 600,
+     "height": 340,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "Metamorphic",
+      "fontSize": 54,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 680,
+     "y": 420,
+     "width": 520,
+     "height": 160,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       520,
+       160
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 0,
+     "start": {
+      "id": "ig"
+     },
+     "end": {
+      "id": "met"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 680,
+     "y": 860,
+     "width": 520,
+     "height": 160,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       520,
+       -160
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 0,
+     "start": {
+      "id": "sed"
+     },
+     "end": {
+      "id": "met"
+     }
+    },
+    {
+     "type": "image",
+     "id": "volc",
+     "icon": "fluent-emoji-flat:volcano",
+     "x": 740,
+     "y": 270,
+     "width": 150,
+     "height": 150,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "mount",
+     "icon": "fluent-emoji-flat:mountain",
+     "x": 740,
+     "y": 870,
+     "width": 140,
+     "height": 140,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "gran",
+     "x": 120,
+     "y": 530,
+     "width": 340,
+     "height": 100,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Granite",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "sand",
+     "x": 80,
+     "y": 660,
+     "width": 300,
+     "height": 90,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Sandstone",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "lim",
+     "x": 400,
+     "y": 660,
+     "width": 300,
+     "height": 90,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Limestone",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "shale",
+     "x": 720,
+     "y": 660,
+     "width": 220,
+     "height": 90,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Shale",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 OLD AND NEW",
+   "heading": "Marble, slate and schist",
+   "say": [
+    "Limestone, chalk and dolomite can all become marble.",
+    "Shale or clay turns into slate.",
+    "After slate comes schist."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "lime",
+     "x": 100,
+     "y": 300,
+     "width": 420,
+     "height": 100,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Limestone",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "chalk",
+     "x": 100,
+     "y": 430,
+     "width": 420,
+     "height": 100,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Chalk",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "dolo",
+     "x": 100,
+     "y": 560,
+     "width": 420,
+     "height": 100,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Dolomite",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "marb",
+     "x": 1180,
+     "y": 400,
+     "width": 480,
+     "height": 160,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Marble",
+      "fontSize": 54,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 540,
+     "y": 350,
+     "width": 620,
+     "height": 90,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       620,
+       90
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 0,
+     "start": {
+      "id": "lime"
+     },
+     "end": {
+      "id": "marb"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 540,
+     "y": 480,
+     "width": 620,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       620,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 0,
+     "start": {
+      "id": "chalk"
+     },
+     "end": {
+      "id": "marb"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a3",
+     "x": 540,
+     "y": 610,
+     "width": 620,
+     "height": 90,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       620,
+       -90
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 0,
+     "start": {
+      "id": "dolo"
+     },
+     "end": {
+      "id": "marb"
+     }
+    },
+    {
+     "type": "image",
+     "id": "brick",
+     "icon": "fluent-emoji-flat:classical-building",
+     "x": 1690,
+     "y": 410,
+     "width": 140,
+     "height": 140,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "shale",
+     "x": 100,
+     "y": 810,
+     "width": 420,
+     "height": 150,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Shale or clay",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "slate",
+     "x": 800,
+     "y": 810,
+     "width": 380,
+     "height": 150,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Slate",
+      "fontSize": 50,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a4",
+     "x": 540,
+     "y": 885,
+     "width": 240,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       240,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "shale"
+     },
+     "end": {
+      "id": "slate"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "schist",
+     "x": 1440,
+     "y": 810,
+     "width": 380,
+     "height": 150,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Schist",
+      "fontSize": 50,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a5",
+     "x": 1200,
+     "y": 885,
+     "width": 220,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       220,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "slate"
+     },
+     "end": {
+      "id": "schist"
+     }
+    },
+    {
+     "type": "line",
+     "id": "div",
+     "x": 100,
+     "y": 735,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1720,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 2,
+     "step": 1
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 OLD AND NEW",
+   "heading": "Three more pairs",
+   "say": [
+    "Sandstone changes into quartzite.",
+    "Granite changes into gneiss.",
+    "Basalt changes into amphibolite or schist."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "h1",
+     "x": 250,
+     "y": 270,
+     "text": "Parent rock",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "h2",
+     "x": 1220,
+     "y": 270,
+     "text": "Metamorphic rock",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "p0",
+     "x": 160,
+     "y": 360,
+     "width": 480,
+     "height": 160,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Sandstone",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "c0",
+     "x": 1100,
+     "y": 360,
+     "width": 660,
+     "height": 160,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Quartzite",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a0",
+     "x": 660,
+     "y": 440,
+     "width": 420,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       420,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 0,
+     "start": {
+      "id": "p0"
+     },
+     "end": {
+      "id": "c0"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i0",
+     "icon": "fluent-emoji-flat:rock",
+     "x": 805,
+     "y": 355,
+     "width": 70,
+     "height": 70,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "p1",
+     "x": 160,
+     "y": 590,
+     "width": 480,
+     "height": 160,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Granite",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "c1",
+     "x": 1100,
+     "y": 590,
+     "width": 660,
+     "height": 160,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Gneiss",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 660,
+     "y": 670,
+     "width": 420,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       420,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "p1"
+     },
+     "end": {
+      "id": "c1"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i1",
+     "icon": "fluent-emoji-flat:rock",
+     "x": 805,
+     "y": 585,
+     "width": 70,
+     "height": 70,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "p2",
+     "x": 160,
+     "y": 820,
+     "width": 480,
+     "height": 160,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Basalt",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "c2",
+     "x": 1100,
+     "y": 820,
+     "width": 660,
+     "height": 160,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Amphibolite or schist",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 660,
+     "y": 900,
+     "width": 420,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       420,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "p2"
+     },
+     "end": {
+      "id": "c2"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i2",
+     "icon": "fluent-emoji-flat:rock",
+     "x": 805,
+     "y": 815,
+     "width": 70,
+     "height": 70,
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 CARBON AND CLUES",
+   "heading": "The carbon family",
+   "say": [
+    "Coal has its own path of change.",
+    "It first becomes anthracite and then graphite.",
+    "Coal and diamond are both made of carbon.",
+    "Diamond forms from carbon under extreme pressure."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "coal",
+     "x": 100,
+     "y": 360,
+     "width": 400,
+     "height": 180,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Coal",
+      "fontSize": 54,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "rk",
+     "icon": "fluent-emoji-flat:rock",
+     "x": 230,
+     "y": 570,
+     "width": 140,
+     "height": 140,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "anth",
+     "x": 760,
+     "y": 360,
+     "width": 440,
+     "height": 180,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Anthracite",
+      "fontSize": 54,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "graph",
+     "x": 1420,
+     "y": 360,
+     "width": 400,
+     "height": 180,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Graphite",
+      "fontSize": 54,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 520,
+     "y": 450,
+     "width": 220,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       220,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "coal"
+     },
+     "end": {
+      "id": "anth"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1220,
+     "y": 450,
+     "width": 180,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       180,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "anth"
+     },
+     "end": {
+      "id": "graph"
+     }
+    },
+    {
+     "type": "image",
+     "id": "pen",
+     "icon": "fluent-emoji-flat:pencil",
+     "x": 1550,
+     "y": 570,
+     "width": 140,
+     "height": 140,
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "carb",
+     "x": 650,
+     "y": 650,
+     "width": 620,
+     "height": 160,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "label": {
+      "text": "Both are carbon",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "c1",
+     "x": 400,
+     "y": 730,
+     "width": 240,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       240,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 2,
+     "end": {
+      "id": "carb"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "dia",
+     "x": 1300,
+     "y": 840,
+     "width": 500,
+     "height": 160,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "label": {
+      "text": "Diamond",
+      "fontSize": 54,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "gem",
+     "icon": "fluent-emoji-flat:gem-stone",
+     "x": 1130,
+     "y": 850,
+     "width": 140,
+     "height": 140,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "ext",
+     "x": 260,
+     "y": 880,
+     "text": "Extreme pressure on carbon",
+     "fontSize": 48,
+     "strokeColor": "#ff8787",
+     "step": 3
+    },
+    {
+     "type": "arrow",
+     "id": "p1",
+     "x": 1550,
+     "y": 740,
+     "width": 0,
+     "height": 85,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       85
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 3,
+     "end": {
+      "id": "dia"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 CARBON AND CLUES",
+   "heading": "Mineral clues",
+   "say": [
+    "Some minerals are typical of metamorphic rocks.",
+    "Remember garnet, kyanite, sillimanite and staurolite.",
+    "Halite does not belong to this list."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "mag",
+     "icon": "fluent-emoji-flat:magnifying-glass-tilted-left",
+     "x": 140,
+     "y": 310,
+     "width": 220,
+     "height": 220,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "top",
+     "x": 600,
+     "y": 280,
+     "width": 720,
+     "height": 200,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "Typical minerals",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "m0",
+     "x": 100,
+     "y": 600,
+     "width": 400,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Garnet",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a0",
+     "x": 960,
+     "y": 495,
+     "width": 660,
+     "height": 90,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -660,
+       90
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "top"
+     },
+     "end": {
+      "id": "m0"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "m1",
+     "x": 540,
+     "y": 600,
+     "width": 400,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Kyanite",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 960,
+     "y": 495,
+     "width": 220,
+     "height": 90,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -220,
+       90
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "top"
+     },
+     "end": {
+      "id": "m1"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "m2",
+     "x": 980,
+     "y": 600,
+     "width": 400,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Sillimanite",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 960,
+     "y": 495,
+     "width": 220,
+     "height": 90,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       220,
+       90
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "top"
+     },
+     "end": {
+      "id": "m2"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "m3",
+     "x": 1420,
+     "y": 600,
+     "width": 400,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Staurolite",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a3",
+     "x": 960,
+     "y": 495,
+     "width": 660,
+     "height": 90,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       660,
+       90
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "top"
+     },
+     "end": {
+      "id": "m3"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "hal",
+     "x": 660,
+     "y": 850,
+     "width": 600,
+     "height": 130,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Halite: not one",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "salt",
+     "icon": "fluent-emoji-flat:salt",
+     "x": 420,
+     "y": 840,
+     "width": 150,
+     "height": 150,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "x1",
+     "x": 1330,
+     "y": 865,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       100,
+       100
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 6,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "x2",
+     "x": 1430,
+     "y": 865,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -100,
+       100
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 6,
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 CARBON AND CLUES",
+   "heading": "Sort the rocks",
+   "say": [
+    "Gneiss, marble, quartzite and slate are metamorphic.",
+    "Sandstone, limestone and shale are sedimentary.",
+    "Granite is igneous."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "h0",
+     "x": 100,
+     "y": 270,
+     "width": 520,
+     "height": 130,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Metamorphic",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "u0",
+     "x": 120,
+     "y": 430,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       480,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "r0_0",
+     "x": 150,
+     "y": 460,
+     "width": 420,
+     "height": 110,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Gneiss",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r0_1",
+     "x": 150,
+     "y": 600,
+     "width": 420,
+     "height": 110,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Marble",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r0_2",
+     "x": 150,
+     "y": 740,
+     "width": 420,
+     "height": 110,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Quartzite",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r0_3",
+     "x": 150,
+     "y": 880,
+     "width": 420,
+     "height": 110,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Slate",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "h1",
+     "x": 700,
+     "y": 270,
+     "width": 520,
+     "height": 130,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Sedimentary",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "u1",
+     "x": 720,
+     "y": 430,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       480,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "r1_0",
+     "x": 750,
+     "y": 460,
+     "width": 420,
+     "height": 110,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Sandstone",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r1_1",
+     "x": 750,
+     "y": 600,
+     "width": 420,
+     "height": 110,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Limestone",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r1_2",
+     "x": 750,
+     "y": 740,
+     "width": 420,
+     "height": 110,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Shale",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "h2",
+     "x": 1300,
+     "y": 270,
+     "width": 520,
+     "height": 130,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Igneous",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "u2",
+     "x": 1320,
+     "y": 430,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       480,
+       0
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "r2_0",
+     "x": 1350,
+     "y": 460,
+     "width": 420,
+     "height": 110,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Granite",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "NEW FORM",
+   "subtitle": "Old rock, heat, pressure, new rock",
+   "say": [
+    "A rock need not stay what it first was.",
+    "With heat and pressure, it can take a new form.",
+    "So when you see marble, remember its earlier life."
+   ]
+  }
+ ]
+}
