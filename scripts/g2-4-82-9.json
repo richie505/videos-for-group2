@@ -1,0 +1,874 @@
+{
+ "id": "g2-4-82-9",
+ "topic": "Urbanisation in India – Trends, Class-size of Towns, Million-plus Cities, Urban Agglomerations",
+ "title": "Rural Component – Villages",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Urbanisation in India",
+   "title": "VILLAGES OF INDIA",
+   "subtitle": "The rural side in the Census of 2011",
+   "highlight": [],
+   "say": [
+    "Think of a village, with a few homes, some fields and a shady tree.",
+    "To understand how India is becoming urban, we must first understand its villages."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 COUNTING VILLAGES",
+   "heading": "How many villages?",
+   "elements": [
+    {
+     "type": "line",
+     "id": "ground",
+     "x": 100,
+     "y": 860,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       300,
+       -20
+      ],
+      [
+       620,
+       0
+      ],
+      [
+       800,
+       -10
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "h1",
+     "icon": "fluent-emoji-flat:house",
+     "x": 120,
+     "y": 600,
+     "width": 230,
+     "height": 230,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "h2",
+     "icon": "fluent-emoji-flat:hut",
+     "x": 390,
+     "y": 640,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "h3",
+     "icon": "fluent-emoji-flat:house-with-garden",
+     "x": 620,
+     "y": 600,
+     "width": 230,
+     "height": 230,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "tree",
+     "icon": "fluent-emoji-flat:deciduous-tree",
+     "x": 330,
+     "y": 370,
+     "width": 220,
+     "height": 220,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "vl",
+     "x": 250,
+     "y": 920,
+     "text": "Villages of India",
+     "fontSize": 48,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "count",
+     "x": 1000,
+     "y": 280,
+     "width": 800,
+     "height": 210,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "6,40,867 villages",
+      "fontSize": 60,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "cen",
+     "x": 1450,
+     "y": 515,
+     "text": "Census of 2011",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 1400,
+     "y": 590,
+     "width": 0,
+     "height": 80,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       80
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "count"
+     },
+     "end": {
+      "id": "inh"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "inh",
+     "x": 1000,
+     "y": 680,
+     "width": 800,
+     "height": 180,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "5,97,608 inhabited",
+      "fontSize": 58,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "live",
+     "x": 1190,
+     "y": 890,
+     "text": "People live in them",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "pct",
+     "x": 920,
+     "y": 540,
+     "width": 330,
+     "height": 110,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "About 93.2%",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ],
+   "say": [
+    "The Census of 2011 counted 6,40,867 villages in India.",
+    "Out of these, 5,97,608 villages were inhabited, which means people were living in them.",
+    "So about 93.2 percent of all the villages had people living there."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 RURAL PEOPLE",
+   "heading": "Who lives in rural India?",
+   "elements": [
+    {
+     "type": "image",
+     "id": "p1",
+     "icon": "fluent-emoji-flat:man-farmer",
+     "x": 230,
+     "y": 270,
+     "width": 220,
+     "height": 220,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "p2",
+     "icon": "fluent-emoji-flat:woman-farmer",
+     "x": 500,
+     "y": 270,
+     "width": 220,
+     "height": 220,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "tr",
+     "icon": "fluent-emoji-flat:tractor",
+     "x": 770,
+     "y": 290,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "big",
+     "x": 1100,
+     "y": 300,
+     "text": "About 83.3 crore",
+     "fontSize": 68,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "bigs",
+     "x": 1170,
+     "y": 400,
+     "text": "rural population",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "whole",
+     "x": 160,
+     "y": 560,
+     "width": 1600,
+     "height": 180,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "rural",
+     "x": 160,
+     "y": 560,
+     "width": 1101,
+     "height": 180,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Rural 68.8%",
+      "fontSize": 60,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "all",
+     "x": 710,
+     "y": 775,
+     "text": "All of India's people",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "d0",
+     "x": 190,
+     "y": 880,
+     "width": 90,
+     "height": 90,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "d1",
+     "x": 320,
+     "y": 880,
+     "width": 90,
+     "height": 90,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "d2",
+     "x": 450,
+     "y": 880,
+     "width": 90,
+     "height": 90,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "d3",
+     "x": 580,
+     "y": 880,
+     "width": 90,
+     "height": 90,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "d4",
+     "x": 710,
+     "y": 880,
+     "width": 90,
+     "height": 90,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "d5",
+     "x": 840,
+     "y": 880,
+     "width": 90,
+     "height": 90,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "d6",
+     "x": 970,
+     "y": 880,
+     "width": 90,
+     "height": 90,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "d7",
+     "x": 1100,
+     "y": 880,
+     "width": 90,
+     "height": 90,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "d8",
+     "x": 1230,
+     "y": 880,
+     "width": 90,
+     "height": 90,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "d9",
+     "x": 1360,
+     "y": 880,
+     "width": 90,
+     "height": 90,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "ten",
+     "x": 1530,
+     "y": 905,
+     "text": "7 in 10",
+     "fontSize": 40,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    }
+   ],
+   "say": [
+    "Now let us move from villages to people, where the rural population was about 83.3 crore.",
+    "That was 68.8 percent of all the people in India.",
+    "In simple words, nearly seven out of every ten Indians were living in rural areas."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 A TURNING POINT",
+   "heading": "A change in the story",
+   "elements": [
+    {
+     "type": "line",
+     "id": "road1",
+     "x": 120,
+     "y": 620,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       400,
+       -40
+      ],
+      [
+       800,
+       0
+      ],
+      [
+       1200,
+       -30
+      ],
+      [
+       1680,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "road2",
+     "x": 120,
+     "y": 720,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       400,
+       -40
+      ],
+      [
+       800,
+       0
+      ],
+      [
+       1200,
+       -30
+      ],
+      [
+       1680,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "ind",
+     "x": 150,
+     "y": 360,
+     "width": 420,
+     "height": 130,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Independence",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "p1l",
+     "x": 360,
+     "y": 500,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       90
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "flag",
+     "icon": "fluent-emoji-flat:triangular-flag",
+     "x": 180,
+     "y": 770,
+     "width": 190,
+     "height": 190,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "dec",
+     "x": 1240,
+     "y": 330,
+     "width": 480,
+     "height": 160,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "2001 to 2011",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "p2l",
+     "x": 1480,
+     "y": 500,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       85
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "city",
+     "icon": "fluent-emoji-flat:cityscape",
+     "x": 1340,
+     "y": 760,
+     "width": 240,
+     "height": 240,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "first",
+     "x": 620,
+     "y": 830,
+     "text": "A first since Independence",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "go",
+     "x": 600,
+     "y": 930,
+     "width": 660,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       660,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 2
+    }
+   ],
+   "say": [
+    "Now travel along the road of time, starting from Independence.",
+    "Then we reach the ten years from 2001 to 2011.",
+    "In this period, something happened for the first time since Independence."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 A TURNING POINT",
+   "heading": "Urban growth moves ahead",
+   "elements": [
+    {
+     "type": "line",
+     "id": "base",
+     "x": 200,
+     "y": 880,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1500,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "urb",
+     "x": 380,
+     "y": 380,
+     "width": 420,
+     "height": 500,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "ci",
+     "icon": "fluent-emoji-flat:cityscape",
+     "x": 470,
+     "y": 500,
+     "width": 240,
+     "height": 240,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "ul",
+     "x": 420,
+     "y": 900,
+     "text": "Urban India added",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "rur",
+     "x": 1100,
+     "y": 500,
+     "width": 420,
+     "height": 380,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "ho",
+     "icon": "fluent-emoji-flat:houses",
+     "x": 1190,
+     "y": 580,
+     "width": 240,
+     "height": 240,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "rl",
+     "x": 1140,
+     "y": 900,
+     "text": "Rural India added",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "more",
+     "x": 870,
+     "y": 290,
+     "text": "More people",
+     "fontSize": 56,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "am",
+     "x": 855,
+     "y": 325,
+     "width": 40,
+     "height": 45,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -40,
+       45
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "dec",
+     "x": 860,
+     "y": 960,
+     "text": "2001 to 2011",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    }
+   ],
+   "say": [
+    "Between 2001 and 2011, urban India grew by adding new people.",
+    "Rural India also added people, but its addition was smaller.",
+    "For the first time since Independence, the towns and cities added more people than the villages."
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "VILLAGES",
+   "subtitle": "Most Indians still lived there in 2011",
+   "say": [
+    "In 2011, most Indians still lived in rural areas.",
+    "Yet in the decade before it, urban India had added more people than rural India.",
+    "Remember both facts together, the large rural share and the urban turning point."
+   ]
+  }
+ ]
+}
