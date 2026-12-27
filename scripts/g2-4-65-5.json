@@ -1,0 +1,1398 @@
+{
+ "id": "g2-4-65-5",
+ "topic": "Patterns and Issues in Transport and Trade - Regional Imbalance, Connectivity, Logistics",
+ "title": "AP – Coastline, Port Hinterland and Rail Links",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Indian Economy",
+   "title": "ORE TRAIN TO THE COAST",
+   "subtitle": "Coastline, port hinterland and rail links",
+   "highlight": [
+    "Andhra Pradesh"
+   ],
+   "say": [
+    "A train loaded with iron ore heads through the hills to the sea.",
+    "Which line is it, and which port receives the ore?"
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 COAST AND PORTS",
+   "heading": "A coast needs links inland",
+   "say": [
+    "Our topic is the coastline of Andhra Pradesh and its port links.",
+    "A port sits on the coast, facing the sea.",
+    "But cargo must also reach the port from inland areas.",
+    "Rail links help to carry it, and one line shows this well."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "coast",
+     "x": 1250,
+     "y": 270,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -60,
+       130
+      ],
+      [
+       10,
+       260
+      ],
+      [
+       -70,
+       400
+      ],
+      [
+       -20,
+       540
+      ],
+      [
+       -110,
+       730
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 6,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "ap",
+     "x": 110,
+     "y": 280,
+     "text": "Andhra Pradesh",
+     "fontSize": 64,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "cl",
+     "x": 1290,
+     "y": 290,
+     "text": "Coastline",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "w1",
+     "x": 1400,
+     "y": 850,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       50,
+       -25
+      ],
+      [
+       100,
+       0
+      ],
+      [
+       150,
+       -25
+      ],
+      [
+       200,
+       0
+      ],
+      [
+       250,
+       -25
+      ],
+      [
+       300,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "w2",
+     "x": 1440,
+     "y": 920,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       50,
+       -25
+      ],
+      [
+       100,
+       0
+      ],
+      [
+       150,
+       -25
+      ],
+      [
+       200,
+       0
+      ],
+      [
+       250,
+       -25
+      ],
+      [
+       300,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "sea",
+     "x": 1500,
+     "y": 960,
+     "text": "Sea",
+     "fontSize": 48,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "port",
+     "x": 880,
+     "y": 530,
+     "width": 260,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Port",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "anch",
+     "icon": "fluent-emoji-flat:anchor",
+     "x": 920,
+     "y": 330,
+     "width": 150,
+     "height": 150,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "ship",
+     "icon": "fluent-emoji-flat:ship",
+     "x": 1420,
+     "y": 540,
+     "width": 230,
+     "height": 230,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "inland",
+     "x": 130,
+     "y": 500,
+     "width": 380,
+     "height": 190,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Inland areas",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "rock",
+     "icon": "fluent-emoji-flat:rock",
+     "x": 230,
+     "y": 730,
+     "width": 180,
+     "height": 180,
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "rail",
+     "x": 525,
+     "y": 595,
+     "width": 340,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       340,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 3,
+     "start": {
+      "id": "inland"
+     },
+     "end": {
+      "id": "port"
+     }
+    },
+    {
+     "type": "text",
+     "id": "rl",
+     "x": 600,
+     "y": 520,
+     "text": "Rail link",
+     "fontSize": 44,
+     "strokeColor": "#ffa94d",
+     "step": 3
+    },
+    {
+     "type": "image",
+     "id": "loco",
+     "icon": "fluent-emoji-flat:locomotive",
+     "x": 610,
+     "y": 640,
+     "width": 170,
+     "height": 170,
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 THE K K LINE",
+   "heading": "Meet the line",
+   "say": [
+    "The line runs under the name Kottavalasa to Kirandul.",
+    "In short, it is called the K K line.",
+    "Its two name points are Kottavalasa and Kirandul.",
+    "Its key cargo is iron ore.",
+    "This is the Bailadila iron ore."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "name",
+     "x": 520,
+     "y": 290,
+     "text": "Kottavalasa to Kirandul line",
+     "fontSize": 60,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "kk",
+     "x": 810,
+     "y": 400,
+     "width": 300,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "K K line",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "r1",
+     "x": 250,
+     "y": 700,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1420,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 5,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "r2",
+     "x": 250,
+     "y": 770,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1420,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 5,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "tie0",
+     "x": 300,
+     "y": 680,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       110
+      ]
+     ],
+     "strokeColor": "#a5d8ff",
+     "strokeWidth": 5,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "tie1",
+     "x": 420,
+     "y": 680,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       110
+      ]
+     ],
+     "strokeColor": "#a5d8ff",
+     "strokeWidth": 5,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "tie2",
+     "x": 540,
+     "y": 680,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       110
+      ]
+     ],
+     "strokeColor": "#a5d8ff",
+     "strokeWidth": 5,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "tie3",
+     "x": 660,
+     "y": 680,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       110
+      ]
+     ],
+     "strokeColor": "#a5d8ff",
+     "strokeWidth": 5,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "tie4",
+     "x": 780,
+     "y": 680,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       110
+      ]
+     ],
+     "strokeColor": "#a5d8ff",
+     "strokeWidth": 5,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "tie5",
+     "x": 900,
+     "y": 680,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       110
+      ]
+     ],
+     "strokeColor": "#a5d8ff",
+     "strokeWidth": 5,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "tie6",
+     "x": 1020,
+     "y": 680,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       110
+      ]
+     ],
+     "strokeColor": "#a5d8ff",
+     "strokeWidth": 5,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "tie7",
+     "x": 1140,
+     "y": 680,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       110
+      ]
+     ],
+     "strokeColor": "#a5d8ff",
+     "strokeWidth": 5,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "tie8",
+     "x": 1260,
+     "y": 680,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       110
+      ]
+     ],
+     "strokeColor": "#a5d8ff",
+     "strokeWidth": 5,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "tie9",
+     "x": 1380,
+     "y": 680,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       110
+      ]
+     ],
+     "strokeColor": "#a5d8ff",
+     "strokeWidth": 5,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "tie10",
+     "x": 1500,
+     "y": 680,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       110
+      ]
+     ],
+     "strokeColor": "#a5d8ff",
+     "strokeWidth": 5,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "tie11",
+     "x": 1620,
+     "y": 680,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       110
+      ]
+     ],
+     "strokeColor": "#a5d8ff",
+     "strokeWidth": 5,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "a",
+     "x": 150,
+     "y": 620,
+     "width": 200,
+     "height": 200,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "b",
+     "x": 1570,
+     "y": 620,
+     "width": 200,
+     "height": 200,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "pa",
+     "icon": "fluent-emoji-flat:railway-track",
+     "x": 185,
+     "y": 655,
+     "width": 130,
+     "height": 130,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "pb",
+     "icon": "fluent-emoji-flat:railway-track",
+     "x": 1605,
+     "y": 655,
+     "width": 130,
+     "height": 130,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "an",
+     "x": 120,
+     "y": 850,
+     "text": "Kottavalasa",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "bn",
+     "x": 1575,
+     "y": 850,
+     "text": "Kirandul",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "loco",
+     "icon": "fluent-emoji-flat:locomotive",
+     "x": 640,
+     "y": 500,
+     "width": 170,
+     "height": 170,
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "ore",
+     "x": 860,
+     "y": 570,
+     "width": 250,
+     "height": 90,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "Iron ore",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "bl",
+     "x": 720,
+     "y": 900,
+     "text": "Bailadila iron ore",
+     "fontSize": 52,
+     "strokeColor": "#ffd43b",
+     "step": 4
+    },
+    {
+     "type": "image",
+     "id": "rk",
+     "icon": "fluent-emoji-flat:rock",
+     "x": 540,
+     "y": 860,
+     "width": 140,
+     "height": 140,
+     "step": 4
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 THE K K LINE",
+   "heading": "From ore to port",
+   "say": [
+    "The line carries this ore to Visakhapatnam port.",
+    "So remember the chain: Bailadila ore, K K line, Visakhapatnam port."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "ore",
+     "x": 120,
+     "y": 480,
+     "width": 440,
+     "height": 240,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Bailadila ore",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "line",
+     "x": 740,
+     "y": 480,
+     "width": 440,
+     "height": 240,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "K K line",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "vp",
+     "x": 1360,
+     "y": 480,
+     "width": 440,
+     "height": 240,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Port",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 575,
+     "y": 600,
+     "width": 150,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       150,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 0,
+     "start": {
+      "id": "ore"
+     },
+     "end": {
+      "id": "line"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1195,
+     "y": 600,
+     "width": 150,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       150,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 0,
+     "start": {
+      "id": "line"
+     },
+     "end": {
+      "id": "vp"
+     }
+    },
+    {
+     "type": "image",
+     "id": "rk",
+     "icon": "fluent-emoji-flat:rock",
+     "x": 250,
+     "y": 270,
+     "width": 180,
+     "height": 180,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "lc",
+     "icon": "fluent-emoji-flat:locomotive",
+     "x": 870,
+     "y": 270,
+     "width": 180,
+     "height": 180,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "sh",
+     "icon": "fluent-emoji-flat:ship",
+     "x": 1480,
+     "y": 270,
+     "width": 180,
+     "height": 180,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "full",
+     "x": 1380,
+     "y": 750,
+     "text": "Visakhapatnam",
+     "fontSize": 52,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "chain",
+     "x": 360,
+     "y": 870,
+     "width": 1200,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Ore source, rail line, port",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 THROUGH THE GHATS",
+   "heading": "Tunnels in the hills",
+   "say": [
+    "On its way, the line meets the Eastern Ghats.",
+    "The ore moves to the port through tunnels in these hills.",
+    "Picture a loaded train entering a dark tunnel, heading for the coast.",
+    "So link three clues to this line: ore, port and tunnels."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "hill",
+     "x": 100,
+     "y": 880,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       260,
+       -330
+      ],
+      [
+       420,
+       -240
+      ],
+      [
+       700,
+       -520
+      ],
+      [
+       930,
+       -290
+      ],
+      [
+       1100,
+       -400
+      ],
+      [
+       1420,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 5,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "eg",
+     "x": 150,
+     "y": 300,
+     "text": "Eastern Ghats",
+     "fontSize": 60,
+     "strokeColor": "#8ce99a",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "trk",
+     "x": 100,
+     "y": 884,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1720,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 6,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "tun",
+     "x": 640,
+     "y": 720,
+     "width": 320,
+     "height": 160,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "tl",
+     "x": 700,
+     "y": 775,
+     "text": "Tunnel",
+     "fontSize": 48,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "lc",
+     "icon": "fluent-emoji-flat:locomotive",
+     "x": 420,
+     "y": 720,
+     "width": 150,
+     "height": 150,
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "go",
+     "x": 1000,
+     "y": 940,
+     "width": 400,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       400,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "coast",
+     "x": 1430,
+     "y": 915,
+     "text": "To the coast",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "c1",
+     "x": 1200,
+     "y": 270,
+     "width": 190,
+     "height": 90,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "Ore",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "c2",
+     "x": 1420,
+     "y": 270,
+     "width": 190,
+     "height": 90,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "Port",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "c3",
+     "x": 1640,
+     "y": 270,
+     "width": 190,
+     "height": 90,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "Tunnels",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 THROUGH THE GHATS",
+   "heading": "Can you answer these?",
+   "say": [
+    "Now test yourself with three questions.",
+    "Which line is it? Kottavalasa to Kirandul.",
+    "What does it carry, and where? Bailadila iron ore, to Visakhapatnam port.",
+    "And through what? Tunnels in the Eastern Ghats."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "qh",
+     "x": 140,
+     "y": 290,
+     "text": "Quick recall",
+     "fontSize": 64,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "q",
+     "icon": "fluent-emoji-flat:red-question-mark",
+     "x": 1620,
+     "y": 260,
+     "width": 150,
+     "height": 150,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "q0",
+     "x": 120,
+     "y": 450,
+     "width": 640,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Which line?",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "a0",
+     "x": 960,
+     "y": 450,
+     "width": 840,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Kottavalasa to Kirandul",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "r0",
+     "x": 775,
+     "y": 520,
+     "width": 170,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       170,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 1,
+     "start": {
+      "id": "q0"
+     },
+     "end": {
+      "id": "a0"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "q1",
+     "x": 120,
+     "y": 650,
+     "width": 640,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "What cargo, and where?",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "a1",
+     "x": 960,
+     "y": 650,
+     "width": 840,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Bailadila ore to Visakhapatnam",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "r1",
+     "x": 775,
+     "y": 720,
+     "width": 170,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       170,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 2,
+     "start": {
+      "id": "q1"
+     },
+     "end": {
+      "id": "a1"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "q2",
+     "x": 120,
+     "y": 850,
+     "width": 640,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "Through what?",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "a2",
+     "x": 960,
+     "y": 850,
+     "width": 840,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "Eastern Ghats tunnels",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "r2",
+     "x": 775,
+     "y": 920,
+     "width": 170,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       170,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 3,
+     "start": {
+      "id": "q2"
+     },
+     "end": {
+      "id": "a2"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "WELL LINKED",
+   "subtitle": "Ore, rail, tunnels and port",
+   "say": [
+    "A port is stronger when good links reach it from inland.",
+    "When you think of this line, see the ore, the tunnels and the port at Visakhapatnam."
+   ]
+  }
+ ]
+}
