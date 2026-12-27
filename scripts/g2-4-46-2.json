@@ -1,0 +1,2378 @@
+{
+ "id": "g2-4-46-2",
+ "topic": "Marine Resources – Fisheries, Minerals, Polymetallic Nodules, Eez, Blue Economy",
+ "title": "World Fisheries – Grounds, Fishing Nations, Pearls",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "World Geography",
+   "title": "SEAS OF PLENTY",
+   "subtitle": "Fishing grounds, fishing nations and pearls",
+   "highlight": [],
+   "say": [
+    "Off Newfoundland lies the world's largest fishing ground, called the Grand Banks.",
+    "Why do fish crowd there, which nations depend on them, and who leads in pearls?"
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 WHY FISH GATHER",
+   "heading": "What makes a rich fishing ground",
+   "say": [
+    "Rich fishing grounds usually have wide and shallow continental shelves.",
+    "Warm and cold ocean currents mix there.",
+    "Cold waters also help, because they carry plenty of plankton.",
+    "Indented coasts, with many bays and inlets, are favourable too."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "sea",
+     "x": 100,
+     "y": 390,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1200,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "bed",
+     "x": 100,
+     "y": 400,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       100,
+       40
+      ],
+      [
+       230,
+       120
+      ],
+      [
+       900,
+       160
+      ],
+      [
+       1000,
+       220
+      ],
+      [
+       1080,
+       400
+      ],
+      [
+       1200,
+       560
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "shelf",
+     "x": 300,
+     "y": 640,
+     "text": "Wide, shallow continental shelf",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "deep",
+     "x": 830,
+     "y": 900,
+     "text": "Deep ocean",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "warm",
+     "x": 300,
+     "y": 260,
+     "width": 300,
+     "height": 100,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "label": {
+      "text": "Warm current",
+      "fontSize": 32,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "cold",
+     "x": 850,
+     "y": 260,
+     "width": 300,
+     "height": 100,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "label": {
+      "text": "Cold current",
+      "fontSize": 32,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "diamond",
+     "id": "mix",
+     "x": 640,
+     "y": 250,
+     "width": 170,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "label": {
+      "text": "Mix",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 600,
+     "y": 310,
+     "width": 40,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       40,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "start": {
+      "id": "warm"
+     },
+     "end": {
+      "id": "mix"
+     },
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 850,
+     "y": 310,
+     "width": -40,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -40,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "start": {
+      "id": "cold"
+     },
+     "end": {
+      "id": "mix"
+     },
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "fi1",
+     "icon": "fluent-emoji-flat:fish",
+     "x": 420,
+     "y": 420,
+     "width": 100,
+     "height": 100,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "fi2",
+     "icon": "fluent-emoji-flat:tropical-fish",
+     "x": 650,
+     "y": 430,
+     "width": 100,
+     "height": 100,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "fi3",
+     "icon": "fluent-emoji-flat:fish",
+     "x": 860,
+     "y": 440,
+     "width": 100,
+     "height": 100,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "plank",
+     "x": 400,
+     "y": 760,
+     "text": "Cold water  =  more plankton",
+     "fontSize": 44,
+     "strokeColor": "#8ce99a",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "coastt",
+     "x": 1420,
+     "y": 290,
+     "text": "Indented coast",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    },
+    {
+     "type": "line",
+     "id": "coast",
+     "x": 1420,
+     "y": 400,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       140,
+       20
+      ],
+      [
+       50,
+       100
+      ],
+      [
+       200,
+       140
+      ],
+      [
+       70,
+       220
+      ],
+      [
+       230,
+       290
+      ],
+      [
+       80,
+       360
+      ],
+      [
+       220,
+       440
+      ],
+      [
+       40,
+       500
+      ],
+      [
+       100,
+       590
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 5,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "bays",
+     "x": 1700,
+     "y": 620,
+     "text": "Bays",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 WHY FISH GATHER",
+   "heading": "Upwelling brings food up",
+   "say": [
+    "Upwelling, where deep water rises to the surface, is another help.",
+    "Peru is the example of upwelling.",
+    "So remember shelves, mixing currents, upwelling, cold water and indented coasts."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "surf",
+     "x": 100,
+     "y": 330,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       800,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "floor",
+     "x": 100,
+     "y": 900,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       500,
+       -20
+      ],
+      [
+       660,
+       -200
+      ],
+      [
+       800,
+       -570
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "deepw",
+     "x": 130,
+     "y": 720,
+     "width": 380,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "Deep water",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "topw",
+     "x": 130,
+     "y": 380,
+     "width": 380,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "Surface water",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "up",
+     "x": 310,
+     "y": 720,
+     "width": 0,
+     "height": -210,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -210
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "start": {
+      "id": "deepw"
+     },
+     "end": {
+      "id": "topw"
+     },
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "upt",
+     "x": 350,
+     "y": 590,
+     "text": "Upwelling",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "pf",
+     "icon": "fluent-emoji-flat:fish",
+     "x": 600,
+     "y": 400,
+     "width": 140,
+     "height": 140,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "peru",
+     "x": 600,
+     "y": 570,
+     "width": 120,
+     "height": 70,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Peru",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "k1",
+     "x": 1080,
+     "y": 280,
+     "width": 700,
+     "height": 100,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Wide shallow shelves",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "k2",
+     "x": 1080,
+     "y": 420,
+     "width": 700,
+     "height": 100,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Warm and cold currents mix",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "k3",
+     "x": 1080,
+     "y": 560,
+     "width": 700,
+     "height": 100,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Upwelling",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "k4",
+     "x": 1080,
+     "y": 700,
+     "width": 700,
+     "height": 100,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Cold water with plankton",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "k5",
+     "x": 1080,
+     "y": 840,
+     "width": 700,
+     "height": 100,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Indented coasts",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 FISHING GROUNDS",
+   "heading": "Grand Banks: the largest",
+   "say": [
+    "The Grand Banks are the world's largest fishing ground.",
+    "They lie off Newfoundland, in the north western Atlantic.",
+    "Here the warm Gulf Stream meets the cold Labrador current.",
+    "The headquarters is Saint John's."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "gb",
+     "x": 750,
+     "y": 540,
+     "width": 480,
+     "height": 240,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "Grand Banks\nworld's largest",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "nf",
+     "x": 130,
+     "y": 300,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       290,
+       -20
+      ],
+      [
+       430,
+       80
+      ],
+      [
+       340,
+       170
+      ],
+      [
+       460,
+       260
+      ],
+      [
+       310,
+       340
+      ],
+      [
+       390,
+       460
+      ],
+      [
+       170,
+       520
+      ],
+      [
+       10,
+       460
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "nft",
+     "x": 190,
+     "y": 500,
+     "text": "Newfoundland",
+     "fontSize": 44,
+     "strokeColor": "#8ce99a",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "atl",
+     "x": 1320,
+     "y": 290,
+     "text": "North West Atlantic",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "lab",
+     "x": 800,
+     "y": 270,
+     "width": 400,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "label": {
+      "text": "Cold Labrador",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "gulf",
+     "x": 1300,
+     "y": 880,
+     "width": 440,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "label": {
+      "text": "Warm Gulf Stream",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "al",
+     "x": 1000,
+     "y": 380,
+     "width": -10,
+     "height": 160,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -10,
+       160
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "start": {
+      "id": "lab"
+     },
+     "end": {
+      "id": "gb"
+     },
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "ag",
+     "x": 1380,
+     "y": 890,
+     "width": -230,
+     "height": -150,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -230,
+       -150
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "start": {
+      "id": "gulf"
+     },
+     "end": {
+      "id": "gb"
+     },
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "f1",
+     "icon": "fluent-emoji-flat:fish",
+     "x": 1320,
+     "y": 560,
+     "width": 130,
+     "height": 130,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "f2",
+     "icon": "fluent-emoji-flat:tropical-fish",
+     "x": 1500,
+     "y": 650,
+     "width": 130,
+     "height": 130,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "hq",
+     "x": 180,
+     "y": 880,
+     "width": 480,
+     "height": 100,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "HQ: St. John's",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 FISHING GROUNDS",
+   "heading": "The North West Pacific",
+   "say": [
+    "Another great ground is the North West Pacific, off Japan.",
+    "Here the Kuroshio current meets the Oyashio current.",
+    "Again, two currents meet, and fish gather."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "jp",
+     "x": 330,
+     "y": 300,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       110,
+       40
+      ],
+      [
+       70,
+       150
+      ],
+      [
+       170,
+       230
+      ],
+      [
+       110,
+       340
+      ],
+      [
+       0,
+       400
+      ],
+      [
+       -30,
+       500
+      ],
+      [
+       -160,
+       600
+      ],
+      [
+       -190,
+       540
+      ],
+      [
+       -80,
+       440
+      ],
+      [
+       -60,
+       340
+      ],
+      [
+       50,
+       270
+      ],
+      [
+       40,
+       190
+      ],
+      [
+       -30,
+       130
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "jpt",
+     "x": 120,
+     "y": 400,
+     "text": "Japan",
+     "fontSize": 52,
+     "strokeColor": "#8ce99a",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "nwp",
+     "x": 1080,
+     "y": 270,
+     "text": "North West Pacific",
+     "fontSize": 52,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "oy",
+     "x": 800,
+     "y": 370,
+     "width": 440,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "label": {
+      "text": "Oyashio current",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "ku",
+     "x": 790,
+     "y": 860,
+     "width": 460,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "label": {
+      "text": "Kuroshio current",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "diamond",
+     "id": "meet",
+     "x": 870,
+     "y": 560,
+     "width": 300,
+     "height": 200,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "label": {
+      "text": "Meet",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "o1",
+     "x": 1020,
+     "y": 490,
+     "width": 0,
+     "height": 70,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       70
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "start": {
+      "id": "oy"
+     },
+     "end": {
+      "id": "meet"
+     },
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "k1",
+     "x": 1020,
+     "y": 860,
+     "width": 0,
+     "height": -100,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -100
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "start": {
+      "id": "ku"
+     },
+     "end": {
+      "id": "meet"
+     },
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "g1",
+     "icon": "fluent-emoji-flat:fish",
+     "x": 1320,
+     "y": 520,
+     "width": 150,
+     "height": 150,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "g2",
+     "icon": "fluent-emoji-flat:tropical-fish",
+     "x": 1530,
+     "y": 600,
+     "width": 150,
+     "height": 150,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "g3",
+     "icon": "fluent-emoji-flat:fish",
+     "x": 1330,
+     "y": 730,
+     "width": 150,
+     "height": 150,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "gather",
+     "x": 1400,
+     "y": 920,
+     "text": "Fish gather",
+     "fontSize": 48,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 FISHING GROUNDS",
+   "heading": "Dogger Bank in the North Sea",
+   "say": [
+    "The Dogger Bank is a shallow sandbank in the North Sea.",
+    "It lies about one hundred kilometres off eastern England."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "sea",
+     "x": 620,
+     "y": 360,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1200,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "bed",
+     "x": 620,
+     "y": 920,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       280,
+       -40
+      ],
+      [
+       480,
+       -320
+      ],
+      [
+       660,
+       -380
+      ],
+      [
+       860,
+       -330
+      ],
+      [
+       1030,
+       -50
+      ],
+      [
+       1200,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "db",
+     "x": 1140,
+     "y": 660,
+     "text": "Dogger Bank",
+     "fontSize": 52,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "sand",
+     "x": 1130,
+     "y": 750,
+     "text": "shallow sandbank",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "ns",
+     "x": 1100,
+     "y": 270,
+     "text": "North Sea",
+     "fontSize": 52,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "f1",
+     "icon": "fluent-emoji-flat:fish",
+     "x": 1050,
+     "y": 420,
+     "width": 110,
+     "height": 110,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "f2",
+     "icon": "fluent-emoji-flat:tropical-fish",
+     "x": 1400,
+     "y": 410,
+     "width": 110,
+     "height": 110,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "eng",
+     "x": 120,
+     "y": 300,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       260,
+       30
+      ],
+      [
+       210,
+       160
+      ],
+      [
+       340,
+       260
+      ],
+      [
+       280,
+       380
+      ],
+      [
+       400,
+       500
+      ],
+      [
+       310,
+       640
+      ],
+      [
+       10,
+       650
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "engt",
+     "x": 160,
+     "y": 600,
+     "text": "Eastern",
+     "fontSize": 44,
+     "strokeColor": "#8ce99a",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "engt2",
+     "x": 160,
+     "y": 670,
+     "text": "England",
+     "fontSize": 44,
+     "strokeColor": "#8ce99a",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "dist",
+     "x": 490,
+     "y": 500,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       550,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "t1",
+     "x": 490,
+     "y": 475,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       50
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "t2",
+     "x": 1040,
+     "y": 475,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       50
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "km",
+     "x": 660,
+     "y": 430,
+     "text": "about 100 km",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 FISHING GROUNDS",
+   "heading": "Nova Scotia: apples and fish",
+   "say": [
+    "Nova Scotia has the fertile Annapolis valley.",
+    "It is the world's most renowned apple region.",
+    "Halifax and Yarmouth are its fishing ports."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "ns",
+     "x": 760,
+     "y": 260,
+     "text": "Nova Scotia",
+     "fontSize": 56,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "h1",
+     "x": 120,
+     "y": 800,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       210,
+       -370
+      ],
+      [
+       400,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "h2",
+     "x": 720,
+     "y": 800,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       200,
+       -370
+      ],
+      [
+       410,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "val",
+     "x": 520,
+     "y": 800,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       100,
+       50
+      ],
+      [
+       200,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "av",
+     "x": 410,
+     "y": 900,
+     "text": "Annapolis valley (fertile)",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "a1",
+     "icon": "fluent-emoji-flat:red-apple",
+     "x": 480,
+     "y": 520,
+     "width": 120,
+     "height": 120,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "a2",
+     "icon": "fluent-emoji-flat:green-apple",
+     "x": 640,
+     "y": 600,
+     "width": 120,
+     "height": 120,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "apl",
+     "x": 330,
+     "y": 340,
+     "text": "World-renowned apples",
+     "fontSize": 44,
+     "strokeColor": "#ff8787",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "hal",
+     "x": 1360,
+     "y": 430,
+     "width": 380,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Halifax",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "yar",
+     "x": 1360,
+     "y": 740,
+     "width": 380,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Yarmouth",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "sh",
+     "icon": "fluent-emoji-flat:ship",
+     "x": 1180,
+     "y": 570,
+     "width": 150,
+     "height": 150,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "ports",
+     "x": 1390,
+     "y": 620,
+     "text": "Fishing ports",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 FISHING NATIONS",
+   "heading": "Nations that depend most on fishing",
+   "say": [
+    "Norway and Japan depend the most on fishing.",
+    "Their land is hilly or rugged, and winters are harsh.",
+    "They have very little farmland.",
+    "So fish is their main food."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "nor",
+     "x": 140,
+     "y": 270,
+     "width": 420,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Norway",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "jap",
+     "x": 1360,
+     "y": 270,
+     "width": 420,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Japan",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "diamond",
+     "id": "dep",
+     "x": 750,
+     "y": 260,
+     "width": 420,
+     "height": 200,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "Fishing",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "n1",
+     "x": 560,
+     "y": 330,
+     "width": 190,
+     "height": 20,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       190,
+       20
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "start": {
+      "id": "nor"
+     },
+     "end": {
+      "id": "dep"
+     },
+     "step": 0
+    },
+    {
+     "type": "arrow",
+     "id": "j1",
+     "x": 1360,
+     "y": 330,
+     "width": -190,
+     "height": 20,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -190,
+       20
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "start": {
+      "id": "jap"
+     },
+     "end": {
+      "id": "dep"
+     },
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "mt",
+     "x": 120,
+     "y": 760,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       150,
+       -220
+      ],
+      [
+       240,
+       -100
+      ],
+      [
+       330,
+       -240
+      ],
+      [
+       500,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "snow",
+     "icon": "fluent-emoji-flat:snowflake",
+     "x": 650,
+     "y": 540,
+     "width": 130,
+     "height": 130,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "hill",
+     "x": 180,
+     "y": 800,
+     "text": "Hilly, rugged land",
+     "fontSize": 42,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "win",
+     "x": 180,
+     "y": 870,
+     "text": "Harsh winters",
+     "fontSize": 42,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "farm",
+     "x": 850,
+     "y": 580,
+     "width": 260,
+     "height": 150,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Tiny farm",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "far",
+     "x": 820,
+     "y": 800,
+     "text": "Little farmland",
+     "fontSize": 42,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "plate",
+     "x": 1330,
+     "y": 600,
+     "width": 400,
+     "height": 200,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3
+    },
+    {
+     "type": "image",
+     "id": "pfish",
+     "icon": "fluent-emoji-flat:fish",
+     "x": 1460,
+     "y": 630,
+     "width": 140,
+     "height": 140,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "food",
+     "x": 1350,
+     "y": 850,
+     "text": "Fish: main food",
+     "fontSize": 46,
+     "strokeColor": "#8ce99a",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 FISHING NATIONS",
+   "heading": "Fishing as the main occupation",
+   "say": [
+    "Fishing as a main occupation is particularly important in Britain, Norway and British Columbia.",
+    "In New Zealand, by contrast, it is meat and dairy.",
+    "Iceland's exports lean most heavily on fish."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "br",
+     "x": 120,
+     "y": 300,
+     "width": 400,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Britain",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "nw",
+     "x": 120,
+     "y": 490,
+     "width": 400,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Norway",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "bc",
+     "x": 120,
+     "y": 680,
+     "width": 400,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "British Columbia",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "rod",
+     "icon": "fluent-emoji-flat:fishing-pole",
+     "x": 580,
+     "y": 450,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "mo",
+     "x": 130,
+     "y": 880,
+     "text": "Fishing: main occupation",
+     "fontSize": 42,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "nz",
+     "x": 860,
+     "y": 300,
+     "width": 420,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "New Zealand",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "meat",
+     "icon": "fluent-emoji-flat:meat-on-bone",
+     "x": 890,
+     "y": 500,
+     "width": 150,
+     "height": 150,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "milk",
+     "icon": "fluent-emoji-flat:glass-of-milk",
+     "x": 1100,
+     "y": 500,
+     "width": 150,
+     "height": 150,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "md",
+     "x": 930,
+     "y": 700,
+     "text": "Meat and dairy",
+     "fontSize": 42,
+     "strokeColor": "#8ce99a",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "ice",
+     "x": 1420,
+     "y": 300,
+     "width": 380,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Iceland",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "exp",
+     "x": 1420,
+     "y": 560,
+     "width": 380,
+     "height": 260,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "label": {
+      "text": "Exports:\nmostly fish",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "ie",
+     "x": 1610,
+     "y": 420,
+     "width": 0,
+     "height": 140,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       140
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "start": {
+      "id": "ice"
+     },
+     "end": {
+      "id": "exp"
+     },
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "sh",
+     "icon": "fluent-emoji-flat:ship",
+     "x": 1530,
+     "y": 850,
+     "width": 150,
+     "height": 150,
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 PEARLS",
+   "heading": "Japan and cultured pearls",
+   "say": [
+    "Pearls also come from the water.",
+    "Japan is listed as the largest producer of cultured pearls.",
+    "Cultured pearls were invented in Japan, in nineteen thirteen.",
+    "The name linked with it is Mikimoto, and the oyster is Akoya."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "oy",
+     "icon": "fluent-emoji-flat:oyster",
+     "x": 150,
+     "y": 330,
+     "width": 260,
+     "height": 260,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "pearl",
+     "x": 470,
+     "y": 420,
+     "width": 110,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#a5d8ff",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "pt",
+     "x": 170,
+     "y": 650,
+     "text": "Pearls from water",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "jp",
+     "x": 760,
+     "y": 290,
+     "width": 900,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Japan: largest producer\nof cultured pearls",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "tl",
+     "x": 760,
+     "y": 640,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1040,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "dot",
+     "x": 860,
+     "y": 610,
+     "width": 60,
+     "height": 60,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#ffd43b",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "yr",
+     "x": 830,
+     "y": 520,
+     "text": "1913",
+     "fontSize": 60,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "inv",
+     "x": 760,
+     "y": 720,
+     "text": "Cultured pearls invented in Japan",
+     "fontSize": 42,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "mk",
+     "x": 760,
+     "y": 840,
+     "width": 440,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Mikimoto",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "ak",
+     "x": 1300,
+     "y": 840,
+     "width": 440,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Akoya oyster",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 PEARLS",
+   "heading": "Who leads today?",
+   "say": [
+    "Today, China leads by volume.",
+    "China's pearls are mainly freshwater pearls.",
+    "So link Japan with cultured pearls, and China with volume."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "axis",
+     "x": 140,
+     "y": 900,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       820,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "cbar",
+     "x": 600,
+     "y": 340,
+     "width": 240,
+     "height": 560,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "cn",
+     "x": 660,
+     "y": 930,
+     "text": "China",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "vol",
+     "x": 540,
+     "y": 270,
+     "text": "Leads by volume",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "jbar",
+     "x": 240,
+     "y": 620,
+     "width": 240,
+     "height": 280,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "jn",
+     "x": 300,
+     "y": 930,
+     "text": "Japan",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "fw",
+     "x": 980,
+     "y": 360,
+     "width": 460,
+     "height": 220,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "label": {
+      "text": "Freshwater\npearls",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "p1",
+     "icon": "fluent-emoji-flat:oyster",
+     "x": 1540,
+     "y": 380,
+     "width": 180,
+     "height": 180,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "s1",
+     "x": 1060,
+     "y": 660,
+     "width": 720,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Japan: cultured pearls",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "s2",
+     "x": 1060,
+     "y": 830,
+     "width": 720,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "China: volume",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "RECAP",
+   "subtitle": "Meeting currents, shallow shelves",
+   "say": [
+    "Picture the sea where warm and cold water meet over a shallow shelf.",
+    "That picture explains the great grounds, and why some nations lean so much on fish.",
+    "Then add the pearls, with Japan and China."
+   ]
+  }
+ ]
+}
