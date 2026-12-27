@@ -1,0 +1,2314 @@
+{
+ "id": "g2-4-18-6",
+ "topic": "Atmospheric Pressure – Pressure Belts; Planetary, Periodic and Local Winds; Jet Streams",
+ "title": "Monsoon and Periodic Winds",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Geography",
+   "title": "MONSOON AND BREEZES",
+   "subtitle": "Winds that change with season and hour",
+   "highlight": [
+    "Andhra Pradesh"
+   ],
+   "say": [
+    "Every summer, winds from the ocean bring rain to India.",
+    "Why do they come, and why do they turn back?"
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 THE MONSOON",
+   "heading": "What is a monsoon?",
+   "say": [
+    "The word monsoon comes from the Arabic word mausim.",
+    "Mausim means season.",
+    "A monsoon is caused by winds that reverse with the seasons.",
+    "This reversal happens because land and sea heat differently."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "book",
+     "icon": "fluent-emoji-flat:open-book",
+     "x": 150,
+     "y": 300,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "w1",
+     "x": 420,
+     "y": 320,
+     "width": 520,
+     "height": 160,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Arabic: mausim",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 955,
+     "y": 400,
+     "width": 200,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       200,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 1,
+     "start": {
+      "id": "w1"
+     },
+     "end": {
+      "id": "w2"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "w2",
+     "x": 1170,
+     "y": 310,
+     "width": 480,
+     "height": 180,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Season",
+      "fontSize": 60,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "cal",
+     "icon": "fluent-emoji-flat:spiral-calendar",
+     "x": 1670,
+     "y": 330,
+     "width": 150,
+     "height": 150,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "land",
+     "x": 200,
+     "y": 720,
+     "width": 520,
+     "height": 250,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "LAND",
+      "fontSize": 60,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "sea",
+     "x": 1200,
+     "y": 720,
+     "width": 520,
+     "height": 250,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "SEA",
+      "fontSize": 60,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "s1",
+     "x": 1185,
+     "y": 775,
+     "width": 450,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -450,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 2,
+     "start": {
+      "id": "sea"
+     },
+     "end": {
+      "id": "land"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "s2",
+     "x": 735,
+     "y": 915,
+     "width": 450,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       450,
+       0
+      ]
+     ],
+     "strokeColor": "#a5d8ff",
+     "strokeWidth": 4,
+     "step": 2,
+     "start": {
+      "id": "land"
+     },
+     "end": {
+      "id": "sea"
+     }
+    },
+    {
+     "type": "text",
+     "id": "rv",
+     "x": 790,
+     "y": 825,
+     "text": "Winds reverse",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "dh",
+     "x": 580,
+     "y": 590,
+     "text": "Differential heating of land and sea",
+     "fontSize": 44,
+     "strokeColor": "#ffa94d",
+     "step": 3
+    },
+    {
+     "type": "image",
+     "id": "sun",
+     "icon": "fluent-emoji-flat:sun",
+     "x": 370,
+     "y": 550,
+     "width": 140,
+     "height": 140,
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 THE MONSOON",
+   "heading": "The south-west monsoon",
+   "say": [
+    "In summer, the subcontinent has high temperature and low pressure.",
+    "This low pressure draws air in from the Indian Ocean.",
+    "These winds form the south-west monsoon.",
+    "It flows from the south-west towards the north-east."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "sun",
+     "icon": "fluent-emoji-flat:sun",
+     "x": 180,
+     "y": 270,
+     "width": 190,
+     "height": 190,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "low",
+     "x": 1080,
+     "y": 300,
+     "width": 640,
+     "height": 300,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "LOW PRESSURE",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "ht",
+     "x": 460,
+     "y": 340,
+     "text": "High temperature",
+     "fontSize": 48,
+     "strokeColor": "#ff8787",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "sub",
+     "x": 1240,
+     "y": 630,
+     "text": "Subcontinent",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "oc",
+     "x": 100,
+     "y": 800,
+     "width": 800,
+     "height": 200,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Indian Ocean",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "wv",
+     "icon": "fluent-emoji-flat:water-wave",
+     "x": 940,
+     "y": 840,
+     "width": 150,
+     "height": 150,
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "m1",
+     "x": 760,
+     "y": 785,
+     "width": 370,
+     "height": 240,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       370,
+       -240
+      ]
+     ],
+     "strokeColor": "#a5d8ff",
+     "strokeWidth": 4,
+     "step": 1,
+     "start": {
+      "id": "oc"
+     },
+     "end": {
+      "id": "low"
+     }
+    },
+    {
+     "type": "text",
+     "id": "sw",
+     "x": 150,
+     "y": 700,
+     "text": "SOUTH-WEST",
+     "fontSize": 56,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "mo",
+     "x": 1000,
+     "y": 740,
+     "text": "South-west monsoon",
+     "fontSize": 56,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "rn",
+     "icon": "fluent-emoji-flat:cloud-with-rain",
+     "x": 1640,
+     "y": 560,
+     "width": 180,
+     "height": 180,
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "ne",
+     "x": 1240,
+     "y": 970,
+     "width": 360,
+     "height": 150,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       360,
+       -150
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "swl",
+     "x": 1140,
+     "y": 940,
+     "text": "SW",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "nel",
+     "x": 1620,
+     "y": 780,
+     "text": "NE",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 WHAT SHAPES IT",
+   "heading": "Modern theory, 1957",
+   "say": [
+    "The modern theory of the monsoon dates to 1957.",
+    "It links the monsoon to the shifting of the I T C Z.",
+    "It also brings in the jet streams and the Tibet Plateau.",
+    "The fourth factor in this theory is known as enso."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "mid",
+     "x": 710,
+     "y": 500,
+     "width": 500,
+     "height": 250,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Monsoon 1957",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "rn",
+     "icon": "fluent-emoji-flat:cloud-with-rain",
+     "x": 880,
+     "y": 270,
+     "width": 160,
+     "height": 160,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "itcz",
+     "x": 110,
+     "y": 300,
+     "width": 480,
+     "height": 180,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "ITCZ shift",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 600,
+     "y": 440,
+     "width": 160,
+     "height": 100,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       160,
+       100
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 1,
+     "start": {
+      "id": "itcz"
+     },
+     "end": {
+      "id": "mid"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "jet",
+     "x": 1330,
+     "y": 300,
+     "width": 480,
+     "height": 180,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Jet streams",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "tib",
+     "x": 110,
+     "y": 800,
+     "width": 480,
+     "height": 180,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Tibet Plateau",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1320,
+     "y": 440,
+     "width": 160,
+     "height": 100,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -160,
+       100
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 2,
+     "start": {
+      "id": "jet"
+     },
+     "end": {
+      "id": "mid"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a3",
+     "x": 600,
+     "y": 840,
+     "width": 160,
+     "height": 110,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       160,
+       -110
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 4,
+     "step": 2,
+     "start": {
+      "id": "tib"
+     },
+     "end": {
+      "id": "mid"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "enso",
+     "x": 1330,
+     "y": 800,
+     "width": 480,
+     "height": 180,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "ENSO",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a4",
+     "x": 1320,
+     "y": 840,
+     "width": 160,
+     "height": 110,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -160,
+       -110
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 4,
+     "step": 3,
+     "start": {
+      "id": "enso"
+     },
+     "end": {
+      "id": "mid"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 WHAT SHAPES IT",
+   "heading": "The shifting I T C Z",
+   "say": [
+    "In summer, the I T C Z moves north over the Indian plains.",
+    "There it is called the monsoon trough, and it helps the monsoon.",
+    "In winter, the I T C Z moves south.",
+    "Then highs over Tibet and Siberia set up the north-east monsoon."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "sh",
+     "x": 330,
+     "y": 260,
+     "text": "SUMMER",
+     "fontSize": 64,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "su",
+     "icon": "fluent-emoji-flat:sun",
+     "x": 110,
+     "y": 250,
+     "width": 130,
+     "height": 130,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "pl",
+     "x": 140,
+     "y": 720,
+     "width": 680,
+     "height": 230,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Indian plains",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "z1",
+     "x": 140,
+     "y": 560,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       170,
+       -30
+      ],
+      [
+       340,
+       0
+      ],
+      [
+       510,
+       -30
+      ],
+      [
+       680,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 6,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "i1",
+     "x": 380,
+     "y": 450,
+     "text": "ITCZ",
+     "fontSize": 56,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "arrow",
+     "id": "u1",
+     "x": 480,
+     "y": 690,
+     "width": 0,
+     "height": 105,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -105
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "tr",
+     "x": 290,
+     "y": 370,
+     "text": "Monsoon trough",
+     "fontSize": 52,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "rn",
+     "icon": "fluent-emoji-flat:cloud-with-rain",
+     "x": 730,
+     "y": 370,
+     "width": 150,
+     "height": 150,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "wh",
+     "x": 1300,
+     "y": 260,
+     "text": "WINTER",
+     "fontSize": 64,
+     "strokeColor": "#74c0fc",
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "div",
+     "x": 960,
+     "y": 270,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       730
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "sn",
+     "icon": "fluent-emoji-flat:snowflake",
+     "x": 1690,
+     "y": 260,
+     "width": 120,
+     "height": 120,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "z2",
+     "x": 1100,
+     "y": 930,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       170,
+       30
+      ],
+      [
+       340,
+       0
+      ],
+      [
+       510,
+       30
+      ],
+      [
+       680,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 6,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "i2",
+     "x": 1560,
+     "y": 840,
+     "text": "ITCZ",
+     "fontSize": 56,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "d1",
+     "x": 1730,
+     "y": 720,
+     "width": 0,
+     "height": 150,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       150
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "tb",
+     "x": 1040,
+     "y": 360,
+     "width": 340,
+     "height": 170,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "Tibet high",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "sb",
+     "x": 1470,
+     "y": 360,
+     "width": 340,
+     "height": 170,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "Siberia high",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "ne",
+     "x": 1570,
+     "y": 560,
+     "width": 230,
+     "height": 130,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -230,
+       130
+      ]
+     ],
+     "strokeColor": "#a5d8ff",
+     "strokeWidth": 4,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "nem",
+     "x": 1050,
+     "y": 710,
+     "text": "North-east monsoon",
+     "fontSize": 48,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 WHAT SHAPES IT",
+   "heading": "The Himalayas as a divide",
+   "say": [
+    "The Himalayas act as a great climatic divide.",
+    "This divide gives India its distinct monsoon climate."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "mt",
+     "x": 120,
+     "y": 900,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       220,
+       -380
+      ],
+      [
+       335,
+       -230
+      ],
+      [
+       540,
+       -560
+      ],
+      [
+       740,
+       -220
+      ],
+      [
+       870,
+       -400
+      ],
+      [
+       1140,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 5,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "sn",
+     "x": 590,
+     "y": 460,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       70,
+       -120
+      ],
+      [
+       140,
+       0
+      ],
+      [
+       105,
+       -30
+      ],
+      [
+       70,
+       10
+      ],
+      [
+       35,
+       -30
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#a5d8ff",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "sl",
+     "x": 305,
+     "y": 580,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       35,
+       -60
+      ],
+      [
+       81,
+       0
+      ],
+      [
+       55,
+       -10
+      ],
+      [
+       35,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#a5d8ff",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "sr",
+     "x": 947,
+     "y": 560,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       43,
+       -60
+      ],
+      [
+       83,
+       0
+      ],
+      [
+       58,
+       -10
+      ],
+      [
+       43,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#a5d8ff",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "hm",
+     "x": 560,
+     "y": 930,
+     "text": "HIMALAYAS",
+     "fontSize": 60,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "cd",
+     "x": 100,
+     "y": 290,
+     "text": "Climatic divide",
+     "fontSize": 52,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "ind",
+     "x": 1360,
+     "y": 560,
+     "width": 460,
+     "height": 340,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "INDIA",
+      "fontSize": 64,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "rn",
+     "icon": "fluent-emoji-flat:cloud-with-rain",
+     "x": 1500,
+     "y": 300,
+     "width": 200,
+     "height": 200,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "mc",
+     "x": 1150,
+     "y": 950,
+     "text": "Distinct monsoon climate",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 WHAT SHAPES IT",
+   "heading": "Spoilers and winter rain",
+   "say": [
+    "El Niño weakens the monsoon.",
+    "A positive I O D can offset this weakening effect.",
+    "Western disturbances are winter rain-bearing lows from the Mediterranean.",
+    "The westerly jet carries them east towards India."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "el",
+     "x": 100,
+     "y": 290,
+     "width": 470,
+     "height": 190,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "El Niño",
+      "fontSize": 60,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "mon",
+     "x": 725,
+     "y": 290,
+     "width": 470,
+     "height": 190,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Monsoon",
+      "fontSize": 60,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "x1",
+     "x": 580,
+     "y": 385,
+     "width": 135,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       135,
+       0
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 4,
+     "step": 0,
+     "start": {
+      "id": "el"
+     },
+     "end": {
+      "id": "mon"
+     }
+    },
+    {
+     "type": "text",
+     "id": "wk",
+     "x": 590,
+     "y": 500,
+     "text": "weakens",
+     "fontSize": 44,
+     "strokeColor": "#ff8787",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "iod",
+     "x": 1350,
+     "y": 290,
+     "width": 470,
+     "height": 190,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Positive IOD",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "x2",
+     "x": 1340,
+     "y": 385,
+     "width": 135,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -135,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 4,
+     "step": 1,
+     "start": {
+      "id": "iod"
+     },
+     "end": {
+      "id": "mon"
+     }
+    },
+    {
+     "type": "text",
+     "id": "of",
+     "x": 1170,
+     "y": 500,
+     "text": "can offset",
+     "fontSize": 44,
+     "strokeColor": "#8ce99a",
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "med",
+     "x": 100,
+     "y": 690,
+     "width": 520,
+     "height": 240,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Mediterranean",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "lc",
+     "icon": "fluent-emoji-flat:cloud-with-rain",
+     "x": 690,
+     "y": 685,
+     "width": 170,
+     "height": 170,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "wd",
+     "x": 640,
+     "y": 610,
+     "text": "Western disturbances",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "sn",
+     "icon": "fluent-emoji-flat:snowflake",
+     "x": 1180,
+     "y": 680,
+     "width": 130,
+     "height": 130,
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "ind",
+     "x": 1380,
+     "y": 690,
+     "width": 440,
+     "height": 240,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "INDIA",
+      "fontSize": 60,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "jet",
+     "x": 635,
+     "y": 880,
+     "width": 730,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       730,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 3,
+     "start": {
+      "id": "med"
+     },
+     "end": {
+      "id": "ind"
+     }
+    },
+    {
+     "type": "text",
+     "id": "jl",
+     "x": 850,
+     "y": 920,
+     "text": "Westerly jet",
+     "fontSize": 52,
+     "strokeColor": "#ffa94d",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 MONSOON AND AP",
+   "heading": "The 2026 monsoon in Andhra Pradesh",
+   "say": [
+    "In 2026, the south-west monsoon entered Andhra Pradesh through Rayalaseema.",
+    "This happened on the sixth of June, 2026.",
+    "Under El Niño, I M D expected below-normal rain for the state.",
+    "Andhra Pradesh has a coastline of about 1,053 kilometres.",
+    "It is the third longest, says the state Socio-Economic Survey 2025-26."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "sw",
+     "x": 100,
+     "y": 300,
+     "width": 440,
+     "height": 160,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "SW monsoon",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "ry",
+     "x": 800,
+     "y": 280,
+     "width": 480,
+     "height": 200,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Rayalaseema",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 555,
+     "y": 380,
+     "width": 230,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       230,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 0,
+     "start": {
+      "id": "sw"
+     },
+     "end": {
+      "id": "ry"
+     }
+    },
+    {
+     "type": "image",
+     "id": "cal",
+     "icon": "fluent-emoji-flat:spiral-calendar",
+     "x": 1400,
+     "y": 290,
+     "width": 150,
+     "height": 150,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "dt",
+     "x": 1570,
+     "y": 340,
+     "text": "6 June",
+     "fontSize": 60,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "yr",
+     "x": 1610,
+     "y": 420,
+     "text": "2026",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "rn",
+     "icon": "fluent-emoji-flat:cloud-with-rain",
+     "x": 130,
+     "y": 520,
+     "width": 170,
+     "height": 170,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "imd",
+     "x": 340,
+     "y": 540,
+     "width": 900,
+     "height": 150,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "IMD: below-normal rain",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "el",
+     "x": 1340,
+     "y": 590,
+     "text": "under El Niño",
+     "fontSize": 52,
+     "strokeColor": "#ff8787",
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "coast",
+     "x": 120,
+     "y": 840,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       180,
+       -40
+      ],
+      [
+       340,
+       20
+      ],
+      [
+       520,
+       -50
+      ],
+      [
+       700,
+       10
+      ],
+      [
+       880,
+       -30
+      ],
+      [
+       1040,
+       20
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 8,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "km",
+     "x": 330,
+     "y": 712,
+     "text": "Coastline ~1,053 km",
+     "fontSize": 56,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    },
+    {
+     "type": "line",
+     "id": "w1",
+     "x": 160,
+     "y": 930,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       100,
+       -30
+      ],
+      [
+       200,
+       0
+      ],
+      [
+       300,
+       -30
+      ],
+      [
+       400,
+       0
+      ],
+      [
+       500,
+       -30
+      ],
+      [
+       600,
+       0
+      ],
+      [
+       700,
+       -30
+      ],
+      [
+       800,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 3
+    },
+    {
+     "type": "image",
+     "id": "sh",
+     "icon": "fluent-emoji-flat:ship",
+     "x": 1010,
+     "y": 890,
+     "width": 120,
+     "height": 120,
+     "step": 3
+    },
+    {
+     "type": "ellipse",
+     "id": "third",
+     "x": 1320,
+     "y": 730,
+     "width": 480,
+     "height": 200,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 4,
+     "label": {
+      "text": "3rd longest",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "src",
+     "x": 1180,
+     "y": 960,
+     "text": "AP Socio-Economic Survey 2025-26",
+     "fontSize": 32,
+     "strokeColor": "#a5d8ff",
+     "step": 4
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 DAILY BREEZES",
+   "heading": "Sea breeze and land breeze",
+   "say": [
+    "Land and sea breezes are daily winds.",
+    "By day, land heats faster and has lower pressure.",
+    "So the sea breeze blows from the sea to the land.",
+    "By night, the land breeze blows from land to sea.",
+    "These breezes moderate temperatures along the Andhra Pradesh coast."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "dl",
+     "x": 340,
+     "y": 260,
+     "text": "DAY",
+     "fontSize": 64,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "nl",
+     "x": 1390,
+     "y": 260,
+     "text": "NIGHT",
+     "fontSize": 64,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "div",
+     "x": 960,
+     "y": 270,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       610
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "su",
+     "icon": "fluent-emoji-flat:sun",
+     "x": 100,
+     "y": 250,
+     "width": 140,
+     "height": 140,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "ld",
+     "x": 90,
+     "y": 650,
+     "width": 380,
+     "height": 200,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Hot land",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "lp",
+     "x": 80,
+     "y": 560,
+     "text": "Lower pressure",
+     "fontSize": 40,
+     "strokeColor": "#ff8787",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "sd",
+     "x": 520,
+     "y": 650,
+     "width": 380,
+     "height": 200,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Sea",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "d1",
+     "x": 710,
+     "y": 635,
+     "width": 300,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -60,
+       -150
+      ],
+      [
+       -250,
+       -150
+      ],
+      [
+       -300,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 2,
+     "start": {
+      "id": "sd"
+     },
+     "end": {
+      "id": "ld"
+     }
+    },
+    {
+     "type": "text",
+     "id": "sbz",
+     "x": 370,
+     "y": 390,
+     "text": "Sea breeze",
+     "fontSize": 52,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "mo",
+     "icon": "fluent-emoji-flat:crescent-moon",
+     "x": 1700,
+     "y": 250,
+     "width": 130,
+     "height": 130,
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "ln",
+     "x": 1020,
+     "y": 650,
+     "width": 380,
+     "height": 200,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "Land",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "sn",
+     "x": 1450,
+     "y": 650,
+     "width": 380,
+     "height": 200,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "Sea",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "n1",
+     "x": 1210,
+     "y": 635,
+     "width": 430,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       70,
+       -150
+      ],
+      [
+       360,
+       -150
+      ],
+      [
+       430,
+       0
+      ]
+     ],
+     "strokeColor": "#a5d8ff",
+     "strokeWidth": 4,
+     "step": 3,
+     "start": {
+      "id": "ln"
+     },
+     "end": {
+      "id": "sn"
+     }
+    },
+    {
+     "type": "text",
+     "id": "lbz",
+     "x": 1280,
+     "y": 390,
+     "text": "Land breeze",
+     "fontSize": 52,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "mod",
+     "x": 360,
+     "y": 905,
+     "width": 1200,
+     "height": 110,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 4,
+     "label": {
+      "text": "Moderate AP coastal temperatures",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 DAILY BREEZES",
+   "heading": "Valley and mountain winds",
+   "say": [
+    "Hills have their own daily winds.",
+    "By day, the valley breeze, also called anabatic, blows uphill.",
+    "By night, the mountain breeze, also called katabatic, blows downhill.",
+    "Cold air then collects in the valleys.",
+    "This can cause temperature inversion and frost."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "l",
+     "x": 100,
+     "y": 330,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       190,
+       0
+      ],
+      [
+       650,
+       620
+      ],
+      [
+       760,
+       620
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 5,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "r",
+     "x": 1060,
+     "y": 950,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       110,
+       0
+      ],
+      [
+       570,
+       -620
+      ],
+      [
+       760,
+       -620
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 5,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "div",
+     "x": 960,
+     "y": 270,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       550
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "su",
+     "icon": "fluent-emoji-flat:sun",
+     "x": 760,
+     "y": 260,
+     "width": 140,
+     "height": 140,
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "up",
+     "x": 750,
+     "y": 840,
+     "width": 320,
+     "height": 430,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -320,
+       -430
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "v1",
+     "x": 110,
+     "y": 700,
+     "text": "Valley breeze",
+     "fontSize": 48,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "v2",
+     "x": 110,
+     "y": 770,
+     "text": "anabatic, day",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "mo",
+     "icon": "fluent-emoji-flat:crescent-moon",
+     "x": 1040,
+     "y": 260,
+     "width": 130,
+     "height": 130,
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "dn",
+     "x": 1500,
+     "y": 360,
+     "width": 320,
+     "height": 430,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -320,
+       430
+      ]
+     ],
+     "strokeColor": "#a5d8ff",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "m1",
+     "x": 1450,
+     "y": 650,
+     "text": "Mountain breeze",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "m2",
+     "x": 1450,
+     "y": 705,
+     "text": "katabatic, night",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "cold",
+     "x": 940,
+     "y": 850,
+     "width": 240,
+     "height": 90,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "Cold air",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "iv",
+     "x": 1500,
+     "y": 880,
+     "text": "Inversion",
+     "fontSize": 48,
+     "strokeColor": "#ff8787",
+     "step": 4
+    },
+    {
+     "type": "image",
+     "id": "sn",
+     "icon": "fluent-emoji-flat:snowflake",
+     "x": 1730,
+     "y": 760,
+     "width": 100,
+     "height": 100,
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "fr",
+     "x": 1600,
+     "y": 960,
+     "text": "Frost",
+     "fontSize": 48,
+     "strokeColor": "#a5d8ff",
+     "step": 4
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "KEEP WATCH",
+   "subtitle": "Seasons turn winds, so do day and night",
+   "say": [
+    "A monsoon turns with the season, while breezes turn with day and night.",
+    "Behind both, remember how land and sea heat differently."
+   ]
+  }
+ ]
+}
