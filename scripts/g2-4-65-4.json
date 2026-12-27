@@ -1,0 +1,1874 @@
+{
+ "id": "g2-4-65-4",
+ "topic": "Patterns and Issues in Transport and Trade - Regional Imbalance, Connectivity, Logistics",
+ "title": "Logistics Programmes and Freight Corridors",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Transport and Trade",
+   "title": "LOGISTICS PROGRAMMES",
+   "subtitle": "PM GatiShakti and e-FAST India",
+   "highlight": [],
+   "say": [
+    "Picture a loaded goods truck, and the long route ahead of it.",
+    "Two programmes matter here, one for planning and one for electric freight."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 PM GATISHAKTI",
+   "heading": "A master plan is launched",
+   "say": [
+    "Mark one date: the thirteenth of October, 2021.",
+    "On that day, the PM GatiShakti National Master Plan was launched."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "cal",
+     "icon": "fluent-emoji-flat:calendar",
+     "x": 200,
+     "y": 400,
+     "width": 260,
+     "height": 260,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "date",
+     "x": 540,
+     "y": 420,
+     "width": 520,
+     "height": 220,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "13 October 2021",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 1060,
+     "y": 530,
+     "width": 180,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       180,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "date"
+     },
+     "end": {
+      "id": "nmp"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "nmp",
+     "x": 1240,
+     "y": 370,
+     "width": 560,
+     "height": 320,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "PM GatiShakti",
+      "fontSize": 54,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "sub",
+     "x": 1256,
+     "y": 730,
+     "text": "National Master Plan",
+     "fontSize": 48,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "road",
+     "x": 200,
+     "y": 880,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       400,
+       -30
+      ],
+      [
+       800,
+       20
+      ],
+      [
+       1200,
+       -20
+      ],
+      [
+       1600,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "road2",
+     "x": 200,
+     "y": 950,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       400,
+       -30
+      ],
+      [
+       800,
+       20
+      ],
+      [
+       1200,
+       -20
+      ],
+      [
+       1600,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 1
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 PM GATISHAKTI",
+   "heading": "A GIS-based planning platform",
+   "say": [
+    "It is a planning platform built on G I S, a geographic information system.",
+    "So the planning is done on digital maps.",
+    "The platform is meant for integrated planning, with the pieces seen together."
+   ],
+   "elements": [
+    {
+     "type": "diamond",
+     "id": "l3",
+     "x": 180,
+     "y": 720,
+     "width": 760,
+     "height": 220,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "diamond",
+     "id": "l2",
+     "x": 180,
+     "y": 530,
+     "width": 760,
+     "height": 220,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "diamond",
+     "id": "l1",
+     "x": 180,
+     "y": 340,
+     "width": 760,
+     "height": 220,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "gis",
+     "x": 1120,
+     "y": 300,
+     "width": 620,
+     "height": 150,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "GIS-based",
+      "fontSize": 54,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "pin",
+     "icon": "fluent-emoji-flat:round-pushpin",
+     "x": 500,
+     "y": 340,
+     "width": 170,
+     "height": 170,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "maps",
+     "x": 1120,
+     "y": 540,
+     "width": 620,
+     "height": 150,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Digital map layers",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 1430,
+     "y": 450,
+     "width": 0,
+     "height": 90,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       90
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "gis"
+     },
+     "end": {
+      "id": "maps"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "int",
+     "x": 1120,
+     "y": 780,
+     "width": 620,
+     "height": 170,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Integrated planning",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1430,
+     "y": 690,
+     "width": 0,
+     "height": 90,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       90
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "maps"
+     },
+     "end": {
+      "id": "int"
+     }
+    },
+    {
+     "type": "line",
+     "id": "v1",
+     "x": 180,
+     "y": 450,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       380
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "v2",
+     "x": 940,
+     "y": 450,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       380
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 PM GATISHAKTI",
+   "heading": "Sixteen ministries at launch",
+   "say": [
+    "At its launch, the plan brought in sixteen ministries.",
+    "All sixteen could plan on one common platform."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "hub",
+     "x": 710,
+     "y": 540,
+     "width": 500,
+     "height": 200,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "One platform",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "m0",
+     "x": 150,
+     "y": 280,
+     "width": 140,
+     "height": 120,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "1",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "m1",
+     "x": 360,
+     "y": 280,
+     "width": 140,
+     "height": 120,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "2",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "m2",
+     "x": 570,
+     "y": 280,
+     "width": 140,
+     "height": 120,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "3",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "m3",
+     "x": 780,
+     "y": 280,
+     "width": 140,
+     "height": 120,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "4",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "m4",
+     "x": 990,
+     "y": 280,
+     "width": 140,
+     "height": 120,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "5",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "m5",
+     "x": 1200,
+     "y": 280,
+     "width": 140,
+     "height": 120,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "6",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "m6",
+     "x": 1410,
+     "y": 280,
+     "width": 140,
+     "height": 120,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "7",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "m7",
+     "x": 1620,
+     "y": 280,
+     "width": 140,
+     "height": 120,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "8",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "m8",
+     "x": 150,
+     "y": 860,
+     "width": 140,
+     "height": 120,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "label": {
+      "text": "9",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "m9",
+     "x": 360,
+     "y": 860,
+     "width": 140,
+     "height": 120,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "label": {
+      "text": "10",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "m10",
+     "x": 570,
+     "y": 860,
+     "width": 140,
+     "height": 120,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "label": {
+      "text": "11",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "m11",
+     "x": 780,
+     "y": 860,
+     "width": 140,
+     "height": 120,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "label": {
+      "text": "12",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "m12",
+     "x": 990,
+     "y": 860,
+     "width": 140,
+     "height": 120,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "label": {
+      "text": "13",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "m13",
+     "x": 1200,
+     "y": 860,
+     "width": 140,
+     "height": 120,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "label": {
+      "text": "14",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "m14",
+     "x": 1410,
+     "y": 860,
+     "width": 140,
+     "height": 120,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "label": {
+      "text": "15",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "m15",
+     "x": 1620,
+     "y": 860,
+     "width": 140,
+     "height": 120,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "label": {
+      "text": "16",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "t1",
+     "x": 430,
+     "y": 405,
+     "width": 330,
+     "height": 130,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       330,
+       130
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "m1"
+     },
+     "end": {
+      "id": "hub"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "u1",
+     "x": 430,
+     "y": 855,
+     "width": 330,
+     "height": 110,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       330,
+       -110
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "m9"
+     },
+     "end": {
+      "id": "hub"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "t3",
+     "x": 850,
+     "y": 405,
+     "width": 43,
+     "height": 130,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       43,
+       130
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "m3"
+     },
+     "end": {
+      "id": "hub"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "u3",
+     "x": 850,
+     "y": 855,
+     "width": 43,
+     "height": 110,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       43,
+       -110
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "m11"
+     },
+     "end": {
+      "id": "hub"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "t4",
+     "x": 1060,
+     "y": 405,
+     "width": 34,
+     "height": 130,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -34,
+       130
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "m4"
+     },
+     "end": {
+      "id": "hub"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "u4",
+     "x": 1060,
+     "y": 855,
+     "width": 34,
+     "height": 110,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -34,
+       -110
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "m12"
+     },
+     "end": {
+      "id": "hub"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "t6",
+     "x": 1480,
+     "y": 405,
+     "width": 321,
+     "height": 130,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -321,
+       130
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "m6"
+     },
+     "end": {
+      "id": "hub"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "u6",
+     "x": 1480,
+     "y": 855,
+     "width": 321,
+     "height": 110,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -321,
+       -110
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "m14"
+     },
+     "end": {
+      "id": "hub"
+     }
+    },
+    {
+     "type": "text",
+     "id": "big",
+     "x": 144,
+     "y": 600,
+     "text": "16 ministries",
+     "fontSize": 52,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "big2",
+     "x": 1441,
+     "y": 600,
+     "text": "at launch",
+     "fontSize": 52,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 PM GATISHAKTI",
+   "heading": "From 16 to 23",
+   "say": [
+    "So remember sixteen ministries as the number at launch.",
+    "In its Empowered Group of Secretaries, or E G o S, the number is now twenty-three."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "l16",
+     "x": 150,
+     "y": 420,
+     "width": 480,
+     "height": 330,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "16",
+      "fontSize": 150,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "c16",
+     "x": 170,
+     "y": 780,
+     "text": "ministries at launch",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "arrow",
+     "id": "grow",
+     "x": 650,
+     "y": 585,
+     "width": 300,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       300,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "l16"
+     },
+     "end": {
+      "id": "n23"
+     }
+    },
+    {
+     "type": "text",
+     "id": "now",
+     "x": 764,
+     "y": 520,
+     "text": "now",
+     "fontSize": 44,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "n23",
+     "x": 970,
+     "y": 420,
+     "width": 480,
+     "height": 330,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "23",
+      "fontSize": 150,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "c23",
+     "x": 1067,
+     "y": 780,
+     "text": "the count now",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "egos",
+     "x": 420,
+     "y": 900,
+     "width": 1080,
+     "height": 110,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Empowered Group of Secretaries (EGoS)",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "bld",
+     "icon": "fluent-emoji-flat:classical-building",
+     "x": 1550,
+     "y": 460,
+     "width": 240,
+     "height": 240,
+     "step": 1
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 E-FAST INDIA",
+   "heading": "What does e-FAST stand for?",
+   "say": [
+    "Now picture a goods truck that runs on electricity.",
+    "That brings us to the second programme, e-FAST India.",
+    "The letters stand for Electric Freight Accelerator.",
+    "The full name ends with the words, for Sustainable Transport."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "truck",
+     "icon": "fluent-emoji-flat:delivery-truck",
+     "x": 330,
+     "y": 290,
+     "width": 260,
+     "height": 260,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "plug",
+     "icon": "fluent-emoji-flat:electric-plug",
+     "x": 680,
+     "y": 320,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "rd",
+     "x": 150,
+     "y": 560,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       860,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "ef",
+     "x": 1100,
+     "y": 330,
+     "width": 640,
+     "height": 210,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "e-FAST India",
+      "fontSize": 64,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "Electric",
+     "x": 150,
+     "y": 650,
+     "width": 390,
+     "height": 150,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Electric",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "Freight",
+     "x": 580,
+     "y": 650,
+     "width": 390,
+     "height": 150,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Freight",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "Accelerator",
+     "x": 1010,
+     "y": 650,
+     "width": 390,
+     "height": 150,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Accelerator",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "sus",
+     "x": 430,
+     "y": 860,
+     "width": 1060,
+     "height": 140,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "for Sustainable Transport",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "leaf",
+     "icon": "fluent-emoji-flat:herb",
+     "x": 1550,
+     "y": 800,
+     "width": 200,
+     "height": 200,
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 E-FAST INDIA",
+   "heading": "India's first e-freight platform",
+   "say": [
+    "It is India's first National Electric Freight Platform.",
+    "NITI Aayog set it up together with W R I India.",
+    "It dates to September, 2022."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "plat",
+     "x": 460,
+     "y": 290,
+     "width": 1000,
+     "height": 220,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "National Electric Freight Platform",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "first",
+     "x": 774,
+     "y": 540,
+     "text": "India's first",
+     "fontSize": 52,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "niti",
+     "x": 150,
+     "y": 660,
+     "width": 560,
+     "height": 170,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "NITI Aayog",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "wri",
+     "x": 1210,
+     "y": 660,
+     "width": 560,
+     "height": 170,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "WRI India",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 430,
+     "y": 655,
+     "width": 190,
+     "height": 140,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       190,
+       -140
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "niti"
+     },
+     "end": {
+      "id": "plat"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1490,
+     "y": 655,
+     "width": 190,
+     "height": 140,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -190,
+       -140
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "wri"
+     },
+     "end": {
+      "id": "plat"
+     }
+    },
+    {
+     "type": "text",
+     "id": "with",
+     "x": 872,
+     "y": 720,
+     "text": "together",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "cal",
+     "icon": "fluent-emoji-flat:spiral-calendar",
+     "x": 610,
+     "y": 840,
+     "width": 160,
+     "height": 160,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "sep",
+     "x": 810,
+     "y": 860,
+     "width": 520,
+     "height": 130,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "September 2022",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 E-FAST INDIA",
+   "heading": "Two programmes on one timeline",
+   "say": [
+    "Put the two side by side on a timeline.",
+    "October 2021 gave us PM GatiShakti, for integrated planning.",
+    "September 2022 gave us e-FAST India, for electric freight."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "r1",
+     "x": 100,
+     "y": 640,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1720,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 5,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "r2",
+     "x": 100,
+     "y": 700,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1720,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 5,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "d0",
+     "x": 160,
+     "y": 670,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       90,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "d1",
+     "x": 350,
+     "y": 670,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       90,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "d2",
+     "x": 540,
+     "y": 670,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       90,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "d3",
+     "x": 730,
+     "y": 670,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       90,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "d4",
+     "x": 920,
+     "y": 670,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       90,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "d5",
+     "x": 1110,
+     "y": 670,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       90,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "d6",
+     "x": 1300,
+     "y": 670,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       90,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "d7",
+     "x": 1490,
+     "y": 670,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       90,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "d8",
+     "x": 1680,
+     "y": 670,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       90,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "p1",
+     "x": 470,
+     "y": 610,
+     "width": 120,
+     "height": 120,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "d21",
+     "x": 372,
+     "y": 770,
+     "text": "October 2021",
+     "fontSize": 48,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "g",
+     "x": 230,
+     "y": 300,
+     "width": 600,
+     "height": 200,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "PM GatiShakti",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 530,
+     "y": 605,
+     "width": 0,
+     "height": 100,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -100
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "p1"
+     },
+     "end": {
+      "id": "g"
+     }
+    },
+    {
+     "type": "text",
+     "id": "gd",
+     "x": 300,
+     "y": 870,
+     "text": "Integrated planning",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "p2",
+     "x": 1330,
+     "y": 610,
+     "width": 120,
+     "height": 120,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "d22",
+     "x": 1205,
+     "y": 770,
+     "text": "September 2022",
+     "fontSize": 48,
+     "strokeColor": "#8ce99a",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "e",
+     "x": 1090,
+     "y": 300,
+     "width": 600,
+     "height": 200,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "e-FAST India",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1390,
+     "y": 605,
+     "width": 0,
+     "height": 100,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -100
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "p2"
+     },
+     "end": {
+      "id": "e"
+     }
+    },
+    {
+     "type": "text",
+     "id": "ed",
+     "x": 1196,
+     "y": 870,
+     "text": "Electric freight",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "PLAN, ELECTRIFY",
+   "subtitle": "GatiShakti plans, e-FAST powers freight",
+   "say": [
+    "One programme helps India plan together, on a shared map.",
+    "The other pushes freight towards electricity and sustainability.",
+    "Hold on to the two dates, and the two numbers, sixteen and twenty-three."
+   ]
+  }
+ ]
+}
