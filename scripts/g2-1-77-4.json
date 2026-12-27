@@ -1,0 +1,1616 @@
+{
+ "id": "g2-1-77-4",
+ "topic": "Sufism - Doctrines, Khanqah, Sama; Silsilas - Chishti, Suhrawardi, Qadiri, Naqshbandi",
+ "title": "Music – Sama, Qawwali and the Classical Streams",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Indian History",
+   "title": "MUSIC OF THE SUFIS",
+   "subtitle": "Sama, Qawwali and the classical streams",
+   "highlight": [],
+   "say": [
+    "Picture a Sufi assembly, gathered together to listen to song.",
+    "This is where our story of music begins."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 SAMA AND QAWWALI",
+   "heading": "Sufi assemblies of music",
+   "say": [
+    "Sama and Qawwali belonged to the assemblies of the Chishti order.",
+    "The Suhrawardi order had these musical assemblies too.",
+    "Amir Khusrau introduced a form called the Qaul."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "hub",
+     "x": 660,
+     "y": 330,
+     "width": 600,
+     "height": 240,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "Sama / Qawwali",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "notes",
+     "icon": "fluent-emoji-flat:musical-notes",
+     "x": 300,
+     "y": 270,
+     "width": 150,
+     "height": 150,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "chi",
+     "x": 120,
+     "y": 450,
+     "width": 420,
+     "height": 150,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Chishti",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 545,
+     "y": 510,
+     "width": 150,
+     "height": 40,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       150,
+       -40
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 0,
+     "start": {
+      "id": "chi"
+     },
+     "end": {
+      "id": "hub"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "suh",
+     "x": 1380,
+     "y": 450,
+     "width": 420,
+     "height": 150,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Suhrawardi",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1375,
+     "y": 510,
+     "width": 150,
+     "height": 40,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -150,
+       -40
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "suh"
+     },
+     "end": {
+      "id": "hub"
+     }
+    },
+    {
+     "type": "image",
+     "id": "drum",
+     "icon": "fluent-emoji-flat:drum",
+     "x": 1480,
+     "y": 270,
+     "width": 150,
+     "height": 150,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "khu",
+     "x": 240,
+     "y": 780,
+     "width": 520,
+     "height": 160,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Amir Khusrau",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a3",
+     "x": 770,
+     "y": 860,
+     "width": 360,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       360,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "khu"
+     },
+     "end": {
+      "id": "qaul"
+     }
+    },
+    {
+     "type": "text",
+     "id": "intro",
+     "x": 851,
+     "y": 795,
+     "text": "introduced",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "diamond",
+     "id": "qaul",
+     "x": 1140,
+     "y": 720,
+     "width": 480,
+     "height": 280,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "label": {
+      "text": "Qaul",
+      "fontSize": 64,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "mic",
+     "icon": "fluent-emoji-flat:microphone",
+     "x": 1670,
+     "y": 800,
+     "width": 140,
+     "height": 140,
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 SAMA AND QAWWALI",
+   "heading": "Two views on Sama",
+   "say": [
+    "Not every Sufi order felt the same way about this music.",
+    "The early Chishtis were fond of Sama.",
+    "The Naqshbandis, however, opposed it."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "mid",
+     "x": 760,
+     "y": 270,
+     "width": 400,
+     "height": 130,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "Sama",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "n0",
+     "icon": "fluent-emoji-flat:musical-note",
+     "x": 600,
+     "y": 270,
+     "width": 120,
+     "height": 120,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "n1",
+     "icon": "fluent-emoji-flat:musical-score",
+     "x": 1200,
+     "y": 270,
+     "width": 120,
+     "height": 120,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "lp",
+     "x": 140,
+     "y": 480,
+     "width": 740,
+     "height": 520,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "lh",
+     "x": 294,
+     "y": 520,
+     "text": "Early Chishtis",
+     "fontSize": 56,
+     "strokeColor": "#8ce99a",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "ln",
+     "icon": "fluent-emoji-flat:musical-notes",
+     "x": 390,
+     "y": 640,
+     "width": 240,
+     "height": 240,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "lt",
+     "x": 260,
+     "y": 900,
+     "width": 500,
+     "height": 80,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Fond of Sama",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "al",
+     "x": 755,
+     "y": 370,
+     "width": 200,
+     "height": 100,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -200,
+       100
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "mid"
+     },
+     "end": {
+      "id": "lp"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "rp",
+     "x": 1040,
+     "y": 480,
+     "width": 740,
+     "height": 520,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "rh",
+     "x": 1241,
+     "y": 520,
+     "text": "Naqshbandis",
+     "fontSize": 56,
+     "strokeColor": "#ff8787",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "rn",
+     "icon": "fluent-emoji-flat:musical-notes",
+     "x": 1290,
+     "y": 640,
+     "width": 240,
+     "height": 240,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "x1",
+     "x": 1270,
+     "y": 630,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       280,
+       260
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 8,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "x2",
+     "x": 1550,
+     "y": 630,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -280,
+       260
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 8,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "rt",
+     "x": 1160,
+     "y": 900,
+     "width": 500,
+     "height": 80,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Opposed Sama",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "ar",
+     "x": 1165,
+     "y": 370,
+     "width": 200,
+     "height": 100,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       200,
+       100
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "mid"
+     },
+     "end": {
+      "id": "rp"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 INTO PERSIAN",
+   "heading": "From Sanskrit to Persian",
+   "say": [
+    "Music also travelled through books.",
+    "Rulers took an interest, and many Sanskrit music works were translated into Persian.",
+    "One example is the Ghunyat ul Munya, dated thirteen seventy five.",
+    "Another is the Lahjat i Sikandar Shahi, linked to Sikandar Lodi."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "bk",
+     "icon": "fluent-emoji-flat:books",
+     "x": 330,
+     "y": 270,
+     "width": 180,
+     "height": 180,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "san",
+     "x": 150,
+     "y": 480,
+     "width": 540,
+     "height": 160,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Sanskrit music works",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "cr",
+     "icon": "fluent-emoji-flat:crown",
+     "x": 870,
+     "y": 270,
+     "width": 180,
+     "height": 180,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "ri",
+     "x": 802,
+     "y": 470,
+     "text": "Rulers' interest",
+     "fontSize": 36,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "tr",
+     "x": 700,
+     "y": 560,
+     "width": 520,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       520,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "san"
+     },
+     "end": {
+      "id": "per"
+     }
+    },
+    {
+     "type": "text",
+     "id": "tl",
+     "x": 861,
+     "y": 585,
+     "text": "translated",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "per",
+     "x": 1230,
+     "y": 480,
+     "width": 540,
+     "height": 160,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Persian",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "sc0",
+     "icon": "fluent-emoji-flat:scroll",
+     "x": 1410,
+     "y": 270,
+     "width": 180,
+     "height": 180,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "g",
+     "x": 150,
+     "y": 760,
+     "width": 740,
+     "height": 220,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "g1",
+     "x": 309,
+     "y": 800,
+     "text": "Ghunyat-ul-Munya",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "g2",
+     "x": 458,
+     "y": 890,
+     "text": "1375",
+     "fontSize": 56,
+     "strokeColor": "#8ce99a",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "s",
+     "x": 1030,
+     "y": 760,
+     "width": 740,
+     "height": 220,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "s1",
+     "x": 1096,
+     "y": 800,
+     "text": "Lahjat-i-Sikandar Shahi",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "s2",
+     "x": 1228,
+     "y": 895,
+     "text": "Sikandar Lodi",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 TWO STREAMS",
+   "heading": "The Hindustani stream",
+   "say": [
+    "Now compare the two classical streams, beginning with Hindustani music.",
+    "It was shaped largely by Arabo-Persian music.",
+    "Muslim rulers and Sufis brought that music with them."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "hin",
+     "x": 1250,
+     "y": 500,
+     "width": 560,
+     "height": 260,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "Hindustani",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "sit",
+     "icon": "fluent-emoji-flat:musical-keyboard",
+     "x": 1430,
+     "y": 800,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "ap",
+     "x": 580,
+     "y": 550,
+     "width": 500,
+     "height": 160,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Arabo-Persian",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "m",
+     "x": 1090,
+     "y": 630,
+     "width": 150,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       150,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "ap"
+     },
+     "end": {
+      "id": "hin"
+     }
+    },
+    {
+     "type": "line",
+     "id": "w1",
+     "x": 600,
+     "y": 765,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       80,
+       -20
+      ],
+      [
+       160,
+       0
+      ],
+      [
+       240,
+       -20
+      ],
+      [
+       320,
+       0
+      ],
+      [
+       400,
+       -20
+      ],
+      [
+       470,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "w2",
+     "x": 630,
+     "y": 805,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       80,
+       -20
+      ],
+      [
+       160,
+       0
+      ],
+      [
+       240,
+       -20
+      ],
+      [
+       320,
+       0
+      ],
+      [
+       400,
+       -20
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "sh",
+     "x": 662,
+     "y": 480,
+     "text": "shaped largely by",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "mr",
+     "x": 100,
+     "y": 340,
+     "width": 420,
+     "height": 150,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Muslim rulers",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "su",
+     "x": 100,
+     "y": 790,
+     "width": 420,
+     "height": 150,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Sufis",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "c2",
+     "icon": "fluent-emoji-flat:crown",
+     "x": 580,
+     "y": 300,
+     "width": 130,
+     "height": 130,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "m2",
+     "icon": "fluent-emoji-flat:mosque",
+     "x": 580,
+     "y": 850,
+     "width": 150,
+     "height": 150,
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "b1",
+     "x": 430,
+     "y": 500,
+     "width": 140,
+     "height": 100,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       140,
+       100
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "mr"
+     },
+     "end": {
+      "id": "ap"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "b2",
+     "x": 430,
+     "y": 780,
+     "width": 140,
+     "height": 100,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       140,
+       -100
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "su"
+     },
+     "end": {
+      "id": "ap"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 TWO STREAMS",
+   "heading": "The Carnatic stream",
+   "say": [
+    "Carnatic music took a different path.",
+    "It stayed tied to the Bhakti of the temple.",
+    "Telugu composers are a part of this stream."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "car",
+     "x": 760,
+     "y": 300,
+     "width": 500,
+     "height": 190,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "Carnatic",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "cn",
+     "icon": "fluent-emoji-flat:musical-notes",
+     "x": 580,
+     "y": 280,
+     "width": 140,
+     "height": 140,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "base",
+     "x": 160,
+     "y": 940,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       520,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "t1",
+     "x": 210,
+     "y": 940,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -170
+      ],
+      [
+       420,
+       -170
+      ],
+      [
+       420,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "t2",
+     "x": 250,
+     "y": 770,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       40,
+       -110
+      ],
+      [
+       300,
+       -110
+      ],
+      [
+       340,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "t3",
+     "x": 310,
+     "y": 660,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       40,
+       -100
+      ],
+      [
+       140,
+       -100
+      ],
+      [
+       180,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "t4",
+     "x": 370,
+     "y": 560,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       30,
+       -70
+      ],
+      [
+       60,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "door",
+     "x": 370,
+     "y": 940,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -100
+      ],
+      [
+       100,
+       -100
+      ],
+      [
+       100,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "tm",
+     "icon": "fluent-emoji-flat:hindu-temple",
+     "x": 760,
+     "y": 760,
+     "width": 180,
+     "height": 180,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "bh",
+     "x": 720,
+     "y": 590,
+     "width": 500,
+     "height": 130,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Temple Bhakti",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "c1",
+     "x": 1000,
+     "y": 500,
+     "width": 10,
+     "height": 80,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -10,
+       80
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "car"
+     },
+     "end": {
+      "id": "bh"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "tel",
+     "x": 1330,
+     "y": 590,
+     "width": 480,
+     "height": 130,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Telugu composers",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "c2",
+     "x": 1210,
+     "y": 460,
+     "width": 230,
+     "height": 120,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       230,
+       120
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "car"
+     },
+     "end": {
+      "id": "tel"
+     }
+    },
+    {
+     "type": "image",
+     "id": "mic2",
+     "icon": "fluent-emoji-flat:studio-microphone",
+     "x": 1470,
+     "y": 770,
+     "width": 200,
+     "height": 200,
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 MUSICIANS",
+   "heading": "A timeline of musicians",
+   "say": [
+    "Three musicians help us place this story in time.",
+    "Amir Khusrau lived from twelve fifty-three to thirteen twenty-five.",
+    "Tansen, from about fifteen hundred to fifteen eighty-nine, belonged to Akbar's court.",
+    "Thyagaraja lived from seventeen sixty-seven to eighteen forty-seven."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "road",
+     "x": 100,
+     "y": 640,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1720,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 6,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "hg",
+     "icon": "fluent-emoji-flat:hourglass-not-done",
+     "x": 890,
+     "y": 290,
+     "width": 140,
+     "height": 140,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "cap",
+     "x": 707,
+     "y": 460,
+     "text": "Three musicians in time",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "akbar",
+     "x": 200,
+     "y": 615,
+     "width": 184,
+     "height": 50,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "ak",
+     "x": 100,
+     "y": 290,
+     "width": 480,
+     "height": 230,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "akn",
+     "x": 182,
+     "y": 320,
+     "text": "Amir Khusrau",
+     "fontSize": 48,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "aky",
+     "x": 207,
+     "y": 395,
+     "text": "1253 – 1325",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "akl",
+     "x": 292,
+     "y": 520,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       95
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "tsbar",
+     "x": 832,
+     "y": 615,
+     "width": 228,
+     "height": 50,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "ts",
+     "x": 705,
+     "y": 760,
+     "width": 480,
+     "height": 250,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "tsn",
+     "x": 866,
+     "y": 790,
+     "text": "Tansen",
+     "fontSize": 48,
+     "strokeColor": "#8ce99a",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "tsy",
+     "x": 776,
+     "y": 865,
+     "text": "c. 1500 – 1589",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "tse",
+     "x": 816,
+     "y": 935,
+     "text": "Akbar's court",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "tsl",
+     "x": 946,
+     "y": 665,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       95
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "thbar",
+     "x": 1515,
+     "y": 615,
+     "width": 205,
+     "height": 50,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "th",
+     "x": 1340,
+     "y": 290,
+     "width": 480,
+     "height": 230,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "thn",
+     "x": 1448,
+     "y": 320,
+     "text": "Thyagaraja",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "thy",
+     "x": 1447,
+     "y": 395,
+     "text": "1767 – 1847",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "line",
+     "id": "thl",
+     "x": 1617,
+     "y": 520,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       95
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "MANY STREAMS",
+   "subtitle": "Sufi song, Persian books, temple Bhakti",
+   "say": [
+    "So the music of India carries many histories within it.",
+    "Sufi assemblies, Persian translations and temple devotion each have a place in them.",
+    "Listen closely, and you may hear more than one past."
+   ]
+  }
+ ]
+}
