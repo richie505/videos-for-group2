@@ -1,0 +1,1493 @@
+{
+ "id": "g2-4-34-7",
+ "topic": "Rainfall Distribution, Variability, El Nino, Drought and Flood-prone Areas",
+ "title": "Indian Ocean Dipole (IOD) and Madden-Julian Oscillation (MJO)",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Geography",
+   "title": "IOD AND MJO",
+   "subtitle": "Two Indian Ocean drivers of our monsoon",
+   "highlight": [],
+   "say": [
+    "In 1997, a Super El Nino arrived, yet India was saved from drought.",
+    "The answer lay much closer to home, in the Indian Ocean."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 THE DIPOLE",
+   "heading": "The Indian Ocean Dipole",
+   "say": [
+    "The Indian Ocean Dipole, or IOD, is also called the Indian Nino.",
+    "It is a difference in sea surface temperature between two poles of the tropical Indian Ocean.",
+    "The western pole lies in the Arabian Sea, off Africa.",
+    "The eastern pole lies to the south of Indonesia."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:water-wave",
+     "x": 420,
+     "y": 270,
+     "width": 150,
+     "height": 150,
+     "step": 0,
+     "id": "e1"
+    },
+    {
+     "type": "text",
+     "x": 610,
+     "y": 295,
+     "text": "IOD = \"Indian Nino\"",
+     "fontSize": 60,
+     "strokeColor": "#ffd43b",
+     "step": 0,
+     "id": "e2"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:water-wave",
+     "x": 1340,
+     "y": 270,
+     "width": 150,
+     "height": 150,
+     "step": 0,
+     "id": "e3"
+    },
+    {
+     "type": "text",
+     "x": 690,
+     "y": 390,
+     "text": "Tropical Indian Ocean",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 0,
+     "id": "e4"
+    },
+    {
+     "type": "line",
+     "x": 90,
+     "y": 480,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       140,
+       60
+      ],
+      [
+       210,
+       170
+      ],
+      [
+       160,
+       280
+      ],
+      [
+       50,
+       400
+      ],
+      [
+       0,
+       420
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 4,
+     "step": 2,
+     "id": "e5"
+    },
+    {
+     "type": "text",
+     "x": 100,
+     "y": 930,
+     "text": "Africa",
+     "fontSize": 44,
+     "strokeColor": "#8ce99a",
+     "step": 2,
+     "id": "e6"
+    },
+    {
+     "type": "line",
+     "x": 760,
+     "y": 470,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       110,
+       50
+      ],
+      [
+       200,
+       210
+      ],
+      [
+       290,
+       50
+      ],
+      [
+       400,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 4,
+     "step": 1,
+     "id": "e7"
+    },
+    {
+     "type": "text",
+     "x": 900,
+     "y": 480,
+     "text": "India",
+     "fontSize": 40,
+     "strokeColor": "#8ce99a",
+     "step": 1,
+     "id": "e8"
+    },
+    {
+     "type": "ellipse",
+     "x": 350,
+     "y": 580,
+     "width": 470,
+     "height": 290,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Western pole",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e9"
+    },
+    {
+     "type": "ellipse",
+     "x": 1110,
+     "y": 580,
+     "width": 470,
+     "height": 290,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "Eastern pole",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e10"
+    },
+    {
+     "type": "arrow",
+     "x": 840,
+     "y": 725,
+     "width": 250,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       250,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "e9"
+     },
+     "end": {
+      "id": "e10"
+     },
+     "id": "e11"
+    },
+    {
+     "type": "text",
+     "x": 830,
+     "y": 760,
+     "text": "SST difference",
+     "fontSize": 32,
+     "strokeColor": "#ffd43b",
+     "step": 1,
+     "id": "e12"
+    },
+    {
+     "type": "text",
+     "x": 400,
+     "y": 900,
+     "text": "Arabian Sea, off Africa",
+     "fontSize": 38,
+     "strokeColor": "#f1f3f5",
+     "step": 2,
+     "id": "e13"
+    },
+    {
+     "type": "text",
+     "x": 1140,
+     "y": 900,
+     "text": "South of Indonesia",
+     "fontSize": 38,
+     "strokeColor": "#f1f3f5",
+     "step": 3,
+     "id": "e14"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:desert-island",
+     "x": 1650,
+     "y": 640,
+     "width": 170,
+     "height": 170,
+     "step": 3,
+     "id": "e15"
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 IOD AND EL NINO",
+   "heading": "A separate mode that still interacts",
+   "say": [
+    "The IOD is a separate Indian Ocean mode that runs independently of ENSO.",
+    "Yet the two interact, and positive IOD events often develop in El Nino years.",
+    "So an IOD can influence how El Nino affects our monsoon."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "x": 140,
+     "y": 330,
+     "width": 480,
+     "height": 260,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "ENSO",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e1"
+    },
+    {
+     "type": "ellipse",
+     "x": 1300,
+     "y": 330,
+     "width": 480,
+     "height": 260,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "IOD",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e2"
+    },
+    {
+     "type": "text",
+     "x": 230,
+     "y": 620,
+     "text": "Pacific Ocean cycle",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 0,
+     "id": "e3"
+    },
+    {
+     "type": "text",
+     "x": 1370,
+     "y": 620,
+     "text": "Indian Ocean mode",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 0,
+     "id": "e4"
+    },
+    {
+     "type": "text",
+     "x": 775,
+     "y": 300,
+     "text": "Runs independently",
+     "fontSize": 40,
+     "strokeColor": "#ffd43b",
+     "step": 0,
+     "id": "e5"
+    },
+    {
+     "type": "arrow",
+     "x": 640,
+     "y": 460,
+     "width": 640,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       640,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "e1"
+     },
+     "end": {
+      "id": "e2"
+     },
+     "id": "e6"
+    },
+    {
+     "type": "text",
+     "x": 840,
+     "y": 400,
+     "text": "but interacts",
+     "fontSize": 38,
+     "strokeColor": "#ffd43b",
+     "step": 1,
+     "id": "e7"
+    },
+    {
+     "type": "text",
+     "x": 624,
+     "y": 500,
+     "text": "Positive IOD often in El Nino years",
+     "fontSize": 32,
+     "strokeColor": "#f1f3f5",
+     "step": 1,
+     "id": "e8"
+    },
+    {
+     "type": "rectangle",
+     "x": 660,
+     "y": 790,
+     "width": 600,
+     "height": 180,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Indian monsoon",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e9"
+    },
+    {
+     "type": "arrow",
+     "x": 380,
+     "y": 660,
+     "width": 310,
+     "height": 200,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       310,
+       200
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "e1"
+     },
+     "end": {
+      "id": "e9"
+     },
+     "id": "e10"
+    },
+    {
+     "type": "arrow",
+     "x": 1540,
+     "y": 660,
+     "width": 310,
+     "height": 200,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -310,
+       200
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "e2"
+     },
+     "end": {
+      "id": "e9"
+     },
+     "id": "e11"
+    },
+    {
+     "type": "text",
+     "x": 100,
+     "y": 830,
+     "text": "El Nino impact",
+     "fontSize": 40,
+     "strokeColor": "#ffa94d",
+     "step": 2,
+     "id": "e12"
+    },
+    {
+     "type": "text",
+     "x": 1330,
+     "y": 830,
+     "text": "IOD can influence it",
+     "fontSize": 40,
+     "strokeColor": "#74c0fc",
+     "step": 2,
+     "id": "e13"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:cloud-with-rain",
+     "x": 890,
+     "y": 610,
+     "width": 160,
+     "height": 160,
+     "step": 2,
+     "id": "e14"
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 IOD AND EL NINO",
+   "heading": "1997: the year the ocean helped",
+   "say": [
+    "In 1997, there was a Super El Nino.",
+    "But a strong positive IOD developed in the Indian Ocean.",
+    "It saved India from drought."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "x": 850,
+     "y": 265,
+     "text": "1997",
+     "fontSize": 90,
+     "strokeColor": "#ffd43b",
+     "step": 0,
+     "id": "e1"
+    },
+    {
+     "type": "rectangle",
+     "x": 130,
+     "y": 440,
+     "width": 520,
+     "height": 240,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Super El Nino",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e2"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:sun",
+     "x": 300,
+     "y": 720,
+     "width": 180,
+     "height": 180,
+     "step": 0,
+     "id": "e3"
+    },
+    {
+     "type": "text",
+     "x": 220,
+     "y": 930,
+     "text": "Drought threat",
+     "fontSize": 40,
+     "strokeColor": "#ff8787",
+     "step": 0,
+     "id": "e4"
+    },
+    {
+     "type": "rectangle",
+     "x": 1270,
+     "y": 440,
+     "width": 520,
+     "height": 240,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Positive IOD",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e5"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:water-wave",
+     "x": 1440,
+     "y": 720,
+     "width": 180,
+     "height": 180,
+     "step": 1,
+     "id": "e6"
+    },
+    {
+     "type": "text",
+     "x": 1370,
+     "y": 930,
+     "text": "Strong event",
+     "fontSize": 40,
+     "strokeColor": "#74c0fc",
+     "step": 1,
+     "id": "e7"
+    },
+    {
+     "type": "ellipse",
+     "x": 720,
+     "y": 520,
+     "width": 480,
+     "height": 260,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "India",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e8"
+    },
+    {
+     "type": "arrow",
+     "x": 665,
+     "y": 575,
+     "width": 50,
+     "height": 30,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       50,
+       30
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 0,
+     "id": "e9"
+    },
+    {
+     "type": "arrow",
+     "x": 1255,
+     "y": 575,
+     "width": 50,
+     "height": 30,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -50,
+       30
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 1,
+     "id": "e10"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:shield",
+     "x": 870,
+     "y": 805,
+     "width": 170,
+     "height": 170,
+     "step": 2,
+     "id": "e11"
+    },
+    {
+     "type": "text",
+     "x": 786,
+     "y": 985,
+     "text": "Saved from drought",
+     "fontSize": 34,
+     "strokeColor": "#8ce99a",
+     "step": 2,
+     "id": "e12"
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 TWO PHASES",
+   "heading": "Positive phase",
+   "say": [
+    "In a positive phase, the western Arabian Sea is warmer.",
+    "The eastern side, south of Indonesia, is cooler and dry.",
+    "India then gets more monsoon rain, which can offset El Nino.",
+    "This happened in 1983, 1994 and 1997.",
+    "A positive phase also brings more Arabian Sea cyclones."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "x": 110,
+     "y": 420,
+     "width": 460,
+     "height": 280,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "West: warmer",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e1"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:thermometer",
+     "x": 270,
+     "y": 260,
+     "width": 140,
+     "height": 140,
+     "step": 0,
+     "id": "e2"
+    },
+    {
+     "type": "text",
+     "x": 190,
+     "y": 720,
+     "text": "Arabian Sea",
+     "fontSize": 40,
+     "strokeColor": "#ffa94d",
+     "step": 0,
+     "id": "e3"
+    },
+    {
+     "type": "ellipse",
+     "x": 1350,
+     "y": 420,
+     "width": 460,
+     "height": 280,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "East: cooler",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e4"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:desert",
+     "x": 1510,
+     "y": 260,
+     "width": 140,
+     "height": 140,
+     "step": 1,
+     "id": "e5"
+    },
+    {
+     "type": "text",
+     "x": 1300,
+     "y": 720,
+     "text": "South of Indonesia, dry",
+     "fontSize": 36,
+     "strokeColor": "#74c0fc",
+     "step": 1,
+     "id": "e6"
+    },
+    {
+     "type": "rectangle",
+     "x": 720,
+     "y": 380,
+     "width": 480,
+     "height": 200,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "India: more rain",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e7"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:cloud-with-rain",
+     "x": 885,
+     "y": 252,
+     "width": 120,
+     "height": 120,
+     "step": 2,
+     "id": "e8"
+    },
+    {
+     "type": "arrow",
+     "x": 580,
+     "y": 520,
+     "width": 130,
+     "height": 30,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       130,
+       -30
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "e1"
+     },
+     "end": {
+      "id": "e7"
+     },
+     "id": "e9"
+    },
+    {
+     "type": "text",
+     "x": 760,
+     "y": 610,
+     "text": "Can offset El Nino",
+     "fontSize": 40,
+     "strokeColor": "#ffd43b",
+     "step": 2,
+     "id": "e10"
+    },
+    {
+     "type": "line",
+     "x": 560,
+     "y": 840,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       860,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 4,
+     "step": 3,
+     "id": "e11"
+    },
+    {
+     "type": "ellipse",
+     "x": 640,
+     "y": 780,
+     "width": 200,
+     "height": 120,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "1983",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e12"
+    },
+    {
+     "type": "ellipse",
+     "x": 910,
+     "y": 780,
+     "width": 200,
+     "height": 120,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "1994",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e13"
+    },
+    {
+     "type": "ellipse",
+     "x": 1180,
+     "y": 780,
+     "width": 200,
+     "height": 120,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "1997",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e14"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:cyclone",
+     "x": 120,
+     "y": 800,
+     "width": 150,
+     "height": 150,
+     "step": 4,
+     "id": "e15"
+    },
+    {
+     "type": "text",
+     "x": 120,
+     "y": 975,
+     "text": "More Arabian Sea cyclones",
+     "fontSize": 38,
+     "strokeColor": "#ff8787",
+     "step": 4,
+     "id": "e16"
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 TWO PHASES",
+   "heading": "Negative phase",
+   "say": [
+    "A negative phase is the reverse.",
+    "The western side is cooler.",
+    "The eastern side is warmer and rainy.",
+    "India gets reduced rainfall.",
+    "There are also more cyclones in the Bay of Bengal."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "x": 700,
+     "y": 270,
+     "text": "Reverse of positive",
+     "fontSize": 50,
+     "strokeColor": "#ffd43b",
+     "step": 0,
+     "id": "e1"
+    },
+    {
+     "type": "ellipse",
+     "x": 110,
+     "y": 440,
+     "width": 480,
+     "height": 290,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "West: cooler",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e2"
+    },
+    {
+     "type": "text",
+     "x": 200,
+     "y": 760,
+     "text": "Arabian Sea",
+     "fontSize": 40,
+     "strokeColor": "#74c0fc",
+     "step": 1,
+     "id": "e3"
+    },
+    {
+     "type": "ellipse",
+     "x": 1330,
+     "y": 440,
+     "width": 480,
+     "height": 290,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "East: warmer",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e4"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:cloud-with-rain",
+     "x": 1500,
+     "y": 265,
+     "width": 160,
+     "height": 160,
+     "step": 2,
+     "id": "e5"
+    },
+    {
+     "type": "text",
+     "x": 1280,
+     "y": 760,
+     "text": "South of Indonesia, rainy",
+     "fontSize": 34,
+     "strokeColor": "#ffa94d",
+     "step": 2,
+     "id": "e6"
+    },
+    {
+     "type": "rectangle",
+     "x": 700,
+     "y": 460,
+     "width": 520,
+     "height": 220,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "India: less rain",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e7"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:cactus",
+     "x": 875,
+     "y": 715,
+     "width": 170,
+     "height": 170,
+     "step": 3,
+     "id": "e8"
+    },
+    {
+     "type": "text",
+     "x": 780,
+     "y": 910,
+     "text": "Reduced rainfall",
+     "fontSize": 42,
+     "strokeColor": "#ff8787",
+     "step": 3,
+     "id": "e9"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:cyclone",
+     "x": 1300,
+     "y": 850,
+     "width": 150,
+     "height": 150,
+     "step": 4,
+     "id": "e10"
+    },
+    {
+     "type": "text",
+     "x": 1470,
+     "y": 880,
+     "text": "More cyclones",
+     "fontSize": 38,
+     "strokeColor": "#f1f3f5",
+     "step": 4,
+     "id": "e11"
+    },
+    {
+     "type": "text",
+     "x": 1470,
+     "y": 935,
+     "text": "Bay of Bengal",
+     "fontSize": 38,
+     "strokeColor": "#74c0fc",
+     "step": 4,
+     "id": "e12"
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 THE MJO PULSE",
+   "heading": "Madden-Julian Oscillation",
+   "say": [
+    "The Madden Julian Oscillation, or MJO, is a moving pulse of clouds and rain.",
+    "It starts over the warm tropical Indian Ocean.",
+    "It travels eastward.",
+    "It fades in the eastern Pacific."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "x": 560,
+     "y": 270,
+     "text": "MJO: a pulse of clouds and rain",
+     "fontSize": 46,
+     "strokeColor": "#ffd43b",
+     "step": 0,
+     "id": "e1"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:cloud-with-lightning-and-rain",
+     "x": 180,
+     "y": 370,
+     "width": 260,
+     "height": 260,
+     "step": 0,
+     "id": "e2"
+    },
+    {
+     "type": "rectangle",
+     "x": 100,
+     "y": 680,
+     "width": 460,
+     "height": 200,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Indian Ocean",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e3"
+    },
+    {
+     "type": "text",
+     "x": 150,
+     "y": 910,
+     "text": "Warm, tropical: starts",
+     "fontSize": 36,
+     "strokeColor": "#ffa94d",
+     "step": 1,
+     "id": "e4"
+    },
+    {
+     "type": "rectangle",
+     "x": 1360,
+     "y": 680,
+     "width": 460,
+     "height": 200,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "East Pacific",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e5"
+    },
+    {
+     "type": "arrow",
+     "x": 580,
+     "y": 780,
+     "width": 760,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       760,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "e3"
+     },
+     "end": {
+      "id": "e5"
+     },
+     "id": "e6"
+    },
+    {
+     "type": "text",
+     "x": 850,
+     "y": 810,
+     "text": "Moves eastward",
+     "fontSize": 42,
+     "strokeColor": "#ffd43b",
+     "step": 2,
+     "id": "e7"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:cloud-with-rain",
+     "x": 700,
+     "y": 450,
+     "width": 200,
+     "height": 200,
+     "step": 2,
+     "id": "e8"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:cloud",
+     "x": 1100,
+     "y": 500,
+     "width": 150,
+     "height": 150,
+     "step": 2,
+     "id": "e9"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:sun-behind-small-cloud",
+     "x": 1520,
+     "y": 470,
+     "width": 150,
+     "height": 150,
+     "step": 3,
+     "id": "e10"
+    },
+    {
+     "type": "text",
+     "x": 1500,
+     "y": 910,
+     "text": "Pulse fades",
+     "fontSize": 40,
+     "strokeColor": "#74c0fc",
+     "step": 3,
+     "id": "e11"
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 THE MJO PULSE",
+   "heading": "Active and break spells",
+   "say": [
+    "For us, the MJO matters because of what it does to the monsoon.",
+    "It brings active spells of rain.",
+    "It also brings break spells, when the rain pauses."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "x": 520,
+     "y": 280,
+     "text": "MJO effect on the monsoon",
+     "fontSize": 54,
+     "strokeColor": "#ffd43b",
+     "step": 0,
+     "id": "e1"
+    },
+    {
+     "type": "line",
+     "x": 160,
+     "y": 660,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1600,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 0,
+     "id": "e2"
+    },
+    {
+     "type": "text",
+     "x": 1640,
+     "y": 680,
+     "text": "Time",
+     "fontSize": 34,
+     "strokeColor": "#a5d8ff",
+     "step": 0,
+     "id": "e3"
+    },
+    {
+     "type": "line",
+     "x": 160,
+     "y": 660,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       140,
+       -180
+      ],
+      [
+       280,
+       -230
+      ],
+      [
+       420,
+       -180
+      ],
+      [
+       560,
+       0
+      ],
+      [
+       700,
+       140
+      ],
+      [
+       840,
+       180
+      ],
+      [
+       980,
+       140
+      ],
+      [
+       1120,
+       0
+      ],
+      [
+       1260,
+       -180
+      ],
+      [
+       1400,
+       -230
+      ],
+      [
+       1540,
+       -180
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 5,
+     "step": 0,
+     "id": "e4"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:cloud-with-rain",
+     "x": 180,
+     "y": 250,
+     "width": 170,
+     "height": 170,
+     "step": 1,
+     "id": "e5"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:cloud-with-rain",
+     "x": 1650,
+     "y": 250,
+     "width": 170,
+     "height": 170,
+     "step": 1,
+     "id": "e6"
+    },
+    {
+     "type": "text",
+     "x": 340,
+     "y": 560,
+     "text": "Active spell",
+     "fontSize": 44,
+     "strokeColor": "#8ce99a",
+     "step": 1,
+     "id": "e7"
+    },
+    {
+     "type": "text",
+     "x": 1350,
+     "y": 560,
+     "text": "Active spell",
+     "fontSize": 44,
+     "strokeColor": "#8ce99a",
+     "step": 1,
+     "id": "e8"
+    },
+    {
+     "type": "text",
+     "x": 880,
+     "y": 560,
+     "text": "Break spell",
+     "fontSize": 44,
+     "strokeColor": "#ff8787",
+     "step": 2,
+     "id": "e9"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:sun",
+     "x": 915,
+     "y": 865,
+     "width": 150,
+     "height": 150,
+     "step": 2,
+     "id": "e10"
+    },
+    {
+     "type": "text",
+     "x": 560,
+     "y": 930,
+     "text": "Rain pauses",
+     "fontSize": 40,
+     "strokeColor": "#ff8787",
+     "step": 2,
+     "id": "e11"
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "TWO PULSES",
+   "subtitle": "Watch the Indian Ocean too",
+   "say": [
+    "The monsoon does not listen to the Pacific alone.",
+    "The Indian Ocean Dipole and the Madden Julian Oscillation also shape our rains.",
+    "So watch both, along with El Nino."
+   ]
+  }
+ ]
+}
