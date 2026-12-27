@@ -1,0 +1,1346 @@
+{
+ "id": "g2-4-2-0",
+ "topic": "Motions of the Earth – Rotation and Revolution; Effects (day and Night, Coriolis Force, Tides)",
+ "title": "Rotation – Axis, Speed and Effects",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Physical Geography",
+   "title": "THE SPINNING EARTH",
+   "subtitle": "Rotation, its speed and effects",
+   "highlight": [],
+   "say": [
+    "You are moving very fast right now, yet you feel nothing.",
+    "Let us see how the Earth spins, and what that spin does."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 ROTATION",
+   "heading": "Spin, not orbit",
+   "say": [
+    "The Earth spins on its axis, a line through both poles.",
+    "This spinning is called rotation.",
+    "Moving round the Sun is different, and is called revolution."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "x": 250,
+     "y": 400,
+     "width": 500,
+     "height": 500,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "id": "e1"
+    },
+    {
+     "type": "line",
+     "x": 250,
+     "y": 650,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       500,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 2,
+     "step": 0,
+     "id": "e2"
+    },
+    {
+     "type": "line",
+     "x": 590,
+     "y": 300,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -180,
+       700
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 5,
+     "step": 0,
+     "id": "e3"
+    },
+    {
+     "type": "text",
+     "x": 701,
+     "y": 290,
+     "text": "axis through\nboth poles",
+     "fontSize": 36,
+     "strokeColor": "#ffd43b",
+     "step": 0,
+     "id": "e4"
+    },
+    {
+     "type": "text",
+     "x": 531,
+     "y": 940,
+     "text": "rotation: spin",
+     "fontSize": 44,
+     "strokeColor": "#ffa94d",
+     "step": 1,
+     "id": "e5"
+    },
+    {
+     "type": "ellipse",
+     "x": 1090,
+     "y": 420,
+     "width": 700,
+     "height": 460,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "transparent",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "id": "e6"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:sun",
+     "x": 1350,
+     "y": 560,
+     "width": 180,
+     "height": 180,
+     "step": 2,
+     "id": "e7"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:globe-showing-asia-australia",
+     "x": 1710,
+     "y": 600,
+     "width": 120,
+     "height": 120,
+     "step": 2,
+     "id": "e8"
+    },
+    {
+     "type": "text",
+     "x": 1138,
+     "y": 930,
+     "text": "revolution: round the Sun",
+     "fontSize": 44,
+     "strokeColor": "#ffa94d",
+     "step": 2,
+     "id": "e9"
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 ROTATION",
+   "heading": "Direction and tilt",
+   "say": [
+    "The Earth rotates from west to east.",
+    "Seen from above the North Pole, that is counter-clockwise.",
+    "Only Venus and Uranus spin the other way.",
+    "The axis is tilted 23 and a half degrees from the perpendicular to the orbital plane.",
+    "That means it makes 66 and a half degrees with the orbital plane."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "x": 200,
+     "y": 420,
+     "width": 500,
+     "height": 500,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "id": "e1"
+    },
+    {
+     "type": "line",
+     "x": 200,
+     "y": 670,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       500,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 2,
+     "step": 0,
+     "id": "e2"
+    },
+    {
+     "type": "arrow",
+     "x": 160,
+     "y": 840,
+     "width": 580,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       110,
+       60
+      ],
+      [
+       200,
+       95
+      ],
+      [
+       290,
+       105
+      ],
+      [
+       380,
+       95
+      ],
+      [
+       470,
+       60
+      ],
+      [
+       580,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 0,
+     "id": "e3"
+    },
+    {
+     "type": "text",
+     "x": 305,
+     "y": 960,
+     "text": "west to east",
+     "fontSize": 44,
+     "strokeColor": "#ffa94d",
+     "step": 0,
+     "id": "e4"
+    },
+    {
+     "type": "text",
+     "x": 263,
+     "y": 300,
+     "text": "North Pole view:\ncounter-clockwise",
+     "fontSize": 40,
+     "strokeColor": "#ffd43b",
+     "step": 1,
+     "id": "e5"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:globe-showing-europe-africa",
+     "x": 850,
+     "y": 460,
+     "width": 110,
+     "height": 110,
+     "step": 2,
+     "id": "e6"
+    },
+    {
+     "type": "text",
+     "x": 774,
+     "y": 590,
+     "text": "only Venus and\nUranus spin\nthe other way",
+     "fontSize": 34,
+     "strokeColor": "#ff8787",
+     "step": 2,
+     "id": "e7"
+    },
+    {
+     "type": "line",
+     "x": 1440,
+     "y": 330,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       650
+      ]
+     ],
+     "strokeColor": "#a5d8ff",
+     "strokeWidth": 2,
+     "step": 3,
+     "id": "e8"
+    },
+    {
+     "type": "line",
+     "x": 1570,
+     "y": 340,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -260,
+       630
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 5,
+     "step": 3,
+     "id": "e9"
+    },
+    {
+     "type": "ellipse",
+     "x": 1240,
+     "y": 450,
+     "width": 400,
+     "height": 400,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3,
+     "id": "e10"
+    },
+    {
+     "type": "text",
+     "x": 1581,
+     "y": 340,
+     "text": "23½°\nfrom the\nperpendicular",
+     "fontSize": 36,
+     "strokeColor": "#ffd43b",
+     "step": 3,
+     "id": "e11"
+    },
+    {
+     "type": "text",
+     "x": 1561,
+     "y": 880,
+     "text": "66½° with\norbital plane",
+     "fontSize": 36,
+     "strokeColor": "#ffa94d",
+     "step": 4,
+     "id": "e12"
+    },
+    {
+     "type": "line",
+     "x": 1100,
+     "y": 900,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       430,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 4,
+     "id": "e13"
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 SPEED",
+   "heading": "How fast do we spin?",
+   "say": [
+    "The angular speed is 15 degrees per hour, or 1 degree in 4 minutes.",
+    "The linear speed peaks at about 1,670 kilometres per hour at the Equator.",
+    "It falls to zero at the poles.",
+    "We do not feel it, because the motion is uniform and the atmosphere moves along."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:stopwatch",
+     "x": 150,
+     "y": 310,
+     "width": 240,
+     "height": 240,
+     "step": 0,
+     "id": "e1"
+    },
+    {
+     "type": "rectangle",
+     "x": 450,
+     "y": 340,
+     "width": 600,
+     "height": 180,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "15° per hour\n1° in 4 minutes",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e2"
+    },
+    {
+     "type": "ellipse",
+     "x": 1280,
+     "y": 300,
+     "width": 520,
+     "height": 520,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "id": "e3"
+    },
+    {
+     "type": "line",
+     "x": 1280,
+     "y": 560,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       520,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 2,
+     "step": 1,
+     "id": "e4"
+    },
+    {
+     "type": "text",
+     "x": 913,
+     "y": 540,
+     "text": "Equator\n~1,670 km/h\nfastest",
+     "fontSize": 42,
+     "strokeColor": "#ffa94d",
+     "step": 1,
+     "id": "e5"
+    },
+    {
+     "type": "arrow",
+     "x": 1180,
+     "y": 560,
+     "width": 90,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       90,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "id": "e6"
+    },
+    {
+     "type": "text",
+     "x": 1007,
+     "y": 290,
+     "text": "Poles: zero",
+     "fontSize": 44,
+     "strokeColor": "#ff8787",
+     "step": 2,
+     "id": "e7"
+    },
+    {
+     "type": "arrow",
+     "x": 1280,
+     "y": 310,
+     "width": 240,
+     "height": 10,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       240,
+       -10
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 2,
+     "id": "e8"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:cloud",
+     "x": 180,
+     "y": 700,
+     "width": 200,
+     "height": 200,
+     "step": 3,
+     "id": "e9"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:cloud",
+     "x": 420,
+     "y": 760,
+     "width": 160,
+     "height": 160,
+     "step": 3,
+     "id": "e10"
+    },
+    {
+     "type": "rectangle",
+     "x": 660,
+     "y": 860,
+     "width": 1000,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Not felt: motion is uniform,\nand the air moves with us",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e11"
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 SPEED",
+   "heading": "The Pole Star",
+   "say": [
+    "The Pole Star seems fixed in the sky.",
+    "That is because it lies almost in line with the Earth's axis of rotation.",
+    "It also marks the direction north.",
+    "So if you walk east, the Pole Star is on your left."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:glowing-star",
+     "x": 900,
+     "y": 270,
+     "width": 150,
+     "height": 150,
+     "step": 0,
+     "id": "e1"
+    },
+    {
+     "type": "text",
+     "x": 1123,
+     "y": 300,
+     "text": "Pole Star seems fixed",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 0,
+     "id": "e5"
+    },
+    {
+     "type": "line",
+     "x": 975,
+     "y": 440,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       520
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 1,
+     "id": "e2"
+    },
+    {
+     "type": "ellipse",
+     "x": 775,
+     "y": 560,
+     "width": 400,
+     "height": 400,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "id": "e3"
+    },
+    {
+     "type": "line",
+     "x": 775,
+     "y": 760,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       400,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 2,
+     "step": 1,
+     "id": "e4"
+    },
+    {
+     "type": "text",
+     "x": 1219,
+     "y": 450,
+     "text": "almost in line with\nthe axis of rotation",
+     "fontSize": 42,
+     "strokeColor": "#a5d8ff",
+     "step": 1,
+     "id": "e6"
+    },
+    {
+     "type": "text",
+     "x": 150,
+     "y": 330,
+     "text": "It marks north",
+     "fontSize": 52,
+     "strokeColor": "#ffa94d",
+     "step": 2,
+     "id": "e7"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:compass",
+     "x": 260,
+     "y": 430,
+     "width": 200,
+     "height": 200,
+     "step": 2,
+     "id": "e8"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:person-walking",
+     "x": 300,
+     "y": 720,
+     "width": 220,
+     "height": 220,
+     "step": 3,
+     "id": "e9"
+    },
+    {
+     "type": "arrow",
+     "x": 540,
+     "y": 860,
+     "width": 180,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       180,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 3,
+     "id": "e10"
+    },
+    {
+     "type": "text",
+     "x": 1285,
+     "y": 740,
+     "text": "walking east:\nstar on your left",
+     "fontSize": 46,
+     "strokeColor": "#8ce99a",
+     "step": 3,
+     "id": "e11"
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 TWO DAYS",
+   "heading": "Sidereal and solar",
+   "say": [
+    "A sidereal day is measured against a distant star.",
+    "This one true rotation takes 23 hours, 56 minutes and 4.09 seconds.",
+    "A solar day, measured against the Sun, is 24 hours.",
+    "It is about 4 minutes longer, as the Earth also moves along its orbit."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:glowing-star",
+     "x": 160,
+     "y": 330,
+     "width": 190,
+     "height": 190,
+     "step": 0,
+     "id": "e1"
+    },
+    {
+     "type": "rectangle",
+     "x": 430,
+     "y": 330,
+     "width": 620,
+     "height": 180,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Sidereal day\nagainst a distant star",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e2"
+    },
+    {
+     "type": "text",
+     "x": 1143,
+     "y": 370,
+     "text": "23 h 56 min 4.09 s",
+     "fontSize": 56,
+     "strokeColor": "#ffd43b",
+     "step": 1,
+     "id": "e3"
+    },
+    {
+     "type": "text",
+     "x": 1252,
+     "y": 460,
+     "text": "one true rotation",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 1,
+     "id": "e4"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:sun",
+     "x": 160,
+     "y": 620,
+     "width": 190,
+     "height": 190,
+     "step": 2,
+     "id": "e5"
+    },
+    {
+     "type": "rectangle",
+     "x": 430,
+     "y": 630,
+     "width": 620,
+     "height": 180,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Solar day\nagainst the Sun",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e6"
+    },
+    {
+     "type": "text",
+     "x": 1279,
+     "y": 680,
+     "text": "24 hours",
+     "fontSize": 64,
+     "strokeColor": "#ffa94d",
+     "step": 2,
+     "id": "e7"
+    },
+    {
+     "type": "rectangle",
+     "x": 430,
+     "y": 880,
+     "width": 1340,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "About 4 minutes longer: Earth also moves along its orbit",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e8"
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 EFFECTS",
+   "heading": "What rotation does",
+   "say": [
+    "Rotation gives day and night, the daily rhythm of daylight and air temperature.",
+    "It causes the Coriolis deflection, turning the paths of air and water sideways.",
+    "It moves a place through the tidal bulges twice a day.",
+    "It also causes time differences between longitudes and a centrifugal bulge."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:sun",
+     "x": 140,
+     "y": 310,
+     "width": 200,
+     "height": 200,
+     "step": 0,
+     "id": "e1"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:crescent-moon",
+     "x": 420,
+     "y": 330,
+     "width": 170,
+     "height": 170,
+     "step": 0,
+     "id": "e2"
+    },
+    {
+     "type": "rectangle",
+     "x": 100,
+     "y": 540,
+     "width": 640,
+     "height": 160,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Day and night:\nlight and air temperature",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e3"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:cyclone",
+     "x": 870,
+     "y": 310,
+     "width": 200,
+     "height": 200,
+     "step": 1,
+     "id": "e4"
+    },
+    {
+     "type": "rectangle",
+     "x": 780,
+     "y": 540,
+     "width": 460,
+     "height": 160,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Coriolis: air and\nwater turn sideways",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e5"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:water-wave",
+     "x": 1480,
+     "y": 310,
+     "width": 200,
+     "height": 200,
+     "step": 2,
+     "id": "e6"
+    },
+    {
+     "type": "rectangle",
+     "x": 1300,
+     "y": 540,
+     "width": 520,
+     "height": 160,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Tides: two tidal\nbulges a day",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e7"
+    },
+    {
+     "type": "rectangle",
+     "x": 280,
+     "y": 800,
+     "width": 640,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Time difference\nbetween longitudes",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e8"
+    },
+    {
+     "type": "rectangle",
+     "x": 1000,
+     "y": 800,
+     "width": 640,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Centrifugal bulge",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e9"
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 EFFECTS",
+   "heading": "Do not confuse these",
+   "say": [
+    "Seasons come from revolution plus tilt, while day and night come from rotation.",
+    "Without rotation, there would be no sunrise, sunset or day-night cycle.",
+    "Seasons, however, would still remain."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "x": 90,
+     "y": 300,
+     "width": 850,
+     "height": 200,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Revolution + tilt\ngive seasons",
+      "fontSize": 54,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e1"
+    },
+    {
+     "type": "rectangle",
+     "x": 980,
+     "y": 300,
+     "width": 840,
+     "height": 200,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Rotation gives\nday and night",
+      "fontSize": 54,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e2"
+    },
+    {
+     "type": "line",
+     "x": 90,
+     "y": 580,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1740,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "id": "e3"
+    },
+    {
+     "type": "text",
+     "x": 589,
+     "y": 610,
+     "text": "If the Earth did not rotate",
+     "fontSize": 50,
+     "strokeColor": "#ffd43b",
+     "step": 1,
+     "id": "e4"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:sunrise",
+     "x": 350,
+     "y": 710,
+     "width": 190,
+     "height": 190,
+     "step": 1,
+     "id": "e5"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:cross-mark",
+     "x": 560,
+     "y": 780,
+     "width": 100,
+     "height": 100,
+     "step": 1,
+     "id": "e6"
+    },
+    {
+     "type": "text",
+     "x": 291,
+     "y": 915,
+     "text": "no sunrise or sunset\nno day-night cycle",
+     "fontSize": 38,
+     "strokeColor": "#ff8787",
+     "step": 1,
+     "id": "e7"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:fallen-leaf",
+     "x": 1270,
+     "y": 720,
+     "width": 190,
+     "height": 190,
+     "step": 2,
+     "id": "e8"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:check-mark-button",
+     "x": 1490,
+     "y": 790,
+     "width": 100,
+     "height": 100,
+     "step": 2,
+     "id": "e9"
+    },
+    {
+     "type": "text",
+     "x": 1200,
+     "y": 940,
+     "text": "seasons would remain",
+     "fontSize": 40,
+     "strokeColor": "#8ce99a",
+     "step": 2,
+     "id": "e10"
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "05 PROOFS",
+   "heading": "Evidence and pioneers",
+   "say": [
+    "In the 5th century, Aryabhata first explained that Earth's rotation causes sunrise and sunset.",
+    "He wrote of this in the Aryabhatiya, and also the Aryasiddhanta.",
+    "In Paris in 1851, the Foucault pendulum showed its plane of swing slowly turning.",
+    "Other proofs are Coriolis deflection, the equatorial bulge and the sky's east to west motion."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:scroll",
+     "x": 130,
+     "y": 310,
+     "width": 220,
+     "height": 220,
+     "step": 0,
+     "id": "e1"
+    },
+    {
+     "type": "rectangle",
+     "x": 420,
+     "y": 320,
+     "width": 720,
+     "height": 210,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Aryabhata, 5th century\nrotation causes sunrise\nand sunset",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e2"
+    },
+    {
+     "type": "text",
+     "x": 1252,
+     "y": 360,
+     "text": "Aryabhatiya\nalso Aryasiddhanta",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 1,
+     "id": "e3"
+    },
+    {
+     "type": "line",
+     "x": 500,
+     "y": 600,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       260
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 2,
+     "id": "e4"
+    },
+    {
+     "type": "ellipse",
+     "x": 465,
+     "y": 860,
+     "width": 70,
+     "height": 70,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#ffd43b",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "id": "e5"
+    },
+    {
+     "type": "line",
+     "x": 350,
+     "y": 940,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       150,
+       -10
+      ],
+      [
+       300,
+       0
+      ]
+     ],
+     "strokeColor": "#a5d8ff",
+     "strokeWidth": 2,
+     "step": 2,
+     "id": "e6"
+    },
+    {
+     "type": "text",
+     "x": 245,
+     "y": 965,
+     "text": "Foucault pendulum, Paris 1851",
+     "fontSize": 32,
+     "strokeColor": "#ffa94d",
+     "step": 2,
+     "id": "e7"
+    },
+    {
+     "type": "text",
+     "x": 121,
+     "y": 700,
+     "text": "plane of\nswing turns",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 2,
+     "id": "e8"
+    },
+    {
+     "type": "rectangle",
+     "x": 960,
+     "y": 640,
+     "width": 860,
+     "height": 100,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Coriolis deflection",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e9"
+    },
+    {
+     "type": "rectangle",
+     "x": 960,
+     "y": 770,
+     "width": 860,
+     "height": 100,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Equatorial bulge",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e10"
+    },
+    {
+     "type": "rectangle",
+     "x": 960,
+     "y": 900,
+     "width": 860,
+     "height": 100,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Sky seems to move east to west",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e11"
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "ROTATION",
+   "subtitle": "One spin, many effects",
+   "say": [
+    "Every sunrise is a quiet reminder that the Earth is turning.",
+    "Keep rotation and revolution separate, and this topic becomes easy."
+   ]
+  }
+ ]
+}
