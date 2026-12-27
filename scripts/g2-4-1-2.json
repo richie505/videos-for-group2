@@ -1,0 +1,2501 @@
+{
+ "id": "g2-4-1-2",
+ "topic": "Earth – Shape, Size, Geoid; Latitudes and Longitudes, the Graticule",
+ "title": "The Graticule – Latitude, Longitude, Great Circles",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Geography",
+   "title": "LINES ON THE GLOBE",
+   "subtitle": "Latitude, longitude and great circles",
+   "highlight": [],
+   "say": [
+    "Look at a globe, and you see it covered with lines.",
+    "Today we learn what they measure and how they differ."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 THE GRID",
+   "heading": "What is latitude?",
+   "say": [
+    "Latitude is the angular distance of a point from the Equator.",
+    "It tells how far north or south of the Equator that point lies.",
+    "The angle is measured from the centre of the Earth.",
+    "Its value runs from zero degrees to ninety degrees."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "x": 240,
+     "y": 280,
+     "width": 720,
+     "height": 720,
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "id": "e1"
+    },
+    {
+     "type": "line",
+     "x": 240,
+     "y": 640,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       720,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 0,
+     "id": "e2"
+    },
+    {
+     "type": "text",
+     "x": 1000,
+     "y": 618,
+     "text": "Equator",
+     "fontSize": 44,
+     "strokeColor": "#ffa94d",
+     "step": 0,
+     "id": "e3"
+    },
+    {
+     "type": "ellipse",
+     "x": 837,
+     "y": 367,
+     "width": 36,
+     "height": 36,
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "id": "e4"
+    },
+    {
+     "type": "text",
+     "x": 900,
+     "y": 340,
+     "text": "A point",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 0,
+     "id": "e5"
+    },
+    {
+     "type": "text",
+     "x": 1180,
+     "y": 340,
+     "text": "North of the Equator",
+     "fontSize": 48,
+     "strokeColor": "#8ce99a",
+     "step": 1,
+     "id": "e6"
+    },
+    {
+     "type": "arrow",
+     "x": 1150,
+     "y": 570,
+     "width": 0,
+     "height": 150,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -150
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 1,
+     "id": "e7"
+    },
+    {
+     "type": "text",
+     "x": 1180,
+     "y": 800,
+     "text": "South of the Equator",
+     "fontSize": 48,
+     "strokeColor": "#74c0fc",
+     "step": 1,
+     "id": "e8"
+    },
+    {
+     "type": "arrow",
+     "x": 1150,
+     "y": 710,
+     "width": 0,
+     "height": 150,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       150
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 1,
+     "id": "e9"
+    },
+    {
+     "type": "ellipse",
+     "x": 588,
+     "y": 628,
+     "width": 24,
+     "height": 24,
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "backgroundColor": "#ffd43b",
+     "fillStyle": "solid",
+     "id": "e10"
+    },
+    {
+     "type": "line",
+     "x": 600,
+     "y": 640,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       255,
+       -255
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 4,
+     "step": 2,
+     "id": "e11"
+    },
+    {
+     "type": "line",
+     "x": 720,
+     "y": 640,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -1,
+       -19
+      ],
+      [
+       -6,
+       -37
+      ],
+      [
+       -13,
+       -54
+      ],
+      [
+       -23,
+       -71
+      ],
+      [
+       -35,
+       -85
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 4,
+     "step": 2,
+     "id": "e12"
+    },
+    {
+     "type": "text",
+     "x": 440,
+     "y": 680,
+     "text": "Earth's centre",
+     "fontSize": 40,
+     "strokeColor": "#ffd43b",
+     "step": 2,
+     "id": "e13"
+    },
+    {
+     "type": "rectangle",
+     "x": 1200,
+     "y": 520,
+     "width": 560,
+     "height": 180,
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "0° to 90°",
+      "fontSize": 72,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e14"
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 THE GRID",
+   "heading": "Parallels and meridians",
+   "say": [
+    "Parallels of latitude run from east to west.",
+    "Meridians of longitude run north to south, from pole to pole.",
+    "Longitude runs from zero to one hundred and eighty degrees, east or west.",
+    "Drawn at every degree, there are one hundred and seventy nine parallels.",
+    "That is eighty nine north, eighty nine south, and the Equator.",
+    "The poles are only points, and there are three hundred and sixty meridians."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "x": 270,
+     "y": 270,
+     "width": 460,
+     "height": 460,
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "id": "e1"
+    },
+    {
+     "type": "line",
+     "x": 385,
+     "y": 699,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       230,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 0,
+     "id": "e3"
+    },
+    {
+     "type": "line",
+     "x": 301,
+     "y": 615,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       398,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 0,
+     "id": "e4"
+    },
+    {
+     "type": "line",
+     "x": 270,
+     "y": 500,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       460,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 0,
+     "id": "e5"
+    },
+    {
+     "type": "line",
+     "x": 301,
+     "y": 385,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       398,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 0,
+     "id": "e6"
+    },
+    {
+     "type": "line",
+     "x": 385,
+     "y": 301,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       230,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 0,
+     "id": "e7"
+    },
+    {
+     "type": "text",
+     "x": 222,
+     "y": 760,
+     "text": "Parallels: east to west",
+     "fontSize": 44,
+     "strokeColor": "#74c0fc",
+     "step": 0,
+     "id": "e11"
+    },
+    {
+     "type": "ellipse",
+     "x": 1190,
+     "y": 270,
+     "width": 460,
+     "height": 460,
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "id": "e2"
+    },
+    {
+     "type": "ellipse",
+     "x": 1375,
+     "y": 270,
+     "width": 90,
+     "height": 460,
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "backgroundColor": "transparent",
+     "fillStyle": "solid",
+     "id": "e8"
+    },
+    {
+     "type": "ellipse",
+     "x": 1290,
+     "y": 270,
+     "width": 260,
+     "height": 460,
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "backgroundColor": "transparent",
+     "fillStyle": "solid",
+     "id": "e9"
+    },
+    {
+     "type": "line",
+     "x": 1420,
+     "y": 270,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       460
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 1,
+     "id": "e10"
+    },
+    {
+     "type": "text",
+     "x": 1142,
+     "y": 760,
+     "text": "Meridians: pole to pole",
+     "fontSize": 44,
+     "strokeColor": "#8ce99a",
+     "step": 1,
+     "id": "e12"
+    },
+    {
+     "type": "text",
+     "x": 828,
+     "y": 440,
+     "text": "0° to 180°",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 2,
+     "id": "e13"
+    },
+    {
+     "type": "text",
+     "x": 815,
+     "y": 510,
+     "text": "East or West",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 2,
+     "id": "e14"
+    },
+    {
+     "type": "rectangle",
+     "x": 170,
+     "y": 840,
+     "width": 660,
+     "height": 100,
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "179 parallels",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e15"
+    },
+    {
+     "type": "text",
+     "x": 197,
+     "y": 965,
+     "text": "89 north + 89 south + Equator",
+     "fontSize": 38,
+     "strokeColor": "#f1f3f5",
+     "step": 4,
+     "id": "e16"
+    },
+    {
+     "type": "rectangle",
+     "x": 1090,
+     "y": 840,
+     "width": 660,
+     "height": 100,
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 5,
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "360 meridians",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e17"
+    },
+    {
+     "type": "text",
+     "x": 1201,
+     "y": 965,
+     "text": "Poles are only points",
+     "fontSize": 38,
+     "strokeColor": "#ffd43b",
+     "step": 5,
+     "id": "e18"
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 THE GRID",
+   "heading": "How long is one degree?",
+   "say": [
+    "One degree of latitude is about one hundred and eleven kilometres everywhere.",
+    "One degree of longitude is also one hundred and eleven kilometres at the Equator.",
+    "At sixty degrees latitude, it shrinks to fifty five and a half kilometres.",
+    "At the poles, it falls to zero."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "x": 140,
+     "y": 270,
+     "width": 1640,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "1° of latitude: about 111 km everywhere",
+      "fontSize": 50,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e1"
+    },
+    {
+     "type": "text",
+     "x": 140,
+     "y": 430,
+     "text": "1° of longitude",
+     "fontSize": 48,
+     "strokeColor": "#ffa94d",
+     "step": 1,
+     "id": "e2"
+    },
+    {
+     "type": "line",
+     "x": 140,
+     "y": 920,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1640,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 1,
+     "id": "e3"
+    },
+    {
+     "type": "rectangle",
+     "x": 250,
+     "y": 510,
+     "width": 320,
+     "height": 410,
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "111 km",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e4"
+    },
+    {
+     "type": "text",
+     "x": 325,
+     "y": 950,
+     "text": "Equator",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 1,
+     "id": "e5"
+    },
+    {
+     "type": "rectangle",
+     "x": 800,
+     "y": 715,
+     "width": 320,
+     "height": 205,
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "55.5 km",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e6"
+    },
+    {
+     "type": "text",
+     "x": 815,
+     "y": 950,
+     "text": "60° latitude",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 2,
+     "id": "e7"
+    },
+    {
+     "type": "ellipse",
+     "x": 1490,
+     "y": 902,
+     "width": 36,
+     "height": 36,
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "backgroundColor": "#ff8787",
+     "fillStyle": "solid",
+     "id": "e8"
+    },
+    {
+     "type": "text",
+     "x": 1438,
+     "y": 800,
+     "text": "0 km",
+     "fontSize": 64,
+     "strokeColor": "#ff8787",
+     "step": 3,
+     "id": "e9"
+    },
+    {
+     "type": "text",
+     "x": 1448,
+     "y": 950,
+     "text": "Poles",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 3,
+     "id": "e10"
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 THE GRID",
+   "heading": "Shapes on a globe",
+   "say": [
+    "On a globe, each meridian of longitude is a semicircle.",
+    "A pole is simply a point, or a dot.",
+    "The Equator, also called the prime latitude, is a full circle.",
+    "The axis of the Earth is a straight line."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "x": 100,
+     "y": 300,
+     "width": 400,
+     "height": 660,
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "roundness": {
+      "type": 3
+     },
+     "id": "e1"
+    },
+    {
+     "type": "line",
+     "x": 300,
+     "y": 390,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       44,
+       6
+      ],
+      [
+       85,
+       23
+      ],
+      [
+       120,
+       50
+      ],
+      [
+       147,
+       85
+      ],
+      [
+       164,
+       126
+      ],
+      [
+       170,
+       170
+      ],
+      [
+       164,
+       214
+      ],
+      [
+       147,
+       255
+      ],
+      [
+       120,
+       290
+      ],
+      [
+       85,
+       317
+      ],
+      [
+       44,
+       334
+      ],
+      [
+       0,
+       340
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 6,
+     "step": 0,
+     "id": "e5"
+    },
+    {
+     "type": "text",
+     "x": 194,
+     "y": 800,
+     "text": "Meridian",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 0,
+     "id": "e6"
+    },
+    {
+     "type": "text",
+     "x": 179,
+     "y": 875,
+     "text": "Semicircle",
+     "fontSize": 44,
+     "strokeColor": "#8ce99a",
+     "step": 0,
+     "id": "e7"
+    },
+    {
+     "type": "rectangle",
+     "x": 535,
+     "y": 300,
+     "width": 400,
+     "height": 660,
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "roundness": {
+      "type": 3
+     },
+     "id": "e2"
+    },
+    {
+     "type": "ellipse",
+     "x": 710,
+     "y": 535,
+     "width": 50,
+     "height": 50,
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "backgroundColor": "#ffd43b",
+     "fillStyle": "solid",
+     "id": "e8"
+    },
+    {
+     "type": "text",
+     "x": 682,
+     "y": 800,
+     "text": "Pole",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 1,
+     "id": "e9"
+    },
+    {
+     "type": "text",
+     "x": 674,
+     "y": 875,
+     "text": "Point",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 1,
+     "id": "e10"
+    },
+    {
+     "type": "rectangle",
+     "x": 970,
+     "y": 300,
+     "width": 400,
+     "height": 660,
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "roundness": {
+      "type": 3
+     },
+     "id": "e3"
+    },
+    {
+     "type": "ellipse",
+     "x": 1000,
+     "y": 390,
+     "width": 340,
+     "height": 340,
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "roughness": 1,
+     "step": 2,
+     "backgroundColor": "transparent",
+     "fillStyle": "solid",
+     "id": "e11"
+    },
+    {
+     "type": "text",
+     "x": 1078,
+     "y": 800,
+     "text": "Equator",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 2,
+     "id": "e12"
+    },
+    {
+     "type": "text",
+     "x": 1097,
+     "y": 875,
+     "text": "Circle",
+     "fontSize": 44,
+     "strokeColor": "#ffa94d",
+     "step": 2,
+     "id": "e13"
+    },
+    {
+     "type": "rectangle",
+     "x": 1405,
+     "y": 300,
+     "width": 400,
+     "height": 660,
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "roundness": {
+      "type": 3
+     },
+     "id": "e4"
+    },
+    {
+     "type": "line",
+     "x": 1605,
+     "y": 370,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       380
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 6,
+     "step": 3,
+     "id": "e14"
+    },
+    {
+     "type": "text",
+     "x": 1552,
+     "y": 800,
+     "text": "Axis",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 3,
+     "id": "e15"
+    },
+    {
+     "type": "text",
+     "x": 1448,
+     "y": 875,
+     "text": "Straight line",
+     "fontSize": 44,
+     "strokeColor": "#74c0fc",
+     "step": 3,
+     "id": "e16"
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 GREAT CIRCLES",
+   "heading": "What is a great circle?",
+   "say": [
+    "A great circle divides the globe into two equal halves.",
+    "Its plane passes through the centre of the Earth.",
+    "The Equator is a great circle.",
+    "It is the only parallel that is a great circle."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "x": 240,
+     "y": 270,
+     "width": 720,
+     "height": 720,
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "id": "e1"
+    },
+    {
+     "type": "line",
+     "x": 240,
+     "y": 630,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       720,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 6,
+     "step": 0,
+     "id": "e2"
+    },
+    {
+     "type": "text",
+     "x": 486,
+     "y": 430,
+     "text": "Half one",
+     "fontSize": 52,
+     "strokeColor": "#f1f3f5",
+     "step": 0,
+     "id": "e3"
+    },
+    {
+     "type": "text",
+     "x": 486,
+     "y": 780,
+     "text": "Half two",
+     "fontSize": 52,
+     "strokeColor": "#f1f3f5",
+     "step": 0,
+     "id": "e4"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:globe-showing-europe-africa",
+     "x": 1340,
+     "y": 300,
+     "width": 220,
+     "height": 220,
+     "step": 0,
+     "id": "e9"
+    },
+    {
+     "type": "ellipse",
+     "x": 585,
+     "y": 615,
+     "width": 30,
+     "height": 30,
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "backgroundColor": "#ffd43b",
+     "fillStyle": "solid",
+     "id": "e5"
+    },
+    {
+     "type": "text",
+     "x": 534,
+     "y": 660,
+     "text": "Centre",
+     "fontSize": 40,
+     "strokeColor": "#ffd43b",
+     "step": 1,
+     "id": "e6"
+    },
+    {
+     "type": "arrow",
+     "x": 1140,
+     "y": 630,
+     "width": 160,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -160,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "id": "e7"
+    },
+    {
+     "type": "rectangle",
+     "x": 1160,
+     "y": 570,
+     "width": 580,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Equator",
+      "fontSize": 60,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e8"
+    },
+    {
+     "type": "text",
+     "x": 1206,
+     "y": 760,
+     "text": "The only parallel",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 3,
+     "id": "e10"
+    },
+    {
+     "type": "text",
+     "x": 1140,
+     "y": 830,
+     "text": "that is a great circle",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 3,
+     "id": "e11"
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 GREAT CIRCLES",
+   "heading": "Great or small?",
+   "say": [
+    "Every meridian joins its opposite meridian to make a great circle.",
+    "For example, zero degrees and one hundred and eighty degrees form one.",
+    "All other parallels are small circles, such as sixty degrees north.",
+    "Sixty degrees east longitude is only half of a great circle."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "x": 210,
+     "y": 290,
+     "width": 540,
+     "height": 540,
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "id": "e1"
+    },
+    {
+     "type": "line",
+     "x": 480,
+     "y": 290,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       34,
+       9
+      ],
+      [
+       65,
+       36
+      ],
+      [
+       92,
+       79
+      ],
+      [
+       113,
+       135
+      ],
+      [
+       126,
+       200
+      ],
+      [
+       130,
+       270
+      ],
+      [
+       126,
+       340
+      ],
+      [
+       113,
+       405
+      ],
+      [
+       92,
+       461
+      ],
+      [
+       65,
+       504
+      ],
+      [
+       34,
+       531
+      ],
+      [
+       0,
+       540
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 6,
+     "step": 0,
+     "id": "e2"
+    },
+    {
+     "type": "line",
+     "x": 480,
+     "y": 290,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -34,
+       9
+      ],
+      [
+       -65,
+       36
+      ],
+      [
+       -92,
+       79
+      ],
+      [
+       -113,
+       135
+      ],
+      [
+       -126,
+       200
+      ],
+      [
+       -130,
+       270
+      ],
+      [
+       -126,
+       340
+      ],
+      [
+       -113,
+       405
+      ],
+      [
+       -92,
+       461
+      ],
+      [
+       -65,
+       504
+      ],
+      [
+       -34,
+       531
+      ],
+      [
+       0,
+       540
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 6,
+     "step": 0,
+     "id": "e3"
+    },
+    {
+     "type": "text",
+     "x": 250,
+     "y": 870,
+     "text": "Meridian + opposite",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 0,
+     "id": "e4"
+    },
+    {
+     "type": "text",
+     "x": 215,
+     "y": 930,
+     "text": "0°",
+     "fontSize": 56,
+     "strokeColor": "#ffa94d",
+     "step": 1,
+     "id": "e5"
+    },
+    {
+     "type": "text",
+     "x": 300,
+     "y": 930,
+     "text": "+ 180° = great circle",
+     "fontSize": 48,
+     "strokeColor": "#8ce99a",
+     "step": 1,
+     "id": "e6"
+    },
+    {
+     "type": "ellipse",
+     "x": 1090,
+     "y": 290,
+     "width": 540,
+     "height": 540,
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "id": "e7"
+    },
+    {
+     "type": "line",
+     "x": 1090,
+     "y": 560,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       540,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 2,
+     "id": "e8"
+    },
+    {
+     "type": "line",
+     "x": 1225,
+     "y": 326,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       270,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 7,
+     "step": 2,
+     "id": "e9"
+    },
+    {
+     "type": "text",
+     "x": 1109,
+     "y": 870,
+     "text": "60° N: small circle",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 2,
+     "id": "e10"
+    },
+    {
+     "type": "line",
+     "x": 1360,
+     "y": 290,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       52,
+       9
+      ],
+      [
+       100,
+       36
+      ],
+      [
+       141,
+       79
+      ],
+      [
+       173,
+       135
+      ],
+      [
+       193,
+       200
+      ],
+      [
+       200,
+       270
+      ],
+      [
+       193,
+       340
+      ],
+      [
+       173,
+       405
+      ],
+      [
+       141,
+       461
+      ],
+      [
+       100,
+       504
+      ],
+      [
+       52,
+       531
+      ],
+      [
+       0,
+       540
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 7,
+     "step": 3,
+     "id": "e11"
+    },
+    {
+     "type": "text",
+     "x": 1017,
+     "y": 940,
+     "text": "60° E: half a great circle",
+     "fontSize": 48,
+     "strokeColor": "#ff8787",
+     "step": 3,
+     "id": "e12"
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 WHAT CHANGES",
+   "heading": "What varies with latitude",
+   "say": [
+    "Many things change as latitude changes.",
+    "Rainfall, temperature and vegetation all vary with latitude.",
+    "The longest and shortest days of the year also differ.",
+    "That difference grows as the latitude increases."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "x": 560,
+     "y": 270,
+     "width": 800,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Change with latitude",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e1"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:cloud-with-rain",
+     "x": 160,
+     "y": 480,
+     "width": 200,
+     "height": 200,
+     "step": 1,
+     "id": "e2"
+    },
+    {
+     "type": "text",
+     "x": 163,
+     "y": 720,
+     "text": "Rainfall",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 1,
+     "id": "e3"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:thermometer",
+     "x": 460,
+     "y": 480,
+     "width": 200,
+     "height": 200,
+     "step": 1,
+     "id": "e4"
+    },
+    {
+     "type": "text",
+     "x": 427,
+     "y": 720,
+     "text": "Temperature",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 1,
+     "id": "e5"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:herb",
+     "x": 790,
+     "y": 480,
+     "width": 200,
+     "height": 200,
+     "step": 1,
+     "id": "e6"
+    },
+    {
+     "type": "text",
+     "x": 769,
+     "y": 720,
+     "text": "Vegetation",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 1,
+     "id": "e7"
+    },
+    {
+     "type": "line",
+     "x": 1060,
+     "y": 450,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       540
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 2,
+     "id": "e8"
+    },
+    {
+     "type": "text",
+     "x": 1154,
+     "y": 450,
+     "text": "Longest minus shortest day",
+     "fontSize": 40,
+     "strokeColor": "#ffd43b",
+     "step": 2,
+     "id": "e9"
+    },
+    {
+     "type": "line",
+     "x": 1120,
+     "y": 880,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       660,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 2,
+     "id": "e10"
+    },
+    {
+     "type": "rectangle",
+     "x": 1170,
+     "y": 790,
+     "width": 130,
+     "height": 90,
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "roundness": {
+      "type": 3
+     },
+     "id": "e11"
+    },
+    {
+     "type": "rectangle",
+     "x": 1370,
+     "y": 700,
+     "width": 130,
+     "height": 180,
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "roundness": {
+      "type": 3
+     },
+     "id": "e12"
+    },
+    {
+     "type": "rectangle",
+     "x": 1570,
+     "y": 580,
+     "width": 130,
+     "height": 300,
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "roundness": {
+      "type": 3
+     },
+     "id": "e13"
+    },
+    {
+     "type": "arrow",
+     "x": 1180,
+     "y": 930,
+     "width": 520,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       520,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3,
+     "id": "e14"
+    },
+    {
+     "type": "text",
+     "x": 1275,
+     "y": 960,
+     "text": "Higher latitude",
+     "fontSize": 40,
+     "strokeColor": "#ffa94d",
+     "step": 3,
+     "id": "e15"
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 WHAT CHANGES",
+   "heading": "What affects insolation?",
+   "say": [
+    "Now look at insolation, the energy received from the sun.",
+    "It depends on latitude and on how clear the atmosphere is.",
+    "It also depends on the distance from the sea.",
+    "Longitude, however, has no effect on it."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:sun",
+     "x": 140,
+     "y": 460,
+     "width": 260,
+     "height": 260,
+     "step": 0,
+     "id": "e1"
+    },
+    {
+     "type": "text",
+     "x": 127,
+     "y": 750,
+     "text": "Insolation",
+     "fontSize": 52,
+     "strokeColor": "#ffd43b",
+     "step": 0,
+     "id": "e2"
+    },
+    {
+     "type": "rectangle",
+     "x": 860,
+     "y": 290,
+     "width": 720,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Latitude",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e3"
+    },
+    {
+     "type": "arrow",
+     "x": 840,
+     "y": 350,
+     "width": 380,
+     "height": 161,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -380,
+       161
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "id": "e4"
+    },
+    {
+     "type": "rectangle",
+     "x": 860,
+     "y": 460,
+     "width": 720,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Clear atmosphere",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e5"
+    },
+    {
+     "type": "arrow",
+     "x": 840,
+     "y": 520,
+     "width": 380,
+     "height": 42,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -380,
+       42
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "id": "e6"
+    },
+    {
+     "type": "rectangle",
+     "x": 860,
+     "y": 630,
+     "width": 720,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Distance from the sea",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e7"
+    },
+    {
+     "type": "arrow",
+     "x": 840,
+     "y": 690,
+     "width": 380,
+     "height": 77,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -380,
+       -77
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "id": "e8"
+    },
+    {
+     "type": "rectangle",
+     "x": 860,
+     "y": 850,
+     "width": 720,
+     "height": 120,
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Longitude: no effect",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e9"
+    },
+    {
+     "type": "line",
+     "x": 1640,
+     "y": 870,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       80,
+       80
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 8,
+     "step": 3,
+     "id": "e10"
+    },
+    {
+     "type": "line",
+     "x": 1720,
+     "y": 870,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -80,
+       80
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 8,
+     "step": 3,
+     "id": "e11"
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 PLACES",
+   "heading": "Going from west to east",
+   "say": [
+    "Let us place some cities from west to east.",
+    "Lisbon comes first, at nine degrees west.",
+    "Next is London, at zero degrees.",
+    "Then Frankfurt, at eight point seven degrees east.",
+    "Finally Beirut, at thirty five point five degrees east."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "x": 140,
+     "y": 330,
+     "text": "West",
+     "fontSize": 56,
+     "strokeColor": "#ffa94d",
+     "step": 0,
+     "id": "e1"
+    },
+    {
+     "type": "text",
+     "x": 1650,
+     "y": 330,
+     "text": "East",
+     "fontSize": 56,
+     "strokeColor": "#ffa94d",
+     "step": 0,
+     "id": "e2"
+    },
+    {
+     "type": "arrow",
+     "x": 320,
+     "y": 365,
+     "width": 1280,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1280,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 0,
+     "id": "e3"
+    },
+    {
+     "type": "line",
+     "x": 110,
+     "y": 650,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1700,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 8,
+     "step": 0,
+     "id": "e4"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:globe-with-meridians",
+     "x": 860,
+     "y": 830,
+     "width": 180,
+     "height": 180,
+     "step": 0,
+     "id": "e17"
+    },
+    {
+     "type": "ellipse",
+     "x": 230,
+     "y": 620,
+     "width": 60,
+     "height": 60,
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "id": "e5"
+    },
+    {
+     "type": "rectangle",
+     "x": 100,
+     "y": 470,
+     "width": 320,
+     "height": 100,
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Lisbon",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e6"
+    },
+    {
+     "type": "text",
+     "x": 198,
+     "y": 730,
+     "text": "9° W",
+     "fontSize": 56,
+     "strokeColor": "#ffd43b",
+     "step": 1,
+     "id": "e7"
+    },
+    {
+     "type": "ellipse",
+     "x": 690,
+     "y": 620,
+     "width": 60,
+     "height": 60,
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "id": "e8"
+    },
+    {
+     "type": "rectangle",
+     "x": 560,
+     "y": 470,
+     "width": 320,
+     "height": 100,
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "London",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e9"
+    },
+    {
+     "type": "text",
+     "x": 689,
+     "y": 730,
+     "text": "0°",
+     "fontSize": 56,
+     "strokeColor": "#ffd43b",
+     "step": 2,
+     "id": "e10"
+    },
+    {
+     "type": "ellipse",
+     "x": 1150,
+     "y": 620,
+     "width": 60,
+     "height": 60,
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "id": "e11"
+    },
+    {
+     "type": "rectangle",
+     "x": 1020,
+     "y": 470,
+     "width": 320,
+     "height": 100,
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Frankfurt",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e12"
+    },
+    {
+     "type": "text",
+     "x": 1088,
+     "y": 730,
+     "text": "8.7° E",
+     "fontSize": 56,
+     "strokeColor": "#ffd43b",
+     "step": 3,
+     "id": "e13"
+    },
+    {
+     "type": "ellipse",
+     "x": 1610,
+     "y": 620,
+     "width": 60,
+     "height": 60,
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "id": "e14"
+    },
+    {
+     "type": "rectangle",
+     "x": 1480,
+     "y": 470,
+     "width": 320,
+     "height": 100,
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Beirut",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e15"
+    },
+    {
+     "type": "text",
+     "x": 1532,
+     "y": 730,
+     "text": "35.5° E",
+     "fontSize": 56,
+     "strokeColor": "#ffd43b",
+     "step": 4,
+     "id": "e16"
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 PLACES",
+   "heading": "Nearest the Equator",
+   "say": [
+    "Now compare four more cities and find which is nearest the Equator.",
+    "Singapore is nearest, at one degree seventeen minutes north.",
+    "Jakarta follows, at six degrees twelve minutes south.",
+    "Then comes Colombo, at six degrees fifty six minutes north.",
+    "Manila is the farthest of the four, at fourteen degrees thirty five minutes north."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "x": 140,
+     "y": 640,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1640,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 6,
+     "step": 0,
+     "id": "e1"
+    },
+    {
+     "type": "text",
+     "x": 140,
+     "y": 560,
+     "text": "Equator",
+     "fontSize": 52,
+     "strokeColor": "#ffa94d",
+     "step": 0,
+     "id": "e2"
+    },
+    {
+     "type": "rectangle",
+     "x": 350,
+     "y": 450,
+     "width": 340,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Singapore",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e3"
+    },
+    {
+     "type": "text",
+     "x": 428,
+     "y": 375,
+     "text": "1°17' N",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 1,
+     "id": "e4"
+    },
+    {
+     "type": "ellipse",
+     "x": 506,
+     "y": 626,
+     "width": 28,
+     "height": 28,
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "backgroundColor": "#e7f5ff",
+     "fillStyle": "solid",
+     "id": "e5"
+    },
+    {
+     "type": "line",
+     "x": 520,
+     "y": 560,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       66
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 1,
+     "id": "e6"
+    },
+    {
+     "type": "rectangle",
+     "x": 660,
+     "y": 700,
+     "width": 340,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Jakarta",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e7"
+    },
+    {
+     "type": "text",
+     "x": 738,
+     "y": 835,
+     "text": "6°12' S",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 2,
+     "id": "e8"
+    },
+    {
+     "type": "ellipse",
+     "x": 816,
+     "y": 626,
+     "width": 28,
+     "height": 28,
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "backgroundColor": "#e7f5ff",
+     "fillStyle": "solid",
+     "id": "e9"
+    },
+    {
+     "type": "line",
+     "x": 830,
+     "y": 654,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       46
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 2,
+     "id": "e10"
+    },
+    {
+     "type": "rectangle",
+     "x": 1010,
+     "y": 390,
+     "width": 340,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Colombo",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e11"
+    },
+    {
+     "type": "text",
+     "x": 1088,
+     "y": 315,
+     "text": "6°56' N",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 3,
+     "id": "e12"
+    },
+    {
+     "type": "ellipse",
+     "x": 1166,
+     "y": 626,
+     "width": 28,
+     "height": 28,
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "backgroundColor": "#e7f5ff",
+     "fillStyle": "solid",
+     "id": "e13"
+    },
+    {
+     "type": "line",
+     "x": 1180,
+     "y": 500,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       126
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 3,
+     "id": "e14"
+    },
+    {
+     "type": "rectangle",
+     "x": 1390,
+     "y": 340,
+     "width": 340,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Manila",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e15"
+    },
+    {
+     "type": "text",
+     "x": 1454,
+     "y": 265,
+     "text": "14°35' N",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 4,
+     "id": "e16"
+    },
+    {
+     "type": "ellipse",
+     "x": 1546,
+     "y": 626,
+     "width": 28,
+     "height": 28,
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "backgroundColor": "#e7f5ff",
+     "fillStyle": "solid",
+     "id": "e17"
+    },
+    {
+     "type": "line",
+     "x": 1560,
+     "y": 450,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       176
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 4,
+     "id": "e18"
+    },
+    {
+     "type": "text",
+     "x": 536,
+     "y": 950,
+     "text": "Singapore, Jakarta, Colombo, Manila",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 4,
+     "id": "e19"
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "THE GRATICULE",
+   "subtitle": "Latitude and longitude together",
+   "say": [
+    "Latitude tells north or south, and longitude tells east or west.",
+    "Together these lines form the grid we call the graticule.",
+    "Next time you see a globe, try reading it."
+   ]
+  }
+ ]
+}

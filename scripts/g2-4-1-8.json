@@ -1,0 +1,1971 @@
+{
+ "id": "g2-4-1-8",
+ "topic": "Earth – Shape, Size, Geoid; Latitudes and Longitudes, the Graticule",
+ "title": "Time Zones, GMT and UTC",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Geography",
+   "title": "TIME ZONES, GMT, UTC",
+   "subtitle": "How the world agrees on the time",
+   "highlight": [],
+   "say": [
+    "A clock in Nepal runs fifteen minutes ahead of a clock in India.",
+    "So how does the world agree on what time it is?"
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 WORLD TIME",
+   "heading": "Greenwich Mean Time",
+   "say": [
+    "Start at the Royal Observatory in Greenwich, at zero degrees longitude.",
+    "The line of zero degrees is called the Prime Meridian.",
+    "GMT, or Greenwich Mean Time, is the mean solar time at this observatory.",
+    "The International Meridian Conference adopted this Prime Meridian in 1884."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "b1",
+     "x": 200,
+     "y": 620,
+     "width": 520,
+     "height": 300,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "b2",
+     "x": 330,
+     "y": 450,
+     "width": 260,
+     "height": 240,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l3",
+     "x": 180,
+     "y": 920,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       580,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "b4",
+     "x": 410,
+     "y": 780,
+     "width": 100,
+     "height": 140,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "image",
+     "id": "i5",
+     "icon": "fluent-emoji-flat:telescope",
+     "x": 230,
+     "y": 720,
+     "width": 140,
+     "height": 140,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t6",
+     "x": 152,
+     "y": 945,
+     "text": "Royal Observatory, Greenwich",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l7",
+     "x": 1000,
+     "y": 330,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       600
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 6,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t8",
+     "x": 1040,
+     "y": 340,
+     "text": "Prime Meridian, 0°",
+     "fontSize": 52,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "b9",
+     "x": 1040,
+     "y": 470,
+     "width": 700,
+     "height": 150,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "GMT",
+      "fontSize": 64,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t10",
+     "x": 1082,
+     "y": 645,
+     "text": "Mean solar time at Greenwich",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "b11",
+     "x": 1040,
+     "y": 760,
+     "width": 700,
+     "height": 150,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Adopted in 1884",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t12",
+     "x": 1045,
+     "y": 940,
+     "text": "International Meridian Conference",
+     "fontSize": 38,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 WORLD TIME",
+   "heading": "Coordinated Universal Time",
+   "say": [
+    "World time today is kept by caesium atomic clocks.",
+    "This world time is called UTC.",
+    "But the Earth's rotation is slowing down.",
+    "So UTC is kept in step with the Earth by adding leap seconds."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "i13",
+     "icon": "fluent-emoji-flat:atom-symbol",
+     "x": 160,
+     "y": 330,
+     "width": 240,
+     "height": 240,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "i14",
+     "icon": "fluent-emoji-flat:atom-symbol",
+     "x": 160,
+     "y": 640,
+     "width": 240,
+     "height": 240,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t15",
+     "x": 149,
+     "y": 920,
+     "text": "Caesium atomic clocks",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "utc",
+     "x": 760,
+     "y": 420,
+     "width": 420,
+     "height": 420,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "label": {
+      "text": "UTC",
+      "fontSize": 72,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a16",
+     "x": 430,
+     "y": 460,
+     "width": 310,
+     "height": 110,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       310,
+       110
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a17",
+     "x": 430,
+     "y": 760,
+     "width": 310,
+     "height": 80,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       310,
+       -80
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t18",
+     "x": 827,
+     "y": 880,
+     "text": "World time",
+     "fontSize": 52,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "i19",
+     "icon": "fluent-emoji-flat:globe-showing-asia-australia",
+     "x": 1450,
+     "y": 330,
+     "width": 240,
+     "height": 240,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t20",
+     "x": 1413,
+     "y": 600,
+     "text": "Slowing Earth",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "leap",
+     "x": 1330,
+     "y": 720,
+     "width": 480,
+     "height": 170,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Leap seconds",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a21",
+     "x": 1180,
+     "y": 740,
+     "width": 140,
+     "height": 60,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       140,
+       60
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "utc"
+     },
+     "end": {
+      "id": "leap"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t22",
+     "x": 1394,
+     "y": 915,
+     "text": "keep UTC in step",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 NATURE AND CLOCKS",
+   "heading": "Why add a leap second?",
+   "say": [
+    "The Earth's rotation is slowing down.",
+    "To match it, one extra second, a leap second, is added.",
+    "For example, one was added just before midnight on thirty-first December 2016."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "i23",
+     "icon": "fluent-emoji-flat:globe-with-meridians",
+     "x": 150,
+     "y": 330,
+     "width": 240,
+     "height": 240,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t24",
+     "x": 85,
+     "y": 600,
+     "text": "Rotation slowing",
+     "fontSize": 42,
+     "strokeColor": "#ff8787",
+     "step": 0
+    },
+    {
+     "type": "arrow",
+     "id": "a25",
+     "x": 440,
+     "y": 450,
+     "width": 220,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       220,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "b26",
+     "x": 700,
+     "y": 360,
+     "width": 460,
+     "height": 180,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "+1 second",
+      "fontSize": 60,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t27",
+     "x": 797,
+     "y": 575,
+     "text": "Leap second",
+     "fontSize": 44,
+     "strokeColor": "#8ce99a",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "l28",
+     "x": 140,
+     "y": 830,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1640,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 5,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "b29",
+     "x": 360,
+     "y": 720,
+     "width": 420,
+     "height": 90,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "31 Dec 2016",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "b30",
+     "x": 1010,
+     "y": 800,
+     "width": 60,
+     "height": 60,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t31",
+     "x": 754,
+     "y": 890,
+     "text": "Added just before midnight",
+     "fontSize": 40,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "l32",
+     "x": 1520,
+     "y": 760,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       140
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 5,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t33",
+     "x": 1428,
+     "y": 690,
+     "text": "Midnight",
+     "fontSize": 42,
+     "strokeColor": "#ff8787",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "i34",
+     "icon": "fluent-emoji-flat:crescent-moon",
+     "x": 1560,
+     "y": 330,
+     "width": 220,
+     "height": 220,
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 NATURE AND CLOCKS",
+   "heading": "Daylight Saving Time",
+   "say": [
+    "Some places change their clocks for summer.",
+    "Under Daylight Saving Time, clocks are advanced by one hour in summer.",
+    "The idea is to make use of the evening light.",
+    "India does not use Daylight Saving Time."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "i35",
+     "icon": "fluent-emoji-flat:sun",
+     "x": 150,
+     "y": 310,
+     "width": 240,
+     "height": 240,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t36",
+     "x": 184,
+     "y": 580,
+     "text": "Summer",
+     "fontSize": 52,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "b37",
+     "x": 560,
+     "y": 380,
+     "width": 420,
+     "height": 420,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "l38",
+     "x": 770,
+     "y": 590,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -150
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 6,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "l39",
+     "x": 770,
+     "y": 590,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       110,
+       60
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 6,
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a40",
+     "x": 1020,
+     "y": 590,
+     "width": 220,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       220,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t41",
+     "x": 1038,
+     "y": 520,
+     "text": "+1 hour",
+     "fontSize": 48,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "b42",
+     "x": 1290,
+     "y": 380,
+     "width": 420,
+     "height": 420,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "l43",
+     "x": 1500,
+     "y": 590,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -150
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 6,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "l44",
+     "x": 1500,
+     "y": 590,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       110,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 6,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t45",
+     "x": 704,
+     "y": 830,
+     "text": "Before",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t46",
+     "x": 1335,
+     "y": 830,
+     "text": "Clocks advanced",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t47",
+     "x": 1282,
+     "y": 890,
+     "text": "More evening light",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "b48",
+     "x": 420,
+     "y": 900,
+     "width": 640,
+     "height": 110,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "India does not use it",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 NATURE AND CLOCKS",
+   "heading": "Nature's own units",
+   "say": [
+    "Nature also gives us three units of time.",
+    "A day comes from the Earth's rotation.",
+    "A month comes from the Moon's revolution.",
+    "A year comes from the Earth's revolution around the Sun."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "t61",
+     "x": 670,
+     "y": 265,
+     "text": "Set by motion in the sky",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "b49",
+     "x": 130,
+     "y": 360,
+     "width": 500,
+     "height": 620,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "image",
+     "id": "i50",
+     "icon": "fluent-emoji-flat:globe-showing-asia-australia",
+     "x": 260,
+     "y": 420,
+     "width": 240,
+     "height": 240,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "b51",
+     "x": 180,
+     "y": 700,
+     "width": 400,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Day",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t52",
+     "x": 197,
+     "y": 870,
+     "text": "Earth's rotation",
+     "fontSize": 38,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "b53",
+     "x": 710,
+     "y": 360,
+     "width": 500,
+     "height": 620,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "image",
+     "id": "i54",
+     "icon": "fluent-emoji-flat:crescent-moon",
+     "x": 840,
+     "y": 420,
+     "width": 240,
+     "height": 240,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "b55",
+     "x": 760,
+     "y": 700,
+     "width": 400,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Month",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t56",
+     "x": 766,
+     "y": 870,
+     "text": "Moon's revolution",
+     "fontSize": 38,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "b57",
+     "x": 1290,
+     "y": 360,
+     "width": 500,
+     "height": 620,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "image",
+     "id": "i58",
+     "icon": "fluent-emoji-flat:sun",
+     "x": 1420,
+     "y": 420,
+     "width": 240,
+     "height": 240,
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "b59",
+     "x": 1340,
+     "y": 700,
+     "width": 400,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Year",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t60",
+     "x": 1336,
+     "y": 870,
+     "text": "Earth's revolution",
+     "fontSize": 38,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 TIME ZONES",
+   "heading": "Slicing the world",
+   "say": [
+    "In theory, the world has twenty-four time zones.",
+    "Each theoretical zone is fifteen degrees of longitude wide.",
+    "In practice, there are more zones than that.",
+    "That is because some places use half-hour or quarter-hour offsets."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "b62",
+     "x": 120,
+     "y": 450,
+     "width": 70,
+     "height": 260,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b63",
+     "x": 190,
+     "y": 450,
+     "width": 70,
+     "height": 260,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b64",
+     "x": 260,
+     "y": 450,
+     "width": 70,
+     "height": 260,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b65",
+     "x": 330,
+     "y": 450,
+     "width": 70,
+     "height": 260,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b66",
+     "x": 400,
+     "y": 450,
+     "width": 70,
+     "height": 260,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b67",
+     "x": 470,
+     "y": 450,
+     "width": 70,
+     "height": 260,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b68",
+     "x": 540,
+     "y": 450,
+     "width": 70,
+     "height": 260,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b69",
+     "x": 610,
+     "y": 450,
+     "width": 70,
+     "height": 260,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b70",
+     "x": 680,
+     "y": 450,
+     "width": 70,
+     "height": 260,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b71",
+     "x": 750,
+     "y": 450,
+     "width": 70,
+     "height": 260,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b72",
+     "x": 820,
+     "y": 450,
+     "width": 70,
+     "height": 260,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b73",
+     "x": 890,
+     "y": 450,
+     "width": 70,
+     "height": 260,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b74",
+     "x": 960,
+     "y": 450,
+     "width": 70,
+     "height": 260,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b75",
+     "x": 1030,
+     "y": 450,
+     "width": 70,
+     "height": 260,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b76",
+     "x": 1100,
+     "y": 450,
+     "width": 70,
+     "height": 260,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b77",
+     "x": 1170,
+     "y": 450,
+     "width": 70,
+     "height": 260,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b78",
+     "x": 1240,
+     "y": 450,
+     "width": 70,
+     "height": 260,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b79",
+     "x": 1310,
+     "y": 450,
+     "width": 70,
+     "height": 260,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b80",
+     "x": 1380,
+     "y": 450,
+     "width": 70,
+     "height": 260,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b81",
+     "x": 1450,
+     "y": 450,
+     "width": 70,
+     "height": 260,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b82",
+     "x": 1520,
+     "y": 450,
+     "width": 70,
+     "height": 260,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b83",
+     "x": 1590,
+     "y": 450,
+     "width": 70,
+     "height": 260,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b84",
+     "x": 1660,
+     "y": 450,
+     "width": 70,
+     "height": 260,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b85",
+     "x": 1730,
+     "y": 450,
+     "width": 70,
+     "height": 260,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "t86",
+     "x": 630,
+     "y": 330,
+     "text": "24 theoretical zones",
+     "fontSize": 60,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l87",
+     "x": 120,
+     "y": 750,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       30
+      ],
+      [
+       70,
+       30
+      ],
+      [
+       70,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t88",
+     "x": 120,
+     "y": 810,
+     "text": "15° each",
+     "fontSize": 52,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "b89",
+     "x": 640,
+     "y": 870,
+     "width": 640,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "More zones in practice",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i90",
+     "icon": "fluent-emoji-flat:alarm-clock",
+     "x": 1500,
+     "y": 800,
+     "width": 200,
+     "height": 200,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "t91",
+     "x": 567,
+     "y": 765,
+     "text": "Half-hour and quarter-hour offsets",
+     "fontSize": 42,
+     "strokeColor": "#8ce99a",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 TIME ZONES",
+   "heading": "One zone, odd offsets",
+   "say": [
+    "China is very wide, but it keeps just one time zone.",
+    "Nepal is five hours and forty-five minutes ahead of UTC.",
+    "Now look at Colombo, in Sri Lanka.",
+    "It shares UTC plus five thirty with Mumbai, Kolkata and Chennai."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "b92",
+     "x": 120,
+     "y": 330,
+     "width": 780,
+     "height": 330,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "t93",
+     "x": 422,
+     "y": 370,
+     "text": "China",
+     "fontSize": 64,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "i94",
+     "icon": "fluent-emoji-flat:alarm-clock",
+     "x": 420,
+     "y": 460,
+     "width": 180,
+     "height": 180,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t95",
+     "x": 187,
+     "y": 690,
+     "text": "Very wide, yet one time zone",
+     "fontSize": 42,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "b96",
+     "x": 1020,
+     "y": 330,
+     "width": 780,
+     "height": 330,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "t97",
+     "x": 1322,
+     "y": 370,
+     "text": "Nepal",
+     "fontSize": 64,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t98",
+     "x": 1252,
+     "y": 500,
+     "text": "UTC+5:45",
+     "fontSize": 72,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t99",
+     "x": 1167,
+     "y": 690,
+     "text": "A quarter-hour offset",
+     "fontSize": 42,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "col",
+     "x": 170,
+     "y": 800,
+     "width": 500,
+     "height": 150,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Colombo",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b100",
+     "x": 1170,
+     "y": 790,
+     "width": 640,
+     "height": 200,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "t101",
+     "x": 1417,
+     "y": 815,
+     "text": "Mumbai",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "t102",
+     "x": 1405,
+     "y": 870,
+     "text": "Kolkata",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "t103",
+     "x": 1405,
+     "y": 925,
+     "text": "Chennai",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "line",
+     "id": "l104",
+     "x": 700,
+     "y": 875,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       440,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "t105",
+     "x": 810,
+     "y": 800,
+     "text": "UTC+5:30",
+     "fontSize": 50,
+     "strokeColor": "#8ce99a",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "t106",
+     "x": 810,
+     "y": 905,
+     "text": "Same clock",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 TIME ZONES",
+   "heading": "Cities on GMT",
+   "say": [
+    "Finally, some cities keep GMT itself.",
+    "Accra and Dublin are on GMT.",
+    "So are Lisbon and London.",
+    "Their clocks follow the time named after Greenwich."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "gmt",
+     "x": 750,
+     "y": 480,
+     "width": 420,
+     "height": 340,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "GMT",
+      "fontSize": 80,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b107",
+     "x": 130,
+     "y": 340,
+     "width": 460,
+     "height": 160,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Accra",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b108",
+     "x": 130,
+     "y": 800,
+     "width": 460,
+     "height": 160,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Dublin",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b109",
+     "x": 1330,
+     "y": 340,
+     "width": 460,
+     "height": 160,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Lisbon",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b110",
+     "x": 1330,
+     "y": 800,
+     "width": 460,
+     "height": 160,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "London",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a111",
+     "x": 600,
+     "y": 450,
+     "width": 180,
+     "height": 100,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       180,
+       100
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a112",
+     "x": 600,
+     "y": 860,
+     "width": 180,
+     "height": 100,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       180,
+       -100
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a113",
+     "x": 1320,
+     "y": 450,
+     "width": 180,
+     "height": 100,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -180,
+       100
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "a114",
+     "x": 1320,
+     "y": 860,
+     "width": 180,
+     "height": 100,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -180,
+       -100
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t115",
+     "x": 815,
+     "y": 330,
+     "text": "Four cities",
+     "fontSize": 48,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "i116",
+     "icon": "fluent-emoji-flat:classical-building",
+     "x": 860,
+     "y": 830,
+     "width": 180,
+     "height": 180,
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "KEEP TIME",
+   "subtitle": "Sun, atoms and agreed zones",
+   "say": [
+    "GMT comes from the Sun over Greenwich, while UTC comes from atomic clocks.",
+    "Behind every clock on your wall is a choice about which time to keep."
+   ]
+  }
+ ]
+}
