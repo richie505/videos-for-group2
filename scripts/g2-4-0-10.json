@@ -1,0 +1,795 @@
+{
+ "id": "g2-4-0-10",
+ "topic": "The Universe and the Solar System – Origin Theories, the Sun, Planets, Asteroids, Comets, Meteors",
+ "title": "Astronomers and Discoveries",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Astronomy",
+   "title": "SKY WATCHERS",
+   "subtitle": "Copernicus, Kepler and the tenth planet",
+   "highlight": [],
+   "say": [
+    "What goes round what in the sky above us?",
+    "Let us meet the astronomers who gave some important answers."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 COPERNICUS",
+   "heading": "Copernicus: Sun at the centre",
+   "say": [
+    "Our first astronomer is Nicolaus Copernicus, of the sixteenth century.",
+    "In his picture of the sky, the Sun is in the middle.",
+    "He was the first to state that the Earth and planets revolve round the Sun.",
+    "This idea is called the heliocentric model.",
+    "Remember the year of this model, 1543."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "sci",
+     "icon": "fluent-emoji-flat:man-scientist",
+     "x": 180,
+     "y": 310,
+     "width": 220,
+     "height": 220,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "name",
+     "x": 90,
+     "y": 560,
+     "text": "Nicolaus Copernicus",
+     "fontSize": 44,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "era",
+     "x": 90,
+     "y": 630,
+     "text": "16th-century astronomer",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "sun",
+     "icon": "fluent-emoji-flat:sun",
+     "x": 1180,
+     "y": 545,
+     "width": 180,
+     "height": 180,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "sunl",
+     "x": 1232,
+     "y": 736,
+     "text": "Sun",
+     "fontSize": 40,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "orb1",
+     "x": 1030,
+     "y": 450,
+     "width": 480,
+     "height": 370,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "transparent",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "orb2",
+     "x": 780,
+     "y": 290,
+     "width": 980,
+     "height": 690,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "transparent",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "earth",
+     "icon": "fluent-emoji-flat:globe-showing-asia-australia",
+     "x": 1450,
+     "y": 575,
+     "width": 120,
+     "height": 120,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "earthl",
+     "x": 1585,
+     "y": 615,
+     "text": "Earth",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "pl",
+     "icon": "fluent-emoji-flat:ringed-planet",
+     "x": 786,
+     "y": 402,
+     "width": 120,
+     "height": 120,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "pll",
+     "x": 620,
+     "y": 420,
+     "text": "Planets",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "helio",
+     "x": 90,
+     "y": 760,
+     "text": "Heliocentric model",
+     "fontSize": 48,
+     "strokeColor": "#8ce99a",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "year",
+     "x": 90,
+     "y": 850,
+     "text": "1543",
+     "fontSize": 80,
+     "strokeColor": "#ffd43b",
+     "step": 4
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 KEPLER",
+   "heading": "Kepler's first law: ellipses",
+   "say": [
+    "Next comes the astronomer Johannes Kepler.",
+    "Before his law, orbits were taken to be circles.",
+    "Kepler replaced these circular orbits with ellipses.",
+    "His first law says that planets move in ellipses."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "kname",
+     "x": 180,
+     "y": 295,
+     "text": "Johannes Kepler",
+     "fontSize": 52,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "ksci",
+     "icon": "fluent-emoji-flat:man-scientist",
+     "x": 690,
+     "y": 265,
+     "width": 130,
+     "height": 130,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "circ",
+     "x": 180,
+     "y": 420,
+     "width": 420,
+     "height": 420,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "transparent",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "sun1",
+     "icon": "fluent-emoji-flat:sun",
+     "x": 325,
+     "y": 565,
+     "width": 130,
+     "height": 130,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "cl",
+     "x": 230,
+     "y": 880,
+     "text": "Circular orbit",
+     "fontSize": 44,
+     "strokeColor": "#ff8787",
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "ell",
+     "x": 900,
+     "y": 420,
+     "width": 860,
+     "height": 420,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "transparent",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "rep",
+     "x": 625,
+     "y": 630,
+     "width": 250,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       250,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "start": {
+      "id": "circ"
+     },
+     "end": {
+      "id": "ell"
+     },
+     "step": 2,
+     "label": {
+      "text": "replaced",
+      "fontSize": 32
+     }
+    },
+    {
+     "type": "image",
+     "id": "sun2",
+     "icon": "fluent-emoji-flat:sun",
+     "x": 1040,
+     "y": 565,
+     "width": 130,
+     "height": 130,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "pl2",
+     "icon": "fluent-emoji-flat:globe-showing-asia-australia",
+     "x": 1700,
+     "y": 570,
+     "width": 120,
+     "height": 120,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "el",
+     "x": 1120,
+     "y": 880,
+     "text": "Elliptical orbit",
+     "fontSize": 44,
+     "strokeColor": "#8ce99a",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "law1",
+     "x": 1060,
+     "y": 305,
+     "text": "First law: move in ellipses",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 KEPLER",
+   "heading": "Second law: equal areas",
+   "say": [
+    "Kepler's second law is short and easy to remember.",
+    "It speaks of equal areas in equal times.",
+    "Picture two slices of an orbit, one near the Sun and one far away.",
+    "When the two times are equal, the two areas are also equal."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "orbit",
+     "x": 360,
+     "y": 300,
+     "width": 1200,
+     "height": 660,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "transparent",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "sun3",
+     "icon": "fluent-emoji-flat:sun",
+     "x": 540,
+     "y": 570,
+     "width": 120,
+     "height": 120,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "eq",
+     "x": 680,
+     "y": 400,
+     "text": "Equal areas in equal times",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "near",
+     "x": 600,
+     "y": 630,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -26,
+       253
+      ],
+      [
+       -88,
+       219
+      ],
+      [
+       -141,
+       181
+      ],
+      [
+       -184,
+       139
+      ],
+      [
+       -215,
+       95
+      ],
+      [
+       -234,
+       48
+      ],
+      [
+       -240,
+       0
+      ],
+      [
+       -234,
+       -48
+      ],
+      [
+       -215,
+       -95
+      ],
+      [
+       -184,
+       -139
+      ],
+      [
+       -141,
+       -181
+      ],
+      [
+       -88,
+       -219
+      ],
+      [
+       -26,
+       -253
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid"
+    },
+    {
+     "type": "line",
+     "id": "far",
+     "x": 600,
+     "y": 630,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       940,
+       -84
+      ],
+      [
+       946,
+       -70
+      ],
+      [
+       951,
+       -56
+      ],
+      [
+       955,
+       -42
+      ],
+      [
+       958,
+       -28
+      ],
+      [
+       959,
+       -14
+      ],
+      [
+       960,
+       0
+      ],
+      [
+       959,
+       14
+      ],
+      [
+       958,
+       28
+      ],
+      [
+       955,
+       42
+      ],
+      [
+       951,
+       56
+      ],
+      [
+       946,
+       70
+      ],
+      [
+       940,
+       84
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 2,
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid"
+    },
+    {
+     "type": "text",
+     "id": "nl",
+     "x": 100,
+     "y": 300,
+     "text": "Near the Sun",
+     "fontSize": 40,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "fl",
+     "x": 1440,
+     "y": 300,
+     "text": "Far from the Sun",
+     "fontSize": 40,
+     "strokeColor": "#8ce99a",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "a",
+     "x": 435,
+     "y": 605,
+     "text": "A",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "b",
+     "x": 1330,
+     "y": 605,
+     "text": "B",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "same",
+     "x": 700,
+     "y": 850,
+     "text": "Same time, same area",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 NEW PLANET",
+   "heading": "The tenth planet: Eris",
+   "say": [
+    "Now we jump to a much later discovery.",
+    "In July 2005, a tenth planet was announced.",
+    "It was later named Eris.",
+    "The announcement came from astronomers in the United States.",
+    "They were led by Michael Brown of Caltech."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "tel",
+     "icon": "fluent-emoji-flat:telescope",
+     "x": 140,
+     "y": 360,
+     "width": 240,
+     "height": 240,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "road",
+     "x": 100,
+     "y": 880,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1720,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "d1",
+     "x": 262,
+     "y": 862,
+     "width": 36,
+     "height": 36,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#ffa94d",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "y1",
+     "x": 210,
+     "y": 920,
+     "text": "1543",
+     "fontSize": 52,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "d2",
+     "x": 1412,
+     "y": 862,
+     "width": 36,
+     "height": 36,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#ffd43b",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "y2",
+     "x": 1310,
+     "y": 920,
+     "text": "July 2005",
+     "fontSize": 52,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "planet",
+     "x": 1240,
+     "y": 350,
+     "width": 480,
+     "height": 300,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "label": {
+      "text": "10th planet",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "eris",
+     "x": 1270,
+     "y": 710,
+     "text": "Later named Eris",
+     "fontSize": 48,
+     "strokeColor": "#8ce99a",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "us",
+     "x": 500,
+     "y": 350,
+     "width": 560,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "US astronomers",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "ann",
+     "x": 1070,
+     "y": 430,
+     "width": 160,
+     "height": 40,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       160,
+       40
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "start": {
+      "id": "us"
+     },
+     "end": {
+      "id": "planet"
+     },
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "brown",
+     "x": 500,
+     "y": 600,
+     "width": 560,
+     "height": 160,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Michael Brown",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "cal",
+     "x": 690,
+     "y": 785,
+     "text": "Caltech",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 4
+    },
+    {
+     "type": "line",
+     "id": "lead",
+     "x": 780,
+     "y": 495,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       100
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 4
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "LOOK UP",
+   "subtitle": "Sun, ellipses and Eris",
+   "say": [
+    "Copernicus placed the Sun at the centre, and Kepler gave the orbits their true shape.",
+    "Much later, in 2005, Michael Brown's team announced Eris.",
+    "Keep these three names together, and this page is yours."
+   ]
+  }
+ ]
+}

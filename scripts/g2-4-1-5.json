@@ -1,0 +1,2280 @@
+{
+ "id": "g2-4-1-5",
+ "topic": "Earth – Shape, Size, Geoid; Latitudes and Longitudes, the Graticule",
+ "title": "Longitude and Local Time – Calculations",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Geography",
+   "title": "LONGITUDE AND TIME",
+   "subtitle": "Local time calculations made simple",
+   "highlight": [],
+   "say": [
+    "When it is noon in Greenwich, another town's clock already shows five in the evening.",
+    "From that gap alone, we can find exactly where that town lies."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 THE RULE",
+   "heading": "A turning Earth sets the clock",
+   "say": [
+    "Earth turns three hundred and sixty degrees in twenty four hours.",
+    "It spins from west to east.",
+    "So fifteen degrees of longitude equal one hour.",
+    "One degree equals four minutes of time.",
+    "And one minute of arc equals four seconds."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "e1",
+     "icon": "fluent-emoji-flat:globe-showing-asia-australia",
+     "x": 170,
+     "y": 390,
+     "width": 260,
+     "height": 260,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e2",
+     "x": 106,
+     "y": 690,
+     "text": "360° in 24 hours",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "arrow",
+     "id": "e3",
+     "x": 140,
+     "y": 860,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       320,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e4",
+     "x": 100,
+     "y": 895,
+     "text": "West",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e5",
+     "x": 420,
+     "y": 895,
+     "text": "East",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e6",
+     "x": 161,
+     "y": 790,
+     "text": "Spin direction",
+     "fontSize": 36,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "e7",
+     "x": 650,
+     "y": 300,
+     "width": 520,
+     "height": 170,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "15° of longitude",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e8",
+     "x": 1200,
+     "y": 385,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       180,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "e9",
+     "x": 1410,
+     "y": 300,
+     "width": 400,
+     "height": 170,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "1 hour",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e10",
+     "x": 650,
+     "y": 540,
+     "width": 520,
+     "height": 170,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "1° of longitude",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e11",
+     "x": 1200,
+     "y": 625,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       180,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "e12",
+     "x": 1410,
+     "y": 540,
+     "width": 400,
+     "height": 170,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "4 minutes",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e13",
+     "x": 650,
+     "y": 780,
+     "width": 520,
+     "height": 170,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 4,
+     "label": {
+      "text": "1' of arc",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e14",
+     "x": 1200,
+     "y": 865,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       180,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 4
+    },
+    {
+     "type": "rectangle",
+     "id": "e15",
+     "x": 1410,
+     "y": 780,
+     "width": 400,
+     "height": 170,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 4,
+     "label": {
+      "text": "4 seconds",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 THE RULE",
+   "heading": "The longitude and time ladder",
+   "say": [
+    "Picture these as steps on a ladder.",
+    "One degree of longitude gap means four minutes.",
+    "Fifteen degrees means one hour, or sixty minutes.",
+    "Ninety degrees means six hours.",
+    "One hundred and eighty degrees means twelve hours, or seven hundred and twenty minutes.",
+    "And the tiny step, one minute of arc, means four seconds."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "e1",
+     "x": 120,
+     "y": 960,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1680,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e2",
+     "x": 203,
+     "y": 290,
+     "text": "Longitude gap → time gap",
+     "fontSize": 48,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "e3",
+     "icon": "fluent-emoji-flat:hourglass-not-done",
+     "x": 160,
+     "y": 370,
+     "width": 180,
+     "height": 180,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "e4",
+     "x": 420,
+     "y": 820,
+     "width": 260,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e5",
+     "x": 521,
+     "y": 840,
+     "text": "1°",
+     "fontSize": 52,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e6",
+     "x": 451,
+     "y": 910,
+     "text": "4 minutes",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "e7",
+     "x": 700,
+     "y": 700,
+     "width": 260,
+     "height": 260,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e8",
+     "x": 787,
+     "y": 720,
+     "text": "15°",
+     "fontSize": 52,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e9",
+     "x": 731,
+     "y": 790,
+     "text": "1 h = 60 min",
+     "fontSize": 30,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "e10",
+     "x": 980,
+     "y": 540,
+     "width": 260,
+     "height": 420,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "e11",
+     "x": 1067,
+     "y": 560,
+     "text": "90°",
+     "fontSize": 52,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "e12",
+     "x": 1033,
+     "y": 630,
+     "text": "6 hours",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "e13",
+     "x": 1260,
+     "y": 370,
+     "width": 260,
+     "height": 590,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "e14",
+     "x": 1333,
+     "y": 390,
+     "text": "180°",
+     "fontSize": 52,
+     "strokeColor": "#ffd43b",
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "e15",
+     "x": 1274,
+     "y": 460,
+     "text": "12 h = 720 min",
+     "fontSize": 30,
+     "strokeColor": "#f1f3f5",
+     "step": 4
+    },
+    {
+     "type": "rectangle",
+     "id": "e16",
+     "x": 130,
+     "y": 820,
+     "width": 250,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 5
+    },
+    {
+     "type": "text",
+     "id": "e17",
+     "x": 156,
+     "y": 835,
+     "text": "1' of arc",
+     "fontSize": 40,
+     "strokeColor": "#ffd43b",
+     "step": 5
+    },
+    {
+     "type": "text",
+     "id": "e18",
+     "x": 161,
+     "y": 900,
+     "text": "4 seconds",
+     "fontSize": 38,
+     "strokeColor": "#f1f3f5",
+     "step": 5
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 EAST OR WEST",
+   "heading": "East is ahead, west is behind",
+   "say": [
+    "Now comes the direction, measured from Greenwich.",
+    "Places to the east are ahead, so we add time.",
+    "Places to the west are behind, so we subtract time.",
+    "If you keep moving westward, your local time falls behind."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "e1",
+     "x": 960,
+     "y": 330,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       520
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 5,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e2",
+     "x": 742,
+     "y": 270,
+     "text": "Greenwich meridian",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "e3",
+     "icon": "fluent-emoji-flat:compass",
+     "x": 885,
+     "y": 870,
+     "width": 150,
+     "height": 150,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "e4",
+     "x": 1110,
+     "y": 430,
+     "width": 660,
+     "height": 260,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e5",
+     "x": 1271,
+     "y": 470,
+     "text": "EAST: ahead",
+     "fontSize": 56,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e6",
+     "x": 1326,
+     "y": 590,
+     "text": "ADD time",
+     "fontSize": 52,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "e7",
+     "x": 1000,
+     "y": 560,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       90,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "e8",
+     "x": 150,
+     "y": 430,
+     "width": 660,
+     "height": 260,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e9",
+     "x": 295,
+     "y": 470,
+     "text": "WEST: behind",
+     "fontSize": 56,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e10",
+     "x": 294,
+     "y": 590,
+     "text": "SUBTRACT time",
+     "fontSize": 52,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "e11",
+     "x": 920,
+     "y": 560,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -90,
+       0
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "e12",
+     "x": 850,
+     "y": 780,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -660,
+       0
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "e13",
+     "x": 159,
+     "y": 810,
+     "text": "Moving west: clock falls behind",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 EAST OR WEST",
+   "heading": "Two quick examples",
+   "say": [
+    "Take a place thirty degrees west of Greenwich.",
+    "It is two hours behind Greenwich Mean Time.",
+    "Now take the meridian at fifteen degrees east.",
+    "Its clock is one hour fast."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "e1",
+     "x": 200,
+     "y": 620,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1520,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "e2",
+     "x": 900,
+     "y": 560,
+     "width": 120,
+     "height": 120,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "0°",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e3",
+     "x": 795,
+     "y": 710,
+     "text": "Greenwich (GMT)",
+     "fontSize": 40,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "e4",
+     "x": 240,
+     "y": 560,
+     "width": 120,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e5",
+     "x": 203,
+     "y": 710,
+     "text": "30° West",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "e6",
+     "icon": "fluent-emoji-flat:alarm-clock",
+     "x": 225,
+     "y": 300,
+     "width": 150,
+     "height": 150,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e7",
+     "x": 115,
+     "y": 800,
+     "text": "2 hours behind",
+     "fontSize": 48,
+     "strokeColor": "#ff8787",
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "e8",
+     "x": 1240,
+     "y": 560,
+     "width": 120,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e9",
+     "x": 1203,
+     "y": 710,
+     "text": "15° East",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "e10",
+     "icon": "fluent-emoji-flat:mantelpiece-clock",
+     "x": 1225,
+     "y": 300,
+     "width": 150,
+     "height": 150,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "e11",
+     "x": 1155,
+     "y": 800,
+     "text": "1 hour fast",
+     "fontSize": 48,
+     "strokeColor": "#8ce99a",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 LONGITUDE GAP",
+   "heading": "Same side or opposite sides?",
+   "say": [
+    "If both places are on the same side of Greenwich, subtract the longitudes.",
+    "If they are on opposite sides, add them.",
+    "Twenty five degrees east and thirty five degrees west give sixty degrees.",
+    "Sixty degrees means four hours.",
+    "Similarly, six degrees west and nine degrees east give fifteen degrees, which is one hour."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "e1",
+     "x": 351,
+     "y": 270,
+     "text": "Same side",
+     "fontSize": 52,
+     "strokeColor": "#8ce99a",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "e2",
+     "x": 230,
+     "y": 360,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       260
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 5,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e3",
+     "x": 141,
+     "y": 640,
+     "text": "Greenwich",
+     "fontSize": 36,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "e4",
+     "x": 430,
+     "y": 440,
+     "width": 100,
+     "height": 100,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "A",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "e5",
+     "x": 660,
+     "y": 440,
+     "width": 100,
+     "height": 100,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "B",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e6",
+     "x": 459,
+     "y": 720,
+     "text": "SUBTRACT",
+     "fontSize": 64,
+     "strokeColor": "#8ce99a",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "e7",
+     "x": 900,
+     "y": 290,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       680
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 2,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e8",
+     "x": 1180,
+     "y": 270,
+     "text": "Opposite sides",
+     "fontSize": 52,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "e9",
+     "x": 1380,
+     "y": 360,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       260
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 5,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e10",
+     "x": 1291,
+     "y": 640,
+     "text": "Greenwich",
+     "fontSize": 36,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "e11",
+     "x": 1100,
+     "y": 440,
+     "width": 100,
+     "height": 100,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "W",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "e12",
+     "x": 1560,
+     "y": 440,
+     "width": 100,
+     "height": 100,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "E",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e13",
+     "x": 1550,
+     "y": 620,
+     "text": "ADD",
+     "fontSize": 60,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "e14",
+     "x": 980,
+     "y": 710,
+     "width": 800,
+     "height": 90,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "25° E + 35° W = 60°",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e15",
+     "x": 1180,
+     "y": 815,
+     "width": 400,
+     "height": 80,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "= 4 hours",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e16",
+     "x": 980,
+     "y": 910,
+     "width": 800,
+     "height": 90,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 4,
+     "label": {
+      "text": "6° W + 9° E = 15° = 1 hour",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 LONGITUDE GAP",
+   "heading": "Same meridian, same time",
+   "say": [
+    "Places on the same meridian share the same local time.",
+    "It does not matter how far apart they lie, north to south."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "e1",
+     "x": 960,
+     "y": 270,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       730
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 5,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "e2",
+     "x": 920,
+     "y": 330,
+     "width": 80,
+     "height": 80,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "e3",
+     "x": 920,
+     "y": 860,
+     "width": 80,
+     "height": 80,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "e4",
+     "icon": "fluent-emoji-flat:eight-oclock",
+     "x": 1060,
+     "y": 300,
+     "width": 140,
+     "height": 140,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "e5",
+     "icon": "fluent-emoji-flat:eight-oclock",
+     "x": 1060,
+     "y": 830,
+     "width": 140,
+     "height": 140,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e6",
+     "x": 1302,
+     "y": 340,
+     "text": "Same local time",
+     "fontSize": 48,
+     "strokeColor": "#8ce99a",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e7",
+     "x": 1302,
+     "y": 870,
+     "text": "Same local time",
+     "fontSize": 48,
+     "strokeColor": "#8ce99a",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e8",
+     "x": 627,
+     "y": 345,
+     "text": "North place",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e9",
+     "x": 627,
+     "y": 875,
+     "text": "South place",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "e10",
+     "x": 560,
+     "y": 620,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -290
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "e11",
+     "x": 560,
+     "y": 640,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       290
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e12",
+     "x": 211,
+     "y": 600,
+     "text": "Far apart",
+     "fontSize": 48,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 CALCULATIONS",
+   "heading": "The method, step by step",
+   "say": [
+    "First, check which side of Greenwich each place is on.",
+    "Next, find the longitude gap.",
+    "Multiply the gap by four minutes.",
+    "Add for east, or subtract for west.",
+    "For a journey or a message, start with the departure time and add the travel time.",
+    "Then add or subtract the longitude time to get the arrival local time."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "e1",
+     "x": 90,
+     "y": 330,
+     "width": 360,
+     "height": 190,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Check the side",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e2",
+     "x": 550,
+     "y": 330,
+     "width": 360,
+     "height": 190,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Find the gap",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e3",
+     "x": 460,
+     "y": 425,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       80,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "e1"
+     },
+     "end": {
+      "id": "e2"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e4",
+     "x": 1010,
+     "y": 330,
+     "width": 360,
+     "height": 190,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "× 4 minutes",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e5",
+     "x": 920,
+     "y": 425,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       80,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "e2"
+     },
+     "end": {
+      "id": "e4"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e6",
+     "x": 1470,
+     "y": 330,
+     "width": 360,
+     "height": 190,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3
+    },
+    {
+     "type": "arrow",
+     "id": "e7",
+     "x": 1380,
+     "y": 425,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       80,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "e4"
+     },
+     "end": {
+      "id": "e6"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e8",
+     "x": 1551,
+     "y": 365,
+     "text": "East: add",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "e9",
+     "x": 1496,
+     "y": 445,
+     "text": "West: subtract",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "e10",
+     "x": 722,
+     "y": 600,
+     "text": "Journey or message",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 4
+    },
+    {
+     "type": "image",
+     "id": "e11",
+     "icon": "fluent-emoji-flat:airplane",
+     "x": 870,
+     "y": 860,
+     "width": 140,
+     "height": 140,
+     "step": 4
+    },
+    {
+     "type": "rectangle",
+     "id": "e12",
+     "x": 90,
+     "y": 700,
+     "width": 420,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 4,
+     "label": {
+      "text": "Departure time",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e13",
+     "x": 542,
+     "y": 740,
+     "text": "+",
+     "fontSize": 64,
+     "strokeColor": "#ffa94d",
+     "step": 4
+    },
+    {
+     "type": "rectangle",
+     "id": "e14",
+     "x": 610,
+     "y": 700,
+     "width": 380,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 4,
+     "label": {
+      "text": "Travel time",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e15",
+     "x": 1022,
+     "y": 740,
+     "text": "±",
+     "fontSize": 64,
+     "strokeColor": "#ffa94d",
+     "step": 5
+    },
+    {
+     "type": "rectangle",
+     "id": "e16",
+     "x": 1090,
+     "y": 700,
+     "width": 340,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 5,
+     "label": {
+      "text": "Longitude time",
+      "fontSize": 32,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e17",
+     "x": 1457,
+     "y": 740,
+     "text": "=",
+     "fontSize": 64,
+     "strokeColor": "#ffa94d",
+     "step": 5
+    },
+    {
+     "type": "rectangle",
+     "id": "e18",
+     "x": 1520,
+     "y": 700,
+     "width": 320,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 5,
+     "label": {
+      "text": "Arrival time",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 CALCULATIONS",
+   "heading": "Example: a flight going east",
+   "say": [
+    "A flight leaves at ten in the morning and travels for three hours.",
+    "It ends fifteen degrees to the east.",
+    "Travel time takes us to one o'clock.",
+    "Fifteen degrees east adds one more hour.",
+    "So the local time on arrival is two in the afternoon."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "e1",
+     "icon": "fluent-emoji-flat:airplane-departure",
+     "x": 170,
+     "y": 330,
+     "width": 220,
+     "height": 220,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e2",
+     "x": 104,
+     "y": 590,
+     "text": "Leaves 10:00 a.m.",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e3",
+     "x": 153,
+     "y": 660,
+     "text": "Flies 3 hours",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "e4",
+     "icon": "fluent-emoji-flat:airplane-arrival",
+     "x": 1530,
+     "y": 330,
+     "width": 220,
+     "height": 220,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e5",
+     "x": 1534,
+     "y": 590,
+     "text": "15° East",
+     "fontSize": 48,
+     "strokeColor": "#8ce99a",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "e6",
+     "x": 520,
+     "y": 440,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       220,
+       -80
+      ],
+      [
+       440,
+       -110
+      ],
+      [
+       660,
+       -80
+      ],
+      [
+       880,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "e7",
+     "x": 260,
+     "y": 780,
+     "width": 360,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "10 + 3 = 1 p.m.",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e8",
+     "x": 650,
+     "y": 850,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       230,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "e9",
+     "x": 910,
+     "y": 780,
+     "width": 300,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "+ 1 hour",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e10",
+     "x": 1240,
+     "y": 850,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       180,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 4
+    },
+    {
+     "type": "rectangle",
+     "id": "e11",
+     "x": 1450,
+     "y": 780,
+     "width": 340,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 4,
+     "label": {
+      "text": "2:00 p.m.",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 CALCULATIONS",
+   "heading": "Find the longitude from time",
+   "say": [
+    "First, it is noon at the Indian Standard Time meridian, and a place shows six in the morning.",
+    "It is six hours behind, which means ninety degrees to the west.",
+    "Eighty two degrees thirty minutes east, minus ninety, gives seven degrees thirty minutes west.",
+    "Second, it is noon at Greenwich, and the local time is five in the evening.",
+    "Five hours ahead means seventy five degrees east."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "e1",
+     "x": 100,
+     "y": 290,
+     "width": 520,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "IST meridian: 12 noon",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e2",
+     "x": 700,
+     "y": 290,
+     "width": 420,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Place: 6 a.m.",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e3",
+     "x": 1200,
+     "y": 290,
+     "width": 620,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "6 h behind = 90° West",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e4",
+     "x": 300,
+     "y": 470,
+     "width": 1320,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "82°30' E − 90° = 7°30' W",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "e5",
+     "x": 100,
+     "y": 645,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1720,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 2,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "e6",
+     "x": 100,
+     "y": 720,
+     "width": 520,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "Greenwich: 12 noon",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e7",
+     "x": 700,
+     "y": 720,
+     "width": 420,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "Local: 5 p.m.",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e8",
+     "x": 1200,
+     "y": 720,
+     "width": 620,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 4,
+     "label": {
+      "text": "5 h ahead = 75° East",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "e9",
+     "icon": "fluent-emoji-flat:globe-with-meridians",
+     "x": 885,
+     "y": 860,
+     "width": 150,
+     "height": 150,
+     "step": 4
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 CALCULATIONS",
+   "heading": "Find the time from longitude",
+   "say": [
+    "Now find the time at one hundred and twenty degrees east, when India shows noon.",
+    "The gap from eighty two and a half degrees is thirty seven and a half degrees.",
+    "Multiply by four to get one hundred and fifty minutes, so it is half past two in the afternoon.",
+    "Shillong lies at ninety two degrees east, and India shows ten in the morning.",
+    "The gap is nine and a half degrees, or thirty eight minutes.",
+    "So Shillong's local time is ten thirty eight in the morning."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "e1",
+     "x": 100,
+     "y": 290,
+     "width": 620,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Noon IST → 120° E",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e2",
+     "x": 790,
+     "y": 290,
+     "width": 560,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Gap = 37°30'",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e3",
+     "x": 1420,
+     "y": 290,
+     "width": 400,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "× 4 = 150 min",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e4",
+     "x": 1521,
+     "y": 450,
+     "text": "14:30",
+     "fontSize": 72,
+     "strokeColor": "#8ce99a",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "e5",
+     "icon": "fluent-emoji-flat:sun",
+     "x": 330,
+     "y": 470,
+     "width": 140,
+     "height": 140,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "e6",
+     "x": 100,
+     "y": 650,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1720,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 2,
+     "step": 3
+    },
+    {
+     "type": "image",
+     "id": "e7",
+     "icon": "fluent-emoji-flat:mountain",
+     "x": 330,
+     "y": 850,
+     "width": 140,
+     "height": 140,
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "e8",
+     "x": 100,
+     "y": 710,
+     "width": 620,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "10 a.m. IST → 92° E",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e9",
+     "x": 322,
+     "y": 656,
+     "text": "Shillong",
+     "fontSize": 40,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "e10",
+     "x": 790,
+     "y": 710,
+     "width": 560,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 4,
+     "label": {
+      "text": "9.5° × 4 = 38 min",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e11",
+     "x": 1420,
+     "y": 710,
+     "width": 400,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 5,
+     "label": {
+      "text": "10:38 a.m.",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "MIND THE SIDE",
+   "subtitle": "Gap, times four, then east or west",
+   "say": [
+    "Before any sum, pause and check the side of Greenwich.",
+    "Then take the gap, multiply by four, and move the clock the right way.",
+    "A turning Earth quietly keeps every town's time."
+   ]
+  }
+ ]
+}
