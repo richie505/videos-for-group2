@@ -1,0 +1,2182 @@
+{
+ "id": "g2-4-50-1",
+ "topic": "Energy Resources - Coal, Petroleum, Gas, Hydel, Nuclear, Renewable; India and Ap",
+ "title": "Fuels – Fossil, Renewable and Commercial",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Energy Resources",
+   "title": "FUELS AND THEIR CLASSES",
+   "subtitle": "Fossil, renewable and commercial",
+   "highlight": [],
+   "say": [
+    "Petrol in a scooter and firewood in a village stove are both fuels.",
+    "But they belong to very different classes."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 TWO CLASSES",
+   "heading": "Two classes of energy",
+   "say": [
+    "Energy sources fall into two main classes.",
+    "Renewable sources are replenished in a short time.",
+    "Non-renewable sources are finite, so their stock is limited."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "e1",
+     "x": 660,
+     "y": 270,
+     "width": 600,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Energy sources",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e2",
+     "x": 140,
+     "y": 560,
+     "width": 720,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Renewable",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e3",
+     "x": 780,
+     "y": 405,
+     "width": 260,
+     "height": 145,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -260,
+       145
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "e1"
+     },
+     "end": {
+      "id": "e2"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e4",
+     "x": 203,
+     "y": 740,
+     "text": "replenished in a short time",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "e8",
+     "icon": "fluent-emoji-flat:seedling",
+     "x": 410,
+     "y": 830,
+     "width": 170,
+     "height": 170,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "e5",
+     "x": 1060,
+     "y": 560,
+     "width": 720,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Non-renewable",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e6",
+     "x": 1140,
+     "y": 405,
+     "width": 260,
+     "height": 145,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       260,
+       145
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "e1"
+     },
+     "end": {
+      "id": "e5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e7",
+     "x": 1112,
+     "y": 740,
+     "text": "finite: the stock is limited",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "e9",
+     "icon": "fluent-emoji-flat:hourglass-not-done",
+     "x": 1335,
+     "y": 830,
+     "width": 170,
+     "height": 170,
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 TWO CLASSES",
+   "heading": "Renewable sources",
+   "say": [
+    "Solar and wind energy are renewable.",
+    "So is hydro, which is the energy of water.",
+    "Geothermal is the energy of the Earth.",
+    "Tidal energy is also on this list.",
+    "Then come biomass, biogas, biofuel and wood."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "e1",
+     "x": 100,
+     "y": 270,
+     "width": 400,
+     "height": 330,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "image",
+     "id": "e2",
+     "icon": "fluent-emoji-flat:sun",
+     "x": 230,
+     "y": 300,
+     "width": 140,
+     "height": 140,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e3",
+     "x": 237,
+     "y": 465,
+     "text": "Solar",
+     "fontSize": 46,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "e4",
+     "x": 540,
+     "y": 270,
+     "width": 400,
+     "height": 330,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "image",
+     "id": "e5",
+     "icon": "fluent-emoji-flat:wind-face",
+     "x": 670,
+     "y": 300,
+     "width": 140,
+     "height": 140,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e6",
+     "x": 689,
+     "y": 465,
+     "text": "Wind",
+     "fontSize": 46,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "e7",
+     "x": 980,
+     "y": 270,
+     "width": 400,
+     "height": 330,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "image",
+     "id": "e8",
+     "icon": "fluent-emoji-flat:droplet",
+     "x": 1110,
+     "y": 300,
+     "width": 140,
+     "height": 140,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e9",
+     "x": 1117,
+     "y": 465,
+     "text": "Hydro",
+     "fontSize": 46,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e10",
+     "x": 1060,
+     "y": 535,
+     "text": "energy of water",
+     "fontSize": 28,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "e11",
+     "x": 1420,
+     "y": 270,
+     "width": 400,
+     "height": 330,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "image",
+     "id": "e12",
+     "icon": "fluent-emoji-flat:volcano",
+     "x": 1550,
+     "y": 300,
+     "width": 140,
+     "height": 140,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e13",
+     "x": 1494,
+     "y": 465,
+     "text": "Geothermal",
+     "fontSize": 46,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e14",
+     "x": 1469,
+     "y": 535,
+     "text": "energy of the Earth",
+     "fontSize": 28,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "e15",
+     "x": 100,
+     "y": 650,
+     "width": 400,
+     "height": 330,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "image",
+     "id": "e16",
+     "icon": "fluent-emoji-flat:water-wave",
+     "x": 230,
+     "y": 680,
+     "width": 140,
+     "height": 140,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "e17",
+     "x": 237,
+     "y": 845,
+     "text": "Tidal",
+     "fontSize": 46,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "e18",
+     "x": 540,
+     "y": 650,
+     "width": 400,
+     "height": 330,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "image",
+     "id": "e19",
+     "icon": "fluent-emoji-flat:herb",
+     "x": 670,
+     "y": 680,
+     "width": 140,
+     "height": 140,
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "e20",
+     "x": 651,
+     "y": 845,
+     "text": "Biomass",
+     "fontSize": 46,
+     "strokeColor": "#f1f3f5",
+     "step": 4
+    },
+    {
+     "type": "rectangle",
+     "id": "e21",
+     "x": 980,
+     "y": 650,
+     "width": 400,
+     "height": 330,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "image",
+     "id": "e22",
+     "icon": "fluent-emoji-flat:fuel-pump",
+     "x": 1110,
+     "y": 680,
+     "width": 140,
+     "height": 140,
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "e23",
+     "x": 1104,
+     "y": 845,
+     "text": "Biogas",
+     "fontSize": 46,
+     "strokeColor": "#f1f3f5",
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "e24",
+     "x": 1090,
+     "y": 915,
+     "text": "and biofuel",
+     "fontSize": 28,
+     "strokeColor": "#a5d8ff",
+     "step": 4
+    },
+    {
+     "type": "rectangle",
+     "id": "e25",
+     "x": 1420,
+     "y": 650,
+     "width": 400,
+     "height": 330,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "image",
+     "id": "e26",
+     "icon": "fluent-emoji-flat:wood",
+     "x": 1550,
+     "y": 680,
+     "width": 140,
+     "height": 140,
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "e27",
+     "x": 1569,
+     "y": 845,
+     "text": "Wood",
+     "fontSize": 46,
+     "strokeColor": "#f1f3f5",
+     "step": 4
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 TWO CLASSES",
+   "heading": "The other side: finite fuels",
+   "say": [
+    "Solar and wind are the basis of the energy transition.",
+    "Coal, crude oil and natural gas are non-renewable fossil fuels.",
+    "Nuclear fuels, uranium and thorium, are also non-renewable.",
+    "Fossil fuels formed over millions of years from buried organisms."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "e1",
+     "x": 237,
+     "y": 265,
+     "text": "Energy transition",
+     "fontSize": 52,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "e2",
+     "icon": "fluent-emoji-flat:sun",
+     "x": 240,
+     "y": 390,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "e3",
+     "icon": "fluent-emoji-flat:wind-face",
+     "x": 520,
+     "y": 390,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "e4",
+     "x": 180,
+     "y": 660,
+     "width": 600,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Solar and wind",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e5",
+     "x": 337,
+     "y": 830,
+     "text": "are its basis",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "e6",
+     "x": 920,
+     "y": 270,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       8,
+       250
+      ],
+      [
+       -6,
+       500
+      ],
+      [
+       0,
+       740
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e7",
+     "x": 1214,
+     "y": 265,
+     "text": "Non-renewable",
+     "fontSize": 52,
+     "strokeColor": "#ff8787",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "e8",
+     "x": 1020,
+     "y": 370,
+     "width": 240,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Coal",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e9",
+     "x": 1280,
+     "y": 370,
+     "width": 240,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Crude oil",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e10",
+     "x": 1540,
+     "y": 370,
+     "width": 260,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Natural gas",
+      "fontSize": 30,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e11",
+     "x": 1281,
+     "y": 520,
+     "text": "fossil fuels",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "e12",
+     "icon": "fluent-emoji-flat:atom-symbol",
+     "x": 1080,
+     "y": 620,
+     "width": 180,
+     "height": 180,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "e13",
+     "x": 1300,
+     "y": 620,
+     "width": 500,
+     "height": 180,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "e14",
+     "x": 1405,
+     "y": 650,
+     "text": "Nuclear fuel",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e15",
+     "x": 1392,
+     "y": 725,
+     "text": "uranium, thorium",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e16",
+     "x": 1130,
+     "y": 880,
+     "text": "Fossil fuels: buried organisms,\nmillions of years",
+     "fontSize": 34,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 FOSSIL FUELS",
+   "heading": "The Sun is the ultimate source",
+   "say": [
+    "The ultimate source of fossil fuel energy is the Sun.",
+    "Think of living things from very long ago.",
+    "They were buried and stayed underground for millions of years.",
+    "Over that time they became coal, crude oil and natural gas."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "e1",
+     "icon": "fluent-emoji-flat:sun",
+     "x": 130,
+     "y": 450,
+     "width": 260,
+     "height": 260,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e2",
+     "x": 152,
+     "y": 740,
+     "text": "The Sun",
+     "fontSize": 56,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "e3",
+     "x": 600,
+     "y": 500,
+     "width": 420,
+     "height": 160,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Old organisms",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e4",
+     "x": 420,
+     "y": 580,
+     "width": 160,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       160,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "e5",
+     "x": 560,
+     "y": 780,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       160,
+       -16
+      ],
+      [
+       330,
+       10
+      ],
+      [
+       500,
+       -6
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e6",
+     "x": 653,
+     "y": 810,
+     "text": "buried for ages",
+     "fontSize": 38,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "e7",
+     "icon": "fluent-emoji-flat:hourglass-done",
+     "x": 735,
+     "y": 880,
+     "width": 130,
+     "height": 130,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "e8",
+     "x": 1340,
+     "y": 290,
+     "width": 460,
+     "height": 160,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Coal",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e9",
+     "x": 1340,
+     "y": 500,
+     "width": 460,
+     "height": 160,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Crude oil",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e10",
+     "x": 1340,
+     "y": 710,
+     "width": 460,
+     "height": 160,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Natural gas",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e11",
+     "x": 1040,
+     "y": 540,
+     "width": 280,
+     "height": 150,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       280,
+       -150
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "arrow",
+     "id": "e12",
+     "x": 1040,
+     "y": 580,
+     "width": 280,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       280,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "arrow",
+     "id": "e13",
+     "x": 1040,
+     "y": 620,
+     "width": 280,
+     "height": 150,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       280,
+       150
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 FOSSIL FUELS",
+   "heading": "Petroleum products",
+   "say": [
+    "Crude oil gives us many petroleum products, all fossil-derived.",
+    "Petrol, also called gasoline, diesel and kerosene are three of them.",
+    "LPG, naphtha and bitumen are petroleum products too.",
+    "Even plastics belong to this group.",
+    "Coal and anthracite are not petroleum products."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "e1",
+     "icon": "fluent-emoji-flat:oil-drum",
+     "x": 830,
+     "y": 500,
+     "width": 260,
+     "height": 260,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e2",
+     "x": 831,
+     "y": 790,
+     "text": "Crude oil",
+     "fontSize": 52,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "e3",
+     "x": 140,
+     "y": 280,
+     "width": 440,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Petrol (gasoline)",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e4",
+     "x": 140,
+     "y": 500,
+     "width": 440,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Diesel",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e5",
+     "x": 140,
+     "y": 720,
+     "width": 440,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Kerosene",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e6",
+     "x": 800,
+     "y": 560,
+     "width": 200,
+     "height": 200,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -200,
+       -200
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "e7",
+     "x": 800,
+     "y": 620,
+     "width": 200,
+     "height": 60,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -200,
+       -60
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "e8",
+     "x": 800,
+     "y": 680,
+     "width": 200,
+     "height": 100,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -200,
+       100
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "e9",
+     "x": 1340,
+     "y": 280,
+     "width": 440,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "LPG",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e10",
+     "x": 1340,
+     "y": 500,
+     "width": 440,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Naphtha",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e11",
+     "x": 1340,
+     "y": 720,
+     "width": 440,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Bitumen",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e12",
+     "x": 1120,
+     "y": 560,
+     "width": 200,
+     "height": 200,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       200,
+       -200
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "e13",
+     "x": 1120,
+     "y": 620,
+     "width": 200,
+     "height": 60,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       200,
+       -60
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "e14",
+     "x": 1120,
+     "y": 680,
+     "width": 200,
+     "height": 100,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       200,
+       100
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "e15",
+     "x": 740,
+     "y": 290,
+     "width": 440,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Plastics",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e16",
+     "x": 960,
+     "y": 485,
+     "width": 0,
+     "height": 60,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -60
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "e17",
+     "x": 454,
+     "y": 920,
+     "text": "Coal and anthracite are NOT petroleum products",
+     "fontSize": 40,
+     "strokeColor": "#ff8787",
+     "step": 4
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 FOSSIL FUELS",
+   "heading": "What is not a fossil fuel?",
+   "say": [
+    "Solar energy and wood are not fossil fuels.",
+    "Uranium is not one either, though this nuclear fuel is non-renewable.",
+    "Biofuel and biogas are also not fossil fuels.",
+    "Coke and producer gas are called manufactured fuels."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "e1",
+     "x": 100,
+     "y": 270,
+     "width": 1000,
+     "height": 740,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "e2",
+     "x": 371,
+     "y": 300,
+     "text": "Not fossil fuels",
+     "fontSize": 52,
+     "strokeColor": "#8ce99a",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "e3",
+     "icon": "fluent-emoji-flat:sun",
+     "x": 190,
+     "y": 420,
+     "width": 150,
+     "height": 150,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e4",
+     "x": 210,
+     "y": 590,
+     "text": "Solar",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "e5",
+     "icon": "fluent-emoji-flat:wood",
+     "x": 525,
+     "y": 420,
+     "width": 150,
+     "height": 150,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e6",
+     "x": 556,
+     "y": 590,
+     "text": "Wood",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "e7",
+     "icon": "fluent-emoji-flat:atom-symbol",
+     "x": 860,
+     "y": 420,
+     "width": 150,
+     "height": 150,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e8",
+     "x": 858,
+     "y": 590,
+     "text": "Uranium",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e9",
+     "x": 836,
+     "y": 650,
+     "text": "nuclear fuel",
+     "fontSize": 30,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "e10",
+     "icon": "fluent-emoji-flat:fuel-pump",
+     "x": 320,
+     "y": 720,
+     "width": 150,
+     "height": 150,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e11",
+     "x": 318,
+     "y": 895,
+     "text": "Biofuel",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "e12",
+     "icon": "fluent-emoji-flat:herb",
+     "x": 730,
+     "y": 720,
+     "width": 150,
+     "height": 150,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e13",
+     "x": 739,
+     "y": 895,
+     "text": "Biogas",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e14",
+     "x": 1232,
+     "y": 300,
+     "text": "Manufactured fuels",
+     "fontSize": 48,
+     "strokeColor": "#ffa94d",
+     "step": 3
+    },
+    {
+     "type": "image",
+     "id": "e15",
+     "icon": "fluent-emoji-flat:factory",
+     "x": 1360,
+     "y": 400,
+     "width": 220,
+     "height": 220,
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "e16",
+     "x": 1200,
+     "y": 680,
+     "width": 250,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Coke",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e17",
+     "x": 1500,
+     "y": 680,
+     "width": 320,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Producer gas",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 FOSSIL FUELS",
+   "heading": "A point to remember",
+   "say": [
+    "Remember that petroleum and natural gas are fossil fuels.",
+    "And coal cannot be made in a laboratory from dead organisms."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "e1",
+     "icon": "fluent-emoji-flat:oil-drum",
+     "x": 270,
+     "y": 340,
+     "width": 240,
+     "height": 240,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "e2",
+     "icon": "fluent-emoji-flat:fire",
+     "x": 620,
+     "y": 340,
+     "width": 240,
+     "height": 240,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "e3",
+     "x": 180,
+     "y": 660,
+     "width": 780,
+     "height": 160,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Petroleum, natural gas",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e4",
+     "x": 359,
+     "y": 870,
+     "text": "are fossil fuels",
+     "fontSize": 48,
+     "strokeColor": "#8ce99a",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "e5",
+     "icon": "fluent-emoji-flat:test-tube",
+     "x": 1380,
+     "y": 340,
+     "width": 240,
+     "height": 240,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "e6",
+     "x": 1330,
+     "y": 320,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       340,
+       280
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 6,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "e7",
+     "x": 1670,
+     "y": 320,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -340,
+       280
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 6,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "e8",
+     "x": 1140,
+     "y": 660,
+     "width": 660,
+     "height": 160,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "No coal from a lab",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e9",
+     "x": 1250,
+     "y": 870,
+     "text": "cannot be made there\nfrom dead organisms",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 OTHER FUELS",
+   "heading": "Commercial or not?",
+   "say": [
+    "Commercial sources include power, coal, oil and gas.",
+    "Hydro-electricity and uranium, the atomic fuel, are commercial too.",
+    "Non-commercial sources include firewood and dung.",
+    "Agricultural waste and biogas are also non-commercial."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "e1",
+     "x": 346,
+     "y": 265,
+     "text": "Commercial",
+     "fontSize": 56,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "e2",
+     "x": 960,
+     "y": 270,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -8,
+       250
+      ],
+      [
+       8,
+       500
+      ],
+      [
+       0,
+       740
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "e3",
+     "x": 130,
+     "y": 390,
+     "width": 340,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Power",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e4",
+     "x": 520,
+     "y": 390,
+     "width": 340,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Coal",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e5",
+     "x": 130,
+     "y": 550,
+     "width": 340,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Oil",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e6",
+     "x": 520,
+     "y": 550,
+     "width": 340,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Gas",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e7",
+     "x": 130,
+     "y": 710,
+     "width": 730,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Hydro-electricity",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e8",
+     "x": 130,
+     "y": 870,
+     "width": 730,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Uranium (atomic)",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e9",
+     "x": 1204,
+     "y": 265,
+     "text": "Non-commercial",
+     "fontSize": 56,
+     "strokeColor": "#8ce99a",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "e10",
+     "icon": "fluent-emoji-flat:wood",
+     "x": 1100,
+     "y": 400,
+     "width": 170,
+     "height": 170,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "e11",
+     "x": 1340,
+     "y": 420,
+     "width": 440,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Firewood",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "e12",
+     "icon": "fluent-emoji-flat:pile-of-poo",
+     "x": 1100,
+     "y": 600,
+     "width": 170,
+     "height": 170,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "e13",
+     "x": 1340,
+     "y": 620,
+     "width": 440,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Dung",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e14",
+     "x": 1080,
+     "y": 820,
+     "width": 340,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Farm waste",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e15",
+     "x": 1460,
+     "y": 820,
+     "width": 320,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Biogas",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 OTHER FUELS",
+   "heading": "National Solar Mission",
+   "say": [
+    "For solar energy, note the National Solar Mission.",
+    "It comes under the NAPCC."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "e1",
+     "icon": "fluent-emoji-flat:sun",
+     "x": 190,
+     "y": 420,
+     "width": 260,
+     "height": 260,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e2",
+     "x": 162,
+     "y": 720,
+     "text": "Solar energy",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "e3",
+     "x": 700,
+     "y": 470,
+     "width": 520,
+     "height": 180,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "National Solar Mission",
+      "fontSize": 32,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e4",
+     "x": 480,
+     "y": 560,
+     "width": 200,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       200,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 0,
+     "end": {
+      "id": "e3"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "e5",
+     "x": 1440,
+     "y": 440,
+     "width": 360,
+     "height": 240,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "label": {
+      "text": "NAPCC",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e6",
+     "x": 1240,
+     "y": 560,
+     "width": 180,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       180,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "e3"
+     },
+     "end": {
+      "id": "e5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e7",
+     "x": 561,
+     "y": 800,
+     "text": "The mission comes under the NAPCC",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "e8",
+     "icon": "fluent-emoji-flat:sunrise-over-mountains",
+     "x": 860,
+     "y": 280,
+     "width": 160,
+     "height": 160,
+     "step": 1
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "WELL SORTED",
+   "subtitle": "Name the class of every fuel",
+   "say": [
+    "Think of the fuels used around your own home.",
+    "Which are renewable, and which are finite?",
+    "Which are commercial, and which are not?"
+   ]
+  }
+ ]
+}
