@@ -1,0 +1,1774 @@
+{
+ "id": "g2-4-21-8",
+ "topic": "Atmospheric Disturbances – Tropical Cyclones, Temperate Cyclones, Anticyclones, Thunderstorms, Tornadoes",
+ "title": "Temperate Cyclones and Western Disturbances",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Geography",
+   "title": "TEMPERATE CYCLONES",
+   "subtitle": "And the western disturbances of winter",
+   "highlight": [],
+   "say": [
+    "Temperate cyclones and western disturbances.",
+    "One family of storms matters to our winter crops."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 TWO CYCLONES",
+   "heading": "A winter visitor",
+   "say": [
+    "Picture a winter day in north-west India.",
+    "Rain falls on the fields, and snow settles on the mountains.",
+    "The storm behind it has travelled all the way from the Mediterranean."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "ground",
+     "x": 100,
+     "y": 900,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       500,
+       -20
+      ],
+      [
+       1000,
+       5
+      ],
+      [
+       1720,
+       -15
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "sun",
+     "icon": "fluent-emoji-flat:sun-behind-cloud",
+     "x": 200,
+     "y": 290,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "nw",
+     "x": 150,
+     "y": 940,
+     "text": "North-west India, winter",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "field1",
+     "icon": "fluent-emoji-flat:sheaf-of-rice",
+     "x": 180,
+     "y": 690,
+     "width": 180,
+     "height": 180,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "field2",
+     "icon": "fluent-emoji-flat:sheaf-of-rice",
+     "x": 400,
+     "y": 690,
+     "width": 180,
+     "height": 180,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "rain",
+     "icon": "fluent-emoji-flat:cloud-with-rain",
+     "x": 620,
+     "y": 360,
+     "width": 240,
+     "height": 240,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "rt",
+     "x": 690,
+     "y": 640,
+     "text": "Rain",
+     "fontSize": 48,
+     "strokeColor": "#74c0fc",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "mtn",
+     "x": 960,
+     "y": 895,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       240,
+       -375
+      ],
+      [
+       360,
+       -215
+      ],
+      [
+       560,
+       -475
+      ],
+      [
+       840,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "cap1",
+     "x": 1145,
+     "y": 607,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       55,
+       -32
+      ],
+      [
+       105,
+       -2
+      ],
+      [
+       55,
+       -87
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "cap2",
+     "x": 1438,
+     "y": 526,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       82,
+       -26
+      ],
+      [
+       152,
+       14
+      ],
+      [
+       82,
+       -106
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "snow",
+     "icon": "fluent-emoji-flat:cloud-with-snow",
+     "x": 1090,
+     "y": 270,
+     "width": 180,
+     "height": 180,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "st",
+     "x": 1620,
+     "y": 400,
+     "text": "Snow",
+     "fontSize": 48,
+     "strokeColor": "#74c0fc",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "path",
+     "x": 1780,
+     "y": 300,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -180,
+       -30
+      ],
+      [
+       -420,
+       10
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 2,
+     "width": 420,
+     "height": 10
+    },
+    {
+     "type": "text",
+     "id": "med",
+     "x": 1360,
+     "y": 960,
+     "text": "From the Mediterranean",
+     "fontSize": 36,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 TWO CYCLONES",
+   "heading": "Where on the globe?",
+   "say": [
+    "First, compare two kinds of cyclones by their latitude.",
+    "Tropical cyclones form between about five and thirty degrees.",
+    "Temperate cyclones live between thirty-five and sixty-five degrees, in mid and high latitudes.",
+    "Temperate cyclones are also called extra-tropical cyclones."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "globe",
+     "x": 560,
+     "y": 270,
+     "width": 740,
+     "height": 740,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "eq",
+     "x": 560,
+     "y": 640,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       740,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "eqt",
+     "x": 1330,
+     "y": 618,
+     "text": "Equator",
+     "fontSize": 40,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "n30",
+     "x": 619,
+     "y": 455,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       622,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "n5",
+     "x": 562,
+     "y": 608,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       736,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "s5",
+     "x": 562,
+     "y": 672,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       736,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "s30",
+     "x": 619,
+     "y": 825,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       622,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "trop",
+     "x": 800,
+     "y": 510,
+     "text": "TROPICAL",
+     "fontSize": 48,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "trop2",
+     "x": 800,
+     "y": 725,
+     "text": "TROPICAL",
+     "fontSize": 48,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "tdeg",
+     "x": 1400,
+     "y": 500,
+     "text": "Tropical: 5 to 30°",
+     "fontSize": 44,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "n35",
+     "x": 645,
+     "y": 424,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       570,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "n65",
+     "x": 777,
+     "y": 305,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       306,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "temp",
+     "x": 800,
+     "y": 340,
+     "text": "TEMPERATE",
+     "fontSize": 48,
+     "strokeColor": "#8ce99a",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "mdeg",
+     "x": 1400,
+     "y": 330,
+     "text": "Temperate: 35 to 65°",
+     "fontSize": 40,
+     "strokeColor": "#8ce99a",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "mid",
+     "x": 1400,
+     "y": 390,
+     "text": "mid and high latitudes",
+     "fontSize": 34,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "extra",
+     "x": 100,
+     "y": 330,
+     "width": 380,
+     "height": 130,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Extra-tropical",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "aka",
+     "x": 120,
+     "y": 480,
+     "text": "another name",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 TWO CYCLONES",
+   "heading": "Where are they born?",
+   "say": [
+    "Now think about where each one is born.",
+    "A tropical cyclone forms only over warm seas.",
+    "A temperate cyclone can form over land as well as over the sea."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "h1",
+     "x": 300,
+     "y": 280,
+     "text": "Tropical",
+     "fontSize": 56,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "h2",
+     "x": 1240,
+     "y": 280,
+     "text": "Temperate",
+     "fontSize": 56,
+     "strokeColor": "#8ce99a",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "mid",
+     "x": 960,
+     "y": 290,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       710
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "sea",
+     "x": 120,
+     "y": 760,
+     "width": 720,
+     "height": 200,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Warm sea only",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "cy",
+     "icon": "fluent-emoji-flat:cyclone",
+     "x": 340,
+     "y": 420,
+     "width": 260,
+     "height": 260,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "sun",
+     "icon": "fluent-emoji-flat:sun",
+     "x": 640,
+     "y": 380,
+     "width": 160,
+     "height": 160,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "land",
+     "x": 1080,
+     "y": 760,
+     "width": 380,
+     "height": 200,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Land",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "sea2",
+     "x": 1460,
+     "y": 760,
+     "width": 360,
+     "height": 200,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Sea",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "c2",
+     "icon": "fluent-emoji-flat:cloud-with-rain",
+     "x": 1320,
+     "y": 420,
+     "width": 260,
+     "height": 260,
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 1340,
+     "y": 680,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -70,
+       65
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 2,
+     "width": 70,
+     "height": 65
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1560,
+     "y": 680,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       70,
+       65
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 2,
+     "width": 70,
+     "height": 65
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 INSIDE THE STORM",
+   "heading": "Fronts make the difference",
+   "say": [
+    "A tropical cyclone has no fronts at all.",
+    "A temperate cyclone has a clear frontal system.",
+    "It includes a warm front and a cold front.",
+    "It also has an occluded front."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "h1",
+     "x": 200,
+     "y": 280,
+     "text": "Tropical: no fronts",
+     "fontSize": 48,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "r1",
+     "x": 230,
+     "y": 420,
+     "width": 480,
+     "height": 480,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "r2",
+     "x": 320,
+     "y": 510,
+     "width": 300,
+     "height": 300,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "r3",
+     "x": 420,
+     "y": 610,
+     "width": 100,
+     "height": 100,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "div",
+     "x": 850,
+     "y": 290,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       710
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "h2",
+     "x": 960,
+     "y": 280,
+     "text": "Temperate: clear fronts",
+     "fontSize": 48,
+     "strokeColor": "#8ce99a",
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "low",
+     "x": 1310,
+     "y": 560,
+     "width": 120,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "label": {
+      "text": "L",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "warm",
+     "x": 1430,
+     "y": 620,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       170,
+       20
+      ],
+      [
+       350,
+       80
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 6,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "cold",
+     "x": 1330,
+     "y": 670,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -110,
+       130
+      ],
+      [
+       -270,
+       250
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 6,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "s1",
+     "x": 1514.0,
+     "y": 634.0,
+     "points": [
+      [
+       0.0,
+       0.0
+      ],
+      [
+       1.9791321547065763,
+       11.48050297095267
+      ],
+      [
+       7.615223689149843,
+       21.21320343559637
+      ],
+      [
+       16.050230758507723,
+       27.716385975338653
+      ],
+      [
+       26.0,
+       30.0
+      ],
+      [
+       35.94976924149228,
+       27.716385975338653
+      ],
+      [
+       44.38477631085016,
+       21.21320343559637
+      ],
+      [
+       50.020867845293424,
+       11.48050297095267
+      ],
+      [
+       52.0,
+       0.0
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "s2",
+     "x": 1664.0,
+     "y": 672.0,
+     "points": [
+      [
+       0.0,
+       0.0
+      ],
+      [
+       1.9791321547065763,
+       11.48050297095267
+      ],
+      [
+       7.615223689149843,
+       21.21320343559637
+      ],
+      [
+       16.050230758507723,
+       27.716385975338653
+      ],
+      [
+       26.0,
+       30.0
+      ],
+      [
+       35.94976924149228,
+       27.716385975338653
+      ],
+      [
+       44.38477631085016,
+       21.21320343559637
+      ],
+      [
+       50.020867845293424,
+       11.48050297095267
+      ],
+      [
+       52.0,
+       0.0
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "t1",
+     "x": 1260,
+     "y": 752,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       31,
+       35
+      ],
+      [
+       -37,
+       44
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "t2",
+     "x": 1140,
+     "y": 856,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       27,
+       38
+      ],
+      [
+       -40,
+       44
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "wt",
+     "x": 1580,
+     "y": 740,
+     "text": "Warm front",
+     "fontSize": 40,
+     "strokeColor": "#ff8787",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "ct",
+     "x": 1180,
+     "y": 920,
+     "text": "Cold front",
+     "fontSize": 40,
+     "strokeColor": "#74c0fc",
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "occ",
+     "x": 1340,
+     "y": 575,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -100,
+       -95
+      ],
+      [
+       -240,
+       -135
+      ]
+     ],
+     "strokeColor": "#d0bfff",
+     "strokeWidth": 6,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "ot",
+     "x": 960,
+     "y": 360,
+     "text": "Occluded front",
+     "fontSize": 40,
+     "strokeColor": "#d0bfff",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 INSIDE THE STORM",
+   "heading": "Size, winds and rain",
+   "say": [
+    "The two storms also differ in size and strength.",
+    "A tropical cyclone is smaller but very intense, about one hundred to five hundred kilometres.",
+    "A temperate cyclone covers a larger area, about three hundred to two thousand kilometres.",
+    "Its winds are gentler, and it brings long spells of rain."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "small",
+     "x": 260,
+     "y": 500,
+     "width": 300,
+     "height": 300,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "label": {
+      "text": "Intense",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "big",
+     "x": 850,
+     "y": 280,
+     "width": 620,
+     "height": 620,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "h1",
+     "x": 300,
+     "y": 310,
+     "text": "Tropical",
+     "fontSize": 52,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "h2",
+     "x": 1520,
+     "y": 310,
+     "text": "Temperate",
+     "fontSize": 52,
+     "strokeColor": "#8ce99a",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "n1",
+     "x": 250,
+     "y": 860,
+     "text": "100 to 500 km",
+     "fontSize": 48,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "s1",
+     "x": 290,
+     "y": 930,
+     "text": "smaller area",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "n2",
+     "x": 950,
+     "y": 940,
+     "text": "300 to 2,000 km",
+     "fontSize": 52,
+     "strokeColor": "#8ce99a",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "wind",
+     "icon": "fluent-emoji-flat:wind-face",
+     "x": 1070,
+     "y": 360,
+     "width": 180,
+     "height": 180,
+     "step": 3
+    },
+    {
+     "type": "image",
+     "id": "rain",
+     "icon": "fluent-emoji-flat:cloud-with-rain",
+     "x": 1050,
+     "y": 600,
+     "width": 220,
+     "height": 220,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "gw",
+     "x": 1520,
+     "y": 480,
+     "text": "Gentler winds",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "lr",
+     "x": 1520,
+     "y": 650,
+     "text": "Long rain",
+     "fontSize": 44,
+     "strokeColor": "#74c0fc",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 INSIDE THE STORM",
+   "heading": "Which way do they move?",
+   "say": [
+    "They even travel in opposite directions.",
+    "Tropical cyclones move from east to west, carried by the trade winds.",
+    "Temperate cyclones move from west to east, carried by the westerlies."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "w",
+     "x": 100,
+     "y": 620,
+     "text": "WEST",
+     "fontSize": 56,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e",
+     "x": 1690,
+     "y": 620,
+     "text": "EAST",
+     "fontSize": 56,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "axis",
+     "x": 300,
+     "y": 650,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1330,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "cy",
+     "icon": "fluent-emoji-flat:cyclone",
+     "x": 1420,
+     "y": 770,
+     "width": 200,
+     "height": 200,
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 1380,
+     "y": 870,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -980,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 8,
+     "step": 1,
+     "width": 980,
+     "height": 0
+    },
+    {
+     "type": "text",
+     "id": "t1",
+     "x": 640,
+     "y": 790,
+     "text": "Tropical: trade winds",
+     "fontSize": 48,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "c2",
+     "icon": "fluent-emoji-flat:cloud-with-rain",
+     "x": 300,
+     "y": 300,
+     "width": 200,
+     "height": 200,
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 540,
+     "y": 420,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       980,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 8,
+     "step": 2,
+     "width": 980,
+     "height": 0
+    },
+    {
+     "type": "text",
+     "id": "t2",
+     "x": 760,
+     "y": 340,
+     "text": "Temperate: westerlies",
+     "fontSize": 48,
+     "strokeColor": "#8ce99a",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 WESTERN DISTURBANCES",
+   "heading": "The road to India",
+   "say": [
+    "A western disturbance is one such extra-tropical low.",
+    "It starts from the Mediterranean region.",
+    "It moves east and reaches north-west India in winter.",
+    "By then, it is at the occluded stage."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "low",
+     "x": 780,
+     "y": 300,
+     "width": 360,
+     "height": 160,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "Extra-tropical low",
+      "fontSize": 28,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "med",
+     "x": 100,
+     "y": 620,
+     "width": 500,
+     "height": 260,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "label": {
+      "text": "Mediterranean",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "g",
+     "icon": "fluent-emoji-flat:globe-showing-europe-africa",
+     "x": 250,
+     "y": 350,
+     "width": 200,
+     "height": 200,
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "road",
+     "x": 620,
+     "y": 730,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       280,
+       -70
+      ],
+      [
+       480,
+       30
+      ],
+      [
+       710,
+       -30
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 6,
+     "step": 2,
+     "width": 710,
+     "height": 30
+    },
+    {
+     "type": "text",
+     "id": "east",
+     "x": 880,
+     "y": 800,
+     "text": "moving east",
+     "fontSize": 40,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "india",
+     "x": 1350,
+     "y": 580,
+     "width": 440,
+     "height": 240,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "NW India",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "win",
+     "x": 1480,
+     "y": 850,
+     "text": "in winter",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "occ",
+     "x": 1330,
+     "y": 320,
+     "width": 480,
+     "height": 130,
+     "strokeColor": "#d0bfff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Occluded stage",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 WESTERN DISTURBANCES",
+   "heading": "Why it matters",
+   "say": [
+    "It gives about ten to fifteen centimetres of rain.",
+    "This winter rain is useful for the rabi crops.",
+    "On the mountains, it brings snow."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "cloud",
+     "icon": "fluent-emoji-flat:cloud-with-rain",
+     "x": 330,
+     "y": 270,
+     "width": 260,
+     "height": 260,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "cm",
+     "x": 250,
+     "y": 560,
+     "text": "10 to 15 cm rain",
+     "fontSize": 64,
+     "strokeColor": "#74c0fc",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "d1",
+     "x": 380,
+     "y": 650,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -20,
+       60
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "d2",
+     "x": 460,
+     "y": 650,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -20,
+       60
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "d3",
+     "x": 540,
+     "y": 650,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -20,
+       60
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "soil",
+     "x": 120,
+     "y": 930,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       740,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 5,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "r1",
+     "icon": "fluent-emoji-flat:sheaf-of-rice",
+     "x": 180,
+     "y": 740,
+     "width": 180,
+     "height": 180,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "r2",
+     "icon": "fluent-emoji-flat:seedling",
+     "x": 400,
+     "y": 750,
+     "width": 170,
+     "height": 170,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "r3",
+     "icon": "fluent-emoji-flat:sheaf-of-rice",
+     "x": 610,
+     "y": 740,
+     "width": 180,
+     "height": 180,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "rabi",
+     "x": 340,
+     "y": 960,
+     "text": "Rabi crops",
+     "fontSize": 48,
+     "strokeColor": "#8ce99a",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "mtn",
+     "x": 960,
+     "y": 930,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       290,
+       -480
+      ],
+      [
+       410,
+       -310
+      ],
+      [
+       580,
+       -550
+      ],
+      [
+       860,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "cap1",
+     "x": 1178,
+     "y": 570,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       72,
+       -30
+      ],
+      [
+       132,
+       -35
+      ],
+      [
+       72,
+       -120
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "cap2",
+     "x": 1466,
+     "y": 484,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       74,
+       -14
+      ],
+      [
+       132,
+       14
+      ],
+      [
+       74,
+       -104
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "snow",
+     "icon": "fluent-emoji-flat:cloud-with-snow",
+     "x": 1200,
+     "y": 270,
+     "width": 160,
+     "height": 160,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "snt",
+     "x": 1270,
+     "y": 830,
+     "text": "Mountain snow",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "WINTER RAIN",
+   "subtitle": "From the Mediterranean to our rabi fields",
+   "say": [
+    "Temperate cyclones are wide, frontal storms that travel from west to east.",
+    "When one reaches north-west India as a western disturbance, the rabi crops gain.",
+    "Far-off weather can quietly help our own harvest."
+   ]
+  }
+ ]
+}
