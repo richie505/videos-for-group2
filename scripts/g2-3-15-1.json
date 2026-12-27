@@ -1,0 +1,2074 @@
+{
+ "id": "g2-3-15-1",
+ "topic": "Social Security and Dbt – Pm-jdy, Jam Trinity, Aadhaar-enabled Transfers, Pension Schemes",
+ "title": "Pension Schemes – APY, NPS, PM-SYM, PM-KMY, PMVVY",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Social Security",
+   "title": "PENSION SCHEMES",
+   "subtitle": "APY, NPS, PM-SYM, PM-KMY and PMVVY",
+   "highlight": [],
+   "say": [
+    "Pension schemes, for the years when regular work slows down.",
+    "Who can join, what they pay, and what they get."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 THE BIG PICTURE",
+   "heading": "Who will pay you at sixty?",
+   "say": [
+    "Picture a daily wage worker turning sixty.",
+    "Wages slow down, but costs continue.",
+    "A pension is the monthly support that can fill this gap.",
+    "Different schemes cover workers, farmers, employees and senior citizens."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "w",
+     "icon": "fluent-emoji-flat:construction-worker",
+     "x": 150,
+     "y": 300,
+     "width": 240,
+     "height": 240,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t60",
+     "x": 170,
+     "y": 570,
+     "text": "Age 60",
+     "fontSize": 56,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "m",
+     "icon": "fluent-emoji-flat:money-bag",
+     "x": 620,
+     "y": 300,
+     "width": 200,
+     "height": 200,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "less",
+     "x": 630,
+     "y": 540,
+     "text": "Wages slow",
+     "fontSize": 40,
+     "strokeColor": "#ff8787",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "p",
+     "icon": "fluent-emoji-flat:pill",
+     "x": 900,
+     "y": 300,
+     "width": 200,
+     "height": 200,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "cost",
+     "x": 880,
+     "y": 540,
+     "text": "Costs stay",
+     "fontSize": 40,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 1180,
+     "y": 420,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       190,
+       0
+      ]
+     ],
+     "width": 190,
+     "height": 0,
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "pen",
+     "x": 1400,
+     "y": 310,
+     "width": 420,
+     "height": 260,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Pension:\nmonthly support",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "s1",
+     "x": 120,
+     "y": 740,
+     "width": 380,
+     "height": 200,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Unorganised\nworkers",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "s2",
+     "x": 550,
+     "y": 740,
+     "width": 380,
+     "height": 200,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Farmers",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "s3",
+     "x": 980,
+     "y": 740,
+     "width": 380,
+     "height": 200,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Employees and\ncitizens",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "s4",
+     "x": 1410,
+     "y": 740,
+     "width": 380,
+     "height": 200,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Senior\ncitizens",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 ATAL PENSION YOJANA",
+   "heading": "Who can join APY",
+   "say": [
+    "The Atal Pension Yojana began on 9 May 2015.",
+    "It is for unorganised workers aged 18 to 40.",
+    "It is open to citizens with a savings bank or post office account.",
+    "From October 2022, taxpayers cannot join.",
+    "Any member of a family may join."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "d",
+     "x": 100,
+     "y": 280,
+     "width": 520,
+     "height": 170,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Atal Pension Yojana\n9 May 2015",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "road",
+     "x": 760,
+     "y": 400,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1040,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 5,
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "n18",
+     "x": 880,
+     "y": 370,
+     "width": 60,
+     "height": 60,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#8ce99a",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "n40",
+     "x": 1560,
+     "y": 370,
+     "width": 60,
+     "height": 60,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#8ce99a",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "l18",
+     "x": 870,
+     "y": 295,
+     "text": "18",
+     "fontSize": 56,
+     "strokeColor": "#8ce99a",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "l40",
+     "x": 1550,
+     "y": 295,
+     "text": "40",
+     "fontSize": 56,
+     "strokeColor": "#8ce99a",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "uw",
+     "x": 1070,
+     "y": 450,
+     "text": "Unorganised workers",
+     "fontSize": 42,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "bank",
+     "icon": "fluent-emoji-flat:bank",
+     "x": 180,
+     "y": 560,
+     "width": 220,
+     "height": 220,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "acc",
+     "x": 90,
+     "y": 820,
+     "width": 400,
+     "height": 160,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Savings account:\nbank or post office",
+      "fontSize": 32,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "tax",
+     "icon": "fluent-emoji-flat:man-office-worker",
+     "x": 820,
+     "y": 580,
+     "width": 220,
+     "height": 220,
+     "step": 3
+    },
+    {
+     "type": "line",
+     "id": "x1",
+     "x": 810,
+     "y": 580,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       240,
+       220
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 8,
+     "step": 3
+    },
+    {
+     "type": "line",
+     "id": "x2",
+     "x": 1050,
+     "y": 580,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -240,
+       220
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 8,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "tx",
+     "x": 700,
+     "y": 850,
+     "text": "No taxpayers from Oct 2022",
+     "fontSize": 36,
+     "strokeColor": "#ff8787",
+     "step": 3
+    },
+    {
+     "type": "image",
+     "id": "f1",
+     "icon": "fluent-emoji-flat:man",
+     "x": 1380,
+     "y": 610,
+     "width": 180,
+     "height": 180,
+     "step": 4
+    },
+    {
+     "type": "image",
+     "id": "f2",
+     "icon": "fluent-emoji-flat:woman",
+     "x": 1590,
+     "y": 610,
+     "width": 180,
+     "height": 180,
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "fam",
+     "x": 1370,
+     "y": 850,
+     "text": "Any family member",
+     "fontSize": 42,
+     "strokeColor": "#8ce99a",
+     "step": 4
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 ATAL PENSION YOJANA",
+   "heading": "What you pay and what you get",
+   "say": [
+    "In APY, the contribution is linked to your age.",
+    "People who joined before 31 December 2015 got help from the government.",
+    "It added 50 percent or 1,000 rupees a year, for 5 years.",
+    "At 60, you get a guaranteed 1,000 to 5,000 rupees every month.",
+    "This is a defined benefit pension.",
+    "The spouse then gets the same pension for life."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "cal",
+     "icon": "fluent-emoji-flat:calendar",
+     "x": 130,
+     "y": 290,
+     "width": 180,
+     "height": 180,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "age",
+     "x": 90,
+     "y": 490,
+     "text": "Age-linked payment",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 500,
+     "y": 380,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       130,
+       0
+      ]
+     ],
+     "width": 130,
+     "height": 0,
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "gov",
+     "x": 660,
+     "y": 290,
+     "width": 520,
+     "height": 190,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Joined before\n31 Dec 2015",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1200,
+     "y": 385,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       130,
+       0
+      ]
+     ],
+     "width": 130,
+     "height": 0,
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "co",
+     "x": 1360,
+     "y": 290,
+     "width": 460,
+     "height": 190,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "50% or ₹1,000 a year\nfor 5 years",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "pen",
+     "x": 260,
+     "y": 620,
+     "width": 620,
+     "height": 240,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "At 60: ₹1,000 to 5,000\nevery month",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "def",
+     "x": 300,
+     "y": 900,
+     "text": "Guaranteed = defined benefit",
+     "fontSize": 40,
+     "strokeColor": "#ffd43b",
+     "step": 4
+    },
+    {
+     "type": "arrow",
+     "id": "a3",
+     "x": 900,
+     "y": 740,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       330,
+       0
+      ]
+     ],
+     "width": 330,
+     "height": 0,
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 5,
+     "start": {
+      "id": "pen"
+     },
+     "end": {
+      "id": "sp"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "sp",
+     "x": 1250,
+     "y": 610,
+     "width": 520,
+     "height": 270,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 5,
+     "label": {
+      "text": "Spouse:\nsame pension\nfor life",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 WORKERS AND FARMERS",
+   "heading": "PM-SYM for unorganised workers",
+   "say": [
+    "PM-SYM began in 2019 for unorganised workers aged 18 to 40.",
+    "Monthly income must be 15,000 rupees or less.",
+    "The worker must not be in NPS, ESIC or EPFO.",
+    "It is voluntary, and you pay 55 to 200 rupees as per your age.",
+    "The Centre pays a matching amount.",
+    "At 60, you get 3,000 rupees a month.",
+    "After that, only the spouse gets a family pension of 50 percent."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "w",
+     "icon": "fluent-emoji-flat:construction-worker",
+     "x": 90,
+     "y": 280,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "who",
+     "x": 330,
+     "y": 290,
+     "width": 420,
+     "height": 170,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "PM-SYM, 2019\nAge 18 to 40",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "inc",
+     "x": 800,
+     "y": 290,
+     "width": 460,
+     "height": 170,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Income up to\n₹15,000 a month",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "not",
+     "x": 1310,
+     "y": 290,
+     "width": 510,
+     "height": 170,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Not in NPS,\nESIC or EPFO",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "you",
+     "x": 120,
+     "y": 560,
+     "width": 400,
+     "height": 200,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Worker pays\n₹55 to 200",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "plus",
+     "x": 570,
+     "y": 625,
+     "text": "+",
+     "fontSize": 72,
+     "strokeColor": "#ffd43b",
+     "step": 4
+    },
+    {
+     "type": "rectangle",
+     "id": "cen",
+     "x": 660,
+     "y": 560,
+     "width": 400,
+     "height": 200,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Centre pays\nthe same",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 1090,
+     "y": 660,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       220,
+       0
+      ]
+     ],
+     "width": 220,
+     "height": 0,
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 5
+    },
+    {
+     "type": "ellipse",
+     "id": "pen",
+     "x": 1330,
+     "y": 535,
+     "width": 490,
+     "height": 250,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 5,
+     "label": {
+      "text": "₹3,000 a month\nat 60",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1570,
+     "y": 795,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       75
+      ]
+     ],
+     "width": 0,
+     "height": 75,
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 6
+    },
+    {
+     "type": "rectangle",
+     "id": "sp",
+     "x": 1330,
+     "y": 885,
+     "width": 480,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 6,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Spouse only: 50%",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "vol",
+     "x": 330,
+     "y": 800,
+     "text": "Voluntary, by age",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 WORKERS AND FARMERS",
+   "heading": "PM Kisan Maan-dhan for farmers",
+   "say": [
+    "PM Kisan Maan-dhan was launched in Ranchi on 12 September 2019.",
+    "It is for small and marginal farmers aged 18 to 40.",
+    "The farmer pays 55 to 200 rupees a month.",
+    "The Centre matches that amount.",
+    "At 60, the farmer gets 3,000 rupees every month."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "pin",
+     "icon": "fluent-emoji-flat:round-pushpin",
+     "x": 150,
+     "y": 290,
+     "width": 170,
+     "height": 170,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "r",
+     "x": 360,
+     "y": 310,
+     "text": "Ranchi",
+     "fontSize": 64,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "d",
+     "x": 360,
+     "y": 400,
+     "text": "12 September 2019",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "f",
+     "icon": "fluent-emoji-flat:farmer",
+     "x": 1000,
+     "y": 270,
+     "width": 220,
+     "height": 220,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "sm",
+     "x": 1290,
+     "y": 300,
+     "width": 520,
+     "height": 170,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Small and marginal\nfarmers, 18 to 40",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "you",
+     "x": 120,
+     "y": 600,
+     "width": 430,
+     "height": 220,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Farmer pays\n₹55 to 200\na month",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "plus",
+     "x": 610,
+     "y": 675,
+     "text": "+",
+     "fontSize": 72,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "cen",
+     "x": 710,
+     "y": 600,
+     "width": 430,
+     "height": 220,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Centre\nmatches it",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 1170,
+     "y": 710,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       200,
+       0
+      ]
+     ],
+     "width": 200,
+     "height": 0,
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 4
+    },
+    {
+     "type": "ellipse",
+     "id": "pen",
+     "x": 1400,
+     "y": 570,
+     "width": 420,
+     "height": 280,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 4,
+     "label": {
+      "text": "₹3,000\nevery month\nat 60",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "s1",
+     "icon": "fluent-emoji-flat:seedling",
+     "x": 250,
+     "y": 860,
+     "width": 140,
+     "height": 140,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "s2",
+     "icon": "fluent-emoji-flat:seedling",
+     "x": 850,
+     "y": 860,
+     "width": 140,
+     "height": 140,
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 NPS AND UPS",
+   "heading": "Who joins the National Pension System",
+   "say": [
+    "NPS means the National Pension System.",
+    "Citizens, including non-resident Indians, can join from 18 to 70.",
+    "Overseas Citizens of India can also join.",
+    "Minors can join through NPS Vatsalya.",
+    "It is compulsory for Central Government civilian employees joining from 1 January 2004.",
+    "The Armed Forces are excluded.",
+    "State employees come in from the date of their State's notification."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "nps",
+     "x": 710,
+     "y": 520,
+     "width": 500,
+     "height": 240,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "NPS\nNational Pension\nSystem",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "cit",
+     "x": 90,
+     "y": 280,
+     "width": 540,
+     "height": 170,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Citizens and NRIs\nage 18 to 70",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "oci",
+     "x": 90,
+     "y": 550,
+     "width": 460,
+     "height": 170,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Overseas Citizens\nof India",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "min",
+     "x": 90,
+     "y": 830,
+     "width": 540,
+     "height": 170,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Minors:\nNPS Vatsalya",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "cg",
+     "x": 1280,
+     "y": 280,
+     "width": 540,
+     "height": 230,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Compulsory: Central\ncivilian employees\nfrom 1 Jan 2004",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "af",
+     "x": 1350,
+     "y": 570,
+     "width": 470,
+     "height": 140,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 5,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Armed Forces excluded",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "st",
+     "x": 1280,
+     "y": 800,
+     "width": 540,
+     "height": 200,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 6,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "State employees:\nfrom the date of each\nState's notification",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 640,
+     "y": 400,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       170,
+       120
+      ]
+     ],
+     "width": 170,
+     "height": 120,
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 570,
+     "y": 635,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       120,
+       0
+      ]
+     ],
+     "width": 120,
+     "height": 0,
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "a3",
+     "x": 640,
+     "y": 880,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       170,
+       -120
+      ]
+     ],
+     "width": 170,
+     "height": 120,
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "arrow",
+     "id": "a4",
+     "x": 1140,
+     "y": 520,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       120,
+       -100
+      ]
+     ],
+     "width": 120,
+     "height": 100,
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 4
+    },
+    {
+     "type": "arrow",
+     "id": "a6",
+     "x": 1140,
+     "y": 760,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       120,
+       110
+      ]
+     ],
+     "width": 120,
+     "height": 110,
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 6
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 NPS AND UPS",
+   "heading": "Market-linked NPS and the new UPS",
+   "say": [
+    "NPS is voluntary for citizens who choose to join.",
+    "It is a defined contribution scheme, linked to the market.",
+    "The benefit comes as a corpus plus an annuity, which is a regular pension.",
+    "The Unified Pension Scheme of 2025 is for Central Government employees under NPS.",
+    "It is backed by the government.",
+    "With 25 years of service, it gives 50 percent of average basic pay.",
+    "The average is taken over the last 12 months."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "v",
+     "x": 90,
+     "y": 290,
+     "width": 340,
+     "height": 150,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Voluntary\njoining",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "dc",
+     "x": 480,
+     "y": 290,
+     "width": 420,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Defined\ncontribution",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "ch",
+     "icon": "fluent-emoji-flat:chart-increasing",
+     "x": 960,
+     "y": 270,
+     "width": 190,
+     "height": 190,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "mk",
+     "x": 920,
+     "y": 480,
+     "text": "Market-linked",
+     "fontSize": 40,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 1190,
+     "y": 365,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       130,
+       0
+      ]
+     ],
+     "width": 130,
+     "height": 0,
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "cp",
+     "x": 1350,
+     "y": 290,
+     "width": 470,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Corpus + annuity",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "sep",
+     "x": 100,
+     "y": 570,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1720,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "ups",
+     "x": 90,
+     "y": 620,
+     "width": 520,
+     "height": 240,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "UPS, 2025\nfor Central staff\nunder NPS",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "gov",
+     "icon": "fluent-emoji-flat:classical-building",
+     "x": 670,
+     "y": 640,
+     "width": 200,
+     "height": 200,
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "gb",
+     "x": 620,
+     "y": 880,
+     "text": "Government-backed",
+     "fontSize": 38,
+     "strokeColor": "#8ce99a",
+     "step": 4
+    },
+    {
+     "type": "rectangle",
+     "id": "half",
+     "x": 1100,
+     "y": 620,
+     "width": 720,
+     "height": 200,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 5,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "50% of average basic pay\nafter 25 years' service",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "cal",
+     "icon": "fluent-emoji-flat:calendar",
+     "x": 1140,
+     "y": 860,
+     "width": 130,
+     "height": 130,
+     "step": 6
+    },
+    {
+     "type": "text",
+     "id": "l12",
+     "x": 1300,
+     "y": 900,
+     "text": "Last 12 months",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 6
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 NPS AND UPS",
+   "heading": "Who watches over NPS?",
+   "say": [
+    "The regulator of NPS is the PFRDA.",
+    "It is not SEBI or IRDAI.",
+    "The PFRDA also administers the Atal Pension Yojana."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "pf",
+     "x": 660,
+     "y": 300,
+     "width": 600,
+     "height": 260,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "PFRDA",
+      "fontSize": 72,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "sc",
+     "icon": "fluent-emoji-flat:balance-scale",
+     "x": 200,
+     "y": 320,
+     "width": 220,
+     "height": 220,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "no",
+     "x": 1420,
+     "y": 330,
+     "width": 400,
+     "height": 200,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Not SEBI\nnot IRDAI",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "nps",
+     "x": 300,
+     "y": 780,
+     "width": 520,
+     "height": 200,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "NPS:\nregulates",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "apy",
+     "x": 1100,
+     "y": 780,
+     "width": 520,
+     "height": 200,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "APY:\nadministers",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 820,
+     "y": 570,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -200,
+       190
+      ]
+     ],
+     "width": 200,
+     "height": 190,
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 0,
+     "start": {
+      "id": "pf"
+     },
+     "end": {
+      "id": "nps"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1100,
+     "y": 570,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       200,
+       190
+      ]
+     ],
+     "width": 200,
+     "height": 190,
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "pf"
+     },
+     "end": {
+      "id": "apy"
+     }
+    },
+    {
+     "type": "image",
+     "id": "wt",
+     "icon": "fluent-emoji-flat:magnifying-glass-tilted-left",
+     "x": 1500,
+     "y": 600,
+     "width": 160,
+     "height": 160,
+     "step": 0
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "05 SENIOR CITIZENS",
+   "heading": "PM Vaya Vandana Yojana",
+   "say": [
+    "PM Vaya Vandana Yojana was for senior citizens aged 60 and above.",
+    "You bought it with one lump sum.",
+    "It gave an assured pension for 10 years.",
+    "It offered social security in old age.",
+    "It protected the elderly against a future fall in interest rates.",
+    "It closed to new subscribers after 31 March 2023."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "old",
+     "icon": "fluent-emoji-flat:older-person",
+     "x": 100,
+     "y": 300,
+     "width": 220,
+     "height": 220,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "a60",
+     "x": 130,
+     "y": 540,
+     "text": "60 and above",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "m",
+     "icon": "fluent-emoji-flat:money-bag",
+     "x": 500,
+     "y": 320,
+     "width": 190,
+     "height": 190,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "ls",
+     "x": 500,
+     "y": 540,
+     "text": "Lump sum",
+     "fontSize": 44,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 750,
+     "y": 415,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       170,
+       0
+      ]
+     ],
+     "width": 170,
+     "height": 0,
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "pen",
+     "x": 960,
+     "y": 310,
+     "width": 500,
+     "height": 220,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Assured pension\nfor 10 years",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "um",
+     "icon": "fluent-emoji-flat:umbrella",
+     "x": 1580,
+     "y": 300,
+     "width": 220,
+     "height": 220,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "ss",
+     "x": 1520,
+     "y": 540,
+     "text": "Social security",
+     "fontSize": 42,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    },
+    {
+     "type": "image",
+     "id": "down",
+     "icon": "fluent-emoji-flat:chart-decreasing",
+     "x": 200,
+     "y": 700,
+     "width": 220,
+     "height": 220,
+     "step": 4
+    },
+    {
+     "type": "rectangle",
+     "id": "shield",
+     "x": 500,
+     "y": 710,
+     "width": 560,
+     "height": 210,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Protection if interest\nrates fall later",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "cl",
+     "x": 1180,
+     "y": 710,
+     "width": 620,
+     "height": 210,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 5,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Closed to new subscribers\nafter 31 March 2023",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "06 SIDE BY SIDE",
+   "heading": "Keep them apart",
+   "say": [
+    "APY promises 1,000 to 5,000 rupees a month.",
+    "PM-SYM and PM Kisan Maan-dhan both pay 3,000 rupees at 60.",
+    "NPS and APY differ, because NPS depends on the market.",
+    "PMVVY is remembered for senior citizens and its 10 year pension."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "apy",
+     "x": 100,
+     "y": 290,
+     "width": 780,
+     "height": 280,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "APY\nGuaranteed ₹1,000 to 5,000",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "sym",
+     "x": 1040,
+     "y": 290,
+     "width": 780,
+     "height": 280,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "PM-SYM and PM-KMY\n₹3,000 a month at 60",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "nps",
+     "x": 100,
+     "y": 720,
+     "width": 780,
+     "height": 280,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "NPS: market-linked\nAPY: fixed pension",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "pm",
+     "x": 1040,
+     "y": 720,
+     "width": 780,
+     "height": 280,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "PMVVY\n60 plus, 10 year pension",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i1",
+     "icon": "fluent-emoji-flat:coin",
+     "x": 430,
+     "y": 585,
+     "width": 120,
+     "height": 120,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "i2",
+     "icon": "fluent-emoji-flat:farmer",
+     "x": 1370,
+     "y": 585,
+     "width": 120,
+     "height": 120,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "i3",
+     "icon": "fluent-emoji-flat:chart-increasing",
+     "x": 900,
+     "y": 800,
+     "width": 120,
+     "height": 120,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "i4",
+     "icon": "fluent-emoji-flat:older-person",
+     "x": 1700,
+     "y": 585,
+     "width": 120,
+     "height": 120,
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "PLAN EARLY",
+   "subtitle": "Know who joins, pays and gets",
+   "say": [
+    "For each scheme, ask who can join, what is paid, and what comes back.",
+    "Then these schemes will not get mixed up."
+   ]
+  }
+ ]
+}
