@@ -1,0 +1,2018 @@
+{
+ "id": "g2-4-11-3",
+ "topic": "Weathering, Mass Wasting and Soil Formation; Denudation and the Cycle of Erosion",
+ "title": "World Soil Types – Zonal, Intrazonal, Azonal; Residual and Transported",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Geography",
+   "title": "WORLD SOIL TYPES",
+   "subtitle": "Zonal, intrazonal, azonal and more",
+   "highlight": [],
+   "say": [
+    "A black grassland soil and a thin soil on bare rock are very different.",
+    "Let us learn how world soils are grouped."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 THREE GROUPS",
+   "heading": "Three broad groups",
+   "say": [
+    "World soils can be placed in three broad groups.",
+    "Zonal soils are mature soils that reflect climate and vegetation.",
+    "In intrazonal soils, local conditions like drainage and salts dominate.",
+    "Azonal soils are young and have no developed profile."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "z",
+     "x": 130,
+     "y": 470,
+     "width": 480,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Zonal",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "arz",
+     "x": 760,
+     "y": 400,
+     "width": 390,
+     "height": 66,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -390,
+       66
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "end": {
+      "id": "z"
+     }
+    },
+    {
+     "type": "text",
+     "id": "qz",
+     "x": 205,
+     "y": 660,
+     "text": "Climate decides",
+     "fontSize": 40,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "i",
+     "x": 720,
+     "y": 470,
+     "width": 480,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Intrazonal",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "ari",
+     "x": 960,
+     "y": 400,
+     "width": 0,
+     "height": 66,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       66
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "end": {
+      "id": "i"
+     }
+    },
+    {
+     "type": "text",
+     "id": "qi",
+     "x": 762,
+     "y": 660,
+     "text": "Local site decides",
+     "fontSize": 40,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "a",
+     "x": 1310,
+     "y": 470,
+     "width": 480,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Azonal",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "ara",
+     "x": 1160,
+     "y": 400,
+     "width": 390,
+     "height": 66,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       390,
+       66
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3,
+     "end": {
+      "id": "a"
+     }
+    },
+    {
+     "type": "text",
+     "id": "qa",
+     "x": 1451,
+     "y": 660,
+     "text": "Too young",
+     "fontSize": 40,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "top",
+     "x": 660,
+     "y": 270,
+     "width": 600,
+     "height": 125,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "World soils",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i1",
+     "icon": "fluent-emoji-flat:sun-behind-rain-cloud",
+     "x": 270,
+     "y": 750,
+     "width": 200,
+     "height": 200,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "i2",
+     "icon": "fluent-emoji-flat:salt",
+     "x": 860,
+     "y": 750,
+     "width": 200,
+     "height": 200,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "i3",
+     "icon": "fluent-emoji-flat:rock",
+     "x": 1450,
+     "y": 750,
+     "width": 200,
+     "height": 200,
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 THREE GROUPS",
+   "heading": "Zonal soils",
+   "say": [
+    "Zonal soils have had time to mature.",
+    "Podzol is one example.",
+    "Chernozem is another.",
+    "Laterite also belongs to this group.",
+    "So does sierozem, the grey soil of deserts."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "band",
+     "x": 130,
+     "y": 270,
+     "width": 1660,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Zonal: mature soils",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "imp",
+     "icon": "fluent-emoji-flat:evergreen-tree",
+     "x": 215,
+     "y": 460,
+     "width": 200,
+     "height": 200,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "p",
+     "x": 130,
+     "y": 720,
+     "width": 370,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Podzol",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "stp",
+     "x": 315,
+     "y": 380,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       60
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "imc",
+     "icon": "fluent-emoji-flat:sheaf-of-rice",
+     "x": 645,
+     "y": 460,
+     "width": 200,
+     "height": 200,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "c",
+     "x": 560,
+     "y": 720,
+     "width": 370,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Chernozem",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "stc",
+     "x": 745,
+     "y": 380,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       60
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "iml",
+     "icon": "fluent-emoji-flat:cloud-with-rain",
+     "x": 1075,
+     "y": 460,
+     "width": 200,
+     "height": 200,
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "l",
+     "x": 990,
+     "y": 720,
+     "width": 370,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Laterite",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "stl",
+     "x": 1175,
+     "y": 380,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       60
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "image",
+     "id": "ims",
+     "icon": "fluent-emoji-flat:desert",
+     "x": 1505,
+     "y": 460,
+     "width": 200,
+     "height": 200,
+     "step": 4
+    },
+    {
+     "type": "rectangle",
+     "id": "s",
+     "x": 1420,
+     "y": 720,
+     "width": 370,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Sierozem",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "sts",
+     "x": 1605,
+     "y": 380,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       60
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "sub",
+     "x": 1437,
+     "y": 900,
+     "text": "desert grey soil",
+     "fontSize": 38,
+     "strokeColor": "#ffd43b",
+     "step": 4
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 THREE GROUPS",
+   "heading": "Intrazonal and azonal soils",
+   "say": [
+    "Solonchak, a saline soil, is intrazonal.",
+    "Bog soils are intrazonal too.",
+    "Now come the young azonal soils.",
+    "Lithosol is a thin soil lying on rock.",
+    "Alluvium and regosol are also azonal."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "li",
+     "x": 130,
+     "y": 270,
+     "width": 760,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Intrazonal",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "ra",
+     "x": 1030,
+     "y": 270,
+     "width": 760,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Azonal",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "div",
+     "x": 960,
+     "y": 270,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       750
+      ]
+     ],
+     "strokeColor": "#22486e",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "sa",
+     "icon": "fluent-emoji-flat:salt",
+     "x": 180,
+     "y": 450,
+     "width": 190,
+     "height": 190,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "sol",
+     "x": 420,
+     "y": 470,
+     "width": 470,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Solonchak: saline",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "bw",
+     "icon": "fluent-emoji-flat:herb",
+     "x": 180,
+     "y": 730,
+     "width": 190,
+     "height": 190,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "bog",
+     "x": 420,
+     "y": 750,
+     "width": 470,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Bog soils",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "rk",
+     "x": 1070,
+     "y": 540,
+     "width": 320,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Rock",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "th",
+     "x": 1070,
+     "y": 500,
+     "width": 320,
+     "height": 36,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "lt",
+     "x": 1430,
+     "y": 470,
+     "text": "Lithosol",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "lt2",
+     "x": 1430,
+     "y": 535,
+     "text": "thin soil on rock",
+     "fontSize": 34,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "alv",
+     "x": 1070,
+     "y": 720,
+     "width": 320,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Alluvium",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "reg",
+     "x": 1430,
+     "y": 720,
+     "width": 340,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Regosol",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "np",
+     "x": 1200,
+     "y": 900,
+     "text": "No developed profile",
+     "fontSize": 40,
+     "strokeColor": "#ff8787",
+     "step": 4
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 MAJOR SOILS",
+   "say": [
+    "Podzol forms in the cold taiga, the boreal conifer forest.",
+    "This soil is thin and acidic.",
+    "It is also leached, so material is washed out of it.",
+    "And it is poor in humus."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "pz",
+     "x": 314,
+     "y": 265,
+     "text": "Podzol",
+     "fontSize": 64,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "t1",
+     "icon": "fluent-emoji-flat:evergreen-tree",
+     "x": 130,
+     "y": 380,
+     "width": 240,
+     "height": 240,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "t2",
+     "icon": "fluent-emoji-flat:evergreen-tree",
+     "x": 400,
+     "y": 380,
+     "width": 240,
+     "height": 240,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "sn",
+     "icon": "fluent-emoji-flat:cloud-with-snow",
+     "x": 660,
+     "y": 300,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "tg",
+     "x": 152,
+     "y": 660,
+     "text": "Cold taiga, boreal conifers",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "h1",
+     "x": 130,
+     "y": 730,
+     "width": 580,
+     "height": 60,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Thin",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "h2",
+     "x": 130,
+     "y": 795,
+     "width": 580,
+     "height": 100,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "h3",
+     "x": 130,
+     "y": 900,
+     "width": 580,
+     "height": 100,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "lk0",
+     "x": 230,
+     "y": 810,
+     "width": 0,
+     "height": 160,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       160
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "lk1",
+     "x": 420,
+     "y": 810,
+     "width": 0,
+     "height": 160,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       160
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "lk2",
+     "x": 610,
+     "y": 810,
+     "width": 0,
+     "height": 160,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       160
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "ga",
+     "x": 1100,
+     "y": 330,
+     "width": 600,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Thin",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "gb",
+     "x": 1100,
+     "y": 490,
+     "width": 600,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Acidic",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "gc",
+     "x": 1100,
+     "y": 650,
+     "width": 600,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Leached",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "gd",
+     "x": 1100,
+     "y": 810,
+     "width": 600,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Humus-poor",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 MAJOR SOILS",
+   "say": [
+    "Laterite forms in hot tropics with heavy rain.",
+    "The rain leaches away silica and lime.",
+    "Iron and aluminium oxides are left behind.",
+    "So laterite is an acidic soil."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "lh",
+     "x": 279,
+     "y": 265,
+     "text": "Laterite",
+     "fontSize": 64,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "su",
+     "icon": "fluent-emoji-flat:sun",
+     "x": 150,
+     "y": 360,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "rn",
+     "icon": "fluent-emoji-flat:cloud-with-rain",
+     "x": 440,
+     "y": 350,
+     "width": 240,
+     "height": 240,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "tr",
+     "x": 166,
+     "y": 630,
+     "text": "Hot tropics, heavy rain",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "soil",
+     "x": 150,
+     "y": 700,
+     "width": 560,
+     "height": 290,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "in",
+     "x": 302,
+     "y": 800,
+     "text": "Iron oxides",
+     "fontSize": 42,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "in2",
+     "x": 245,
+     "y": 880,
+     "text": "Aluminium oxides",
+     "fontSize": 42,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "si",
+     "x": 1000,
+     "y": 330,
+     "width": 330,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Silica",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "li",
+     "x": 1440,
+     "y": 330,
+     "width": 330,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Lime",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 1165,
+     "y": 470,
+     "width": 0,
+     "height": 180,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       180
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1605,
+     "y": 470,
+     "width": 0,
+     "height": 180,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       180
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "wa",
+     "x": 1239,
+     "y": 670,
+     "text": "Leached away",
+     "fontSize": 44,
+     "strokeColor": "#74c0fc",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "ac",
+     "x": 1100,
+     "y": 800,
+     "width": 570,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Acidic soil",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 MAJOR SOILS",
+   "say": [
+    "Chernozem is found in temperate grasslands.",
+    "Examples are the steppes and the prairies.",
+    "It is a black soil, rich in humus."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "ch",
+     "x": 781,
+     "y": 265,
+     "text": "Chernozem",
+     "fontSize": 72,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "g0",
+     "icon": "fluent-emoji-flat:sheaf-of-rice",
+     "x": 150,
+     "y": 400,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "g1",
+     "icon": "fluent-emoji-flat:sheaf-of-rice",
+     "x": 400,
+     "y": 400,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "g2",
+     "icon": "fluent-emoji-flat:sheaf-of-rice",
+     "x": 650,
+     "y": 400,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "g3",
+     "icon": "fluent-emoji-flat:sheaf-of-rice",
+     "x": 1070,
+     "y": 400,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "g4",
+     "icon": "fluent-emoji-flat:sheaf-of-rice",
+     "x": 1320,
+     "y": 400,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "g5",
+     "icon": "fluent-emoji-flat:sheaf-of-rice",
+     "x": 1570,
+     "y": 400,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "gr",
+     "x": 100,
+     "y": 625,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1720,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "top",
+     "x": 100,
+     "y": 650,
+     "width": 1720,
+     "height": 170,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#141414",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Black, humus-rich soil",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "st",
+     "x": 459,
+     "y": 880,
+     "text": "Steppes",
+     "fontSize": 52,
+     "strokeColor": "#8ce99a",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "pr",
+     "x": 1245,
+     "y": 880,
+     "text": "Prairies",
+     "fontSize": 52,
+     "strokeColor": "#8ce99a",
+     "step": 1
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 PARENT PLACE",
+   "heading": "Residual and transported",
+   "say": [
+    "A residual soil forms where its rock weathered.",
+    "It is also called in-situ or sedentary soil.",
+    "So it has not been carried away.",
+    "Such soils are mainly in Peninsular India.",
+    "Transported soil is also called ex-situ soil.",
+    "Rivers, wind and ice carry it to a new place.",
+    "These soils are mainly found in North India."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "rh",
+     "x": 130,
+     "y": 270,
+     "width": 700,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Residual soil",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "syn",
+     "x": 271,
+     "y": 410,
+     "text": "In-situ = sedentary",
+     "fontSize": 40,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "s1",
+     "x": 180,
+     "y": 600,
+     "width": 600,
+     "height": 100,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Soil",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r1",
+     "x": 180,
+     "y": 705,
+     "width": 600,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Parent rock",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "up",
+     "x": 480,
+     "y": 590,
+     "width": 0,
+     "height": 100,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -100
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "st1",
+     "x": 260,
+     "y": 890,
+     "text": "Stays where it formed",
+     "fontSize": 38,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "pi",
+     "x": 214,
+     "y": 950,
+     "text": "Mainly Peninsular India",
+     "fontSize": 42,
+     "strokeColor": "#8ce99a",
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "th",
+     "x": 1090,
+     "y": 270,
+     "width": 700,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Transported soil",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "syn2",
+     "x": 1363,
+     "y": 410,
+     "text": "Ex-situ",
+     "fontSize": 40,
+     "strokeColor": "#ffd43b",
+     "step": 4
+    },
+    {
+     "type": "image",
+     "id": "m",
+     "icon": "fluent-emoji-flat:snow-capped-mountain",
+     "x": 970,
+     "y": 500,
+     "width": 220,
+     "height": 220,
+     "step": 5
+    },
+    {
+     "type": "arrow",
+     "id": "mv",
+     "x": 1220,
+     "y": 620,
+     "width": 380,
+     "height": 150,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       380,
+       150
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 5
+    },
+    {
+     "type": "image",
+     "id": "wv",
+     "icon": "fluent-emoji-flat:water-wave",
+     "x": 1600,
+     "y": 500,
+     "width": 160,
+     "height": 160,
+     "step": 5
+    },
+    {
+     "type": "image",
+     "id": "wd",
+     "icon": "fluent-emoji-flat:wind-face",
+     "x": 1400,
+     "y": 480,
+     "width": 140,
+     "height": 140,
+     "step": 5
+    },
+    {
+     "type": "image",
+     "id": "ic",
+     "icon": "fluent-emoji-flat:ice",
+     "x": 1230,
+     "y": 720,
+     "width": 130,
+     "height": 130,
+     "step": 5
+    },
+    {
+     "type": "rectangle",
+     "id": "dep",
+     "x": 1470,
+     "y": 780,
+     "width": 330,
+     "height": 90,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 5,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "New place",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "ni",
+     "x": 1232,
+     "y": 950,
+     "text": "Mainly North India",
+     "fontSize": 42,
+     "strokeColor": "#ffa94d",
+     "step": 6
+    }
+   ]
+  },
+  {
+   "kind": "stat",
+   "chapter": "03 PARENT PLACE",
+   "value": "45.6",
+   "unit": "per cent",
+   "label": "Alluvium's share of India",
+   "note": "Approximate figure",
+   "view": "india",
+   "highlight": [],
+   "say": [
+    "Alluvium is an important transported soil.",
+    "It covers about forty five point six per cent of India."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 ANDHRA PRADESH",
+   "heading": "Andhra Pradesh, July 2026",
+   "say": [
+    "Now see Andhra Pradesh cultivated land, as of July twenty twenty six.",
+    "Red soil leads with about sixty per cent.",
+    "It is linked with Rayalaseema.",
+    "Black soil, or regur, has about twenty five per cent.",
+    "Deltaic alluvium has about six per cent.",
+    "Laterite has only about one per cent."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "hd",
+     "x": 696,
+     "y": 260,
+     "text": "Share of cultivated land",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "ax",
+     "x": 560,
+     "y": 330,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       670
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "nr",
+     "x": 100,
+     "y": 380,
+     "text": "Red",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "r",
+     "x": 575,
+     "y": 350,
+     "width": 900,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c92a2a",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "vr",
+     "x": 1505,
+     "y": 380,
+     "text": "about 60%",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "nb",
+     "x": 100,
+     "y": 545,
+     "text": "Black (regur)",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "b",
+     "x": 575,
+     "y": 515,
+     "width": 375,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#212529",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "vb",
+     "x": 980,
+     "y": 545,
+     "text": "about 25%",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "nd",
+     "x": 100,
+     "y": 710,
+     "text": "Deltaic alluvium",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 4
+    },
+    {
+     "type": "rectangle",
+     "id": "d",
+     "x": 575,
+     "y": 680,
+     "width": 90,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "vd",
+     "x": 695,
+     "y": 710,
+     "text": "about 6%",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "nl",
+     "x": 100,
+     "y": 875,
+     "text": "Laterite",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 5
+    },
+    {
+     "type": "rectangle",
+     "id": "l",
+     "x": 575,
+     "y": 845,
+     "width": 18,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 5,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "vl",
+     "x": 623,
+     "y": 875,
+     "text": "about 1%",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 5
+    },
+    {
+     "type": "text",
+     "id": "ry",
+     "x": 580,
+     "y": 462,
+     "text": "Rayalaseema",
+     "fontSize": 30,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 ANDHRA PRADESH",
+   "heading": "Quick recap",
+   "say": [
+    "Zonal follows climate, intrazonal follows the site, and azonal is young.",
+    "Residual soil stays, while transported soil moves.",
+    "With these ideas, each soil has a clear place."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "z",
+     "x": 130,
+     "y": 290,
+     "width": 480,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Zonal",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "sz",
+     "x": 152,
+     "y": 460,
+     "text": "climate and vegetation",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "i",
+     "x": 720,
+     "y": 290,
+     "width": 480,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Intrazonal",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "si",
+     "x": 781,
+     "y": 460,
+     "text": "drainage and salts",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "a",
+     "x": 1310,
+     "y": 290,
+     "width": 480,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Azonal",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "sa",
+     "x": 1381,
+     "y": 460,
+     "text": "young, no profile",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "res",
+     "x": 250,
+     "y": 610,
+     "width": 620,
+     "height": 160,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Residual: stays",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "tra",
+     "x": 1050,
+     "y": 610,
+     "width": 620,
+     "height": 160,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Transported: moves",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "q",
+     "icon": "fluent-emoji-flat:seedling",
+     "x": 860,
+     "y": 800,
+     "width": 200,
+     "height": 200,
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "KNOW SOILS",
+   "subtitle": "Climate, place and age",
+   "say": [
+    "Each soil carries a record of its climate, its site and its age.",
+    "When you name a soil, ask where and how it formed."
+   ]
+  }
+ ]
+}
