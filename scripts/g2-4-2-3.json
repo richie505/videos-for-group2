@@ -1,0 +1,1538 @@
+{
+ "id": "g2-4-2-3",
+ "topic": "Motions of the Earth – Rotation and Revolution; Effects (day and Night, Coriolis Force, Tides)",
+ "title": "Day and Night, Day Length, Midnight Sun",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Geography",
+   "title": "DAY, NIGHT AND SUN",
+   "subtitle": "Day length and the Midnight Sun",
+   "highlight": [],
+   "say": [
+    "Can the Sun still be shining at midnight?",
+    "Let us see how the Earth's motions shape our days and nights."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 DAY AND NIGHT",
+   "say": [
+    "Start with the simplest fact.",
+    "Day and night happen because the Earth rotates.",
+    "It spins on its own axis.",
+    "So each place turns from day into night, again and again."
+   ],
+   "heading": "Why we have day and night",
+   "elements": [
+    {
+     "type": "image",
+     "id": "sun",
+     "icon": "fluent-emoji-flat:sun",
+     "x": 120,
+     "y": 490,
+     "width": 260,
+     "height": 260,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "sunl",
+     "x": 190,
+     "y": 775,
+     "text": "Sun",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "earth",
+     "x": 900,
+     "y": 340,
+     "width": 560,
+     "height": 560,
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid"
+    },
+    {
+     "type": "arrow",
+     "id": "r1",
+     "x": 430,
+     "y": 520,
+     "width": 420,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       420,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "r2",
+     "x": 430,
+     "y": 620,
+     "width": 420,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       420,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "r3",
+     "x": 430,
+     "y": 720,
+     "width": 420,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       420,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "dayl",
+     "x": 985,
+     "y": 590,
+     "text": "DAY",
+     "fontSize": 60,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "term",
+     "x": 1180,
+     "y": 340,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       560
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "nightbg",
+     "x": 1220,
+     "y": 570,
+     "width": 180,
+     "height": 100,
+     "strokeColor": "#5f3dc4",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Night",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "axis",
+     "x": 1180,
+     "y": 260,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       80
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 5,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "axis2",
+     "x": 1180,
+     "y": 900,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       90
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 5,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "axl",
+     "x": 1220,
+     "y": 270,
+     "text": "Axis",
+     "fontSize": 40,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "spin",
+     "x": 1030,
+     "y": 955,
+     "width": 300,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       300,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "rot",
+     "x": 1380,
+     "y": 950,
+     "text": "Rotation",
+     "fontSize": 40,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "cyc1",
+     "x": 1530,
+     "y": 500,
+     "text": "Day",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "cyc2",
+     "x": 1530,
+     "y": 590,
+     "text": "then night",
+     "fontSize": 48,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "cyc3",
+     "x": 1530,
+     "y": 680,
+     "text": "then day",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 DAY LENGTH",
+   "say": [
+    "But day and night are not always equal.",
+    "Two things work together here.",
+    "The first is the tilt of the Earth's axis.",
+    "The second is revolution, the Earth's journey around the Sun."
+   ],
+   "heading": "Why days and nights are unequal",
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "dbar",
+     "x": 160,
+     "y": 300,
+     "width": 620,
+     "height": 100,
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Longer day",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "nbar",
+     "x": 790,
+     "y": 300,
+     "width": 300,
+     "height": 100,
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Night",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "uneq",
+     "x": 1150,
+     "y": 325,
+     "text": "Not always equal",
+     "fontSize": 48,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "orbit",
+     "x": 260,
+     "y": 520,
+     "width": 1400,
+     "height": 420,
+     "strokeColor": "#a5d8ff",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "sun2",
+     "icon": "fluent-emoji-flat:sun",
+     "x": 850,
+     "y": 620,
+     "width": 220,
+     "height": 220,
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "e1",
+     "x": 180,
+     "y": 640,
+     "width": 180,
+     "height": 180,
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid"
+    },
+    {
+     "type": "line",
+     "id": "ax1",
+     "x": 310,
+     "y": 610,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -80,
+       240
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 6,
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "e2",
+     "x": 1560,
+     "y": 640,
+     "width": 180,
+     "height": 180,
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid"
+    },
+    {
+     "type": "line",
+     "id": "ax2",
+     "x": 1690,
+     "y": 610,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -80,
+       240
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 6,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "tilt",
+     "x": 100,
+     "y": 900,
+     "text": "Tilted axis",
+     "fontSize": 44,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "rev",
+     "x": 760,
+     "y": 526,
+     "width": 400,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       400,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "revl",
+     "x": 790,
+     "y": 450,
+     "text": "Revolution",
+     "fontSize": 48,
+     "strokeColor": "#8ce99a",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "both",
+     "x": 700,
+     "y": 950,
+     "text": "Tilt + revolution",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 DAY LENGTH",
+   "say": [
+    "The difference between day and night is least near the Equator.",
+    "There, a day lasts about twelve hours all through the year.",
+    "Away from the Equator, the difference keeps increasing.",
+    "It grows as you move towards the poles."
+   ],
+   "heading": "Near the Equator and away from it",
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "globe",
+     "x": 180,
+     "y": 280,
+     "width": 720,
+     "height": 720,
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid"
+    },
+    {
+     "type": "line",
+     "id": "eq",
+     "x": 180,
+     "y": 640,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       720,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 6,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "eql",
+     "x": 430,
+     "y": 560,
+     "text": "Equator",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "small",
+     "x": 960,
+     "y": 610,
+     "text": "Smallest difference",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "d12",
+     "x": 960,
+     "y": 690,
+     "width": 330,
+     "height": 100,
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "12 h day",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "n12",
+     "x": 1300,
+     "y": 690,
+     "width": 330,
+     "height": 100,
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "12 h night",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "allyr",
+     "x": 960,
+     "y": 815,
+     "text": "About the same all year",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "up",
+     "x": 360,
+     "y": 550,
+     "width": 0,
+     "height": 210,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -210
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "dn",
+     "x": 360,
+     "y": 700,
+     "width": 0,
+     "height": 240,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       240
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "more",
+     "x": 960,
+     "y": 440,
+     "text": "Difference increases",
+     "fontSize": 48,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "np",
+     "x": 460,
+     "y": 310,
+     "text": "North Pole",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "spl",
+     "x": 460,
+     "y": 915,
+     "text": "South Pole",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "sp",
+     "x": 950,
+     "y": 950,
+     "text": "Towards both poles",
+     "fontSize": 40,
+     "strokeColor": "#ffa94d",
+     "step": 3
+    },
+    {
+     "type": "image",
+     "id": "s1",
+     "icon": "fluent-emoji-flat:snowflake",
+     "x": 1600,
+     "y": 300,
+     "width": 160,
+     "height": 160,
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 DAY LENGTH",
+   "say": [
+    "The poles show the most striking case.",
+    "They get about six months of continuous day.",
+    "Then they get about six months of continuous night.",
+    "Again, the reason is revolution together with the tilted axis."
+   ],
+   "heading": "Six months of day, six of night",
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "gl",
+     "x": 120,
+     "y": 330,
+     "width": 400,
+     "height": 400,
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid"
+    },
+    {
+     "type": "ellipse",
+     "id": "cap",
+     "x": 245,
+     "y": 340,
+     "width": 150,
+     "height": 60,
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "backgroundColor": "#e7f5ff",
+     "fillStyle": "solid"
+    },
+    {
+     "type": "line",
+     "id": "ax",
+     "x": 370,
+     "y": 270,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -100,
+       520
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 5,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "pl",
+     "x": 260,
+     "y": 830,
+     "text": "The poles",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "day",
+     "x": 660,
+     "y": 400,
+     "width": 560,
+     "height": 260,
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "6 months day",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "su",
+     "icon": "fluent-emoji-flat:sun",
+     "x": 850,
+     "y": 265,
+     "width": 120,
+     "height": 120,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "night",
+     "x": 1240,
+     "y": 400,
+     "width": 560,
+     "height": 260,
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "6 months night",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "mo",
+     "icon": "fluent-emoji-flat:crescent-moon",
+     "x": 1460,
+     "y": 265,
+     "width": 120,
+     "height": 120,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "yr",
+     "x": 660,
+     "y": 710,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1140,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "yr1",
+     "x": 660,
+     "y": 690,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       40
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "yr2",
+     "x": 1230,
+     "y": 690,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       40
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "yr3",
+     "x": 1800,
+     "y": 690,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       40
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "yrl",
+     "x": 1155,
+     "y": 740,
+     "text": "One year",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "rv",
+     "x": 730,
+     "y": 860,
+     "width": 400,
+     "height": 110,
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Revolution",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "plus",
+     "x": 1200,
+     "y": 885,
+     "text": "+",
+     "fontSize": 60,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "tl",
+     "x": 1300,
+     "y": 860,
+     "width": 400,
+     "height": 110,
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Axial tilt",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 MIDNIGHT SUN",
+   "say": [
+    "Now, the Midnight Sun.",
+    "It is seen in the Arctic and Antarctic regions.",
+    "These lie beyond the polar circles.",
+    "It appears near the summer solstice."
+   ],
+   "heading": "Where the Midnight Sun appears",
+   "elements": [
+    {
+     "type": "image",
+     "id": "ms",
+     "icon": "fluent-emoji-flat:sun",
+     "x": 150,
+     "y": 300,
+     "width": 220,
+     "height": 220,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "msl",
+     "x": 130,
+     "y": 560,
+     "text": "Midnight Sun",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "g",
+     "x": 640,
+     "y": 280,
+     "width": 720,
+     "height": 720,
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid"
+    },
+    {
+     "type": "ellipse",
+     "id": "arc",
+     "x": 850,
+     "y": 295,
+     "width": 300,
+     "height": 100,
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid"
+    },
+    {
+     "type": "ellipse",
+     "id": "ant",
+     "x": 850,
+     "y": 885,
+     "width": 300,
+     "height": 100,
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid"
+    },
+    {
+     "type": "text",
+     "id": "arct",
+     "x": 1470,
+     "y": 320,
+     "text": "Arctic region",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "antt",
+     "x": 1470,
+     "y": 900,
+     "text": "Antarctic region",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 1455,
+     "y": 345,
+     "width": 290,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -290,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1455,
+     "y": 930,
+     "width": 290,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -290,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "c1",
+     "x": 752,
+     "y": 450,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       496,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 5,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "c2",
+     "x": 752,
+     "y": 830,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       496,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 5,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "pc",
+     "x": 870,
+     "y": 470,
+     "text": "Polar circle",
+     "fontSize": 40,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "pc2",
+     "x": 870,
+     "y": 765,
+     "text": "Polar circle",
+     "fontSize": 40,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "sol",
+     "x": 1450,
+     "y": 560,
+     "width": 380,
+     "height": 150,
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Summer solstice",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "cal",
+     "icon": "fluent-emoji-flat:spiral-calendar",
+     "x": 1560,
+     "y": 730,
+     "width": 140,
+     "height": 140,
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 MIDNIGHT SUN",
+   "say": [
+    "One country is famous for this sight.",
+    "That country is Norway.",
+    "It is called the Land of the Midnight Sun."
+   ],
+   "heading": "Land of the Midnight Sun",
+   "elements": [
+    {
+     "type": "line",
+     "id": "m",
+     "x": 100,
+     "y": 850,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       300,
+       -330
+      ],
+      [
+       470,
+       -150
+      ],
+      [
+       700,
+       -420
+      ],
+      [
+       1020,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "sea",
+     "x": 100,
+     "y": 870,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       500,
+       20
+      ],
+      [
+       1000,
+       0
+      ],
+      [
+       1720,
+       15
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 5,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "sea2",
+     "x": 220,
+     "y": 940,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       500,
+       20
+      ],
+      [
+       1100,
+       0
+      ],
+      [
+       1500,
+       10
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "sun3",
+     "icon": "fluent-emoji-flat:sun",
+     "x": 1260,
+     "y": 400,
+     "width": 260,
+     "height": 260,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "clk",
+     "icon": "fluent-emoji-flat:mantelpiece-clock",
+     "x": 150,
+     "y": 290,
+     "width": 180,
+     "height": 180,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "mid",
+     "x": 360,
+     "y": 355,
+     "text": "Midnight",
+     "fontSize": 48,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "nor",
+     "x": 1180,
+     "y": 710,
+     "width": 520,
+     "height": 120,
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "NORWAY",
+      "fontSize": 60,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "land",
+     "x": 750,
+     "y": 270,
+     "text": "Land of the Midnight Sun",
+     "fontSize": 60,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 EQUATOR SEASONS",
+   "say": [
+    "Finally, think about seasons at the Equator.",
+    "Day length there hardly changes through the year.",
+    "So seasons are not marked by day length.",
+    "Instead, they are marked by wet and dry periods."
+   ],
+   "heading": "Seasons near the Equator",
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "g",
+     "x": 140,
+     "y": 330,
+     "width": 420,
+     "height": 420,
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid"
+    },
+    {
+     "type": "line",
+     "id": "eq",
+     "x": 140,
+     "y": 540,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       420,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 6,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "eql",
+     "x": 260,
+     "y": 790,
+     "text": "Equator",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "dl",
+     "x": 700,
+     "y": 290,
+     "width": 1100,
+     "height": 130,
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Day about 12 h all year",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "no",
+     "x": 880,
+     "y": 465,
+     "text": "Day length does not mark seasons",
+     "fontSize": 40,
+     "strokeColor": "#ff8787",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "wet",
+     "x": 700,
+     "y": 560,
+     "width": 520,
+     "height": 410,
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "image",
+     "id": "rn",
+     "icon": "fluent-emoji-flat:cloud-with-rain",
+     "x": 850,
+     "y": 590,
+     "width": 220,
+     "height": 220,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "wt",
+     "x": 850,
+     "y": 860,
+     "text": "Wet period",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "dry",
+     "x": 1280,
+     "y": 560,
+     "width": 520,
+     "height": 410,
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "image",
+     "id": "dr",
+     "icon": "fluent-emoji-flat:desert",
+     "x": 1430,
+     "y": 590,
+     "width": 220,
+     "height": 220,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "dt",
+     "x": 1430,
+     "y": 860,
+     "text": "Dry period",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "REMEMBER",
+   "subtitle": "Rotation, tilt and revolution",
+   "say": [
+    "Rotation gives us day and night.",
+    "Tilt and revolution make their lengths unequal, most of all near the poles.",
+    "So yes, in some places, the Sun really does shine at midnight."
+   ]
+  }
+ ]
+}
