@@ -1,0 +1,2224 @@
+{
+ "id": "g2-4-19-1",
+ "topic": "Humidity, Evaporation, Condensation, Clouds and Forms of Precipitation",
+ "title": "Evaporation, Latent Heat, Boiling Point and Adiabatic Change",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Geography",
+   "title": "WATER, HEAT AND AIR",
+   "subtitle": "Evaporation to adiabatic change",
+   "highlight": [],
+   "say": [
+    "Why does water boil differently high up in the mountains?",
+    "Let us follow water and air to find out."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 EVAPORATION",
+   "say": [
+    "Evaporation, also called vaporisation, starts with liquid water.",
+    "It is the change from liquid to gas.",
+    "This is a physical change.",
+    "It goes on at all temperatures, from the surface of the liquid."
+   ],
+   "heading": "What is evaporation?",
+   "elements": [
+    {
+     "type": "image",
+     "id": "i1",
+     "icon": "fluent-emoji-flat:sun",
+     "x": 150,
+     "y": 280,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l2",
+     "x": 120,
+     "y": 800,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       80,
+       -18
+      ],
+      [
+       160,
+       0
+      ],
+      [
+       240,
+       -18
+      ],
+      [
+       320,
+       0
+      ],
+      [
+       400,
+       -18
+      ],
+      [
+       480,
+       0
+      ],
+      [
+       560,
+       -18
+      ],
+      [
+       640,
+       0
+      ],
+      [
+       720,
+       -18
+      ],
+      [
+       800,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "r3",
+     "x": 120,
+     "y": 830,
+     "width": 800,
+     "height": 170,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Liquid water",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a4",
+     "x": 470,
+     "y": 750,
+     "width": 0,
+     "height": 230,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -230
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a5",
+     "x": 620,
+     "y": 750,
+     "width": 0,
+     "height": 230,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -230
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a6",
+     "x": 770,
+     "y": 750,
+     "width": 0,
+     "height": 230,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -230
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "e7",
+     "x": 430,
+     "y": 340,
+     "width": 500,
+     "height": 150,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Water as gas",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t8",
+     "x": 990,
+     "y": 300,
+     "text": "Evaporation or vaporisation",
+     "fontSize": 48,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "r9",
+     "x": 1040,
+     "y": 420,
+     "width": 700,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Liquid changes to gas",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r10",
+     "x": 1040,
+     "y": 600,
+     "width": 700,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "A physical change",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r11",
+     "x": 1040,
+     "y": 780,
+     "width": 700,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "Happens at all temperatures",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t12",
+     "x": 1040,
+     "y": 940,
+     "text": "It takes place from the surface",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 EVAPORATION",
+   "say": [
+    "Evaporation is faster when the surface area is larger.",
+    "It is also faster when the temperature is higher.",
+    "Lower humidity speeds it up.",
+    "So does a stronger wind.",
+    "Lower pressure also raises the rate.",
+    "But salinity, or salt in the water, slows evaporation down."
+   ],
+   "heading": "What changes the rate?",
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "e13",
+     "x": 700,
+     "y": 540,
+     "width": 520,
+     "height": 200,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Evaporation rate",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t14",
+     "x": 100,
+     "y": 270,
+     "text": "Rises with",
+     "fontSize": 48,
+     "strokeColor": "#8ce99a",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "r15",
+     "x": 100,
+     "y": 370,
+     "width": 500,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Larger surface area",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i16",
+     "icon": "fluent-emoji-flat:droplet",
+     "x": 410,
+     "y": 250,
+     "width": 120,
+     "height": 120,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "r17",
+     "x": 100,
+     "y": 600,
+     "width": 500,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Higher temperature",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i18",
+     "icon": "fluent-emoji-flat:thermometer",
+     "x": 140,
+     "y": 740,
+     "width": 120,
+     "height": 120,
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a19",
+     "x": 600,
+     "y": 460,
+     "width": 180,
+     "height": 110,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       180,
+       110
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 0,
+     "start": {
+      "id": "r15"
+     },
+     "end": {
+      "id": "e13"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a20",
+     "x": 600,
+     "y": 645,
+     "width": 100,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       100,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "r17"
+     },
+     "end": {
+      "id": "e13"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r21",
+     "x": 1320,
+     "y": 370,
+     "width": 500,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Lower humidity",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i22",
+     "icon": "fluent-emoji-flat:sun",
+     "x": 1190,
+     "y": 270,
+     "width": 120,
+     "height": 120,
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "a23",
+     "x": 1320,
+     "y": 460,
+     "width": 180,
+     "height": 110,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -180,
+       110
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "r21"
+     },
+     "end": {
+      "id": "e13"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r24",
+     "x": 1320,
+     "y": 600,
+     "width": 500,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "Stronger wind",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i25",
+     "icon": "fluent-emoji-flat:wind-face",
+     "x": 1680,
+     "y": 740,
+     "width": 120,
+     "height": 120,
+     "step": 3
+    },
+    {
+     "type": "arrow",
+     "id": "a26",
+     "x": 1320,
+     "y": 645,
+     "width": 100,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -100,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "r24"
+     },
+     "end": {
+      "id": "e13"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r27",
+     "x": 710,
+     "y": 300,
+     "width": 460,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 4,
+     "label": {
+      "text": "Lower pressure",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a28",
+     "x": 940,
+     "y": 410,
+     "width": 0,
+     "height": 120,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       120
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "t29",
+     "x": 820,
+     "y": 790,
+     "text": "Rate falls with",
+     "fontSize": 44,
+     "strokeColor": "#ff8787",
+     "step": 5
+    },
+    {
+     "type": "rectangle",
+     "id": "r30",
+     "x": 710,
+     "y": 870,
+     "width": 500,
+     "height": 120,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 5,
+     "label": {
+      "text": "Salinity (salt)",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i31",
+     "icon": "fluent-emoji-flat:salt",
+     "x": 1240,
+     "y": 860,
+     "width": 140,
+     "height": 140,
+     "step": 5
+    },
+    {
+     "type": "arrow",
+     "id": "a32",
+     "x": 960,
+     "y": 870,
+     "width": 0,
+     "height": 25,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -25
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 5
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 LATENT HEAT",
+   "say": [
+    "When water evaporates, it absorbs latent heat.",
+    "When vapour condenses, it releases that latent heat.",
+    "This released heat powers thunderstorms and cyclones."
+   ],
+   "heading": "Heat taken in, heat given out",
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "r33",
+     "x": 100,
+     "y": 560,
+     "width": 420,
+     "height": 160,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Liquid water",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "e34",
+     "x": 760,
+     "y": 280,
+     "width": 400,
+     "height": 150,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Water vapour",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a35",
+     "x": 420,
+     "y": 560,
+     "width": 370,
+     "height": 170,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       370,
+       -170
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 0,
+     "start": {
+      "id": "r33"
+     },
+     "end": {
+      "id": "e34"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t36",
+     "x": 130,
+     "y": 330,
+     "text": "Evaporation",
+     "fontSize": 48,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t37",
+     "x": 130,
+     "y": 420,
+     "text": "absorbs latent heat",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "i38",
+     "icon": "fluent-emoji-flat:fire",
+     "x": 300,
+     "y": 760,
+     "width": 150,
+     "height": 150,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "r39",
+     "x": 1400,
+     "y": 560,
+     "width": 420,
+     "height": 160,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Water drops",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a40",
+     "x": 1130,
+     "y": 390,
+     "width": 380,
+     "height": 170,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       380,
+       170
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "e34"
+     },
+     "end": {
+      "id": "r39"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t41",
+     "x": 1330,
+     "y": 290,
+     "text": "Condensation",
+     "fontSize": 48,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t42",
+     "x": 1330,
+     "y": 380,
+     "text": "releases latent heat",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "i43",
+     "icon": "fluent-emoji-flat:droplet",
+     "x": 1540,
+     "y": 760,
+     "width": 150,
+     "height": 150,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t44",
+     "x": 720,
+     "y": 620,
+     "text": "Released heat powers",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "i45",
+     "icon": "fluent-emoji-flat:cloud-with-lightning-and-rain",
+     "x": 680,
+     "y": 720,
+     "width": 220,
+     "height": 220,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "i46",
+     "icon": "fluent-emoji-flat:cyclone",
+     "x": 1020,
+     "y": 720,
+     "width": 220,
+     "height": 220,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t47",
+     "x": 660,
+     "y": 960,
+     "text": "Thunderstorms",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t48",
+     "x": 1050,
+     "y": 960,
+     "text": "Cyclones",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 LATENT HEAT",
+   "say": [
+    "Now think of snow forming inside clouds, which is freezing.",
+    "Freezing releases heat.",
+    "So it is called exothermic.",
+    "Melting of ice goes the other way.",
+    "Melting absorbs heat.",
+    "So it is called endothermic."
+   ],
+   "heading": "Freezing and melting",
+   "elements": [
+    {
+     "type": "line",
+     "id": "l49",
+     "x": 960,
+     "y": 270,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       740
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t50",
+     "x": 260,
+     "y": 280,
+     "text": "Freezing: snow in clouds",
+     "fontSize": 44,
+     "strokeColor": "#74c0fc",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "i51",
+     "icon": "fluent-emoji-flat:cloud-with-snow",
+     "x": 370,
+     "y": 370,
+     "width": 240,
+     "height": 240,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "r52",
+     "x": 200,
+     "y": 680,
+     "width": 600,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Heat is released",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a53",
+     "x": 490,
+     "y": 620,
+     "width": 0,
+     "height": 45,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       45
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t54",
+     "x": 330,
+     "y": 880,
+     "text": "Exothermic",
+     "fontSize": 60,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t55",
+     "x": 1220,
+     "y": 280,
+     "text": "Melting ice",
+     "fontSize": 44,
+     "strokeColor": "#74c0fc",
+     "step": 3
+    },
+    {
+     "type": "image",
+     "id": "i56",
+     "icon": "fluent-emoji-flat:snowflake",
+     "x": 1180,
+     "y": 390,
+     "width": 200,
+     "height": 200,
+     "step": 3
+    },
+    {
+     "type": "arrow",
+     "id": "a57",
+     "x": 1410,
+     "y": 490,
+     "width": 90,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       90,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "image",
+     "id": "i58",
+     "icon": "fluent-emoji-flat:droplet",
+     "x": 1530,
+     "y": 390,
+     "width": 200,
+     "height": 200,
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "r59",
+     "x": 1140,
+     "y": 680,
+     "width": 600,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 4,
+     "label": {
+      "text": "Heat is absorbed",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t60",
+     "x": 1270,
+     "y": 880,
+     "text": "Endothermic",
+     "fontSize": 60,
+     "strokeColor": "#8ce99a",
+     "step": 5
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 LATENT HEAT",
+   "say": [
+    "Latent heat of vaporisation is a special kind of heat.",
+    "It is the heat taken to turn a liquid into a gas.",
+    "During this change, the temperature does not change.",
+    "So at the boiling point, the temperature remains constant."
+   ],
+   "heading": "Latent heat of vaporisation",
+   "elements": [
+    {
+     "type": "text",
+     "id": "t61",
+     "x": 100,
+     "y": 270,
+     "text": "Latent heat of vaporisation",
+     "fontSize": 52,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "i62",
+     "icon": "fluent-emoji-flat:fire",
+     "x": 300,
+     "y": 830,
+     "width": 160,
+     "height": 160,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "r63",
+     "x": 150,
+     "y": 640,
+     "width": 460,
+     "height": 160,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Liquid",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a64",
+     "x": 620,
+     "y": 720,
+     "width": 270,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       270,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "e65",
+     "x": 900,
+     "y": 640,
+     "width": 400,
+     "height": 160,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Gas",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t66",
+     "x": 150,
+     "y": 390,
+     "text": "Heat taken in to turn liquid to gas",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "r67",
+     "x": 150,
+     "y": 480,
+     "width": 780,
+     "height": 100,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "No change in temperature",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i68",
+     "icon": "fluent-emoji-flat:thermometer",
+     "x": 1520,
+     "y": 290,
+     "width": 200,
+     "height": 200,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "t69",
+     "x": 1420,
+     "y": 520,
+     "text": "At boiling point",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    },
+    {
+     "type": "line",
+     "id": "l70",
+     "x": 1360,
+     "y": 880,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       120,
+       -200
+      ],
+      [
+       440,
+       -200
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 5,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "t71",
+     "x": 1420,
+     "y": 610,
+     "text": "Temperature constant",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "line",
+     "id": "l72",
+     "x": 1340,
+     "y": 900,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       500,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "t73",
+     "x": 1520,
+     "y": 930,
+     "text": "Heat added",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 LATENT HEAT",
+   "say": [
+    "Compare it with the latent heat of fusion.",
+    "The latent heat of vaporisation is the other bar here.",
+    "It is much greater than the latent heat of fusion."
+   ],
+   "heading": "Vaporisation versus fusion",
+   "elements": [
+    {
+     "type": "text",
+     "id": "t74",
+     "x": 180,
+     "y": 280,
+     "text": "Which needs more heat?",
+     "fontSize": 48,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l75",
+     "x": 300,
+     "y": 880,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1300,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "r76",
+     "x": 450,
+     "y": 760,
+     "width": 340,
+     "height": 115,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t77",
+     "x": 540,
+     "y": 910,
+     "text": "Fusion",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "r78",
+     "x": 1100,
+     "y": 380,
+     "width": 340,
+     "height": 495,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t79",
+     "x": 1120,
+     "y": 910,
+     "text": "Vaporisation",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t80",
+     "x": 1470,
+     "y": 430,
+     "text": "Much",
+     "fontSize": 56,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t81",
+     "x": 1470,
+     "y": 510,
+     "text": "greater",
+     "fontSize": 56,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "i82",
+     "icon": "fluent-emoji-flat:fire",
+     "x": 1470,
+     "y": 620,
+     "width": 170,
+     "height": 170,
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 BOILING POINT",
+   "say": [
+    "Now go high up into the mountains.",
+    "Up there, the air pressure is less.",
+    "Lower pressure lowers the boiling point.",
+    "So water boils below one hundred degrees Celsius.",
+    "A pressure cooker raises the pressure on the water.",
+    "This raises its boiling point too."
+   ],
+   "heading": "Pressure and boiling point",
+   "elements": [
+    {
+     "type": "line",
+     "id": "l83",
+     "x": 80,
+     "y": 990,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       330,
+       -600
+      ],
+      [
+       430,
+       -470
+      ],
+      [
+       520,
+       -560
+      ],
+      [
+       840,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "i84",
+     "icon": "fluent-emoji-flat:pot-of-food",
+     "x": 430,
+     "y": 250,
+     "width": 140,
+     "height": 140,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t85",
+     "x": 610,
+     "y": 290,
+     "text": "High altitude",
+     "fontSize": 44,
+     "strokeColor": "#74c0fc",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "r86",
+     "x": 1000,
+     "y": 290,
+     "width": 760,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Air pressure is less",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a87",
+     "x": 1380,
+     "y": 420,
+     "width": 0,
+     "height": 80,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       80
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "r88",
+     "x": 1000,
+     "y": 510,
+     "width": 760,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Boiling point is lower",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t89",
+     "x": 1000,
+     "y": 680,
+     "text": "Water boils below 100°C",
+     "fontSize": 52,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "r90",
+     "x": 1000,
+     "y": 790,
+     "width": 760,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 4,
+     "label": {
+      "text": "Pressure cooker: more pressure",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t91",
+     "x": 1100,
+     "y": 945,
+     "text": "Boiling point goes up",
+     "fontSize": 48,
+     "strokeColor": "#8ce99a",
+     "step": 5
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 ADIABATIC CHANGE",
+   "say": [
+    "Air can change temperature with no heat added or removed.",
+    "When air expands, it cools.",
+    "When air is compressed, it warms."
+   ],
+   "heading": "Cooling and warming without heat",
+   "elements": [
+    {
+     "type": "text",
+     "id": "t92",
+     "x": 620,
+     "y": 270,
+     "text": "Adiabatic temperature change",
+     "fontSize": 48,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "r93",
+     "x": 610,
+     "y": 360,
+     "width": 700,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "No heat added or removed",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "e94",
+     "x": 300,
+     "y": 630,
+     "width": 200,
+     "height": 200,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Air",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a95",
+     "x": 520,
+     "y": 730,
+     "width": 180,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       180,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "e96",
+     "x": 720,
+     "y": 540,
+     "width": 380,
+     "height": 380,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Expands",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t97",
+     "x": 360,
+     "y": 940,
+     "text": "Expansion gives cooling",
+     "fontSize": 44,
+     "strokeColor": "#74c0fc",
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "e98",
+     "x": 1260,
+     "y": 600,
+     "width": 260,
+     "height": 260,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Shrinks",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a99",
+     "x": 1640,
+     "y": 730,
+     "width": 120,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -120,
+       0
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 2,
+     "end": {
+      "id": "e98"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a100",
+     "x": 1140,
+     "y": 730,
+     "width": 120,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       120,
+       0
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 2,
+     "end": {
+      "id": "e98"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t101",
+     "x": 1160,
+     "y": 940,
+     "text": "Compression gives warming",
+     "fontSize": 44,
+     "strokeColor": "#ff8787",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 ADIABATIC CHANGE",
+   "say": [
+    "Picture air descending a mountain.",
+    "As it comes down, it gets compressed.",
+    "So it warms up adiabatically.",
+    "We see this in the rain shadow on the leeward side."
+   ],
+   "heading": "Air coming down a mountain",
+   "elements": [
+    {
+     "type": "line",
+     "id": "l102",
+     "x": 100,
+     "y": 960,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       800,
+       -600
+      ],
+      [
+       1600,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 5,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "i103",
+     "icon": "fluent-emoji-flat:cloud",
+     "x": 250,
+     "y": 300,
+     "width": 190,
+     "height": 190,
+     "step": 0
+    },
+    {
+     "type": "arrow",
+     "id": "a104",
+     "x": 1060,
+     "y": 380,
+     "width": 420,
+     "height": 310,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       420,
+       310
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t105",
+     "x": 1190,
+     "y": 330,
+     "text": "Air descends",
+     "fontSize": 48,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t106",
+     "x": 1330,
+     "y": 440,
+     "text": "It is compressed",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "r107",
+     "x": 620,
+     "y": 780,
+     "width": 700,
+     "height": 120,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Adiabatic warming",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t108",
+     "x": 1500,
+     "y": 660,
+     "text": "Leeward side",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "t109",
+     "x": 1500,
+     "y": 730,
+     "text": "Rain shadow",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    },
+    {
+     "type": "image",
+     "id": "i110",
+     "icon": "fluent-emoji-flat:sun",
+     "x": 1680,
+     "y": 270,
+     "width": 150,
+     "height": 150,
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 ADIABATIC CHANGE",
+   "say": [
+    "It begins when warm air rises.",
+    "The rising air cools adiabatically, down to the dew point.",
+    "Then condensation happens around tiny nuclei.",
+    "This builds clouds.",
+    "The droplets grow and fall as precipitation.",
+    "Remember, rising air cools and does not become warmer."
+   ],
+   "heading": "The uplift chain",
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "r111",
+     "x": 100,
+     "y": 800,
+     "width": 420,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Warm air rises",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i112",
+     "icon": "fluent-emoji-flat:fire",
+     "x": 140,
+     "y": 610,
+     "width": 150,
+     "height": 150,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "r113",
+     "x": 430,
+     "y": 590,
+     "width": 500,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Cools to dew point",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a114",
+     "x": 310,
+     "y": 800,
+     "width": 110,
+     "height": 140,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       110,
+       -140
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "r111"
+     },
+     "end": {
+      "id": "r113"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t115",
+     "x": 110,
+     "y": 310,
+     "text": "Cooling is adiabatic",
+     "fontSize": 40,
+     "strokeColor": "#74c0fc",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "r116",
+     "x": 820,
+     "y": 380,
+     "width": 500,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Condensation",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a117",
+     "x": 680,
+     "y": 590,
+     "width": 130,
+     "height": 140,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       130,
+       -140
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "r113"
+     },
+     "end": {
+      "id": "r116"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t118",
+     "x": 860,
+     "y": 540,
+     "text": "around nuclei",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "i119",
+     "icon": "fluent-emoji-flat:cloud",
+     "x": 1430,
+     "y": 270,
+     "width": 220,
+     "height": 220,
+     "step": 3
+    },
+    {
+     "type": "arrow",
+     "id": "a120",
+     "x": 1320,
+     "y": 420,
+     "width": 100,
+     "height": 30,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       100,
+       -30
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "t121",
+     "x": 1390,
+     "y": 510,
+     "text": "Clouds form",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "image",
+     "id": "i122",
+     "icon": "fluent-emoji-flat:cloud-with-rain",
+     "x": 1420,
+     "y": 600,
+     "width": 220,
+     "height": 220,
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "t123",
+     "x": 1340,
+     "y": 850,
+     "text": "Droplets grow and fall",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "t124",
+     "x": 1390,
+     "y": 930,
+     "text": "Precipitation",
+     "fontSize": 52,
+     "strokeColor": "#8ce99a",
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "t125",
+     "x": 520,
+     "y": 830,
+     "text": "Rising air cools.",
+     "fontSize": 52,
+     "strokeColor": "#ffd43b",
+     "step": 5
+    },
+    {
+     "type": "text",
+     "id": "t126",
+     "x": 520,
+     "y": 920,
+     "text": "It does not get warmer.",
+     "fontSize": 52,
+     "strokeColor": "#ff8787",
+     "step": 5
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "KEEP RISING",
+   "subtitle": "Rising air cools, sinking air warms",
+   "say": [
+    "The same water keeps taking in heat and giving it back.",
+    "Next time you see a cloud, think of the heat released inside it.",
+    "And remember, rising air cools while descending air warms."
+   ]
+  }
+ ]
+}
