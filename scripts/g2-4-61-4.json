@@ -21,8 +21,9 @@
    "say": [
     "The number on a National Highway is not random.",
     "India follows a numbering system from the year 2010.",
-    "An odd number means the highway runs north to south.",
-    "An even number means the highway runs east to west."
+    "An even number means the highway runs north to south.",
+    "An odd number means the highway runs east to west.",
+    "For example, National Highway 44 runs north to south, and National Highway 27 runs east to west."
    ],
    "elements": [
     {
@@ -84,7 +85,7 @@
      },
      "step": 2,
      "label": {
-      "text": "ODD number",
+      "text": "EVEN number",
       "fontSize": 56,
       "strokeColor": "#f1f3f5"
      }
@@ -137,7 +138,7 @@
      },
      "step": 3,
      "label": {
-      "text": "EVEN number",
+      "text": "ODD number",
       "fontSize": 56,
       "strokeColor": "#f1f3f5"
      }
@@ -180,10 +181,10 @@
    "chapter": "01 THE NUMBER CODE",
    "heading": "Which way do the numbers grow?",
    "say": [
-    "Odd numbers rise as you move from the west to the east.",
-    "So a small odd number lies towards the west, a bigger one towards the east.",
-    "Even numbers rise as you move from the north to the south.",
-    "So a small even number lies in the north, a bigger one in the south."
+    "Even numbers rise as you move from the east to the west.",
+    "So a small even number lies towards the east, a bigger one towards the west.",
+    "Odd numbers rise as you move from the north to the south.",
+    "So a small odd number lies in the north, a bigger one in the south."
    ],
    "elements": [
     {
@@ -191,7 +192,7 @@
      "id": "t10",
      "x": 190,
      "y": 290,
-     "text": "ODD highways",
+     "text": "EVEN highways",
      "fontSize": 50,
      "strokeColor": "#74c0fc",
      "step": 0
@@ -256,7 +257,7 @@
     {
      "type": "arrow",
      "id": "a14",
-     "x": 170,
+     "x": 730,
      "y": 900,
      "width": 560,
      "height": 0,
@@ -266,7 +267,7 @@
        0
       ],
       [
-       560,
+       -560,
        0
       ]
      ],
@@ -279,7 +280,7 @@
      "id": "t15",
      "x": 140,
      "y": 950,
-     "text": "West: smaller",
+     "text": "West: bigger",
      "fontSize": 40,
      "strokeColor": "#a5d8ff",
      "step": 1
@@ -289,7 +290,7 @@
      "id": "t16",
      "x": 540,
      "y": 950,
-     "text": "East: bigger",
+     "text": "East: smaller",
      "fontSize": 40,
      "strokeColor": "#a5d8ff",
      "step": 1
@@ -309,7 +310,7 @@
      "id": "t18",
      "x": 1100,
      "y": 290,
-     "text": "EVEN highways",
+     "text": "ODD highways",
      "fontSize": 50,
      "strokeColor": "#8ce99a",
      "step": 2
@@ -2161,10 +2162,10 @@
   {
    "kind": "closing",
    "title": "ROAD CODE",
-   "subtitle": "Odd north-south, even east-west",
+   "subtitle": "Even north-south, odd east-west",
    "say": [
     "A highway number is like a small map in itself.",
-    "Odd runs north to south, and even runs east to west.",
+    "Even runs north to south, and odd runs east to west.",
     "Keep National Highway 44 in mind, and then place the other routes around it."
    ]
   }
