@@ -1,0 +1,1065 @@
+{
+ "id": "g2-3-0-6",
+ "topic": "Irrigation – Sources, Projects, Groundwater, Micro-irrigation, Pmksy and Watershed Development",
+ "title": "Project Classes and AIBP",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Irrigation",
+   "title": "PROJECT CLASSES AND AIBP",
+   "subtitle": "Minor, medium, major and faster projects",
+   "highlight": [],
+   "say": [
+    "How much water covers one hectare to a depth of one centimetre?",
+    "The answer opens our lesson on irrigation projects."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 MEASURING WATER",
+   "heading": "One hectare-centimetre",
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "e1",
+     "x": 120,
+     "y": 620,
+     "width": 760,
+     "height": 220,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "1 hectare field",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e2",
+     "x": 120,
+     "y": 540,
+     "width": 760,
+     "height": 70,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "e3",
+     "x": 360,
+     "y": 450,
+     "text": "water layer",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "e4",
+     "x": 930,
+     "y": 540,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       70
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 5,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "e5",
+     "x": 910,
+     "y": 540,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       40,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 5,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "e6",
+     "x": 910,
+     "y": 610,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       40,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 5,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e7",
+     "x": 975,
+     "y": 555,
+     "text": "1 cm deep",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e8",
+     "x": 120,
+     "y": 900,
+     "text": "1 hectare-centimetre, or ha cm",
+     "fontSize": 48,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "cum",
+     "x": 1290,
+     "y": 330,
+     "width": 500,
+     "height": 200,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "100 cubic metres",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "e9",
+     "icon": "fluent-emoji-flat:droplet",
+     "x": 1110,
+     "y": 335,
+     "width": 140,
+     "height": 140,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "lit",
+     "x": 1290,
+     "y": 740,
+     "width": 500,
+     "height": 200,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "1,00,000 litres",
+      "fontSize": 54,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e10",
+     "x": 1540,
+     "y": 550,
+     "width": 0,
+     "height": 170,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       170
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "cum"
+     },
+     "end": {
+      "id": "lit"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e11",
+     "x": 1590,
+     "y": 610,
+     "text": "the same",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "e12",
+     "icon": "fluent-emoji-flat:bucket",
+     "x": 1110,
+     "y": 770,
+     "width": 160,
+     "height": 160,
+     "step": 2
+    }
+   ],
+   "say": [
+    "It is one hectare-centimetre of water, a unit used to measure irrigation water.",
+    "It equals one hundred cubic metres.",
+    "In litres, that is one lakh litres."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 PROJECT CLASSES",
+   "heading": "Three sizes of projects",
+   "elements": [
+    {
+     "type": "text",
+     "id": "e13",
+     "x": 120,
+     "y": 270,
+     "text": "Culturable Command Area (CCA) decides the class",
+     "fontSize": 48,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "e14",
+     "x": 120,
+     "y": 860,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1680,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "e15",
+     "icon": "fluent-emoji-flat:seedling",
+     "x": 820,
+     "y": 370,
+     "width": 170,
+     "height": 170,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "e16",
+     "x": 160,
+     "y": 700,
+     "width": 440,
+     "height": 160,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "MINOR",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e17",
+     "x": 210,
+     "y": 890,
+     "text": "Up to 2,000 ha",
+     "fontSize": 48,
+     "strokeColor": "#8ce99a",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "e18",
+     "x": 740,
+     "y": 580,
+     "width": 440,
+     "height": 280,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "MEDIUM",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e19",
+     "x": 740,
+     "y": 890,
+     "text": "2,000 to 10,000 ha",
+     "fontSize": 48,
+     "strokeColor": "#74c0fc",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "e20",
+     "x": 1320,
+     "y": 420,
+     "width": 440,
+     "height": 440,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "MAJOR",
+      "fontSize": 64,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e21",
+     "x": 1360,
+     "y": 890,
+     "text": "Above 10,000 ha",
+     "fontSize": 48,
+     "strokeColor": "#ffa94d",
+     "step": 3
+    },
+    {
+     "type": "arrow",
+     "id": "e24",
+     "x": 160,
+     "y": 560,
+     "width": 440,
+     "height": 90,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       440,
+       -90
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "e23",
+     "x": 130,
+     "y": 400,
+     "text": "command area grows",
+     "fontSize": 40,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    }
+   ],
+   "say": [
+    "Irrigation projects are classed by their Culturable Command Area, written as C C A.",
+    "A minor project has a command area of up to two thousand hectares.",
+    "A medium project covers from two thousand to ten thousand hectares.",
+    "A major project has a command area above ten thousand hectares."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 PROJECT CLASSES",
+   "heading": "Why minor irrigation matters",
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "pie",
+     "x": 140,
+     "y": 330,
+     "width": 520,
+     "height": 520,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "about 65%",
+      "fontSize": 72,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e25",
+     "x": 200,
+     "y": 890,
+     "text": "of irrigated area",
+     "fontSize": 48,
+     "strokeColor": "#8ce99a",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "pot",
+     "x": 860,
+     "y": 330,
+     "width": 880,
+     "height": 150,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Maximum irrigation potential",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "min",
+     "x": 1060,
+     "y": 580,
+     "width": 480,
+     "height": 110,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Minor projects",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e26",
+     "x": 1300,
+     "y": 570,
+     "width": 0,
+     "height": 80,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -80
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "min"
+     },
+     "end": {
+      "id": "pot"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "gw",
+     "x": 860,
+     "y": 800,
+     "width": 420,
+     "height": 140,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Groundwater",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "sw",
+     "x": 1320,
+     "y": 800,
+     "width": 420,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Small surface works",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e27",
+     "x": 1070,
+     "y": 790,
+     "width": 150,
+     "height": 90,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       150,
+       -90
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "gw"
+     },
+     "end": {
+      "id": "min"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e28",
+     "x": 1530,
+     "y": 790,
+     "width": 150,
+     "height": 90,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -150,
+       -90
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "sw"
+     },
+     "end": {
+      "id": "min"
+     }
+    },
+    {
+     "type": "image",
+     "id": "e29",
+     "icon": "fluent-emoji-flat:droplet",
+     "x": 880,
+     "y": 570,
+     "width": 150,
+     "height": 150,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "e30",
+     "icon": "fluent-emoji-flat:sheaf-of-rice",
+     "x": 1590,
+     "y": 570,
+     "width": 150,
+     "height": 150,
+     "step": 2
+    }
+   ],
+   "say": [
+    "Minor irrigation accounts for about sixty five percent of irrigated area.",
+    "The maximum irrigation potential is created through minor projects.",
+    "These include groundwater and small surface works."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 SPEEDING UP",
+   "heading": "AIBP: finishing big projects",
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "aibp",
+     "x": 120,
+     "y": 330,
+     "width": 420,
+     "height": 170,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "AIBP",
+      "fontSize": 72,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "on",
+     "x": 820,
+     "y": 330,
+     "width": 920,
+     "height": 170,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Ongoing major and medium projects",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e31",
+     "x": 555,
+     "y": 415,
+     "width": 250,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       250,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 0,
+     "start": {
+      "id": "aibp"
+     },
+     "end": {
+      "id": "on"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e32",
+     "x": 590,
+     "y": 345,
+     "text": "speeds up",
+     "fontSize": 36,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "p99",
+     "x": 120,
+     "y": 640,
+     "width": 420,
+     "height": 200,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "99 projects",
+      "fontSize": 60,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e33",
+     "x": 150,
+     "y": 870,
+     "text": "prioritised",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "e34",
+     "icon": "fluent-emoji-flat:bank",
+     "x": 880,
+     "y": 540,
+     "width": 160,
+     "height": 160,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "ltif",
+     "x": 760,
+     "y": 720,
+     "width": 400,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "NABARD's LTIF",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e35",
+     "x": 750,
+     "y": 775,
+     "width": 195,
+     "height": 20,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -195,
+       -20
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "ltif"
+     },
+     "end": {
+      "id": "p99"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e36",
+     "x": 830,
+     "y": 890,
+     "text": "since 2016",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "ap",
+     "x": 1380,
+     "y": 640,
+     "width": 360,
+     "height": 200,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "8 in AP",
+      "fontSize": 64,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e37",
+     "x": 1360,
+     "y": 870,
+     "text": "of the 99 projects",
+     "fontSize": 42,
+     "strokeColor": "#8ce99a",
+     "step": 3
+    }
+   ],
+   "say": [
+    "The A I B P speeds up ongoing major and medium irrigation projects.",
+    "Under it, ninety nine projects were given priority.",
+    "They are taken up through NABARD's L T I F, since 2016.",
+    "Eight of these ninety nine projects are in Andhra Pradesh."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 SPEEDING UP",
+   "heading": "Quick recap",
+   "elements": [
+    {
+     "type": "text",
+     "id": "e38",
+     "x": 120,
+     "y": 280,
+     "text": "Command area",
+     "fontSize": 48,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "e39",
+     "x": 120,
+     "y": 370,
+     "width": 480,
+     "height": 150,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Minor: to 2,000 ha",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e40",
+     "x": 720,
+     "y": 370,
+     "width": 480,
+     "height": 150,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Medium: to 10,000 ha",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e41",
+     "x": 1320,
+     "y": 370,
+     "width": 480,
+     "height": 150,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Major: above that",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "e42",
+     "x": 120,
+     "y": 590,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1680,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "e43",
+     "x": 120,
+     "y": 660,
+     "width": 760,
+     "height": 200,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Minor: about 65% of area",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e44",
+     "x": 1040,
+     "y": 660,
+     "width": 760,
+     "height": 200,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "AIBP: 99 projects, 8 in AP",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e45",
+     "x": 560,
+     "y": 920,
+     "text": "1 ha cm = 1,00,000 litres",
+     "fontSize": 56,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    }
+   ],
+   "say": [
+    "Remember the limits of two thousand and ten thousand hectares.",
+    "Remember that minor irrigation covers about sixty five percent of irrigated area.",
+    "Remember that A I B P has ninety nine priority projects, with eight in Andhra Pradesh.",
+    "And one hectare-centimetre is one lakh litres."
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "EVERY DROP",
+   "subtitle": "Know the size, know the project",
+   "say": [
+    "Small works serve a large share of our irrigated fields.",
+    "Bigger projects need a push to be completed.",
+    "Learn both, and this topic becomes easy."
+   ]
+  }
+ ]
+}
