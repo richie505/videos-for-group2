@@ -1,0 +1,1281 @@
+{
+ "id": "g2-4-73-10",
+ "topic": "India - Population Growth: Decadal Trends, Growth Rate, Census 2011 Highlights",
+ "title": "Census Town Criteria",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Indian Geography",
+   "title": "WHAT MAKES A CENSUS TOWN",
+   "subtitle": "Three tests and one important year",
+   "highlight": [],
+   "say": [
+    "Picture a crowded place where most men no longer work on farms.",
+    "When does the Census count it as a town?"
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 THE BASIC TESTS",
+   "heading": "Three tests for a Census Town",
+   "say": [
+    "A Census Town must meet certain criteria.",
+    "The three tests look at population, density and male workers.",
+    "Each test has a minimum value to remember."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "top",
+     "x": 660,
+     "y": 270,
+     "width": 600,
+     "height": 180,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "Census Town",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "c0",
+     "x": 120,
+     "y": 620,
+     "width": 520,
+     "height": 280,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "image",
+     "id": "i1",
+     "icon": "fluent-emoji-flat:busts-in-silhouette",
+     "x": 300,
+     "y": 645,
+     "width": 160,
+     "height": 160,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t2",
+     "x": 240,
+     "y": 825,
+     "text": "Population",
+     "fontSize": 46,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "c1",
+     "x": 700,
+     "y": 620,
+     "width": 520,
+     "height": 280,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "image",
+     "id": "i3",
+     "icon": "fluent-emoji-flat:houses",
+     "x": 880,
+     "y": 645,
+     "width": 160,
+     "height": 160,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t4",
+     "x": 861,
+     "y": 825,
+     "text": "Density",
+     "fontSize": 46,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "c2",
+     "x": 1280,
+     "y": 620,
+     "width": 520,
+     "height": 280,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "image",
+     "id": "i5",
+     "icon": "fluent-emoji-flat:factory-worker",
+     "x": 1460,
+     "y": 645,
+     "width": 160,
+     "height": 160,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t6",
+     "x": 1372,
+     "y": 825,
+     "text": "Male workers",
+     "fontSize": 46,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a7",
+     "x": 760,
+     "y": 440,
+     "width": 330,
+     "height": 165,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -330,
+       165
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "top"
+     },
+     "end": {
+      "id": "c0"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a8",
+     "x": 960,
+     "y": 465,
+     "width": 0,
+     "height": 140,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       140
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "top"
+     },
+     "end": {
+      "id": "c1"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a9",
+     "x": 1160,
+     "y": 440,
+     "width": 330,
+     "height": 165,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       330,
+       165
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "top"
+     },
+     "end": {
+      "id": "c2"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t10",
+     "x": 626,
+     "y": 945,
+     "text": "Each test has a minimum",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 SIZE AND CROWDING",
+   "heading": "Test one: population",
+   "say": [
+    "First, count the people living in the place.",
+    "The population must be at least 5,000."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "i11",
+     "icon": "fluent-emoji-flat:houses",
+     "x": 160,
+     "y": 300,
+     "width": 240,
+     "height": 240,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "i12",
+     "icon": "fluent-emoji-flat:houses",
+     "x": 520,
+     "y": 300,
+     "width": 240,
+     "height": 240,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "i13",
+     "icon": "fluent-emoji-flat:house",
+     "x": 340,
+     "y": 520,
+     "width": 240,
+     "height": 240,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "i14",
+     "icon": "fluent-emoji-flat:busts-in-silhouette",
+     "x": 180,
+     "y": 735,
+     "width": 220,
+     "height": 220,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "i15",
+     "icon": "fluent-emoji-flat:busts-in-silhouette",
+     "x": 520,
+     "y": 735,
+     "width": 220,
+     "height": 220,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t16",
+     "x": 266,
+     "y": 960,
+     "text": "Count the people",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "arrow",
+     "id": "a17",
+     "x": 860,
+     "y": 640,
+     "width": 170,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       170,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "p5",
+     "x": 1100,
+     "y": 330,
+     "width": 700,
+     "height": 620,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "t18",
+     "x": 1256,
+     "y": 400,
+     "text": "POPULATION",
+     "fontSize": 54,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t19",
+     "x": 1195,
+     "y": 540,
+     "text": "5,000",
+     "fontSize": 170,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t20",
+     "x": 1188,
+     "y": 780,
+     "text": "At least this many",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 SIZE AND CROWDING",
+   "heading": "Test two: density",
+   "say": [
+    "Second, check how closely people live in each square kilometre.",
+    "The density must be at least 400 people per square kilometre."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "sq",
+     "x": 160,
+     "y": 290,
+     "width": 640,
+     "height": 640,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "b21",
+     "x": 225,
+     "y": 350,
+     "width": 60,
+     "height": 60,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "b22",
+     "x": 375,
+     "y": 350,
+     "width": 60,
+     "height": 60,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "b23",
+     "x": 525,
+     "y": 350,
+     "width": 60,
+     "height": 60,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "b24",
+     "x": 675,
+     "y": 350,
+     "width": 60,
+     "height": 60,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "b25",
+     "x": 255,
+     "y": 500,
+     "width": 60,
+     "height": 60,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "b26",
+     "x": 405,
+     "y": 500,
+     "width": 60,
+     "height": 60,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "b27",
+     "x": 555,
+     "y": 500,
+     "width": 60,
+     "height": 60,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "b28",
+     "x": 705,
+     "y": 500,
+     "width": 60,
+     "height": 60,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "b29",
+     "x": 225,
+     "y": 650,
+     "width": 60,
+     "height": 60,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "b30",
+     "x": 375,
+     "y": 650,
+     "width": 60,
+     "height": 60,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "b31",
+     "x": 525,
+     "y": 650,
+     "width": 60,
+     "height": 60,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "b32",
+     "x": 675,
+     "y": 650,
+     "width": 60,
+     "height": 60,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "b33",
+     "x": 255,
+     "y": 800,
+     "width": 60,
+     "height": 60,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "b34",
+     "x": 405,
+     "y": 800,
+     "width": 60,
+     "height": 60,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "b35",
+     "x": 555,
+     "y": 800,
+     "width": 60,
+     "height": 60,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "b36",
+     "x": 705,
+     "y": 800,
+     "width": 60,
+     "height": 60,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t37",
+     "x": 214,
+     "y": 955,
+     "text": "One square kilometre",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t38",
+     "x": 1199,
+     "y": 330,
+     "text": "DENSITY",
+     "fontSize": 60,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "d4",
+     "x": 1030,
+     "y": 440,
+     "width": 640,
+     "height": 330,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "t39",
+     "x": 1198,
+     "y": 490,
+     "text": "400",
+     "fontSize": 170,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t40",
+     "x": 1139,
+     "y": 705,
+     "text": "people per sq km",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t41",
+     "x": 1045,
+     "y": 850,
+     "text": "At least this crowded",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 WORK AND YEAR",
+   "heading": "Test three: male workers",
+   "say": [
+    "Third, look at what work the male workers do.",
+    "At least 75 per cent of them must be in non-farm work."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "t42",
+     "x": 377,
+     "y": 270,
+     "text": "Picture the male workers as four equal parts",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "m0",
+     "x": 150,
+     "y": 370,
+     "width": 360,
+     "height": 330,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "image",
+     "id": "i43",
+     "icon": "fluent-emoji-flat:man",
+     "x": 240,
+     "y": 445,
+     "width": 180,
+     "height": 180,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "m1",
+     "x": 570,
+     "y": 370,
+     "width": 360,
+     "height": 330,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "image",
+     "id": "i44",
+     "icon": "fluent-emoji-flat:man",
+     "x": 660,
+     "y": 445,
+     "width": 180,
+     "height": 180,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "m2",
+     "x": 990,
+     "y": 370,
+     "width": 360,
+     "height": 330,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "image",
+     "id": "i45",
+     "icon": "fluent-emoji-flat:man",
+     "x": 1080,
+     "y": 445,
+     "width": 180,
+     "height": 180,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "m3",
+     "x": 1410,
+     "y": 370,
+     "width": 360,
+     "height": 330,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "image",
+     "id": "i46",
+     "icon": "fluent-emoji-flat:man",
+     "x": 1500,
+     "y": 445,
+     "width": 180,
+     "height": 180,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "b47",
+     "x": 150,
+     "y": 740,
+     "width": 360,
+     "height": 130,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Non-farm",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b48",
+     "x": 570,
+     "y": 740,
+     "width": 360,
+     "height": 130,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Non-farm",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b49",
+     "x": 990,
+     "y": 740,
+     "width": 360,
+     "height": 130,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Non-farm",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b50",
+     "x": 1410,
+     "y": 740,
+     "width": 360,
+     "height": 130,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Farm",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "l51",
+     "x": 150,
+     "y": 900,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       20
+      ],
+      [
+       1200,
+       20
+      ],
+      [
+       1200,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t52",
+     "x": 295,
+     "y": 945,
+     "text": "At least 75% in non-farm work",
+     "fontSize": 52,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "i53",
+     "icon": "fluent-emoji-flat:factory",
+     "x": 1500,
+     "y": 890,
+     "width": 120,
+     "height": 120,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "i54",
+     "icon": "fluent-emoji-flat:seedling",
+     "x": 1660,
+     "y": 890,
+     "width": 120,
+     "height": 120,
+     "step": 1
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 WORK AND YEAR",
+   "heading": "In force since 1981",
+   "say": [
+    "Fourth, remember how long these criteria have been in force.",
+    "They have remained unchanged since 1981."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "i55",
+     "icon": "fluent-emoji-flat:calendar",
+     "x": 260,
+     "y": 300,
+     "width": 230,
+     "height": 230,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t56",
+     "x": 813,
+     "y": 260,
+     "text": "In force",
+     "fontSize": 60,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "y81",
+     "x": 150,
+     "y": 610,
+     "width": 460,
+     "height": 200,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "1981",
+      "fontSize": 90,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a57",
+     "x": 650,
+     "y": 710,
+     "width": 620,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       620,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 0,
+     "start": {
+      "id": "y81"
+     },
+     "end": {
+      "id": "now"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "now",
+     "x": 1310,
+     "y": 610,
+     "width": 460,
+     "height": 200,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Today",
+      "fontSize": 70,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i58",
+     "icon": "fluent-emoji-flat:locked",
+     "x": 845,
+     "y": 350,
+     "width": 230,
+     "height": 230,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t59",
+     "x": 795,
+     "y": 780,
+     "text": "Unchanged",
+     "fontSize": 60,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t60",
+     "x": 568,
+     "y": 915,
+     "text": "Same criteria since 1981",
+     "fontSize": 54,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 DO NOT CONFUSE",
+   "heading": "Statutory Town is different",
+   "say": [
+    "Do not confuse this with a Statutory Town.",
+    "That is a place with a municipality or a notified town committee.",
+    "Having one is not a criterion for a Census Town."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "st",
+     "x": 110,
+     "y": 280,
+     "width": 760,
+     "height": 700,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "t61",
+     "x": 231,
+     "y": 320,
+     "text": "Statutory Town",
+     "fontSize": 60,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "i62",
+     "icon": "fluent-emoji-flat:classical-building",
+     "x": 370,
+     "y": 430,
+     "width": 240,
+     "height": 240,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t63",
+     "x": 239,
+     "y": 720,
+     "text": "Has a municipality",
+     "fontSize": 46,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t64",
+     "x": 311,
+     "y": 800,
+     "text": "or a notified",
+     "fontSize": 46,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t65",
+     "x": 297,
+     "y": 880,
+     "text": "town committee",
+     "fontSize": 46,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "ct",
+     "x": 1050,
+     "y": 280,
+     "width": 760,
+     "height": 700,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "t66",
+     "x": 1225,
+     "y": 320,
+     "text": "Census Town",
+     "fontSize": 60,
+     "strokeColor": "#74c0fc",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "i67",
+     "icon": "fluent-emoji-flat:memo",
+     "x": 1310,
+     "y": 430,
+     "width": 240,
+     "height": 240,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t68",
+     "x": 1166,
+     "y": 720,
+     "text": "Judged by the three",
+     "fontSize": 46,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t69",
+     "x": 1154,
+     "y": 800,
+     "text": "tests on population,",
+     "fontSize": 46,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t70",
+     "x": 1210,
+     "y": 880,
+     "text": "density and work",
+     "fontSize": 46,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "i71",
+     "icon": "fluent-emoji-flat:cross-mark",
+     "x": 890,
+     "y": 560,
+     "width": 140,
+     "height": 140,
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "CENSUS TOWN",
+   "subtitle": "Size, crowding and non-farm work",
+   "say": [
+    "So remember 5,000 people, 400 per square kilometre and 75 per cent of male workers.",
+    "The last figure is for non-farm work, and nothing has changed since 1981.",
+    "Keep these apart from the Statutory Town, and you will not confuse them."
+   ]
+  }
+ ]
+}
