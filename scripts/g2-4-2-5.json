@@ -1,0 +1,2501 @@
+{
+ "id": "g2-4-2-5",
+ "topic": "Motions of the Earth – Rotation and Revolution; Effects (day and Night, Coriolis Force, Tides)",
+ "title": "Solstices, Equinoxes and Day Length",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Geography",
+   "title": "SOLSTICES AND EQUINOXES",
+   "subtitle": "Why day length changes through the year",
+   "highlight": [],
+   "say": [
+    "On one December day, India has its shortest day, while Australia has its longest.",
+    "Let us see why, through solstices, equinoxes and day length."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 FOUR POSITIONS",
+   "say": [
+    "The Earth passes four special positions each year.",
+    "Around twenty first March comes the vernal, or spring, equinox.",
+    "Around twenty first June comes the summer solstice.",
+    "Around twenty third September comes the autumnal equinox.",
+    "Around twenty second December comes the winter solstice.",
+    "These northern names repeat in this order."
+   ],
+   "heading": "Four positions in a year",
+   "elements": [
+    {
+     "type": "image",
+     "id": "i1",
+     "icon": "fluent-emoji-flat:sun",
+     "x": 860,
+     "y": 535,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "m",
+     "x": 660,
+     "y": 260,
+     "width": 600,
+     "height": 160,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "21 March (20/21)",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t2",
+     "x": 821,
+     "y": 430,
+     "text": "Vernal equinox",
+     "fontSize": 36,
+     "strokeColor": "#8ce99a",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "j",
+     "x": 1260,
+     "y": 540,
+     "width": 560,
+     "height": 160,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "21 June (20/21)",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t3",
+     "x": 1392,
+     "y": 710,
+     "text": "Summer solstice",
+     "fontSize": 36,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "s",
+     "x": 660,
+     "y": 850,
+     "width": 600,
+     "height": 160,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "23 September (22/23)",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t4",
+     "x": 802,
+     "y": 790,
+     "text": "Autumnal equinox",
+     "fontSize": 36,
+     "strokeColor": "#74c0fc",
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "d",
+     "x": 100,
+     "y": 540,
+     "width": 560,
+     "height": 160,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 4,
+     "label": {
+      "text": "22 December (21/22)",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t5",
+     "x": 232,
+     "y": 710,
+     "text": "Winter solstice",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 4
+    },
+    {
+     "type": "arrow",
+     "id": "a6",
+     "x": 1270,
+     "y": 340,
+     "width": 270,
+     "height": 190,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       270,
+       190
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 5,
+     "start": {
+      "id": "m"
+     },
+     "end": {
+      "id": "j"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a7",
+     "x": 1540,
+     "y": 770,
+     "width": 270,
+     "height": 160,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -270,
+       160
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 5,
+     "start": {
+      "id": "j"
+     },
+     "end": {
+      "id": "s"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a8",
+     "x": 650,
+     "y": 930,
+     "width": 270,
+     "height": 160,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -270,
+       -160
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 5,
+     "start": {
+      "id": "s"
+     },
+     "end": {
+      "id": "d"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a9",
+     "x": 380,
+     "y": 530,
+     "width": 270,
+     "height": 190,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       270,
+       -190
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 5,
+     "start": {
+      "id": "d"
+     },
+     "end": {
+      "id": "m"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 FOUR POSITIONS",
+   "say": [
+    "Equinox means equal night.",
+    "Then the Sun is overhead at the Equator, and day equals night everywhere.",
+    "On the June solstice, the Sun is overhead at the Tropic of Cancer.",
+    "On the December solstice, it is overhead at the Tropic of Capricorn.",
+    "The Sun is never overhead at the Arctic Circle."
+   ],
+   "heading": "Where is the Sun overhead?",
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "b10",
+     "x": 300,
+     "y": 300,
+     "width": 680,
+     "height": 680,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "i11",
+     "icon": "fluent-emoji-flat:sun",
+     "x": 80,
+     "y": 540,
+     "width": 180,
+     "height": 180,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l12",
+     "x": 300,
+     "y": 640,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       680,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 5,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t13",
+     "x": 1030,
+     "y": 590,
+     "text": "Equator",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t14",
+     "x": 1030,
+     "y": 655,
+     "text": "21 March and 23 September",
+     "fontSize": 34,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t23",
+     "x": 500,
+     "y": 570,
+     "text": "Day = night",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "l15",
+     "x": 345,
+     "y": 465,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       590,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t16",
+     "x": 1030,
+     "y": 420,
+     "text": "Tropic of Cancer",
+     "fontSize": 48,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t17",
+     "x": 1030,
+     "y": 485,
+     "text": "21 June",
+     "fontSize": 34,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "l18",
+     "x": 345,
+     "y": 815,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       590,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "t19",
+     "x": 1030,
+     "y": 770,
+     "text": "Tropic of Capricorn",
+     "fontSize": 48,
+     "strokeColor": "#74c0fc",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "t20",
+     "x": 1030,
+     "y": 835,
+     "text": "22 December",
+     "fontSize": 34,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "line",
+     "id": "l21",
+     "x": 490,
+     "y": 350,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       300,
+       0
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 4,
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "t22",
+     "x": 1030,
+     "y": 290,
+     "text": "Arctic Circle: never overhead",
+     "fontSize": 40,
+     "strokeColor": "#ff8787",
+     "step": 4
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 FOUR POSITIONS",
+   "say": [
+    "The two hemispheres are opposites.",
+    "In March, the north has spring, while autumn begins in the south.",
+    "In June, the north has its longest day, and the south its shortest.",
+    "In September, the north has autumn, while the south gets its spring equinox.",
+    "In December, the north has its shortest day, and the south its longest."
+   ],
+   "heading": "North and South are opposites",
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "b24",
+     "x": 460,
+     "y": 260,
+     "width": 620,
+     "height": 100,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Northern Hemisphere",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b25",
+     "x": 1160,
+     "y": 260,
+     "width": 620,
+     "height": 100,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Southern Hemisphere",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t26",
+     "x": 100,
+     "y": 436,
+     "text": "21 March",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "b27",
+     "x": 460,
+     "y": 400,
+     "width": 620,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Spring",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b28",
+     "x": 1160,
+     "y": 400,
+     "width": 620,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Autumn begins",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t29",
+     "x": 100,
+     "y": 586,
+     "text": "21 June",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "b30",
+     "x": 460,
+     "y": 550,
+     "width": 620,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Longest day",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b31",
+     "x": 1160,
+     "y": 550,
+     "width": 620,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Shortest day",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t32",
+     "x": 100,
+     "y": 736,
+     "text": "23 September",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "b33",
+     "x": 460,
+     "y": 700,
+     "width": 620,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "Autumn",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b34",
+     "x": 1160,
+     "y": 700,
+     "width": 620,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "Spring begins",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t35",
+     "x": 100,
+     "y": 886,
+     "text": "22 December",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 4
+    },
+    {
+     "type": "rectangle",
+     "id": "b36",
+     "x": 460,
+     "y": 850,
+     "width": 620,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 4,
+     "label": {
+      "text": "Shortest day",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b37",
+     "x": 1160,
+     "y": 850,
+     "width": 620,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 4,
+     "label": {
+      "text": "Longest day",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 WHY DAYS CHANGE",
+   "say": [
+    "The tilt of the Earth's axis does not change.",
+    "Day length changes because the Earth revolves on this tilted axis.",
+    "So the north has its longest day in late June, and shortest on twenty second December.",
+    "The south has its longest day in late December, and shortest on twenty first June.",
+    "So India's shortest day, twenty second December, is the longest day in Australia.",
+    "It is the longest day in New Zealand as well."
+   ],
+   "heading": "A fixed tilt, a moving Earth",
+   "elements": [
+    {
+     "type": "image",
+     "id": "i38",
+     "icon": "fluent-emoji-flat:sun",
+     "x": 860,
+     "y": 330,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "b39",
+     "x": 240,
+     "y": 320,
+     "width": 340,
+     "height": 340,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "b40",
+     "x": 1340,
+     "y": 320,
+     "width": 340,
+     "height": 340,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l41",
+     "x": 490,
+     "y": 277,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -14,
+       36
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 6,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l42",
+     "x": 330,
+     "y": 665,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -14,
+       36
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 6,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l43",
+     "x": 1590,
+     "y": 277,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -14,
+       36
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 6,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l44",
+     "x": 1430,
+     "y": 665,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -14,
+       36
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 6,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t45",
+     "x": 740,
+     "y": 570,
+     "text": "Tilt does not change",
+     "fontSize": 40,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t46",
+     "x": 709,
+     "y": 630,
+     "text": "Revolution + tilted axis",
+     "fontSize": 38,
+     "strokeColor": "#8ce99a",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t47",
+     "x": 179,
+     "y": 725,
+     "text": "NH longest: late June",
+     "fontSize": 40,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t48",
+     "x": 146,
+     "y": 785,
+     "text": "NH shortest: 22 December",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t49",
+     "x": 1235,
+     "y": 725,
+     "text": "SH longest: late December",
+     "fontSize": 40,
+     "strokeColor": "#ffa94d",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "t50",
+     "x": 1290,
+     "y": 785,
+     "text": "SH shortest: 21 June",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    },
+    {
+     "type": "image",
+     "id": "i51",
+     "icon": "fluent-emoji-flat:kangaroo",
+     "x": 1500,
+     "y": 860,
+     "width": 150,
+     "height": 150,
+     "step": 4
+    },
+    {
+     "type": "rectangle",
+     "id": "in",
+     "x": 160,
+     "y": 880,
+     "width": 480,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 4,
+     "label": {
+      "text": "India: shortest day",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "au",
+     "x": 900,
+     "y": 880,
+     "width": 560,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 4,
+     "label": {
+      "text": "Australia: longest day",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a52",
+     "x": 650,
+     "y": 940,
+     "width": 240,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       240,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 4,
+     "start": {
+      "id": "in"
+     },
+     "end": {
+      "id": "au"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t53",
+     "x": 717,
+     "y": 875,
+     "text": "22 Dec",
+     "fontSize": 32,
+     "strokeColor": "#ffd43b",
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "t54",
+     "x": 990,
+     "y": 836,
+     "text": "New Zealand too",
+     "fontSize": 34,
+     "strokeColor": "#8ce99a",
+     "step": 5
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 WHY DAYS CHANGE",
+   "say": [
+    "The Sun also seems to shift north and south.",
+    "Its apparent northward movement, from late December to twenty first June, is called Uttarayana.",
+    "The reverse movement is called Dakshinayana.",
+    "From twenty third September to twenty first December, northern days become progressively shorter."
+   ],
+   "heading": "Uttarayana and Dakshinayana",
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "d",
+     "x": 100,
+     "y": 420,
+     "width": 480,
+     "height": 170,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "22/23 December",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "j",
+     "x": 1340,
+     "y": 420,
+     "width": 480,
+     "height": 170,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "21 June",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t55",
+     "x": 795,
+     "y": 300,
+     "text": "UTTARAYANA",
+     "fontSize": 60,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t56",
+     "x": 699,
+     "y": 385,
+     "text": "Sun appears to move north",
+     "fontSize": 38,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a57",
+     "x": 600,
+     "y": 460,
+     "width": 720,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       720,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "d"
+     },
+     "end": {
+      "id": "j"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a58",
+     "x": 1320,
+     "y": 550,
+     "width": 720,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -720,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "j"
+     },
+     "end": {
+      "id": "d"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t59",
+     "x": 762,
+     "y": 575,
+     "text": "DAKSHINAYANA",
+     "fontSize": 60,
+     "strokeColor": "#74c0fc",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t60",
+     "x": 730,
+     "y": 660,
+     "text": "the reverse, southward",
+     "fontSize": 38,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "l61",
+     "x": 200,
+     "y": 1010,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1520,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "t62",
+     "x": 120,
+     "y": 735,
+     "text": "23 September",
+     "fontSize": 36,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "t63",
+     "x": 1570,
+     "y": 735,
+     "text": "21 December",
+     "fontSize": 36,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "b64",
+     "x": 480,
+     "y": 805,
+     "width": 130,
+     "height": 200,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "b65",
+     "x": 680,
+     "y": 835,
+     "width": 130,
+     "height": 170,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "b66",
+     "x": 880,
+     "y": 865,
+     "width": 130,
+     "height": 140,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "b67",
+     "x": 1080,
+     "y": 895,
+     "width": 130,
+     "height": 110,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "b68",
+     "x": 1280,
+     "y": 925,
+     "width": 130,
+     "height": 80,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "t69",
+     "x": 718,
+     "y": 735,
+     "text": "NH days grow shorter",
+     "fontSize": 44,
+     "strokeColor": "#8ce99a",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 LATITUDE AND DAY",
+   "say": [
+    "Day length also depends on latitude.",
+    "At the Equator, day and night are twelve hours each, all year.",
+    "At the Tropic of Cancer, June has about thirteen and a half hours, December ten and a half.",
+    "At the Arctic Circle, the June Sun never sets; December brings a twenty four hour night.",
+    "The North Pole has continuous day in June, sunrise or sunset at equinoxes, and continuous night in December."
+   ],
+   "heading": "Day length by latitude",
+   "elements": [
+    {
+     "type": "text",
+     "id": "t70",
+     "x": 100,
+     "y": 285,
+     "text": "Latitude",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "b71",
+     "x": 520,
+     "y": 260,
+     "width": 410,
+     "height": 100,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "21 June",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b72",
+     "x": 960,
+     "y": 260,
+     "width": 410,
+     "height": 100,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Equinoxes",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b73",
+     "x": 1400,
+     "y": 260,
+     "width": 410,
+     "height": 100,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "22 December",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t74",
+     "x": 100,
+     "y": 900,
+     "text": "Equator",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "b75",
+     "x": 520,
+     "y": 860,
+     "width": 410,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "12 hours",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b76",
+     "x": 960,
+     "y": 860,
+     "width": 410,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "12 hours",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b77",
+     "x": 1400,
+     "y": 860,
+     "width": 410,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "12 hours",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t78",
+     "x": 100,
+     "y": 750,
+     "text": "Tropic of Cancer",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "b79",
+     "x": 520,
+     "y": 710,
+     "width": 410,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "~13½ hours",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b80",
+     "x": 960,
+     "y": 710,
+     "width": 410,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "12 hours",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b81",
+     "x": 1400,
+     "y": 710,
+     "width": 410,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "~10½ hours",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t82",
+     "x": 100,
+     "y": 600,
+     "text": "Arctic Circle",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "b83",
+     "x": 520,
+     "y": 560,
+     "width": 410,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "Sun never sets",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b84",
+     "x": 960,
+     "y": 560,
+     "width": 410,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "12 hours",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b85",
+     "x": 1400,
+     "y": 560,
+     "width": 410,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "24 hour night",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t86",
+     "x": 100,
+     "y": 450,
+     "text": "North Pole",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 4
+    },
+    {
+     "type": "rectangle",
+     "id": "b87",
+     "x": 520,
+     "y": 410,
+     "width": 410,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 4,
+     "label": {
+      "text": "Continuous day",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b88",
+     "x": 960,
+     "y": 410,
+     "width": 410,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 4,
+     "label": {
+      "text": "Sunrise / sunset",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b89",
+     "x": 1400,
+     "y": 410,
+     "width": 410,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 4,
+     "label": {
+      "text": "Continuous night",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 LATITUDE AND DAY",
+   "say": [
+    "The North Pole is lit from twenty first March to twenty third September.",
+    "So it has about six months of day, followed by six months of night.",
+    "While the North Pole has continuous daylight, the South Pole has continuous darkness.",
+    "The midnight sun means the Sun stays above the horizon even at midnight.",
+    "It is seen beyond the polar circles in summer."
+   ],
+   "heading": "Six months of light",
+   "elements": [
+    {
+     "type": "text",
+     "id": "t90",
+     "x": 100,
+     "y": 330,
+     "text": "North Pole",
+     "fontSize": 48,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "b91",
+     "x": 520,
+     "y": 290,
+     "width": 640,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "21 Mar to 23 Sep: DAY",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b92",
+     "x": 1160,
+     "y": 290,
+     "width": 640,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "then NIGHT",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t93",
+     "x": 100,
+     "y": 530,
+     "text": "South Pole",
+     "fontSize": 48,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "b94",
+     "x": 520,
+     "y": 490,
+     "width": 640,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "continuous darkness",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b95",
+     "x": 1160,
+     "y": 490,
+     "width": 640,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "continuous daylight",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "l96",
+     "x": 300,
+     "y": 930,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1320,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 5,
+     "step": 3
+    },
+    {
+     "type": "image",
+     "id": "i97",
+     "icon": "fluent-emoji-flat:sun",
+     "x": 875,
+     "y": 745,
+     "width": 170,
+     "height": 170,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "t98",
+     "x": 775,
+     "y": 660,
+     "text": "MIDNIGHT SUN",
+     "fontSize": 56,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "t99",
+     "x": 615,
+     "y": 950,
+     "text": "Sun above the horizon at midnight",
+     "fontSize": 38,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "t100",
+     "x": 100,
+     "y": 790,
+     "text": "Beyond the polar circles",
+     "fontSize": 36,
+     "strokeColor": "#8ce99a",
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "t101",
+     "x": 1360,
+     "y": 790,
+     "text": "in summer",
+     "fontSize": 48,
+     "strokeColor": "#8ce99a",
+     "step": 4
+    },
+    {
+     "type": "image",
+     "id": "i102",
+     "icon": "fluent-emoji-flat:snowflake",
+     "x": 1650,
+     "y": 860,
+     "width": 130,
+     "height": 130,
+     "step": 4
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 CITIES AND REVIEW",
+   "say": [
+    "In June, day length in India increases as we go north.",
+    "Srinagar, in the far north, gets the longest summer sunlight.",
+    "Then come Delhi, Hyderabad and Chennai, in that order.",
+    "Far south, Kanyakumari and Thiruvananthapuram come last; Thiruvananthapuram is shortest.",
+    "Among Delhi, Bhopal, Hyderabad and Chennai, Delhi has the longest June day."
+   ],
+   "heading": "Indian cities in June",
+   "elements": [
+    {
+     "type": "text",
+     "id": "t103",
+     "x": 100,
+     "y": 270,
+     "text": "June day length",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "b104",
+     "x": 100,
+     "y": 350,
+     "width": 1100,
+     "height": 100,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Srinagar",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i109",
+     "icon": "fluent-emoji-flat:sun",
+     "x": 1260,
+     "y": 330,
+     "width": 130,
+     "height": 130,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t110",
+     "x": 1420,
+     "y": 375,
+     "text": "Longest of all",
+     "fontSize": 38,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "b105",
+     "x": 100,
+     "y": 480,
+     "width": 960,
+     "height": 100,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Delhi",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b106",
+     "x": 100,
+     "y": 610,
+     "width": 820,
+     "height": 100,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Hyderabad",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b107",
+     "x": 100,
+     "y": 740,
+     "width": 680,
+     "height": 100,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Chennai",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b108",
+     "x": 100,
+     "y": 870,
+     "width": 540,
+     "height": 100,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "Thiruvananthapuram",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t111",
+     "x": 680,
+     "y": 895,
+     "text": "Shortest; Kanyakumari too",
+     "fontSize": 34,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "b112",
+     "x": 1300,
+     "y": 590,
+     "width": 520,
+     "height": 300,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "t113",
+     "x": 1373,
+     "y": 620,
+     "text": "Among Delhi, Bhopal,",
+     "fontSize": 34,
+     "strokeColor": "#f1f3f5",
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "t114",
+     "x": 1382,
+     "y": 675,
+     "text": "Hyderabad, Chennai:",
+     "fontSize": 34,
+     "strokeColor": "#f1f3f5",
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "t115",
+     "x": 1472,
+     "y": 760,
+     "text": "DELHI",
+     "fontSize": 64,
+     "strokeColor": "#8ce99a",
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "t116",
+     "x": 1410,
+     "y": 840,
+     "text": "longest June day",
+     "fontSize": 34,
+     "strokeColor": "#f1f3f5",
+     "step": 4
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 CITIES AND REVIEW",
+   "say": [
+    "For the exam, fix four dates and the overhead Sun.",
+    "Twenty first March, over the Equator.",
+    "Twenty first June, over the Tropic of Cancer.",
+    "Twenty third September, over the Equator again.",
+    "Twenty second December, over the Tropic of Capricorn."
+   ],
+   "heading": "Quick revision",
+   "elements": [
+    {
+     "type": "line",
+     "id": "l117",
+     "x": 100,
+     "y": 640,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1720,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 8,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "b118",
+     "x": 110,
+     "y": 350,
+     "width": 390,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "21 March",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "l119",
+     "x": 305,
+     "y": 495,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       145
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "b120",
+     "x": 275,
+     "y": 610,
+     "width": 60,
+     "height": 60,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#ffd43b",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t121",
+     "x": 186,
+     "y": 730,
+     "text": "Sun overhead",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t122",
+     "x": 228,
+     "y": 790,
+     "text": "Equator",
+     "fontSize": 40,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "b123",
+     "x": 545,
+     "y": 350,
+     "width": 390,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "21 June",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "l124",
+     "x": 740,
+     "y": 495,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       145
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "b125",
+     "x": 710,
+     "y": 610,
+     "width": 60,
+     "height": 60,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#ffd43b",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t126",
+     "x": 621,
+     "y": 730,
+     "text": "Sun overhead",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t127",
+     "x": 564,
+     "y": 790,
+     "text": "Tropic of Cancer",
+     "fontSize": 40,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "b128",
+     "x": 980,
+     "y": 350,
+     "width": 390,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "23 September",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "l129",
+     "x": 1175,
+     "y": 495,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       145
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 4,
+     "step": 3
+    },
+    {
+     "type": "ellipse",
+     "id": "b130",
+     "x": 1145,
+     "y": 610,
+     "width": 60,
+     "height": 60,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#ffd43b",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "t131",
+     "x": 1056,
+     "y": 730,
+     "text": "Sun overhead",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "t132",
+     "x": 1098,
+     "y": 790,
+     "text": "Equator",
+     "fontSize": 40,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "b133",
+     "x": 1415,
+     "y": 350,
+     "width": 390,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 4,
+     "label": {
+      "text": "22 December",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "l134",
+     "x": 1610,
+     "y": 495,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       145
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 4,
+     "step": 4
+    },
+    {
+     "type": "ellipse",
+     "id": "b135",
+     "x": 1580,
+     "y": 610,
+     "width": 60,
+     "height": 60,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#ffd43b",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "t136",
+     "x": 1491,
+     "y": 730,
+     "text": "Sun overhead",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "t137",
+     "x": 1401,
+     "y": 790,
+     "text": "Tropic of Capricorn",
+     "fontSize": 40,
+     "strokeColor": "#ffd43b",
+     "step": 4
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "TILTED EARTH",
+   "subtitle": "One fixed tilt, a changing day",
+   "say": [
+    "The tilt stays fixed, yet our days keep changing.",
+    "On a long summer evening, think where the Sun is overhead."
+   ]
+  }
+ ]
+}

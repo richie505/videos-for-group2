@@ -1,0 +1,857 @@
+{
+ "id": "g2-3-17-10",
+ "topic": "Urban Programmes – Amrut, Smart Cities Mission, Sbm-urban, Pmay-u, Nulm",
+ "title": "Swachh Survekshan, Ease of Living and City Rankings",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Urban Programmes",
+   "title": "SWACHH SURVEKSHAN",
+   "subtitle": "How Andhra Pradesh cities ranked",
+   "highlight": [
+    "Andhra Pradesh"
+   ],
+   "say": [
+    "Which city in Andhra Pradesh was once ranked third cleanest in all of India?",
+    "Let us follow the Swachh Survekshan results of our state's cities."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 THE 2017 RESULT",
+   "heading": "Swachh Survekshan 2017",
+   "say": [
+    "Our first stop is the Swachh Survekshan of two thousand and seventeen.",
+    "In that survey, Visakhapatnam stood third in the whole of India.",
+    "It was also the cleanest city in Andhra Pradesh that year."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "yr",
+     "x": 110,
+     "y": 300,
+     "width": 360,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "2017",
+      "fontSize": 64,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "broom",
+     "icon": "fluent-emoji-flat:broom",
+     "x": 180,
+     "y": 500,
+     "width": 220,
+     "height": 220,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "svy",
+     "x": 110,
+     "y": 760,
+     "text": "Swachh Survekshan",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "ground",
+     "x": 620,
+     "y": 940,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1180,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "p2",
+     "x": 720,
+     "y": 740,
+     "width": 300,
+     "height": 200,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "2nd",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "p1",
+     "x": 1060,
+     "y": 640,
+     "width": 300,
+     "height": 300,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "1st",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "p3",
+     "x": 1400,
+     "y": 800,
+     "width": 300,
+     "height": 140,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "3rd",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "med",
+     "icon": "fluent-emoji-flat:3rd-place-medal",
+     "x": 1475,
+     "y": 610,
+     "width": 150,
+     "height": 150,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "vz",
+     "x": 1365,
+     "y": 540,
+     "text": "Visakhapatnam",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "ind",
+     "x": 1100,
+     "y": 970,
+     "text": "Rank in India",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "clean",
+     "x": 720,
+     "y": 290,
+     "width": 720,
+     "height": 140,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "AP's cleanest city",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 1330,
+     "y": 440,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       170,
+       90
+      ]
+     ],
+     "width": 170,
+     "height": 90,
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "spark",
+     "icon": "fluent-emoji-flat:sparkles",
+     "x": 1550,
+     "y": 300,
+     "width": 150,
+     "height": 150,
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 LEAGUE OF 2024-25",
+   "heading": "Super Swachh League 2024-25",
+   "say": [
+    "Now we move ahead to the Swachh Survekshan of 2024-25.",
+    "Here, three of our cities appear in the Super Swachh League.",
+    "Vijayawada is there, in the group of cities with over ten lakh people.",
+    "Guntur is also in the Super Swachh League.",
+    "And Tirupati is the third city from our state in this league."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "yr",
+     "x": 110,
+     "y": 290,
+     "width": 420,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "2024-25",
+      "fontSize": 60,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "svy",
+     "x": 580,
+     "y": 330,
+     "text": "Swachh Survekshan",
+     "fontSize": 48,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "league",
+     "x": 560,
+     "y": 480,
+     "width": 800,
+     "height": 130,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Super Swachh League",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "tl",
+     "icon": "fluent-emoji-flat:trophy",
+     "x": 370,
+     "y": 465,
+     "width": 160,
+     "height": 160,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "tr",
+     "icon": "fluent-emoji-flat:trophy",
+     "x": 1390,
+     "y": 465,
+     "width": 160,
+     "height": 160,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "vj",
+     "x": 130,
+     "y": 760,
+     "width": 500,
+     "height": 190,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Vijayawada",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 700,
+     "y": 625,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -290,
+       120
+      ]
+     ],
+     "width": 290,
+     "height": 120,
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "league"
+     },
+     "end": {
+      "id": "vj"
+     }
+    },
+    {
+     "type": "text",
+     "id": "lakh",
+     "x": 215,
+     "y": 962,
+     "text": "10 lakh+ group",
+     "fontSize": 38,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "gt",
+     "x": 710,
+     "y": 760,
+     "width": 500,
+     "height": 190,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Guntur",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 960,
+     "y": 625,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       120
+      ]
+     ],
+     "width": 0,
+     "height": 120,
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "league"
+     },
+     "end": {
+      "id": "gt"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "tp",
+     "x": 1290,
+     "y": 760,
+     "width": 500,
+     "height": 190,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Tirupati",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a3",
+     "x": 1220,
+     "y": 625,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       290,
+       120
+      ]
+     ],
+     "width": 290,
+     "height": 120,
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 4,
+     "start": {
+      "id": "league"
+     },
+     "end": {
+      "id": "tp"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 LEAGUE OF 2024-25",
+   "heading": "One more name: Rajahmundry",
+   "say": [
+    "The same survey of 2024-25 also names Rajahmundry.",
+    "Rajahmundry is listed as a Promising Swachh Shehar.",
+    "Keep this title separate from the Super Swachh League."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "city",
+     "icon": "fluent-emoji-flat:cityscape",
+     "x": 180,
+     "y": 420,
+     "width": 260,
+     "height": 260,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "rj",
+     "x": 150,
+     "y": 720,
+     "text": "Rajahmundry",
+     "fontSize": 56,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "y",
+     "x": 185,
+     "y": 820,
+     "text": "2024-25",
+     "fontSize": 48,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 540,
+     "y": 560,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       220,
+       0
+      ]
+     ],
+     "width": 220,
+     "height": 0,
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "prom",
+     "x": 800,
+     "y": 430,
+     "width": 920,
+     "height": 260,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Promising Swachh Shehar",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "seed",
+     "icon": "fluent-emoji-flat:seedling",
+     "x": 1180,
+     "y": 270,
+     "width": 140,
+     "height": 140,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "sep",
+     "x": 800,
+     "y": 830,
+     "width": 920,
+     "height": 150,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Not in the Super Swachh League list",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "div",
+     "x": 800,
+     "y": 760,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       920,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 REMEMBER THE PAIRS",
+   "heading": "Two years, side by side",
+   "say": [
+    "Let us now place the two results side by side.",
+    "For 2017, remember Visakhapatnam, third in India and first in the state.",
+    "For 2024-25, remember Vijayawada, Guntur and Tirupati in the league.",
+    "And remember Rajahmundry as the Promising Swachh Shehar."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "l",
+     "x": 110,
+     "y": 280,
+     "width": 760,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "2017",
+      "fontSize": 60,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r",
+     "x": 1050,
+     "y": 280,
+     "width": 760,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "2024-25",
+      "fontSize": 60,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "mid",
+     "x": 960,
+     "y": 280,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       720
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "m",
+     "icon": "fluent-emoji-flat:3rd-place-medal",
+     "x": 390,
+     "y": 450,
+     "width": 200,
+     "height": 200,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "vz",
+     "x": 280,
+     "y": 700,
+     "text": "Visakhapatnam",
+     "fontSize": 56,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "vz2",
+     "x": 260,
+     "y": 810,
+     "text": "3rd in India",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "vz3",
+     "x": 260,
+     "y": 900,
+     "text": "1st in Andhra Pradesh",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "tro",
+     "icon": "fluent-emoji-flat:trophy",
+     "x": 1070,
+     "y": 440,
+     "width": 140,
+     "height": 140,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "sl",
+     "x": 1240,
+     "y": 485,
+     "text": "Super Swachh League",
+     "fontSize": 42,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "c1",
+     "x": 1080,
+     "y": 610,
+     "width": 700,
+     "height": 80,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Vijayawada",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "c2",
+     "x": 1080,
+     "y": 710,
+     "width": 340,
+     "height": 80,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Guntur",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "c3",
+     "x": 1440,
+     "y": 710,
+     "width": 340,
+     "height": 80,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Tirupati",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "c4",
+     "x": 1080,
+     "y": 850,
+     "width": 700,
+     "height": 140,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Rajahmundry: Promising",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "CLEAN CITIES",
+   "subtitle": "One city in 2017, four in 2024-25",
+   "say": [
+    "In 2017, one city stands out on this page, Visakhapatnam.",
+    "In 2024-25, four city names are worth remembering.",
+    "Link each name to its year and its title, and revise once more."
+   ]
+  }
+ ]
+}

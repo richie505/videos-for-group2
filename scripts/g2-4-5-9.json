@@ -1,0 +1,1286 @@
+{
+ "id": "g2-4-5-9",
+ "topic": "Interior of the Earth – Crust, Mantle, Core; Discontinuities and Seismic Evidence",
+ "title": "Petrology and the Rock Cycle",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Geography",
+   "title": "THE ROCK CYCLE",
+   "subtitle": "Petrology and how rocks change",
+   "highlight": [],
+   "say": [
+    "Pick up any stone from the ground.",
+    "It may not stay the same kind of rock forever."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 STUDY OF ROCKS",
+   "say": [
+    "The science, or study, of rocks is called petrology.",
+    "Petrology is a branch of geology.",
+    "It deals with three kinds of rocks.",
+    "These are igneous, sedimentary and metamorphic rocks."
+   ],
+   "heading": "Petrology",
+   "elements": [
+    {
+     "type": "image",
+     "id": "i1",
+     "icon": "fluent-emoji-flat:magnifying-glass-tilted-left",
+     "x": 130,
+     "y": 300,
+     "width": 220,
+     "height": 220,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "pet",
+     "x": 640,
+     "y": 430,
+     "width": 640,
+     "height": 150,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "PETROLOGY",
+      "fontSize": 60,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t2",
+     "x": 770,
+     "y": 600,
+     "text": "the study of rocks",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "geo",
+     "x": 760,
+     "y": 260,
+     "width": 400,
+     "height": 90,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "GEOLOGY",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a3",
+     "x": 960,
+     "y": 350,
+     "width": 0,
+     "height": 80,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       80
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "geo"
+     },
+     "end": {
+      "id": "pet"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i4",
+     "icon": "fluent-emoji-flat:rock",
+     "x": 1560,
+     "y": 300,
+     "width": 220,
+     "height": 220,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "l5",
+     "x": 960,
+     "y": 665,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       75
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "l6",
+     "x": 360,
+     "y": 740,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1200,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "l7",
+     "x": 360,
+     "y": 740,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       80
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "line",
+     "id": "l8",
+     "x": 960,
+     "y": 740,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       80
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "line",
+     "id": "l9",
+     "x": 1560,
+     "y": 740,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       80
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "ig",
+     "x": 120,
+     "y": 820,
+     "width": 480,
+     "height": 160,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Igneous",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "se",
+     "x": 720,
+     "y": 820,
+     "width": 480,
+     "height": 160,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Sedimentary",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "me",
+     "x": 1320,
+     "y": 820,
+     "width": 480,
+     "height": 160,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Metamorphic",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 THE ROCK CYCLE",
+   "say": [
+    "The rock cycle shows how one rock turns into another.",
+    "Let us begin with magma.",
+    "When magma cools, it forms igneous rock."
+   ],
+   "heading": "Magma to igneous rock",
+   "elements": [
+    {
+     "type": "text",
+     "id": "t10",
+     "x": 560,
+     "y": 290,
+     "text": "One rock turns into another",
+     "fontSize": 52,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l11",
+     "x": 120,
+     "y": 940,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       240,
+       -70
+      ],
+      [
+       420,
+       20
+      ],
+      [
+       700,
+       -40
+      ],
+      [
+       960,
+       30
+      ],
+      [
+       1250,
+       -30
+      ],
+      [
+       1680,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "mag",
+     "x": 180,
+     "y": 500,
+     "width": 520,
+     "height": 260,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "label": {
+      "text": "Magma",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i12",
+     "icon": "fluent-emoji-flat:fire",
+     "x": 350,
+     "y": 300,
+     "width": 180,
+     "height": 180,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "ig",
+     "x": 1220,
+     "y": 500,
+     "width": 520,
+     "height": 260,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Igneous rock",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a13",
+     "x": 700,
+     "y": 630,
+     "width": 520,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       520,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "mag"
+     },
+     "end": {
+      "id": "ig"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t14",
+     "x": 875,
+     "y": 570,
+     "text": "cooling",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "i15",
+     "icon": "fluent-emoji-flat:rock",
+     "x": 1390,
+     "y": 300,
+     "width": 180,
+     "height": 180,
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 THE ROCK CYCLE",
+   "say": [
+    "Next, igneous rock goes through weathering.",
+    "Then come erosion and deposition.",
+    "After that comes lithification.",
+    "The result is sedimentary rock."
+   ],
+   "heading": "Making sedimentary rock",
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "ig",
+     "x": 100,
+     "y": 300,
+     "width": 420,
+     "height": 150,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Igneous rock",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "w",
+     "x": 100,
+     "y": 660,
+     "width": 360,
+     "height": 150,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Weathering",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a16",
+     "x": 290,
+     "y": 450,
+     "width": 10,
+     "height": 210,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -10,
+       210
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 0,
+     "start": {
+      "id": "ig"
+     },
+     "end": {
+      "id": "w"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i17",
+     "icon": "fluent-emoji-flat:droplet",
+     "x": 190,
+     "y": 840,
+     "width": 150,
+     "height": 150,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "e",
+     "x": 560,
+     "y": 660,
+     "width": 300,
+     "height": 150,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Erosion",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a18",
+     "x": 460,
+     "y": 735,
+     "width": 100,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       100,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "w"
+     },
+     "end": {
+      "id": "e"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "d",
+     "x": 960,
+     "y": 660,
+     "width": 340,
+     "height": 150,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Deposition",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a19",
+     "x": 860,
+     "y": 735,
+     "width": 100,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       100,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "e"
+     },
+     "end": {
+      "id": "d"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i20",
+     "icon": "fluent-emoji-flat:mountain",
+     "x": 620,
+     "y": 430,
+     "width": 180,
+     "height": 180,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "l",
+     "x": 1400,
+     "y": 660,
+     "width": 400,
+     "height": 150,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Lithification",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a21",
+     "x": 1300,
+     "y": 735,
+     "width": 100,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       100,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "d"
+     },
+     "end": {
+      "id": "l"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "se",
+     "x": 1300,
+     "y": 300,
+     "width": 500,
+     "height": 190,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Sedimentary rock",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a22",
+     "x": 1580,
+     "y": 660,
+     "width": 20,
+     "height": 170,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -20,
+       -170
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "l"
+     },
+     "end": {
+      "id": "se"
+     }
+    },
+    {
+     "type": "line",
+     "id": "l23",
+     "x": 100,
+     "y": 1010,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1700,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "image",
+     "id": "i24",
+     "icon": "fluent-emoji-flat:rock",
+     "x": 1000,
+     "y": 310,
+     "width": 170,
+     "height": 170,
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 THE ROCK CYCLE",
+   "say": [
+    "Heat and pressure change sedimentary rock into metamorphic rock.",
+    "Melting turns metamorphic rock back into magma.",
+    "And so the cycle is complete."
+   ],
+   "heading": "Closing the loop",
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "se",
+     "x": 120,
+     "y": 340,
+     "width": 500,
+     "height": 180,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Sedimentary rock",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "me",
+     "x": 1300,
+     "y": 340,
+     "width": 500,
+     "height": 180,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Metamorphic rock",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a25",
+     "x": 620,
+     "y": 430,
+     "width": 680,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       680,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 0,
+     "start": {
+      "id": "se"
+     },
+     "end": {
+      "id": "me"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t26",
+     "x": 810,
+     "y": 360,
+     "text": "heat and pressure",
+     "fontSize": 40,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "i27",
+     "icon": "fluent-emoji-flat:thermometer",
+     "x": 870,
+     "y": 470,
+     "width": 160,
+     "height": 160,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "mag",
+     "x": 720,
+     "y": 780,
+     "width": 480,
+     "height": 220,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "label": {
+      "text": "Magma",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a28",
+     "x": 1550,
+     "y": 520,
+     "width": 370,
+     "height": 330,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -370,
+       330
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "me"
+     },
+     "end": {
+      "id": "mag"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t29",
+     "x": 1440,
+     "y": 720,
+     "text": "melting",
+     "fontSize": 44,
+     "strokeColor": "#ff8787",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "ig",
+     "x": 120,
+     "y": 780,
+     "width": 500,
+     "height": 180,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Igneous rock",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a30",
+     "x": 720,
+     "y": 890,
+     "width": 100,
+     "height": 10,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -100,
+       -10
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "mag"
+     },
+     "end": {
+      "id": "ig"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a31",
+     "x": 370,
+     "y": 780,
+     "width": 0,
+     "height": 260,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -260
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "ig"
+     },
+     "end": {
+      "id": "se"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 NO FINAL FORM",
+   "say": [
+    "The key idea is that any rock type can become another.",
+    "For example, metamorphic rock may be exposed at the surface.",
+    "There it weathers into sediment."
+   ],
+   "heading": "Any rock can become another",
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "ig",
+     "x": 710,
+     "y": 270,
+     "width": 500,
+     "height": 140,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Igneous",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "se",
+     "x": 120,
+     "y": 500,
+     "width": 500,
+     "height": 140,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Sedimentary",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "me",
+     "x": 1300,
+     "y": 500,
+     "width": 500,
+     "height": 140,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Metamorphic",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a32",
+     "x": 710,
+     "y": 360,
+     "width": 260,
+     "height": 140,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -260,
+       140
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 0,
+     "start": {
+      "id": "ig"
+     },
+     "end": {
+      "id": "se"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a33",
+     "x": 1210,
+     "y": 360,
+     "width": 260,
+     "height": 140,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       260,
+       140
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 0,
+     "start": {
+      "id": "ig"
+     },
+     "end": {
+      "id": "me"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a34",
+     "x": 620,
+     "y": 570,
+     "width": 680,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       680,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 0,
+     "start": {
+      "id": "se"
+     },
+     "end": {
+      "id": "me"
+     }
+    },
+    {
+     "type": "line",
+     "id": "l35",
+     "x": 100,
+     "y": 900,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       500,
+       0
+      ],
+      [
+       800,
+       -60
+      ],
+      [
+       1100,
+       -130
+      ],
+      [
+       1400,
+       -40
+      ],
+      [
+       1720,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "i36",
+     "icon": "fluent-emoji-flat:rock",
+     "x": 1050,
+     "y": 660,
+     "width": 100,
+     "height": 100,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t37",
+     "x": 1420,
+     "y": 900,
+     "text": "exposed rock",
+     "fontSize": 44,
+     "strokeColor": "#8ce99a",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "sed",
+     "x": 180,
+     "y": 930,
+     "width": 400,
+     "height": 90,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Sediment",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a38",
+     "x": 1180,
+     "y": 930,
+     "width": 600,
+     "height": 50,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -600,
+       50
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "end": {
+      "id": "sed"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "KEEPS CHANGING",
+   "subtitle": "Magma to rock and back to magma",
+   "say": [
+    "Petrology studies rocks, and the rock cycle connects them.",
+    "No rock type is fixed forever.",
+    "Which change do you think you could explain to a friend?"
+   ]
+  }
+ ]
+}
