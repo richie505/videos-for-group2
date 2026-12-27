@@ -1,0 +1,3027 @@
+{
+ "id": "g2-4-45-5",
+ "topic": "Disaster Management Framework – Dm Act 2005, Ndma, Ndrf, Early Warning Systems",
+ "title": "Key Concepts – Hazard, Disaster, Vulnerability, Types",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Disaster Management",
+   "title": "HAZARD OR DISASTER?",
+   "subtitle": "Vulnerability, capacity, risk and types",
+   "highlight": [],
+   "say": [
+    "Picture an earthquake in a desert where nobody lives.",
+    "Is that a disaster? Let us find out."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 HAZARD AND DISASTER",
+   "heading": "Hazard is not yet disaster",
+   "say": [
+    "A hazard is a dangerous condition or event with the potential to cause harm.",
+    "So an earthquake in an uninhabited desert is a hazard, a natural event.",
+    "It is not a disaster.",
+    "A disaster occurs when people are unable to cope with the impact of a hazard."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "b1",
+     "x": 120,
+     "y": 280,
+     "width": 760,
+     "height": 130,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "HAZARD: potential to harm",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i2",
+     "icon": "fluent-emoji-flat:desert",
+     "x": 180,
+     "y": 470,
+     "width": 260,
+     "height": 260,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "i3",
+     "icon": "fluent-emoji-flat:volcano",
+     "x": 500,
+     "y": 470,
+     "width": 260,
+     "height": 260,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t4",
+     "x": 213,
+     "y": 780,
+     "text": "Earthquake in an empty desert",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t5",
+     "x": 302,
+     "y": 840,
+     "text": "Only a natural event",
+     "fontSize": 36,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "b6",
+     "x": 230,
+     "y": 920,
+     "width": 540,
+     "height": 90,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "NOT a disaster",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b7",
+     "x": 1040,
+     "y": 280,
+     "width": 760,
+     "height": 130,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "DISASTER",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i8",
+     "icon": "fluent-emoji-flat:derelict-house",
+     "x": 1110,
+     "y": 480,
+     "width": 260,
+     "height": 260,
+     "step": 3
+    },
+    {
+     "type": "image",
+     "id": "i9",
+     "icon": "fluent-emoji-flat:water-wave",
+     "x": 1460,
+     "y": 480,
+     "width": 260,
+     "height": 260,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "t10",
+     "x": 1145,
+     "y": 800,
+     "text": "People are unable to cope",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "t11",
+     "x": 1156,
+     "y": 870,
+     "text": "with the hazard's impact",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 HAZARD AND DISASTER",
+   "heading": "The disaster equation",
+   "say": [
+    "Think of disaster as hazard multiplied by vulnerability, where capacity is low.",
+    "The word comes from the French desastre, meaning bad star.",
+    "Some say there is no such thing as a natural disaster, only natural hazards.",
+    "This is true, because hazards become disasters only when they hit vulnerable people."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "b12",
+     "x": 100,
+     "y": 300,
+     "width": 420,
+     "height": 200,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "HAZARD",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t13",
+     "x": 590,
+     "y": 360,
+     "text": "x",
+     "fontSize": 72,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "b14",
+     "x": 700,
+     "y": 300,
+     "width": 520,
+     "height": 200,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "VULNERABILITY",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t15",
+     "x": 1290,
+     "y": 360,
+     "text": "=",
+     "fontSize": 72,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "b16",
+     "x": 1400,
+     "y": 300,
+     "width": 420,
+     "height": 200,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "DISASTER",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t17",
+     "x": 740,
+     "y": 530,
+     "text": "when capacity is low",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "i18",
+     "icon": "fluent-emoji-flat:glowing-star",
+     "x": 180,
+     "y": 640,
+     "width": 190,
+     "height": 190,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t19",
+     "x": 420,
+     "y": 700,
+     "text": "French: desastre = bad star",
+     "fontSize": 40,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "q",
+     "x": 120,
+     "y": 880,
+     "width": 800,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "No natural disaster, only hazards",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a20",
+     "x": 940,
+     "y": 940,
+     "width": 160,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       160,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "b21",
+     "x": 1120,
+     "y": 880,
+     "width": 700,
+     "height": 120,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "TRUE: needs vulnerable people",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 VULNERABILITY AND RISK",
+   "heading": "Vulnerability",
+   "say": [
+    "Vulnerability means conditions that raise susceptibility to harm.",
+    "Examples are limited health care, and elderly or disabled residents.",
+    "Poverty and weak housing add to it."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "v",
+     "x": 660,
+     "y": 460,
+     "width": 600,
+     "height": 300,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "VULNERABILITY",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t22",
+     "x": 729,
+     "y": 790,
+     "text": "raises susceptibility",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "i23",
+     "icon": "fluent-emoji-flat:hospital",
+     "x": 180,
+     "y": 300,
+     "width": 220,
+     "height": 220,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t24",
+     "x": 102,
+     "y": 540,
+     "text": "Limited health care",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "i25",
+     "icon": "fluent-emoji-flat:man-in-manual-wheelchair",
+     "x": 1520,
+     "y": 300,
+     "width": 220,
+     "height": 220,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t26",
+     "x": 1442,
+     "y": 540,
+     "text": "Elderly or disabled",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a27",
+     "x": 480,
+     "y": 440,
+     "width": 220,
+     "height": 90,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       220,
+       90
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a28",
+     "x": 1440,
+     "y": 440,
+     "width": 220,
+     "height": 90,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -220,
+       90
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "i29",
+     "icon": "fluent-emoji-flat:money-with-wings",
+     "x": 180,
+     "y": 680,
+     "width": 220,
+     "height": 220,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t30",
+     "x": 221,
+     "y": 920,
+     "text": "Poverty",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "i31",
+     "icon": "fluent-emoji-flat:derelict-house",
+     "x": 1520,
+     "y": 680,
+     "width": 220,
+     "height": 220,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t32",
+     "x": 1511,
+     "y": 920,
+     "text": "Weak housing",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "a33",
+     "x": 480,
+     "y": 780,
+     "width": 180,
+     "height": 80,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       180,
+       -80
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "a34",
+     "x": 1440,
+     "y": 780,
+     "width": 180,
+     "height": 80,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -180,
+       -80
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 VULNERABILITY AND RISK",
+   "heading": "Capacity",
+   "say": [
+    "Capacity means the strengths that reduce risk, including early warning.",
+    "Communities with volunteerism recover better.",
+    "Strong social networks and community cohesion contribute the least to vulnerability."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "b35",
+     "x": 560,
+     "y": 280,
+     "width": 800,
+     "height": 140,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "CAPACITY: strengths cut risk",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i36",
+     "icon": "fluent-emoji-flat:loudspeaker",
+     "x": 180,
+     "y": 500,
+     "width": 220,
+     "height": 220,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t37",
+     "x": 147,
+     "y": 760,
+     "text": "Early warning",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "i38",
+     "icon": "fluent-emoji-flat:handshake",
+     "x": 850,
+     "y": 500,
+     "width": 220,
+     "height": 220,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t39",
+     "x": 828,
+     "y": 760,
+     "text": "Volunteerism",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t40",
+     "x": 806,
+     "y": 830,
+     "text": "Recover better",
+     "fontSize": 40,
+     "strokeColor": "#8ce99a",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "i41",
+     "icon": "fluent-emoji-flat:houses",
+     "x": 1520,
+     "y": 500,
+     "width": 220,
+     "height": 220,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t42",
+     "x": 1482,
+     "y": 760,
+     "text": "Social cohesion",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "b43",
+     "x": 1330,
+     "y": 850,
+     "width": 500,
+     "height": 130,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Least vulnerability",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 VULNERABILITY AND RISK",
+   "heading": "Risk: the likelihood of loss",
+   "say": [
+    "Risk is the likelihood of loss.",
+    "It rises with hazard, exposure and vulnerability.",
+    "It falls as coping capacity grows."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "b44",
+     "x": 710,
+     "y": 480,
+     "width": 500,
+     "height": 260,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "RISK",
+      "fontSize": 72,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t45",
+     "x": 762,
+     "y": 780,
+     "text": "Likelihood of loss",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "b46",
+     "x": 120,
+     "y": 290,
+     "width": 420,
+     "height": 130,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Hazard",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b47",
+     "x": 120,
+     "y": 550,
+     "width": 420,
+     "height": 130,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Exposure",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b48",
+     "x": 120,
+     "y": 810,
+     "width": 420,
+     "height": 130,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Vulnerability",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a49",
+     "x": 560,
+     "y": 370,
+     "width": 190,
+     "height": 160,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       190,
+       160
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a50",
+     "x": 560,
+     "y": 615,
+     "width": 130,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       130,
+       0
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a51",
+     "x": 560,
+     "y": 860,
+     "width": 190,
+     "height": 160,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       190,
+       -160
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t52",
+     "x": 802,
+     "y": 350,
+     "text": "RISK GOES UP",
+     "fontSize": 48,
+     "strokeColor": "#ff8787",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "b53",
+     "x": 1380,
+     "y": 550,
+     "width": 440,
+     "height": 130,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Coping capacity",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a54",
+     "x": 1360,
+     "y": 615,
+     "width": 130,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -130,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t55",
+     "x": 1415,
+     "y": 750,
+     "text": "RISK GOES DOWN",
+     "fontSize": 48,
+     "strokeColor": "#8ce99a",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 VULNERABILITY AND RISK",
+   "heading": "Five kinds of vulnerability",
+   "say": [
+    "Physical vulnerability includes weak houses.",
+    "Social vulnerability covers age, gender, caste and disability.",
+    "Economic vulnerability includes poverty and daily wage work.",
+    "Environmental vulnerability includes mangrove loss and deforestation.",
+    "Systemic or institutional vulnerability means weak governance, poor coordination and weak early warning."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "b56",
+     "x": 120,
+     "y": 280,
+     "width": 620,
+     "height": 118,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Physical",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a57",
+     "x": 760,
+     "y": 339,
+     "width": 120,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       120,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "b58",
+     "x": 900,
+     "y": 280,
+     "width": 920,
+     "height": 118,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Weak houses",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b59",
+     "x": 120,
+     "y": 428,
+     "width": 620,
+     "height": 118,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Social",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a60",
+     "x": 760,
+     "y": 487,
+     "width": 120,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       120,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "b61",
+     "x": 900,
+     "y": 428,
+     "width": 920,
+     "height": 118,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Age, gender, caste, disability",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b62",
+     "x": 120,
+     "y": 576,
+     "width": 620,
+     "height": 118,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Economic",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a63",
+     "x": 760,
+     "y": 635,
+     "width": 120,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       120,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "b64",
+     "x": 900,
+     "y": 576,
+     "width": 920,
+     "height": 118,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Poverty, daily wage",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b65",
+     "x": 120,
+     "y": 724,
+     "width": 620,
+     "height": 118,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Environmental",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a66",
+     "x": 760,
+     "y": 783,
+     "width": 120,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       120,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "b67",
+     "x": 900,
+     "y": 724,
+     "width": 920,
+     "height": 118,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Mangrove loss, deforestation",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b68",
+     "x": 120,
+     "y": 872,
+     "width": 620,
+     "height": 118,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Systemic / institutional",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a69",
+     "x": 760,
+     "y": 931,
+     "width": 120,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       120,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 4
+    },
+    {
+     "type": "rectangle",
+     "id": "b70",
+     "x": 900,
+     "y": 872,
+     "width": 920,
+     "height": 118,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Weak governance, coordination, warning",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 VULNERABILITY AND RISK",
+   "heading": "In a community",
+   "say": [
+    "In a community, kutcha housing, thin health infrastructure and weak early warning raise vulnerability.",
+    "High crop insurance coverage reduces it.",
+    "Religion is not a vulnerability factor.",
+    "A vulnerability profile covers people, housing, infrastructure, livelihoods, environment and institutions.",
+    "It does not cover popular tourist attractions."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "b71",
+     "x": 100,
+     "y": 280,
+     "width": 520,
+     "height": 90,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Kutcha housing",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b72",
+     "x": 100,
+     "y": 390,
+     "width": 520,
+     "height": 90,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Thin health infrastructure",
+      "fontSize": 32,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b73",
+     "x": 100,
+     "y": 500,
+     "width": 520,
+     "height": 90,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Weak early warning",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t74",
+     "x": 151,
+     "y": 610,
+     "text": "Raise vulnerability",
+     "fontSize": 40,
+     "strokeColor": "#ff8787",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "i75",
+     "icon": "fluent-emoji-flat:farmer",
+     "x": 850,
+     "y": 280,
+     "width": 220,
+     "height": 220,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "b76",
+     "x": 710,
+     "y": 520,
+     "width": 500,
+     "height": 110,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Crop insurance helps",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b77",
+     "x": 1340,
+     "y": 280,
+     "width": 460,
+     "height": 310,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "image",
+     "id": "i78",
+     "icon": "fluent-emoji-flat:folded-hands",
+     "x": 1470,
+     "y": 300,
+     "width": 200,
+     "height": 200,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t79",
+     "x": 1482,
+     "y": 530,
+     "text": "Religion",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "l80",
+     "x": 1450,
+     "y": 300,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       240,
+       200
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 10,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "l81",
+     "x": 1690,
+     "y": 300,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -240,
+       200
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 10,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t82",
+     "x": 706,
+     "y": 700,
+     "text": "Vulnerability profile",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "b83",
+     "x": 100,
+     "y": 780,
+     "width": 210,
+     "height": 100,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "People",
+      "fontSize": 24,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b84",
+     "x": 330,
+     "y": 780,
+     "width": 210,
+     "height": 100,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Housing",
+      "fontSize": 24,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b85",
+     "x": 560,
+     "y": 780,
+     "width": 210,
+     "height": 100,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Infrastructure",
+      "fontSize": 24,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b86",
+     "x": 790,
+     "y": 780,
+     "width": 210,
+     "height": 100,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Livelihoods",
+      "fontSize": 24,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b87",
+     "x": 1020,
+     "y": 780,
+     "width": 210,
+     "height": 100,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Environment",
+      "fontSize": 24,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b88",
+     "x": 1250,
+     "y": 780,
+     "width": 210,
+     "height": 100,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Institutions",
+      "fontSize": 24,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b89",
+     "x": 1500,
+     "y": 780,
+     "width": 340,
+     "height": 200,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "image",
+     "id": "i90",
+     "icon": "fluent-emoji-flat:camera",
+     "x": 1590,
+     "y": 800,
+     "width": 160,
+     "height": 160,
+     "step": 4
+    },
+    {
+     "type": "line",
+     "id": "l91",
+     "x": 1580,
+     "y": 800,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       180,
+       160
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 10,
+     "step": 4
+    },
+    {
+     "type": "line",
+     "id": "l92",
+     "x": 1760,
+     "y": 800,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -180,
+       160
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 10,
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "t93",
+     "x": 1563,
+     "y": 982,
+     "text": "Tourist spots",
+     "fontSize": 30,
+     "strokeColor": "#ff8787",
+     "step": 4
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 TYPES OF DISASTERS",
+   "heading": "Natural and biological",
+   "say": [
+    "Geological disasters include earthquakes, landslides, tsunamis and volcanoes.",
+    "Hydro-meteorological ones, from water and climate, include cyclones, floods, droughts, cloudbursts and heat waves.",
+    "Biological disasters include epidemics and pest attacks."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "b94",
+     "x": 100,
+     "y": 280,
+     "width": 540,
+     "height": 110,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Geological",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i95",
+     "icon": "fluent-emoji-flat:volcano",
+     "x": 260,
+     "y": 420,
+     "width": 220,
+     "height": 220,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t96",
+     "x": 255,
+     "y": 680,
+     "text": "Earthquakes",
+     "fontSize": 38,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t97",
+     "x": 266,
+     "y": 750,
+     "text": "Landslides",
+     "fontSize": 38,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t98",
+     "x": 286,
+     "y": 820,
+     "text": "Tsunamis",
+     "fontSize": 38,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t99",
+     "x": 276,
+     "y": 890,
+     "text": "Volcanoes",
+     "fontSize": 38,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "b100",
+     "x": 690,
+     "y": 280,
+     "width": 540,
+     "height": 110,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Hydro-meteorological",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i101",
+     "icon": "fluent-emoji-flat:cyclone",
+     "x": 850,
+     "y": 420,
+     "width": 220,
+     "height": 220,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t102",
+     "x": 876,
+     "y": 670,
+     "text": "Cyclones",
+     "fontSize": 38,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t103",
+     "x": 897,
+     "y": 740,
+     "text": "Floods",
+     "fontSize": 38,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t104",
+     "x": 876,
+     "y": 810,
+     "text": "Droughts",
+     "fontSize": 38,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t105",
+     "x": 845,
+     "y": 880,
+     "text": "Cloudbursts",
+     "fontSize": 38,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t106",
+     "x": 856,
+     "y": 950,
+     "text": "Heat waves",
+     "fontSize": 38,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "l111",
+     "x": 665,
+     "y": 300,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       700
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 2,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "b107",
+     "x": 1280,
+     "y": 280,
+     "width": 540,
+     "height": 110,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Biological",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i108",
+     "icon": "fluent-emoji-flat:microbe",
+     "x": 1440,
+     "y": 420,
+     "width": 220,
+     "height": 220,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t109",
+     "x": 1456,
+     "y": 680,
+     "text": "Epidemics",
+     "fontSize": 38,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t110",
+     "x": 1425,
+     "y": 750,
+     "text": "Pest attacks",
+     "fontSize": 38,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "l112",
+     "x": 1255,
+     "y": 300,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       700
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 2,
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 TYPES OF DISASTERS",
+   "heading": "Man-made disasters",
+   "say": [
+    "Man-made disasters include chemical or industrial events, accidents and societal events.",
+    "One example is the Bhopal gas leak of methyl isocyanate, on 2 and 3 December 1984.",
+    "Others are car accidents, stampedes and fires.",
+    "Stubble burning, felling of red sanders and over-irrigation are also listed."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "b113",
+     "x": 360,
+     "y": 270,
+     "width": 1200,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Chemical / industrial, accidents, societal",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i114",
+     "icon": "fluent-emoji-flat:factory",
+     "x": 150,
+     "y": 430,
+     "width": 260,
+     "height": 260,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "b115",
+     "x": 480,
+     "y": 440,
+     "width": 1340,
+     "height": 110,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Bhopal gas leak: methyl isocyanate",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t116",
+     "x": 926,
+     "y": 580,
+     "text": "2-3 December 1984",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "i117",
+     "icon": "fluent-emoji-flat:automobile",
+     "x": 150,
+     "y": 710,
+     "width": 180,
+     "height": 180,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t118",
+     "x": 126,
+     "y": 910,
+     "text": "Car accidents",
+     "fontSize": 32,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "i119",
+     "icon": "fluent-emoji-flat:fire",
+     "x": 470,
+     "y": 710,
+     "width": 180,
+     "height": 180,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t120",
+     "x": 516,
+     "y": 910,
+     "text": "Fires",
+     "fontSize": 32,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "b121",
+     "x": 750,
+     "y": 740,
+     "width": 300,
+     "height": 130,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Stampedes",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b122",
+     "x": 1140,
+     "y": 660,
+     "width": 680,
+     "height": 100,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Stubble burning",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b123",
+     "x": 1140,
+     "y": 780,
+     "width": 680,
+     "height": 100,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Red sanders felling",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b124",
+     "x": 1140,
+     "y": 900,
+     "width": 680,
+     "height": 100,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Over-irrigation",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 TYPES OF DISASTERS",
+   "heading": "Four broad emergency types",
+   "say": [
+    "There are four broad emergency types.",
+    "They are natural disasters, environmental emergencies, complex emergencies and pandemic emergencies.",
+    "A pandemic emergency is the sudden onset of a contagious disease.",
+    "It affects health, disrupts services and businesses, and has high economic and social cost."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "em",
+     "x": 710,
+     "y": 270,
+     "width": 500,
+     "height": 110,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "EMERGENCIES",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a125",
+     "x": 960,
+     "y": 390,
+     "width": 660,
+     "height": 90,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -660,
+       90
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "arrow",
+     "id": "a126",
+     "x": 960,
+     "y": 390,
+     "width": 220,
+     "height": 90,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -220,
+       90
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "arrow",
+     "id": "a127",
+     "x": 960,
+     "y": 390,
+     "width": 220,
+     "height": 90,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       220,
+       90
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "arrow",
+     "id": "a128",
+     "x": 960,
+     "y": 390,
+     "width": 660,
+     "height": 90,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       660,
+       90
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "b129",
+     "x": 100,
+     "y": 500,
+     "width": 400,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Natural",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b130",
+     "x": 540,
+     "y": 500,
+     "width": 400,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Environmental",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b131",
+     "x": 980,
+     "y": 500,
+     "width": 400,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Complex",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b132",
+     "x": 1420,
+     "y": 500,
+     "width": 400,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Pandemic",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i133",
+     "icon": "fluent-emoji-flat:microbe",
+     "x": 1520,
+     "y": 660,
+     "width": 200,
+     "height": 200,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t134",
+     "x": 586,
+     "y": 720,
+     "text": "Sudden onset of contagious disease",
+     "fontSize": 40,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "b135",
+     "x": 100,
+     "y": 880,
+     "width": 400,
+     "height": 120,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Health hit",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b136",
+     "x": 540,
+     "y": 880,
+     "width": 400,
+     "height": 120,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Services disrupted",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b137",
+     "x": 980,
+     "y": 880,
+     "width": 400,
+     "height": 120,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Business disrupted",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b138",
+     "x": 1420,
+     "y": 880,
+     "width": 400,
+     "height": 120,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "High cost",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 TYPES OF DISASTERS",
+   "heading": "How NDMA groups them",
+   "say": [
+    "The National Disaster Management Authority groups biological disasters with chemical, radiological and nuclear ones.",
+    "Together these are treated as human-made.",
+    "Urban floods, heat waves and tsunamis are natural hazards."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "b139",
+     "x": 100,
+     "y": 330,
+     "width": 230,
+     "height": 230,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "Chemical",
+      "fontSize": 30,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "b140",
+     "x": 350,
+     "y": 330,
+     "width": 230,
+     "height": 230,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "Biological",
+      "fontSize": 30,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "b141",
+     "x": 600,
+     "y": 330,
+     "width": 230,
+     "height": 230,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "Radiology",
+      "fontSize": 30,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "b142",
+     "x": 850,
+     "y": 330,
+     "width": 230,
+     "height": 230,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "Nuclear",
+      "fontSize": 30,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "l143",
+     "x": 110,
+     "y": 600,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       40
+      ],
+      [
+       960,
+       40
+      ],
+      [
+       960,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "b144",
+     "x": 290,
+     "y": 690,
+     "width": 600,
+     "height": 130,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "CBRN: HUMAN-MADE",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "l145",
+     "x": 1160,
+     "y": 300,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       700
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 2,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t146",
+     "x": 1338,
+     "y": 300,
+     "text": "NATURAL HAZARDS",
+     "fontSize": 44,
+     "strokeColor": "#8ce99a",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "b147",
+     "x": 1270,
+     "y": 400,
+     "width": 500,
+     "height": 130,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Urban floods",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b148",
+     "x": 1270,
+     "y": 580,
+     "width": 500,
+     "height": 130,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Heat waves",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b149",
+     "x": 1270,
+     "y": 760,
+     "width": 500,
+     "height": 130,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Tsunamis",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 INDIA",
+   "heading": "The toll of disasters",
+   "say": [
+    "Natural disasters cause most of their damage in developing countries.",
+    "In India, deaths from 1980 to 2010 numbered 1,43,039.",
+    "According to NDMA and NIDM, 27 of India's 36 States and Union Territories are disaster-prone."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "i150",
+     "icon": "fluent-emoji-flat:globe-showing-asia-australia",
+     "x": 220,
+     "y": 300,
+     "width": 260,
+     "height": 260,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "b151",
+     "x": 620,
+     "y": 350,
+     "width": 1140,
+     "height": 150,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Most damage: developing countries",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t152",
+     "x": 256,
+     "y": 640,
+     "text": "1,43,039",
+     "fontSize": 120,
+     "strokeColor": "#ff8787",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t153",
+     "x": 300,
+     "y": 800,
+     "text": "deaths, 1980 to 2010",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "b154",
+     "x": 1060,
+     "y": 600,
+     "width": 760,
+     "height": 70,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b155",
+     "x": 1060,
+     "y": 600,
+     "width": 570,
+     "height": 70,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "t156",
+     "x": 1198,
+     "y": 720,
+     "text": "27 of 36",
+     "fontSize": 110,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t157",
+     "x": 1121,
+     "y": 870,
+     "text": "States and UTs disaster-prone",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 INDIA",
+   "heading": "National Disaster Risk Index",
+   "say": [
+    "A draft National Disaster Risk Index was made by the Home Ministry with the UNDP.",
+    "It ranks Maharashtra as the most vulnerable.",
+    "Next come West Bengal, Uttar Pradesh, Madhya Pradesh and Rajasthan."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "b158",
+     "x": 460,
+     "y": 270,
+     "width": 1000,
+     "height": 120,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Draft index: Home Ministry + UNDP",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "l159",
+     "x": 120,
+     "y": 960,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1680,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "b160",
+     "x": 140,
+     "y": 500,
+     "width": 300,
+     "height": 450,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "1",
+      "fontSize": 72,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t161",
+     "x": 169,
+     "y": 440,
+     "text": "Maharashtra",
+     "fontSize": 40,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "b162",
+     "x": 480,
+     "y": 600,
+     "width": 300,
+     "height": 350,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "2",
+      "fontSize": 60,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b163",
+     "x": 810,
+     "y": 680,
+     "width": 300,
+     "height": 270,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "3",
+      "fontSize": 60,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b164",
+     "x": 1140,
+     "y": 760,
+     "width": 300,
+     "height": 190,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "4",
+      "fontSize": 60,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b165",
+     "x": 1470,
+     "y": 840,
+     "width": 300,
+     "height": 110,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "5",
+      "fontSize": 60,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t166",
+     "x": 533,
+     "y": 540,
+     "text": "West Bengal",
+     "fontSize": 32,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t167",
+     "x": 846,
+     "y": 620,
+     "text": "Uttar Pradesh",
+     "fontSize": 32,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t168",
+     "x": 1167,
+     "y": 700,
+     "text": "Madhya Pradesh",
+     "fontSize": 32,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t169",
+     "x": 1541,
+     "y": 780,
+     "text": "Rajasthan",
+     "fontSize": 32,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "BE PREPARED",
+   "subtitle": "Less vulnerability, more capacity",
+   "say": [
+    "Remember, a hazard is only a possibility of harm.",
+    "Vulnerability turns it into disaster, and capacity helps protect people."
+   ]
+  }
+ ]
+}
