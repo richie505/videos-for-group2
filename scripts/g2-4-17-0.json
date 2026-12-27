@@ -1,0 +1,1381 @@
+{
+ "id": "g2-4-17-0",
+ "topic": "Insolation and Heat Budget; Distribution of Temperature, Inversion",
+ "title": "Heating of the Atmosphere – Radiation, Conduction, Convection, Advection",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Geography",
+   "title": "HEATING THE AIR",
+   "subtitle": "How the atmosphere gets its warmth",
+   "highlight": [],
+   "say": [
+    "The Sun is our great source of energy.",
+    "So how does the air around us actually get warm?"
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 SUN AND EARTH",
+   "heading": "Warmest near the ground",
+   "say": [
+    "The troposphere is warmest near the ground.",
+    "This is not because the ground level is closest to the Sun.",
+    "The air does not make its own heat, and incoming sunlight is not its main heater.",
+    "The air is warmed mainly from below, by the Earth's surface."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "ground",
+     "x": 100,
+     "y": 900,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       300,
+       -20
+      ],
+      [
+       700,
+       5
+      ],
+      [
+       1200,
+       -15
+      ],
+      [
+       1720,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "g",
+     "x": 820,
+     "y": 950,
+     "text": "Earth's surface",
+     "fontSize": 44,
+     "strokeColor": "#8ce99a",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "low",
+     "x": 250,
+     "y": 720,
+     "width": 760,
+     "height": 120,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Warm air near ground",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "mid",
+     "x": 250,
+     "y": 520,
+     "width": 760,
+     "height": 120,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Cooler air higher up",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "high",
+     "x": 250,
+     "y": 320,
+     "width": 760,
+     "height": 120,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Coldest of the three",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "sun",
+     "icon": "fluent-emoji-flat:sun",
+     "x": 1580,
+     "y": 270,
+     "width": 220,
+     "height": 220,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "n1",
+     "x": 1160,
+     "y": 330,
+     "text": "Closer to Sun?",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "n1b",
+     "x": 1220,
+     "y": 400,
+     "text": "Not the reason",
+     "fontSize": 40,
+     "strokeColor": "#ff8787",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "n2",
+     "x": 1160,
+     "y": 520,
+     "text": "Own heat? No",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "n3",
+     "x": 1160,
+     "y": 590,
+     "text": "Mainly sunlight? No",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "up1",
+     "x": 1150,
+     "y": 875,
+     "width": 130,
+     "height": 90,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -130,
+       -90
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3,
+     "end": {
+      "id": "low"
+     }
+    },
+    {
+     "type": "text",
+     "id": "n4",
+     "x": 1190,
+     "y": 760,
+     "text": "Heated from below",
+     "fontSize": 52,
+     "strokeColor": "#ffa94d",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 SUN AND EARTH",
+   "heading": "The Sun sends short waves",
+   "say": [
+    "Energy from the Sun arrives as short-wave radiation.",
+    "It is mostly visible light and short-wave, or near, infra-red.",
+    "About half of this incoming energy, called insolation, is infra-red.",
+    "Direct heating by this incoming radiation is also called insolation heating."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "sun",
+     "icon": "fluent-emoji-flat:sun",
+     "x": 120,
+     "y": 300,
+     "width": 260,
+     "height": 260,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "earth",
+     "x": 1420,
+     "y": 640,
+     "width": 380,
+     "height": 340,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "Earth",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "ray",
+     "x": 420,
+     "y": 470,
+     "width": 1010,
+     "height": 290,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1010,
+       290
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 0,
+     "end": {
+      "id": "earth"
+     }
+    },
+    {
+     "type": "text",
+     "id": "sw",
+     "x": 640,
+     "y": 420,
+     "text": "Short-wave radiation",
+     "fontSize": 52,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "vis",
+     "x": 150,
+     "y": 720,
+     "width": 460,
+     "height": 120,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Visible light",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "nir",
+     "x": 660,
+     "y": 840,
+     "width": 520,
+     "height": 120,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Near infra-red",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "half",
+     "x": 1240,
+     "y": 270,
+     "width": 300,
+     "height": 240,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "label": {
+      "text": "About half",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "hl",
+     "x": 1570,
+     "y": 370,
+     "text": "is infra-red",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "dir",
+     "x": 420,
+     "y": 290,
+     "text": "Insolation = direct heating",
+     "fontSize": 48,
+     "strokeColor": "#ffa94d",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 SUN AND EARTH",
+   "heading": "The Earth sends long waves",
+   "say": [
+    "The warmed Earth gives off its own energy, called terrestrial radiation.",
+    "It is long-wave infra-red, and not ultraviolet.",
+    "Carbon dioxide and water vapour mainly absorb it.",
+    "These gases are concentrated in the lower atmosphere.",
+    "So terrestrial radiation is the main heater of the air."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "earth",
+     "x": 100,
+     "y": 880,
+     "width": 1100,
+     "height": 120,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Warm Earth",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "th",
+     "icon": "fluent-emoji-flat:thermometer",
+     "x": 1340,
+     "y": 840,
+     "width": 160,
+     "height": 160,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "co2",
+     "x": 180,
+     "y": 420,
+     "width": 420,
+     "height": 200,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "label": {
+      "text": "Carbon dioxide",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "wv",
+     "x": 700,
+     "y": 420,
+     "width": 420,
+     "height": 200,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "label": {
+      "text": "Water vapour",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "r1",
+     "x": 390,
+     "y": 875,
+     "width": 0,
+     "height": 245,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -245
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 0,
+     "start": {
+      "id": "earth"
+     },
+     "end": {
+      "id": "co2"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "r2",
+     "x": 910,
+     "y": 875,
+     "width": 0,
+     "height": 245,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -245
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 0,
+     "start": {
+      "id": "earth"
+     },
+     "end": {
+      "id": "wv"
+     }
+    },
+    {
+     "type": "text",
+     "id": "lw",
+     "x": 470,
+     "y": 720,
+     "text": "Long-wave IR",
+     "fontSize": 48,
+     "strokeColor": "#ff8787",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "uv",
+     "x": 1300,
+     "y": 720,
+     "text": "Not ultraviolet",
+     "fontSize": 48,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "abs",
+     "x": 540,
+     "y": 300,
+     "text": "Main absorbers",
+     "fontSize": 48,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "br",
+     "x": 1200,
+     "y": 400,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       40,
+       20
+      ],
+      [
+       40,
+       240
+      ],
+      [
+       0,
+       260
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "low",
+     "x": 1290,
+     "y": 500,
+     "text": "Lower atmosphere",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "main",
+     "x": 1290,
+     "y": 280,
+     "text": "MAIN HEATER",
+     "fontSize": 60,
+     "strokeColor": "#ffa94d",
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "main2",
+     "x": 1310,
+     "y": 360,
+     "text": "of the air",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 4
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 HOW HEAT MOVES",
+   "heading": "Conduction: heat by contact",
+   "say": [
+    "Now let us see how heat moves into and through the air.",
+    "In conduction, warm ground heats the air that touches it.",
+    "So conduction warms the lower layers of air.",
+    "A metal cup is a good conductor of heat.",
+    "That is why tea cools fastest in a metal cup."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "ground",
+     "x": 100,
+     "y": 860,
+     "width": 1000,
+     "height": 130,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Warm ground",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "air",
+     "x": 100,
+     "y": 660,
+     "width": 1000,
+     "height": 110,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Air touching the ground",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "c1",
+     "x": 300,
+     "y": 855,
+     "width": 0,
+     "height": 80,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -80
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "ground"
+     },
+     "end": {
+      "id": "air"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "c2",
+     "x": 600,
+     "y": 855,
+     "width": 0,
+     "height": 80,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -80
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "ground"
+     },
+     "end": {
+      "id": "air"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "c3",
+     "x": 900,
+     "y": 855,
+     "width": 0,
+     "height": 80,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -80
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "ground"
+     },
+     "end": {
+      "id": "air"
+     }
+    },
+    {
+     "type": "text",
+     "id": "ll",
+     "x": 370,
+     "y": 570,
+     "text": "Lower layers warm",
+     "fontSize": 52,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "div",
+     "x": 1180,
+     "y": 280,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       720
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "image",
+     "id": "cup",
+     "icon": "fluent-emoji-flat:teacup-without-handle",
+     "x": 1360,
+     "y": 520,
+     "width": 260,
+     "height": 260,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "mc",
+     "x": 1310,
+     "y": 340,
+     "text": "Metal cup",
+     "fontSize": 56,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "gc",
+     "x": 1320,
+     "y": 430,
+     "text": "good conductor",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "tea",
+     "x": 1300,
+     "y": 860,
+     "text": "Tea cools fastest",
+     "fontSize": 52,
+     "strokeColor": "#ff8787",
+     "step": 4
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 HOW HEAT MOVES",
+   "heading": "Convection: up and down",
+   "say": [
+    "Convection is the vertical transfer of heat.",
+    "Warm air rises upwards.",
+    "Cool air sinks downwards.",
+    "This happens in the troposphere, the lowest layer of the atmosphere."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "gnd",
+     "x": 150,
+     "y": 940,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       550,
+       -15
+      ],
+      [
+       1050,
+       5
+      ],
+      [
+       1610,
+       -10
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "vt",
+     "x": 760,
+     "y": 270,
+     "text": "Vertical transfer",
+     "fontSize": 56,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "warm",
+     "x": 300,
+     "y": 720,
+     "width": 420,
+     "height": 170,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "label": {
+      "text": "Warm air",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "top",
+     "x": 300,
+     "y": 360,
+     "width": 420,
+     "height": 170,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "transparent",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "label": {
+      "text": "Rises",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "up",
+     "x": 510,
+     "y": 715,
+     "width": 0,
+     "height": 175,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -175
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "warm"
+     },
+     "end": {
+      "id": "top"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "cool",
+     "x": 1200,
+     "y": 360,
+     "width": 420,
+     "height": 170,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "label": {
+      "text": "Cool air",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "bot",
+     "x": 1200,
+     "y": 720,
+     "width": 420,
+     "height": 170,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "transparent",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "label": {
+      "text": "Sinks",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "dn",
+     "x": 1410,
+     "y": 535,
+     "width": 0,
+     "height": 180,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       180
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "cool"
+     },
+     "end": {
+      "id": "bot"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "across",
+     "x": 730,
+     "y": 445,
+     "width": 460,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       460,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "top"
+     },
+     "end": {
+      "id": "cool"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "back",
+     "x": 1190,
+     "y": 805,
+     "width": 460,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -460,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "bot"
+     },
+     "end": {
+      "id": "warm"
+     }
+    },
+    {
+     "type": "text",
+     "id": "tr",
+     "x": 790,
+     "y": 600,
+     "text": "Troposphere",
+     "fontSize": 56,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 HOW HEAT MOVES",
+   "heading": "Advection: carried sideways",
+   "say": [
+    "Advection is the horizontal transfer of heat by wind.",
+    "The Loo is an example of advection.",
+    "Remember, convection moves heat vertically, while advection moves it sideways."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "wind",
+     "icon": "fluent-emoji-flat:wind-face",
+     "x": 120,
+     "y": 420,
+     "width": 260,
+     "height": 260,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "a",
+     "x": 460,
+     "y": 480,
+     "width": 420,
+     "height": 160,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Warm place",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b",
+     "x": 1360,
+     "y": 480,
+     "width": 420,
+     "height": 160,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Another place",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "w",
+     "x": 890,
+     "y": 560,
+     "width": 460,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       460,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 0,
+     "start": {
+      "id": "a"
+     },
+     "end": {
+      "id": "b"
+     }
+    },
+    {
+     "type": "text",
+     "id": "hz",
+     "x": 940,
+     "y": 430,
+     "text": "Carried by wind",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "loo",
+     "x": 960,
+     "y": 660,
+     "text": "The Loo",
+     "fontSize": 64,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "g",
+     "x": 100,
+     "y": 780,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1720,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "cv",
+     "x": 260,
+     "y": 850,
+     "text": "Convection: vertical",
+     "fontSize": 48,
+     "strokeColor": "#ff8787",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "av",
+     "x": 1060,
+     "y": 850,
+     "text": "Advection: horizontal",
+     "fontSize": 48,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 PUTTING IT TOGETHER",
+   "heading": "Five ways, one picture",
+   "say": [
+    "Insolation is direct heating by short-wave radiation from the Sun.",
+    "Conduction heats the lower air that touches the warm ground.",
+    "Convection moves heat vertically, and advection carries it horizontally.",
+    "Terrestrial long-wave radiation is the main heater of the air."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "sun",
+     "icon": "fluent-emoji-flat:sun",
+     "x": 110,
+     "y": 270,
+     "width": 180,
+     "height": 180,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "ins",
+     "x": 360,
+     "y": 300,
+     "width": 620,
+     "height": 120,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Insolation: direct",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "con",
+     "x": 360,
+     "y": 500,
+     "width": 620,
+     "height": 120,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Conduction: contact",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "cnv",
+     "x": 1140,
+     "y": 300,
+     "width": 640,
+     "height": 120,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Convection: vertical",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "adv",
+     "x": 1140,
+     "y": 500,
+     "width": 640,
+     "height": 120,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Advection: horizontal",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "terr",
+     "x": 360,
+     "y": 760,
+     "width": 1420,
+     "height": 170,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Terrestrial radiation: main heater",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "globe",
+     "icon": "fluent-emoji-flat:globe-showing-asia-australia",
+     "x": 110,
+     "y": 760,
+     "width": 180,
+     "height": 180,
+     "step": 3
+    },
+    {
+     "type": "line",
+     "id": "sep",
+     "x": 360,
+     "y": 690,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1420,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "FROM BELOW",
+   "subtitle": "The ground warms the air",
+   "say": [
+    "The Sun supplies the energy, but the Earth's surface passes most of the warmth to the air.",
+    "So next time you feel warm air, think of the ground beneath your feet."
+   ]
+  }
+ ]
+}
