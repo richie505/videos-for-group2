@@ -1,0 +1,1283 @@
+{
+ "id": "g2-2-129-10",
+ "topic": "Issues and Challenges in Indian Federalism – Governor's Role, Gst Council, Central Agencies, All India Services",
+ "title": "Emergency and Federal Relations – Articles 250, 353, 354",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Indian Polity",
+   "title": "EMERGENCY AND THE STATES",
+   "subtitle": "Articles 250, 353 and 354",
+   "highlight": [],
+   "say": [
+    "What changes for a State when a National Emergency is declared?"
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 THREE SPHERES",
+   "heading": "One Emergency, three spheres",
+   "say": [
+    "Picture a State government working on an ordinary day.",
+    "Then a National Emergency is proclaimed.",
+    "Its relations with the Union change in three spheres.",
+    "These are the legislative, executive and financial spheres."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "house",
+     "icon": "fluent-emoji-flat:classical-building",
+     "x": 260,
+     "y": 330,
+     "width": 230,
+     "height": 230,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "state",
+     "x": 180,
+     "y": 600,
+     "width": 400,
+     "height": 130,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "State government",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "day",
+     "x": 234,
+     "y": 780,
+     "text": "An ordinary day",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "warn",
+     "icon": "fluent-emoji-flat:warning",
+     "x": 845,
+     "y": 300,
+     "width": 220,
+     "height": 220,
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "em",
+     "x": 730,
+     "y": 570,
+     "width": 450,
+     "height": 190,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "label": {
+      "text": "National\nEmergency",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a0",
+     "x": 600,
+     "y": 665,
+     "width": 110,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       110,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 1,
+     "start": {
+      "id": "state"
+     },
+     "end": {
+      "id": "em"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 1175,
+     "y": 625,
+     "width": 195,
+     "height": 210,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       195,
+       -210
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 2,
+     "start": {
+      "id": "em"
+     },
+     "end": {
+      "id": "l"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1195,
+     "y": 665,
+     "width": 170,
+     "height": 5,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       170,
+       -5
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 2,
+     "start": {
+      "id": "em"
+     },
+     "end": {
+      "id": "x"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a3",
+     "x": 1175,
+     "y": 710,
+     "width": 195,
+     "height": 190,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       195,
+       190
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 2,
+     "start": {
+      "id": "em"
+     },
+     "end": {
+      "id": "f"
+     }
+    },
+    {
+     "type": "text",
+     "id": "three",
+     "x": 787,
+     "y": 860,
+     "text": "Three spheres",
+     "fontSize": 48,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "l",
+     "x": 1380,
+     "y": 330,
+     "width": 420,
+     "height": 150,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Legislative",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "x",
+     "x": 1380,
+     "y": 580,
+     "width": 420,
+     "height": 150,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Executive",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "f",
+     "x": 1380,
+     "y": 830,
+     "width": 420,
+     "height": 150,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Financial",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 LAW MAKING",
+   "heading": "Legislative sphere: Article 250",
+   "say": [
+    "In the legislative sphere, the rule is Article 250.",
+    "Parliament can now make laws on subjects in the State List."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "art",
+     "x": 760,
+     "y": 270,
+     "width": 400,
+     "height": 110,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Article 250",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "roof",
+     "x": 160,
+     "y": 560,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       260,
+       -130
+      ],
+      [
+       520,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "p0",
+     "x": 220,
+     "y": 580,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       250
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 12,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "p1",
+     "x": 350,
+     "y": 580,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       250
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 12,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "p2",
+     "x": 480,
+     "y": 580,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       250
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 12,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "p3",
+     "x": 610,
+     "y": 580,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       250
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 12,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "base",
+     "x": 160,
+     "y": 850,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       520,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 5,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "parl",
+     "x": 280,
+     "y": 890,
+     "text": "Parliament",
+     "fontSize": 52,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "list",
+     "x": 1220,
+     "y": 440,
+     "width": 580,
+     "height": 480,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "lt",
+     "x": 1340,
+     "y": 475,
+     "text": "STATE LIST",
+     "fontSize": 52,
+     "strokeColor": "#8ce99a",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "r0",
+     "x": 1300,
+     "y": 580,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       420,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 2,
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "law",
+     "x": 720,
+     "y": 680,
+     "width": 470,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       470,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "lw",
+     "x": 831,
+     "y": 600,
+     "text": "makes laws",
+     "fontSize": 46,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "scr",
+     "icon": "fluent-emoji-flat:scroll",
+     "x": 1400,
+     "y": 640,
+     "width": 220,
+     "height": 220,
+     "step": 1
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 LAW MAKING",
+   "heading": "How long do these laws last?",
+   "say": [
+    "But these laws do not last for ever.",
+    "They end six months after the Emergency is over."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "road",
+     "x": 140,
+     "y": 640,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1640,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 6,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "d1",
+     "x": 180,
+     "y": 610,
+     "width": 60,
+     "height": 60,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t1",
+     "x": 144,
+     "y": 710,
+     "text": "Emergency begins",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "band",
+     "x": 250,
+     "y": 450,
+     "width": 780,
+     "height": 120,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Emergency in force",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "law",
+     "icon": "fluent-emoji-flat:scroll",
+     "x": 560,
+     "y": 270,
+     "width": 160,
+     "height": 160,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "d2",
+     "x": 1040,
+     "y": 610,
+     "width": 60,
+     "height": 60,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t2",
+     "x": 934,
+     "y": 710,
+     "text": "Emergency ends",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "six",
+     "x": 1110,
+     "y": 450,
+     "width": 540,
+     "height": 120,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "6 more months",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "d3",
+     "x": 1660,
+     "y": 610,
+     "width": 60,
+     "height": 60,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t3",
+     "x": 1525,
+     "y": 710,
+     "text": "Laws end",
+     "fontSize": 44,
+     "strokeColor": "#8ce99a",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "hg",
+     "icon": "fluent-emoji-flat:hourglass-done",
+     "x": 1290,
+     "y": 270,
+     "width": 160,
+     "height": 160,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "note",
+     "x": 488,
+     "y": 860,
+     "text": "Parliament's State List laws then stop",
+     "fontSize": 46,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 EXECUTIVE",
+   "heading": "Executive sphere: Article 353",
+   "say": [
+    "In the executive sphere, turn to Article 353.",
+    "The Union may now direct a State on any matter.",
+    "But the State government is not suspended.",
+    "It stays in place while the directions come in."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "art",
+     "x": 760,
+     "y": 270,
+     "width": 400,
+     "height": 110,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Article 353",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "u",
+     "icon": "fluent-emoji-flat:classical-building",
+     "x": 260,
+     "y": 430,
+     "width": 240,
+     "height": 240,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "un",
+     "x": 180,
+     "y": 720,
+     "width": 400,
+     "height": 130,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Union",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "dir",
+     "x": 640,
+     "y": 785,
+     "width": 650,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       650,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 1,
+     "start": {
+      "id": "un"
+     },
+     "end": {
+      "id": "st"
+     }
+    },
+    {
+     "type": "text",
+     "id": "dl",
+     "x": 836,
+     "y": 690,
+     "text": "directions",
+     "fontSize": 46,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "am",
+     "x": 806,
+     "y": 830,
+     "text": "on any matter",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "o",
+     "icon": "fluent-emoji-flat:office-building",
+     "x": 1440,
+     "y": 430,
+     "width": 240,
+     "height": 240,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "st",
+     "x": 1340,
+     "y": 720,
+     "width": 420,
+     "height": 130,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "State",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "ns",
+     "x": 1270,
+     "y": 880,
+     "width": 560,
+     "height": 110,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Not suspended",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "ok",
+     "icon": "fluent-emoji-flat:check-mark-button",
+     "x": 1710,
+     "y": 470,
+     "width": 120,
+     "height": 120,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "stay",
+     "x": 239,
+     "y": 915,
+     "text": "State government stays",
+     "fontSize": 44,
+     "strokeColor": "#8ce99a",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 MONEY",
+   "heading": "Financial sphere: Article 354",
+   "say": [
+    "In the financial sphere, the key is Article 354.",
+    "The President may cut money transfers, or even cancel them.",
+    "This can last till the end of that financial year."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "art",
+     "x": 760,
+     "y": 270,
+     "width": 400,
+     "height": 110,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Article 354",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "bag",
+     "icon": "fluent-emoji-flat:money-bag",
+     "x": 200,
+     "y": 480,
+     "width": 240,
+     "height": 240,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "pool",
+     "x": 130,
+     "y": 760,
+     "width": 380,
+     "height": 130,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Transfers",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "pres",
+     "x": 760,
+     "y": 470,
+     "width": 400,
+     "height": 120,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "President",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "flow",
+     "x": 540,
+     "y": 825,
+     "width": 800,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       800,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 4,
+     "step": 1,
+     "start": {
+      "id": "pool"
+     },
+     "end": {
+      "id": "st"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "st",
+     "x": 1370,
+     "y": 760,
+     "width": 400,
+     "height": 130,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "States",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "p",
+     "x": 960,
+     "y": 610,
+     "width": 0,
+     "height": 80,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       80
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "sc",
+     "icon": "fluent-emoji-flat:scissors",
+     "x": 900,
+     "y": 700,
+     "width": 110,
+     "height": 110,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "cc",
+     "x": 799,
+     "y": 870,
+     "text": "cut or cancel",
+     "fontSize": 46,
+     "strokeColor": "#ff8787",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "cal",
+     "icon": "fluent-emoji-flat:calendar",
+     "x": 1450,
+     "y": 420,
+     "width": 220,
+     "height": 220,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "till",
+     "x": 525,
+     "y": 955,
+     "text": "Till the end of that financial year",
+     "fontSize": 46,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 MONEY",
+   "heading": "The three side by side",
+   "say": [
+    "Now put the three side by side.",
+    "Article 250 lets Parliament legislate on the State List.",
+    "Article 353 lets the Union direct a State on any matter.",
+    "Article 354 lets the President cut or cancel transfers."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "ah",
+     "x": 100,
+     "y": 300,
+     "width": 520,
+     "height": 120,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Article 250",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "ai",
+     "icon": "fluent-emoji-flat:scroll",
+     "x": 270,
+     "y": 460,
+     "width": 180,
+     "height": 180,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "bh",
+     "x": 700,
+     "y": 300,
+     "width": 520,
+     "height": 120,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Article 353",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "bi",
+     "icon": "fluent-emoji-flat:classical-building",
+     "x": 870,
+     "y": 460,
+     "width": 180,
+     "height": 180,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "ch",
+     "x": 1300,
+     "y": 300,
+     "width": 520,
+     "height": 120,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Article 354",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "ci",
+     "icon": "fluent-emoji-flat:money-bag",
+     "x": 1470,
+     "y": 460,
+     "width": 180,
+     "height": 180,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "ab",
+     "x": 100,
+     "y": 680,
+     "width": 520,
+     "height": 300,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Parliament\nlegislates on\nthe State List",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "bb",
+     "x": 700,
+     "y": 680,
+     "width": 520,
+     "height": 300,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Union may\ndirect a State\non any matter",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "cb",
+     "x": 1300,
+     "y": 680,
+     "width": 520,
+     "height": 300,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "President may\ncut or cancel\ntransfers",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "THREE LEVERS",
+   "subtitle": "Laws, directions and money",
+   "say": [
+    "In an Emergency, the Union gains reach over laws, directions and money.",
+    "Yet the State government is not suspended."
+   ]
+  }
+ ]
+}
