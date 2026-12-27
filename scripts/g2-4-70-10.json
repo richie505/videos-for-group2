@@ -1,0 +1,783 @@
+{
+ "id": "g2-4-70-10",
+ "topic": "Human Development – Concept, Hdi Components and India's Position",
+ "title": "Social Composition, Health, Welfare and Vision Targets",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Human Development",
+   "title": "HEALTH AND WELFARE",
+   "subtitle": "Two Andhra Pradesh schemes to remember",
+   "highlight": [
+    "Andhra Pradesh"
+   ],
+   "say": [
+    "A child's school fees and a family's hospital bill.",
+    "Two Andhra Pradesh schemes speak to these two worries."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 TALLIKI VANDANAM",
+   "heading": "A new name for Amma Vodi",
+   "say": [
+    "The first scheme is Talliki Vandanam.",
+    "It is the successor to the earlier Amma Vodi scheme.",
+    "The money is paid to the mother of the child."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "old",
+     "x": 1260,
+     "y": 420,
+     "width": 520,
+     "height": 220,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Amma Vodi",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "new",
+     "x": 140,
+     "y": 420,
+     "width": 660,
+     "height": 220,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Talliki Vandanam",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "sch",
+     "icon": "fluent-emoji-flat:school",
+     "x": 200,
+     "y": 700,
+     "width": 220,
+     "height": 220,
+     "step": 0
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 810,
+     "y": 530,
+     "width": 440,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       440,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "new"
+     },
+     "end": {
+      "id": "old"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t1",
+     "x": 910,
+     "y": 450,
+     "text": "successor to",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t2",
+     "x": 1350,
+     "y": 680,
+     "text": "earlier scheme",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "bag",
+     "icon": "fluent-emoji-flat:money-bag",
+     "x": 600,
+     "y": 790,
+     "width": 180,
+     "height": 180,
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "mom",
+     "x": 1340,
+     "y": 780,
+     "width": 420,
+     "height": 170,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Mother",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t3",
+     "x": 820,
+     "y": 800,
+     "text": "paid to the mother",
+     "fontSize": 44,
+     "strokeColor": "#8ce99a",
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 820,
+     "y": 880,
+     "width": 510,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       510,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 2,
+     "end": {
+      "id": "mom"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 TALLIKI VANDANAM",
+   "heading": "How much reaches the mother",
+   "say": [
+    "The amount is fifteen thousand rupees per child, every year.",
+    "In July 2026, thirteen thousand rupees was credited to the mother.",
+    "This came after a deduction of two thousand rupees."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "full",
+     "x": 460,
+     "y": 280,
+     "width": 1000,
+     "height": 160,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "₹15,000 per child, per year",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "cash",
+     "icon": "fluent-emoji-flat:money-with-wings",
+     "x": 150,
+     "y": 270,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 700,
+     "y": 450,
+     "width": 220,
+     "height": 190,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -220,
+       190
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "full"
+     },
+     "end": {
+      "id": "cred"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "cred",
+     "x": 140,
+     "y": 660,
+     "width": 740,
+     "height": 220,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "₹13,000 credited",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "d1",
+     "x": 340,
+     "y": 920,
+     "text": "July 2026",
+     "fontSize": 48,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1220,
+     "y": 450,
+     "width": 220,
+     "height": 190,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       220,
+       190
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "full"
+     },
+     "end": {
+      "id": "ded"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "ded",
+     "x": 1100,
+     "y": 660,
+     "width": 640,
+     "height": 220,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "₹2,000 deducted",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 TALLIKI VANDANAM",
+   "heading": "Who is covered",
+   "say": [
+    "The scheme covers students from Class one to Class twelve.",
+    "Government, aided and private schools are all included.",
+    "The student needs seventy five percent attendance."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "road",
+     "x": 160,
+     "y": 440,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1600,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 5,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "c1",
+     "x": 160,
+     "y": 300,
+     "width": 300,
+     "height": 120,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Class 1",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "c12",
+     "x": 1460,
+     "y": 300,
+     "width": 300,
+     "height": 120,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Class 12",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t0",
+     "x": 780,
+     "y": 340,
+     "text": "every class between",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "g",
+     "x": 160,
+     "y": 520,
+     "width": 480,
+     "height": 170,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Government",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "ai",
+     "x": 720,
+     "y": 520,
+     "width": 480,
+     "height": 170,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Aided",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "p",
+     "x": 1280,
+     "y": 520,
+     "width": 480,
+     "height": 170,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Private",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "bp",
+     "icon": "fluent-emoji-flat:backpack",
+     "x": 430,
+     "y": 780,
+     "width": 200,
+     "height": 200,
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "att",
+     "x": 720,
+     "y": 760,
+     "width": 640,
+     "height": 220,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "75% attendance",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "cal",
+     "icon": "fluent-emoji-flat:calendar",
+     "x": 1460,
+     "y": 780,
+     "width": 190,
+     "height": 190,
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 VAIDYA SEVA",
+   "heading": "Aarogyasri, now renamed",
+   "say": [
+    "The second scheme is Doctor N T R Vaidya Seva.",
+    "It was formerly known as Aarogyasri.",
+    "It offers cashless care, so families do not pay cash for covered treatment."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "new",
+     "x": 140,
+     "y": 320,
+     "width": 760,
+     "height": 220,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Dr. NTR Vaidya Seva",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "hos",
+     "icon": "fluent-emoji-flat:hospital",
+     "x": 390,
+     "y": 620,
+     "width": 260,
+     "height": 260,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "old",
+     "x": 1260,
+     "y": 320,
+     "width": 520,
+     "height": 220,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Aarogyasri",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 910,
+     "y": 430,
+     "width": 340,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       340,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "new"
+     },
+     "end": {
+      "id": "old"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t1",
+     "x": 1430,
+     "y": 580,
+     "text": "formerly",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "cl",
+     "x": 900,
+     "y": 760,
+     "width": 700,
+     "height": 200,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Cashless care",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "st",
+     "icon": "fluent-emoji-flat:stethoscope",
+     "x": 1640,
+     "y": 770,
+     "width": 180,
+     "height": 180,
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 VAIDYA SEVA",
+   "heading": "The scale of cover",
+   "say": [
+    "The cover reaches one point four three crore families.",
+    "It includes three thousand two hundred and fifty seven medical procedures."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "fam",
+     "x": 160,
+     "y": 330,
+     "width": 720,
+     "height": 480,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "1.43 crore",
+      "fontSize": 72,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "f",
+     "x": 390,
+     "y": 850,
+     "text": "families",
+     "fontSize": 56,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "pro",
+     "x": 1040,
+     "y": 330,
+     "width": 720,
+     "height": 480,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "3,257",
+      "fontSize": 72,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "p",
+     "x": 1250,
+     "y": 850,
+     "text": "procedures",
+     "fontSize": 56,
+     "strokeColor": "#8ce99a",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "v",
+     "x": 960,
+     "y": 320,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       640
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 2,
+     "step": 1
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "LEARN, HEAL",
+   "subtitle": "One for school, one for health",
+   "say": [
+    "Remember Talliki Vandanam for schooling and Vaidya Seva for treatment.",
+    "Recall each old name too: Amma Vodi and Aarogyasri.",
+    "Which family near you might these two schemes help?"
+   ]
+  }
+ ]
+}
