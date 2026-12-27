@@ -1,0 +1,695 @@
+{
+ "id": "g2-4-76-2",
+ "topic": "India - Occupational Structure: Main and Marginal Workers, Wpr, Cultivators and Agricultural Labourers",
+ "title": "Census Worker Categories and Definitions",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Indian Economy",
+   "title": "WHO COUNTS AS A WORKER?",
+   "subtitle": "Census worker categories",
+   "highlight": [],
+   "say": [
+    "A farmer, a weaver, a shopkeeper and a student all live in India.",
+    "How does the Census sort them as workers or non-workers?"
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 DAYS WORKED",
+   "heading": "Main or marginal",
+   "say": [
+    "The first test is the number of days worked in the reference year.",
+    "A main worker worked 183 days or more, that is six months.",
+    "A marginal worker worked less than 183 days."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:calendar",
+     "x": 830,
+     "y": 270,
+     "width": 260,
+     "height": 260,
+     "step": 0,
+     "id": "e1"
+    },
+    {
+     "type": "text",
+     "x": 667,
+     "y": 560,
+     "text": "183 days (6 months)",
+     "fontSize": 56,
+     "strokeColor": "#ffd43b",
+     "step": 0,
+     "id": "e2"
+    },
+    {
+     "type": "line",
+     "x": 200,
+     "y": 700,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1520,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 6,
+     "step": 0,
+     "id": "e3"
+    },
+    {
+     "type": "line",
+     "x": 960,
+     "y": 660,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       80
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 6,
+     "step": 0,
+     "id": "e4"
+    },
+    {
+     "type": "text",
+     "x": 924,
+     "y": 750,
+     "text": "183",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 0,
+     "id": "e5"
+    },
+    {
+     "type": "rectangle",
+     "x": 1100,
+     "y": 830,
+     "width": 680,
+     "height": 150,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Main worker: 183+ days",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e6"
+    },
+    {
+     "type": "arrow",
+     "x": 1020,
+     "y": 700,
+     "width": 680,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       680,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 1,
+     "id": "e7"
+    },
+    {
+     "type": "rectangle",
+     "x": 140,
+     "y": 830,
+     "width": 680,
+     "height": 150,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Marginal: under 183 days",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e8"
+    },
+    {
+     "type": "arrow",
+     "x": 900,
+     "y": 700,
+     "width": 680,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -680,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "id": "e9"
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 ON THE LAND",
+   "heading": "Cultivator and labourer",
+   "say": [
+    "A cultivator works on the land as a farmer.",
+    "The land may be owned by the cultivator or taken on lease.",
+    "An agricultural labourer also works in farming.",
+    "But the work is on another person's land, for wages."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:farmer",
+     "x": 330,
+     "y": 280,
+     "width": 240,
+     "height": 240,
+     "step": 0,
+     "id": "e1"
+    },
+    {
+     "type": "rectangle",
+     "x": 130,
+     "y": 560,
+     "width": 720,
+     "height": 170,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Cultivator",
+      "fontSize": 60,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e2"
+    },
+    {
+     "type": "text",
+     "x": 252,
+     "y": 760,
+     "text": "own or leased land",
+     "fontSize": 48,
+     "strokeColor": "#8ce99a",
+     "step": 1,
+     "id": "e3"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:sheaf-of-rice",
+     "x": 380,
+     "y": 840,
+     "width": 160,
+     "height": 160,
+     "step": 1,
+     "id": "e4"
+    },
+    {
+     "type": "line",
+     "x": 960,
+     "y": 280,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       710
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 2,
+     "id": "e5"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:man-farmer",
+     "x": 1350,
+     "y": 280,
+     "width": 240,
+     "height": 240,
+     "step": 2,
+     "id": "e6"
+    },
+    {
+     "type": "rectangle",
+     "x": 1070,
+     "y": 560,
+     "width": 720,
+     "height": 170,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Agricultural labourer",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e7"
+    },
+    {
+     "type": "text",
+     "x": 1245,
+     "y": 760,
+     "text": "another's land",
+     "fontSize": 48,
+     "strokeColor": "#ffa94d",
+     "step": 3,
+     "id": "e8"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:coin",
+     "x": 1350,
+     "y": 840,
+     "width": 160,
+     "height": 160,
+     "step": 3,
+     "id": "e9"
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 OTHER WORKERS",
+   "heading": "Home and beyond",
+   "say": [
+    "Household industry means production carried out within the household.",
+    "Handloom work is a good example.",
+    "Other workers include people in factories, trade and transport.",
+    "Services and government jobs also fall in this group."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "x": 150,
+     "y": 560,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       350,
+       -260
+      ],
+      [
+       700,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 6,
+     "step": 0,
+     "id": "e1"
+    },
+    {
+     "type": "rectangle",
+     "x": 220,
+     "y": 560,
+     "width": 560,
+     "height": 400,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "id": "e2"
+    },
+    {
+     "type": "text",
+     "x": 282,
+     "y": 590,
+     "text": "Household industry",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 0,
+     "id": "e3"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:thread",
+     "x": 290,
+     "y": 700,
+     "width": 190,
+     "height": 190,
+     "step": 1,
+     "id": "e4"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:yarn",
+     "x": 520,
+     "y": 700,
+     "width": 190,
+     "height": 190,
+     "step": 1,
+     "id": "e5"
+    },
+    {
+     "type": "text",
+     "x": 357,
+     "y": 900,
+     "text": "e.g. handloom",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 1,
+     "id": "e6"
+    },
+    {
+     "type": "text",
+     "x": 1200,
+     "y": 270,
+     "text": "Other workers",
+     "fontSize": 56,
+     "strokeColor": "#ffd43b",
+     "step": 2,
+     "id": "e7"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:factory",
+     "x": 1020,
+     "y": 370,
+     "width": 190,
+     "height": 190,
+     "step": 2,
+     "id": "e8"
+    },
+    {
+     "type": "text",
+     "x": 1046,
+     "y": 580,
+     "text": "Factory",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 2,
+     "id": "e9"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:shopping-cart",
+     "x": 1300,
+     "y": 370,
+     "width": 190,
+     "height": 190,
+     "step": 2,
+     "id": "e10"
+    },
+    {
+     "type": "text",
+     "x": 1346,
+     "y": 580,
+     "text": "Trade",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 2,
+     "id": "e11"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:bus",
+     "x": 1580,
+     "y": 370,
+     "width": 190,
+     "height": 190,
+     "step": 2,
+     "id": "e12"
+    },
+    {
+     "type": "text",
+     "x": 1586,
+     "y": 580,
+     "text": "Transport",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 2,
+     "id": "e13"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:briefcase",
+     "x": 1140,
+     "y": 680,
+     "width": 190,
+     "height": 190,
+     "step": 3,
+     "id": "e14"
+    },
+    {
+     "type": "text",
+     "x": 1156,
+     "y": 890,
+     "text": "Services",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 3,
+     "id": "e15"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:classical-building",
+     "x": 1490,
+     "y": 680,
+     "width": 190,
+     "height": 190,
+     "step": 3,
+     "id": "e16"
+    },
+    {
+     "type": "text",
+     "x": 1486,
+     "y": 890,
+     "text": "Government",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 3,
+     "id": "e17"
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 NON-WORKERS",
+   "heading": "Who is left out",
+   "say": [
+    "Some people are counted as non-workers, such as students.",
+    "So are those engaged in household duties.",
+    "Dependants and pensioners are also in this group.",
+    "Rentiers, beggars and others complete the list."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "x": 766,
+     "y": 260,
+     "text": "Non-workers",
+     "fontSize": 64,
+     "strokeColor": "#ff8787",
+     "step": 0,
+     "id": "e1"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:student",
+     "x": 200,
+     "y": 380,
+     "width": 200,
+     "height": 200,
+     "step": 0,
+     "id": "e2"
+    },
+    {
+     "type": "text",
+     "x": 212,
+     "y": 610,
+     "text": "Students",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 0,
+     "id": "e3"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:broom",
+     "x": 620,
+     "y": 380,
+     "width": 200,
+     "height": 200,
+     "step": 1,
+     "id": "e4"
+    },
+    {
+     "type": "text",
+     "x": 544,
+     "y": 610,
+     "text": "Household duties",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 1,
+     "id": "e5"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:baby",
+     "x": 1060,
+     "y": 380,
+     "width": 200,
+     "height": 200,
+     "step": 2,
+     "id": "e6"
+    },
+    {
+     "type": "text",
+     "x": 1050,
+     "y": 610,
+     "text": "Dependants",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 2,
+     "id": "e7"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:old-man",
+     "x": 1500,
+     "y": 380,
+     "width": 200,
+     "height": 200,
+     "step": 2,
+     "id": "e8"
+    },
+    {
+     "type": "text",
+     "x": 1490,
+     "y": 610,
+     "text": "Pensioners",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 2,
+     "id": "e9"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:houses",
+     "x": 400,
+     "y": 700,
+     "width": 200,
+     "height": 200,
+     "step": 3,
+     "id": "e10"
+    },
+    {
+     "type": "text",
+     "x": 412,
+     "y": 930,
+     "text": "Rentiers",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 3,
+     "id": "e11"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:coin",
+     "x": 860,
+     "y": 700,
+     "width": 200,
+     "height": 200,
+     "step": 3,
+     "id": "e12"
+    },
+    {
+     "type": "text",
+     "x": 883,
+     "y": 930,
+     "text": "Beggars",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 3,
+     "id": "e13"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:busts-in-silhouette",
+     "x": 1320,
+     "y": 700,
+     "width": 200,
+     "height": 200,
+     "step": 3,
+     "id": "e14"
+    },
+    {
+     "type": "text",
+     "x": 1354,
+     "y": 930,
+     "text": "Others",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 3,
+     "id": "e15"
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "SORT IT OUT",
+   "subtitle": "Days first, then type of work",
+   "say": [
+    "Remember the line of 183 days for main and marginal workers.",
+    "Then ask whose land, which place and what kind of work."
+   ]
+  }
+ ]
+}
