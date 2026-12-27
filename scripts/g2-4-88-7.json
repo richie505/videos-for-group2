@@ -1,0 +1,1441 @@
+{
+ "id": "g2-4-88-7",
+ "topic": "India - Scheduled Tribe Population: Distribution, Major Tribes and Tribal Regions",
+ "title": "Constitution and Socio-economic Profile",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Indian Constitution",
+   "title": "SC PROVISIONS",
+   "subtitle": "The list, the time limit and the seats",
+   "highlight": [],
+   "say": [
+    "One list decides who is a Scheduled Caste.",
+    "Who notifies that list, and how long do reserved seats last?"
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 THE LIST",
+   "heading": "Two Articles to know",
+   "say": [
+    "Under Article three hundred and forty one, Scheduled Castes are formally notified.",
+    "The President notifies them for each State and Union Territory.",
+    "Article forty six is a Directive Principle of State Policy.",
+    "It seeks to promote the educational and economic interests of weaker sections.",
+    "This applies especially to Scheduled Castes and Scheduled Tribes."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "e1",
+     "icon": "fluent-emoji-flat:scroll",
+     "x": 100,
+     "y": 315,
+     "width": 160,
+     "height": 160,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "a341",
+     "x": 320,
+     "y": 300,
+     "width": 380,
+     "height": 190,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Article 341",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "pres",
+     "x": 900,
+     "y": 300,
+     "width": 340,
+     "height": 190,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "President",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e2",
+     "x": 710,
+     "y": 395,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       180,
+       0
+      ]
+     ],
+     "width": 180,
+     "height": 0,
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "a341"
+     },
+     "end": {
+      "id": "pres"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "st",
+     "x": 1440,
+     "y": 300,
+     "width": 390,
+     "height": 190,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Each State, UT",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e3",
+     "x": 1250,
+     "y": 395,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       180,
+       0
+      ]
+     ],
+     "width": 180,
+     "height": 0,
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "pres"
+     },
+     "end": {
+      "id": "st"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "a46",
+     "x": 100,
+     "y": 610,
+     "width": 420,
+     "height": 220,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Article 46",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e4",
+     "x": 205,
+     "y": 855,
+     "text": "Directive Principle",
+     "fontSize": 30,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "edu",
+     "x": 790,
+     "y": 550,
+     "width": 420,
+     "height": 150,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "Education",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "eco",
+     "x": 790,
+     "y": 800,
+     "width": 420,
+     "height": 150,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "Economy",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e5",
+     "x": 535,
+     "y": 690,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       240,
+       -60
+      ]
+     ],
+     "width": 240,
+     "height": 60,
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "a46"
+     },
+     "end": {
+      "id": "edu"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e6",
+     "x": 535,
+     "y": 750,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       240,
+       110
+      ]
+     ],
+     "width": 240,
+     "height": 110,
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "a46"
+     },
+     "end": {
+      "id": "eco"
+     }
+    },
+    {
+     "type": "image",
+     "id": "e7",
+     "icon": "fluent-emoji-flat:graduation-cap",
+     "x": 1240,
+     "y": 560,
+     "width": 130,
+     "height": 130,
+     "step": 3
+    },
+    {
+     "type": "image",
+     "id": "e8",
+     "icon": "fluent-emoji-flat:money-bag",
+     "x": 1240,
+     "y": 810,
+     "width": 130,
+     "height": 130,
+     "step": 3
+    },
+    {
+     "type": "ellipse",
+     "id": "e9",
+     "x": 1430,
+     "y": 650,
+     "width": 400,
+     "height": 200,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 4,
+     "label": {
+      "text": "SCs and STs",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e10",
+     "x": 1530,
+     "y": 870,
+     "text": "especially",
+     "fontSize": 36,
+     "strokeColor": "#ffa94d",
+     "step": 4
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 THE LIST",
+   "heading": "Religion rule for SC status",
+   "say": [
+    "A religion rule also applies to Scheduled Caste status.",
+    "The rule covers Hindus.",
+    "Sikhs were added in nineteen fifty six.",
+    "Buddhists were added in nineteen ninety.",
+    "Jains are not included."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "e11",
+     "x": 100,
+     "y": 560,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       40,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 6,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e12",
+     "x": 100,
+     "y": 290,
+     "text": "Who can be covered?",
+     "fontSize": 52,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "e13",
+     "x": 140,
+     "y": 470,
+     "width": 280,
+     "height": 180,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Hindus",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "e14",
+     "x": 420,
+     "y": 560,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       150,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 6,
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "e15",
+     "x": 570,
+     "y": 470,
+     "width": 280,
+     "height": 180,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Sikhs",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "e16",
+     "x": 850,
+     "y": 560,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       150,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 6,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e17",
+     "x": 655,
+     "y": 685,
+     "text": "1956",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "e18",
+     "x": 1000,
+     "y": 470,
+     "width": 300,
+     "height": 180,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "Buddhists",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e19",
+     "x": 1095,
+     "y": 685,
+     "text": "1990",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    },
+    {
+     "type": "line",
+     "id": "e20",
+     "x": 100,
+     "y": 820,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1220,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "e21",
+     "x": 520,
+     "y": 850,
+     "text": "Included",
+     "fontSize": 44,
+     "strokeColor": "#8ce99a",
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "e22",
+     "x": 1460,
+     "y": 450,
+     "width": 360,
+     "height": 220,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 4,
+     "label": {
+      "text": "Jains",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "e23",
+     "x": 1590,
+     "y": 720,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       100,
+       100
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 8,
+     "step": 4
+    },
+    {
+     "type": "line",
+     "id": "e24",
+     "x": 1690,
+     "y": 720,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -100,
+       100
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 8,
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "e25",
+     "x": 1500,
+     "y": 850,
+     "text": "Not included",
+     "fontSize": 44,
+     "strokeColor": "#ff8787",
+     "step": 4
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 TIME LIMIT",
+   "heading": "Article 334: the time limit",
+   "say": [
+    "Article three hundred and thirty four puts a time limit on reservation.",
+    "Amendments have extended that limit.",
+    "The seventy ninth Amendment, in nineteen ninety nine, extended it to two thousand and ten.",
+    "The ninety fifth Amendment took it to two thousand and twenty.",
+    "The hundred and fourth Amendment took it to two thousand and thirty."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "e26",
+     "x": 700,
+     "y": 280,
+     "width": 520,
+     "height": 150,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Article 334",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "e27",
+     "icon": "fluent-emoji-flat:balance-scale",
+     "x": 480,
+     "y": 280,
+     "width": 150,
+     "height": 150,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e28",
+     "x": 1270,
+     "y": 335,
+     "text": "extended again",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "e29",
+     "x": 100,
+     "y": 720,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1720,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 8,
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "e30",
+     "x": 330,
+     "y": 690,
+     "width": 60,
+     "height": 60,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "e31",
+     "x": 170,
+     "y": 490,
+     "width": 380,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "79th (1999)",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "e32",
+     "x": 360,
+     "y": 625,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       60
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e33",
+     "x": 295,
+     "y": 790,
+     "text": "2010",
+     "fontSize": 60,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "e34",
+     "x": 930,
+     "y": 690,
+     "width": 60,
+     "height": 60,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "e35",
+     "x": 770,
+     "y": 490,
+     "width": 380,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "95th",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "e36",
+     "x": 960,
+     "y": 625,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       60
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "e37",
+     "x": 895,
+     "y": 790,
+     "text": "2020",
+     "fontSize": 60,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    },
+    {
+     "type": "ellipse",
+     "id": "e38",
+     "x": 1530,
+     "y": 690,
+     "width": 60,
+     "height": 60,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 4
+    },
+    {
+     "type": "rectangle",
+     "id": "e39",
+     "x": 1370,
+     "y": 490,
+     "width": 380,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 4,
+     "label": {
+      "text": "104th",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "e40",
+     "x": 1560,
+     "y": 625,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       60
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "e41",
+     "x": 1495,
+     "y": 790,
+     "text": "2030",
+     "fontSize": 60,
+     "strokeColor": "#ffd43b",
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "e42",
+     "x": 720,
+     "y": 930,
+     "text": "Reservation time limit",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 4
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 SEATS",
+   "heading": "Which Article gives the seats?",
+   "say": [
+    "For the Lok Sabha, seats for Scheduled Castes and Tribes come under Article three hundred and thirty.",
+    "For the State Assemblies, it is Article three hundred and thirty two."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "e43",
+     "x": 200,
+     "y": 480,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       300,
+       -190
+      ],
+      [
+       600,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "e44",
+     "x": 280,
+     "y": 500,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       230
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 6,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "e45",
+     "x": 426,
+     "y": 500,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       230
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 6,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "e46",
+     "x": 574,
+     "y": 500,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       230
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 6,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "e47",
+     "x": 720,
+     "y": 500,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       230
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 6,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "e48",
+     "x": 200,
+     "y": 750,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       600,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 5,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e49",
+     "x": 381,
+     "y": 790,
+     "text": "Lok Sabha",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "e50",
+     "x": 310,
+     "y": 880,
+     "width": 380,
+     "height": 120,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Article 330",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "e51",
+     "x": 1120,
+     "y": 480,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       300,
+       -190
+      ],
+      [
+       600,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "e52",
+     "x": 1200,
+     "y": 500,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       230
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 6,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "e53",
+     "x": 1346,
+     "y": 500,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       230
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 6,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "e54",
+     "x": 1494,
+     "y": 500,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       230
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 6,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "e55",
+     "x": 1640,
+     "y": 500,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       230
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 6,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "e56",
+     "x": 1120,
+     "y": 750,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       600,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 5,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e57",
+     "x": 1208,
+     "y": 790,
+     "text": "State Assemblies",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "e58",
+     "x": 1230,
+     "y": 880,
+     "width": 380,
+     "height": 120,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Article 332",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "stat",
+   "chapter": "03 SEATS",
+   "value": "84",
+   "unit": "seats",
+   "label": "Lok Sabha seats for SCs",
+   "note": "Up from 79, with the 2008 delimitation",
+   "view": "india",
+   "highlight": [],
+   "say": [
+    "Scheduled Castes now have eighty four seats in the Lok Sabha.",
+    "Earlier, there were seventy nine.",
+    "The rise came with the delimitation of two thousand and eight."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 SEATS",
+   "heading": "83rd Amendment (2000)",
+   "say": [
+    "There is also one special exception, in Arunachal Pradesh.",
+    "It comes from the eighty third Amendment, passed in the year two thousand.",
+    "There is no reservation for Scheduled Castes in the panchayats of Arunachal Pradesh."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "e59",
+     "x": 100,
+     "y": 900,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       250,
+       -260
+      ],
+      [
+       430,
+       -90
+      ],
+      [
+       600,
+       -330
+      ],
+      [
+       860,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e60",
+     "x": 230,
+     "y": 940,
+     "text": "Arunachal Pradesh",
+     "fontSize": 52,
+     "strokeColor": "#8ce99a",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "e61",
+     "x": 190,
+     "y": 290,
+     "width": 500,
+     "height": 150,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "83rd Amendment",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e62",
+     "x": 750,
+     "y": 335,
+     "text": "2000",
+     "fontSize": 60,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "e63",
+     "x": 1180,
+     "y": 560,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       270,
+       -200
+      ],
+      [
+       540,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "e64",
+     "x": 1220,
+     "y": 560,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       260
+      ],
+      [
+       460,
+       260
+      ],
+      [
+       460,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "e65",
+     "x": 1400,
+     "y": 820,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -130
+      ],
+      [
+       100,
+       -130
+      ],
+      [
+       100,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e66",
+     "x": 1330,
+     "y": 590,
+     "text": "Panchayat",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "e67",
+     "x": 1150,
+     "y": 870,
+     "width": 600,
+     "height": 130,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "No SC reservation",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "REVISE",
+   "subtitle": "341, 46, 334, 330 and 332",
+   "say": [
+    "Recall the Articles first, then the years that go with them.",
+    "Each number here answers a simple question about who, how long and how many.",
+    "Say them aloud once before you move on."
+   ]
+  }
+ ]
+}
