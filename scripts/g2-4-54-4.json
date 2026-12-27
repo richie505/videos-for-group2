@@ -1,0 +1,1430 @@
+{
+ "id": "g2-4-54-4",
+ "topic": "Andhra Pradesh – Cropping Pattern, Major Crops, Horticulture, Aquaculture and Fisheries",
+ "title": "Kolleru Lake and Inland Aquaculture",
+ "scenes": [
+  {
+   "kind": "title",
+   "say": [
+    "One lake in Andhra Pradesh shelters pelicans, while fish ponds take over its bed.",
+    "Let us learn about Kolleru Lake and inland aquaculture."
+   ],
+   "kicker": "Andhra Pradesh Geography",
+   "title": "KOLLERU AND AQUACULTURE",
+   "subtitle": "A freshwater lake, fish ponds and shrimp",
+   "highlight": [
+    "Andhra Pradesh"
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 KOLLERU LAKE",
+   "heading": "Where is Kolleru Lake?",
+   "say": [
+    "Kolleru Lake lies between the deltas of the Krishna and the Godavari.",
+    "It falls in the Eluru and West Godavari region.",
+    "It is the largest freshwater lake of Andhra Pradesh, about 305 square kilometres."
+   ],
+   "elements": [
+    {
+     "type": "diamond",
+     "id": "kd",
+     "x": 100,
+     "y": 330,
+     "width": 480,
+     "height": 320,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "Krishna delta",
+      "fontSize": 30,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "diamond",
+     "id": "gd",
+     "x": 1340,
+     "y": 330,
+     "width": 480,
+     "height": 320,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "Godavari delta",
+      "fontSize": 28,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "lake",
+     "x": 700,
+     "y": 340,
+     "width": 520,
+     "height": 300,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "Kolleru Lake",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 690,
+     "y": 490,
+     "width": -100,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -100,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 0,
+     "start": {
+      "id": "lake"
+     },
+     "end": {
+      "id": "kd"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1230,
+     "y": 490,
+     "width": 100,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       100,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 0,
+     "start": {
+      "id": "lake"
+     },
+     "end": {
+      "id": "gd"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "reg",
+     "x": 610,
+     "y": 690,
+     "width": 700,
+     "height": 100,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Eluru / West Godavari",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "big",
+     "x": 640,
+     "y": 840,
+     "text": "About 305 sq km",
+     "fontSize": 72,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "big2",
+     "x": 630,
+     "y": 945,
+     "text": "Largest freshwater lake of AP",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "f1",
+     "icon": "fluent-emoji-flat:fish",
+     "x": 220,
+     "y": 800,
+     "width": 170,
+     "height": 170,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "f2",
+     "icon": "fluent-emoji-flat:tropical-fish",
+     "x": 1600,
+     "y": 800,
+     "width": 170,
+     "height": 170,
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 KOLLERU LAKE",
+   "heading": "What feeds the lake?",
+   "say": [
+    "Two streams feed the lake, the Budameru and the Tammileru.",
+    "Drains such as the Ramileru also bring water into it."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "lake",
+     "x": 1060,
+     "y": 420,
+     "width": 680,
+     "height": 420,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "Kolleru Lake",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b",
+     "x": 100,
+     "y": 290,
+     "width": 440,
+     "height": 120,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Budameru stream",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "t",
+     "x": 100,
+     "y": 560,
+     "width": 440,
+     "height": 120,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Tammileru stream",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 550,
+     "y": 350,
+     "width": 540,
+     "height": 190,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       540,
+       190
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 0,
+     "start": {
+      "id": "b"
+     },
+     "end": {
+      "id": "lake"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 550,
+     "y": 620,
+     "width": 505,
+     "height": 5,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       505,
+       5
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 0,
+     "start": {
+      "id": "t"
+     },
+     "end": {
+      "id": "lake"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r",
+     "x": 100,
+     "y": 850,
+     "width": 440,
+     "height": 120,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Ramileru drain",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a3",
+     "x": 550,
+     "y": 910,
+     "width": 560,
+     "height": -170,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       560,
+       -170
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "r"
+     },
+     "end": {
+      "id": "lake"
+     }
+    },
+    {
+     "type": "image",
+     "id": "d",
+     "icon": "fluent-emoji-flat:droplet",
+     "x": 720,
+     "y": 670,
+     "width": 130,
+     "height": 130,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "fi",
+     "icon": "fluent-emoji-flat:fish",
+     "x": 1320,
+     "y": 870,
+     "width": 130,
+     "height": 130,
+     "step": 1
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 KOLLERU LAKE",
+   "heading": "A protected wetland",
+   "say": [
+    "Kolleru Lake has been a Ramsar site since 2002.",
+    "The sanctuary limit is the plus five foot contour line.",
+    "The lake is also a breeding ground of the spot-billed pelican."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "ram",
+     "x": 100,
+     "y": 290,
+     "width": 620,
+     "height": 170,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Ramsar site since 2002",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "bed",
+     "x": 120,
+     "y": 640,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       180,
+       80
+      ],
+      [
+       400,
+       260
+      ],
+      [
+       780,
+       320
+      ],
+      [
+       1120,
+       260
+      ],
+      [
+       1320,
+       80
+      ],
+      [
+       1640,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "wat",
+     "x": 320,
+     "y": 735,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1100,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "w1",
+     "x": 640,
+     "y": 800,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       120,
+       -15
+      ],
+      [
+       240,
+       0
+      ],
+      [
+       360,
+       -15
+      ],
+      [
+       480,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "lim",
+     "x": 160,
+     "y": 590,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1600,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "limt",
+     "x": 800,
+     "y": 520,
+     "text": "+5 ft contour: sanctuary limit",
+     "fontSize": 40,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "p",
+     "icon": "fluent-emoji-flat:bird",
+     "x": 1400,
+     "y": 280,
+     "width": 190,
+     "height": 190,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "pel",
+     "x": 830,
+     "y": 300,
+     "text": "Spot-billed pelican",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "pel2",
+     "x": 830,
+     "y": 370,
+     "text": "breeds here",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "fi",
+     "icon": "fluent-emoji-flat:fish",
+     "x": 800,
+     "y": 815,
+     "width": 80,
+     "height": 80,
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 ENCROACHMENT",
+   "heading": "Lake bed turned into ponds",
+   "say": [
+    "The big problem here is encroachment.",
+    "Parts of the lake bed have been turned into aquaculture ponds.",
+    "As a result, the lake is shrinking.",
+    "It is also suffering from eutrophication."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "lake",
+     "x": 100,
+     "y": 340,
+     "width": 560,
+     "height": 420,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "Lake bed",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "w",
+     "icon": "fluent-emoji-flat:warning",
+     "x": 290,
+     "y": 830,
+     "width": 160,
+     "height": 160,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "p1",
+     "x": 850,
+     "y": 330,
+     "width": 200,
+     "height": 180,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Pond",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "p2",
+     "x": 1070,
+     "y": 330,
+     "width": 200,
+     "height": 180,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Pond",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "p3",
+     "x": 850,
+     "y": 530,
+     "width": 200,
+     "height": 180,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Pond",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "p4",
+     "x": 1070,
+     "y": 530,
+     "width": 200,
+     "height": 180,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Pond",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 670,
+     "y": 540,
+     "width": 170,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       170,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "lake"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "sh",
+     "x": 1400,
+     "y": 310,
+     "width": 420,
+     "height": 190,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Shrinkage",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1285,
+     "y": 430,
+     "width": 105,
+     "height": -20,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       105,
+       -20
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "p2"
+     },
+     "end": {
+      "id": "sh"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "eu",
+     "x": 1400,
+     "y": 620,
+     "width": 420,
+     "height": 190,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Eutrophication",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a3",
+     "x": 1285,
+     "y": 620,
+     "width": 105,
+     "height": 80,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       105,
+       80
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "p4"
+     },
+     "end": {
+      "id": "eu"
+     }
+    },
+    {
+     "type": "image",
+     "id": "s",
+     "icon": "fluent-emoji-flat:seedling",
+     "x": 1540,
+     "y": 840,
+     "width": 150,
+     "height": 150,
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 INLAND AQUACULTURE",
+   "heading": "Departmental tanks",
+   "say": [
+    "Now let us move to inland aquaculture.",
+    "Departmental tanks are leased to fishermen cooperative societies."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "tank",
+     "x": 120,
+     "y": 400,
+     "width": 600,
+     "height": 380,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "Departmental tank",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "f1",
+     "icon": "fluent-emoji-flat:fish",
+     "x": 180,
+     "y": 820,
+     "width": 150,
+     "height": 150,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "f2",
+     "icon": "fluent-emoji-flat:tropical-fish",
+     "x": 500,
+     "y": 820,
+     "width": 150,
+     "height": 150,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "coop",
+     "x": 1160,
+     "y": 430,
+     "width": 640,
+     "height": 320,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Fishermen societies",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 735,
+     "y": 590,
+     "width": 410,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       410,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "tank"
+     },
+     "end": {
+      "id": "coop"
+     }
+    },
+    {
+     "type": "text",
+     "id": "l",
+     "x": 860,
+     "y": 510,
+     "text": "Leased to",
+     "fontSize": 42,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "h",
+     "icon": "fluent-emoji-flat:handshake",
+     "x": 1390,
+     "y": 800,
+     "width": 180,
+     "height": 180,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "c",
+     "x": 1220,
+     "y": 330,
+     "text": "Cooperative societies",
+     "fontSize": 42,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 INLAND AQUACULTURE",
+   "heading": "The shrimp backbone",
+   "say": [
+    "Shrimp farming rests on a backbone of five districts.",
+    "These are Prakasam, West Godavari and East Godavari.",
+    "The other two are Nellore and Krishna."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "hub",
+     "x": 710,
+     "y": 520,
+     "width": 500,
+     "height": 240,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "Shrimp backbone",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "s1",
+     "icon": "fluent-emoji-flat:shrimp",
+     "x": 870,
+     "y": 280,
+     "width": 180,
+     "height": 180,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "s2",
+     "icon": "fluent-emoji-flat:shrimp",
+     "x": 880,
+     "y": 830,
+     "width": 150,
+     "height": 150,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "pk",
+     "x": 100,
+     "y": 300,
+     "width": 440,
+     "height": 140,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Prakasam",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "wg",
+     "x": 100,
+     "y": 570,
+     "width": 440,
+     "height": 140,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "West Godavari",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "eg",
+     "x": 100,
+     "y": 840,
+     "width": 440,
+     "height": 140,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "East Godavari",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 705,
+     "y": 590,
+     "width": -155,
+     "height": -200,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -155,
+       -200
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "hub"
+     },
+     "end": {
+      "id": "pk"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 700,
+     "y": 640,
+     "width": -150,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -150,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "hub"
+     },
+     "end": {
+      "id": "wg"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a3",
+     "x": 735,
+     "y": 710,
+     "width": -185,
+     "height": 180,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -185,
+       180
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "hub"
+     },
+     "end": {
+      "id": "eg"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "ne",
+     "x": 1380,
+     "y": 400,
+     "width": 440,
+     "height": 140,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Nellore",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "kr",
+     "x": 1380,
+     "y": 740,
+     "width": 440,
+     "height": 140,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Krishna",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a4",
+     "x": 1205,
+     "y": 590,
+     "width": 165,
+     "height": -110,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       165,
+       -110
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "hub"
+     },
+     "end": {
+      "id": "ne"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a5",
+     "x": 1205,
+     "y": 690,
+     "width": 165,
+     "height": 110,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       165,
+       110
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "hub"
+     },
+     "end": {
+      "id": "kr"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 INLAND AQUACULTURE",
+   "heading": "West Godavari in 2025-26",
+   "say": [
+    "West Godavari stands out with very large figures for 2025-26.",
+    "Its output is 9.64 lakh metric tonnes.",
+    "That output is worth 24,345 crore rupees."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "yr",
+     "x": 610,
+     "y": 270,
+     "width": 700,
+     "height": 130,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "West Godavari, 2025-26",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "c",
+     "icon": "fluent-emoji-flat:calendar",
+     "x": 330,
+     "y": 260,
+     "width": 150,
+     "height": 150,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "s",
+     "icon": "fluent-emoji-flat:shrimp",
+     "x": 1430,
+     "y": 260,
+     "width": 150,
+     "height": 150,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "q",
+     "x": 140,
+     "y": 500,
+     "width": 700,
+     "height": 400,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "label": {
+      "text": "9.64 LMT",
+      "fontSize": 80,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "ql",
+     "x": 300,
+     "y": 940,
+     "text": "lakh metric tonnes",
+     "fontSize": 42,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "v",
+     "x": 1080,
+     "y": 500,
+     "width": 700,
+     "height": 400,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "label": {
+      "text": "₹24,345 crore",
+      "fontSize": 60,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "vl",
+     "x": 1350,
+     "y": 940,
+     "text": "worth",
+     "fontSize": 42,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 865,
+     "y": 700,
+     "width": 190,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       190,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "q"
+     },
+     "end": {
+      "id": "v"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "say": [
+    "Kolleru is a Ramsar wetland, yet ponds have eaten into its bed.",
+    "Inland aquaculture brings great value, especially through shrimp.",
+    "Think about how the lake and the livelihoods around it can both be cared for."
+   ],
+   "title": "KOLLERU",
+   "subtitle": "Wetland and livelihoods"
+  }
+ ]
+}
