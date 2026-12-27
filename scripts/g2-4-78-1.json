@@ -1,0 +1,1342 @@
+{
+ "id": "g2-4-78-1",
+ "topic": "Andhra Pradesh – Population Distribution, Density and Growth; District Variations",
+ "title": "Districts – Highest and Lowest",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Andhra Pradesh Geography",
+   "title": "DISTRICT EXTREMES",
+   "subtitle": "Highest and lowest, in 2011 and 2025",
+   "highlight": [
+    "Andhra Pradesh"
+   ],
+   "say": [
+    "Which district holds the most people, and which holds the fewest?",
+    "Let us find the highest and the lowest."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 THIRTEEN DISTRICTS",
+   "heading": "Two sets of districts",
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "old",
+     "x": 140,
+     "y": 300,
+     "width": 620,
+     "height": 230,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "13 districts",
+      "fontSize": 60,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "oy",
+     "x": 340,
+     "y": 560,
+     "text": "Year 2011",
+     "fontSize": 48,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "new",
+     "x": 1160,
+     "y": 300,
+     "width": 620,
+     "height": 230,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "28 districts",
+      "fontSize": 60,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "ny",
+     "x": 1360,
+     "y": 560,
+     "text": "Year 2025",
+     "fontSize": 48,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "go",
+     "x": 790,
+     "y": 415,
+     "width": 340,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       340,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "old"
+     },
+     "end": {
+      "id": "new"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "m1",
+     "x": 330,
+     "y": 760,
+     "width": 520,
+     "height": 200,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "label": {
+      "text": "Population",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "p",
+     "icon": "fluent-emoji-flat:busts-in-silhouette",
+     "x": 100,
+     "y": 780,
+     "width": 180,
+     "height": 180,
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "m2",
+     "x": 1070,
+     "y": 760,
+     "width": 520,
+     "height": 200,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3,
+     "label": {
+      "text": "Density",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "mp",
+     "icon": "fluent-emoji-flat:world-map",
+     "x": 1640,
+     "y": 780,
+     "width": 180,
+     "height": 180,
+     "step": 3
+    }
+   ],
+   "say": [
+    "First, we look at the thirteen districts of the year twenty eleven.",
+    "Then we move to the twenty eight districts of twenty twenty five.",
+    "In each set, we check which districts have the most and fewest people.",
+    "We also check density, which means how closely people live."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 THIRTEEN DISTRICTS",
+   "heading": "2011: most and least people",
+   "elements": [
+    {
+     "type": "line",
+     "id": "ax",
+     "x": 180,
+     "y": 900,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1000,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "b1",
+     "x": 300,
+     "y": 372,
+     "width": 260,
+     "height": 528,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "v1",
+     "x": 300,
+     "y": 300,
+     "text": "52.86 lakh",
+     "fontSize": 52,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "n1",
+     "x": 285,
+     "y": 930,
+     "text": "East Godavari",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "b2",
+     "x": 800,
+     "y": 666,
+     "width": 260,
+     "height": 234,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "v2",
+     "x": 800,
+     "y": 594,
+     "text": "23.44 lakh",
+     "fontSize": 52,
+     "strokeColor": "#74c0fc",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "n2",
+     "x": 800,
+     "y": 930,
+     "text": "Vizianagaram",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "rur",
+     "x": 1300,
+     "y": 340,
+     "width": 500,
+     "height": 150,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Largest rural",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "h1",
+     "icon": "fluent-emoji-flat:house-with-garden",
+     "x": 1320,
+     "y": 560,
+     "width": 200,
+     "height": 200,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "h2",
+     "icon": "fluent-emoji-flat:sheaf-of-rice",
+     "x": 1570,
+     "y": 560,
+     "width": 200,
+     "height": 200,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "r2",
+     "x": 1350,
+     "y": 800,
+     "text": "East Godavari",
+     "fontSize": 48,
+     "strokeColor": "#8ce99a",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "r3",
+     "x": 1350,
+     "y": 870,
+     "text": "village population",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    }
+   ],
+   "say": [
+    "East Godavari was the most populous district, with fifty two point eight six lakh people.",
+    "Vizianagaram was the least populous, with twenty three point four four lakh.",
+    "East Godavari also had the largest rural population."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 THIRTEEN DISTRICTS",
+   "heading": "2011: density per sq km",
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "kr",
+     "x": 100,
+     "y": 290,
+     "width": 500,
+     "height": 480,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "a0_0",
+     "x": 155,
+     "y": 335,
+     "width": 50,
+     "height": 50,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "a0_1",
+     "x": 335,
+     "y": 335,
+     "width": 50,
+     "height": 50,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "a0_2",
+     "x": 515,
+     "y": 335,
+     "width": 50,
+     "height": 50,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "a1_0",
+     "x": 155,
+     "y": 485,
+     "width": 50,
+     "height": 50,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "a1_1",
+     "x": 335,
+     "y": 485,
+     "width": 50,
+     "height": 50,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "a1_2",
+     "x": 515,
+     "y": 485,
+     "width": 50,
+     "height": 50,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "a2_0",
+     "x": 155,
+     "y": 635,
+     "width": 50,
+     "height": 50,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "a2_1",
+     "x": 335,
+     "y": 635,
+     "width": 50,
+     "height": 50,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "a2_2",
+     "x": 515,
+     "y": 635,
+     "width": 50,
+     "height": 50,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "kn",
+     "x": 250,
+     "y": 800,
+     "text": "Krishna",
+     "fontSize": 52,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "kv",
+     "x": 290,
+     "y": 880,
+     "text": "518",
+     "fontSize": 72,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "kd",
+     "x": 710,
+     "y": 290,
+     "width": 500,
+     "height": 480,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "b0_0",
+     "x": 800,
+     "y": 380,
+     "width": 50,
+     "height": 50,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "b0_1",
+     "x": 1090,
+     "y": 380,
+     "width": 50,
+     "height": 50,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "b1_0",
+     "x": 800,
+     "y": 650,
+     "width": 50,
+     "height": 50,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "b1_1",
+     "x": 1090,
+     "y": 650,
+     "width": 50,
+     "height": 50,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "dn",
+     "x": 800,
+     "y": 800,
+     "text": "YSR Kadapa",
+     "fontSize": 52,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "dv",
+     "x": 900,
+     "y": 880,
+     "text": "188",
+     "fontSize": 72,
+     "strokeColor": "#74c0fc",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "pk",
+     "x": 1320,
+     "y": 290,
+     "width": 500,
+     "height": 480,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "c0_0",
+     "x": 1410,
+     "y": 380,
+     "width": 50,
+     "height": 50,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "c0_1",
+     "x": 1700,
+     "y": 380,
+     "width": 50,
+     "height": 50,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "c1_0",
+     "x": 1410,
+     "y": 650,
+     "width": 50,
+     "height": 50,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "c1_1",
+     "x": 1700,
+     "y": 650,
+     "width": 50,
+     "height": 50,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "pn",
+     "x": 1440,
+     "y": 800,
+     "text": "Prakasam",
+     "fontSize": 52,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "pv",
+     "x": 1510,
+     "y": 880,
+     "text": "193",
+     "fontSize": 72,
+     "strokeColor": "#8ce99a",
+     "step": 2
+    }
+   ],
+   "say": [
+    "Krishna had the highest density, five hundred and eighteen people per square kilometre.",
+    "Y S R Kadapa had the lowest density, just one hundred and eighty eight.",
+    "Prakasam was close to it, at one hundred and ninety three."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 TWENTY EIGHT DISTRICTS",
+   "heading": "2025: most and least people",
+   "elements": [
+    {
+     "type": "line",
+     "id": "ax",
+     "x": 330,
+     "y": 900,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1260,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "b1",
+     "x": 500,
+     "y": 417,
+     "width": 300,
+     "height": 483,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "v1",
+     "x": 515,
+     "y": 340,
+     "text": "24.17 lakh",
+     "fontSize": 52,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "n1",
+     "x": 515,
+     "y": 930,
+     "text": "SPSR Nellore",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "cr",
+     "icon": "fluent-emoji-flat:crown",
+     "x": 120,
+     "y": 420,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "b2",
+     "x": 1120,
+     "y": 830,
+     "width": 300,
+     "height": 70,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "v2",
+     "x": 1150,
+     "y": 750,
+     "text": "3.49 lakh",
+     "fontSize": 52,
+     "strokeColor": "#74c0fc",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "n2",
+     "x": 1170,
+     "y": 930,
+     "text": "Polavaram",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "note",
+     "x": 1140,
+     "y": 330,
+     "width": 620,
+     "height": 170,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "About 7 times apart",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "q",
+     "x": 1340,
+     "y": 520,
+     "width": -60,
+     "height": 170,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -60,
+       170
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 2
+    }
+   ],
+   "say": [
+    "Among the twenty eight districts, S P S R Nellore is the most populous, with twenty four point one seven lakh.",
+    "Polavaram is the least populous, with only three point four nine lakh.",
+    "So the biggest has nearly seven times the people of the smallest."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 TWENTY EIGHT DISTRICTS",
+   "heading": "2025: density per sq km",
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "vz",
+     "x": 100,
+     "y": 290,
+     "width": 780,
+     "height": 520,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "image",
+     "id": "c1",
+     "icon": "fluent-emoji-flat:cityscape",
+     "x": 370,
+     "y": 330,
+     "width": 240,
+     "height": 240,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "vn",
+     "x": 300,
+     "y": 600,
+     "text": "Visakhapatnam",
+     "fontSize": 52,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "vv",
+     "x": 370,
+     "y": 690,
+     "text": "1,870",
+     "fontSize": 80,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "pl",
+     "x": 1040,
+     "y": 290,
+     "width": 780,
+     "height": 520,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "image",
+     "id": "t1",
+     "icon": "fluent-emoji-flat:deciduous-tree",
+     "x": 1170,
+     "y": 330,
+     "width": 240,
+     "height": 240,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "t2",
+     "icon": "fluent-emoji-flat:evergreen-tree",
+     "x": 1460,
+     "y": 330,
+     "width": 240,
+     "height": 240,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "pn",
+     "x": 1300,
+     "y": 600,
+     "text": "Polavaram",
+     "fontSize": 52,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "pv",
+     "x": 1390,
+     "y": 690,
+     "text": "54",
+     "fontSize": 80,
+     "strokeColor": "#8ce99a",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "two",
+     "x": 560,
+     "y": 870,
+     "width": 800,
+     "height": 130,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Polavaram: lowest on both",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1420,
+     "y": 820,
+     "width": -50,
+     "height": 80,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -50,
+       80
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 2
+    }
+   ],
+   "say": [
+    "Visakhapatnam has the highest density, one thousand eight hundred and seventy people per square kilometre.",
+    "Polavaram has the lowest density, only fifty four.",
+    "So Polavaram is lowest in both population and density."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 SIDE BY SIDE",
+   "heading": "Eight answers to remember",
+   "elements": [
+    {
+     "type": "text",
+     "id": "h1",
+     "x": 620,
+     "y": 270,
+     "text": "2011",
+     "fontSize": 60,
+     "strokeColor": "#74c0fc",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l0",
+     "x": 100,
+     "y": 350,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1720,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "lv",
+     "x": 500,
+     "y": 270,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       730
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "m0",
+     "x": 100,
+     "y": 418,
+     "text": "Most people",
+     "fontSize": 42,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "a0",
+     "x": 560,
+     "y": 380,
+     "width": 520,
+     "height": 120,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "East Godavari",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "m1",
+     "x": 100,
+     "y": 578,
+     "text": "Fewest people",
+     "fontSize": 42,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "a1",
+     "x": 560,
+     "y": 540,
+     "width": 520,
+     "height": 120,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Vizianagaram",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "m2",
+     "x": 100,
+     "y": 738,
+     "text": "Highest density",
+     "fontSize": 42,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "a2",
+     "x": 560,
+     "y": 700,
+     "width": 520,
+     "height": 120,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Krishna",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "m3",
+     "x": 100,
+     "y": 898,
+     "text": "Lowest density",
+     "fontSize": 42,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "a3",
+     "x": 560,
+     "y": 860,
+     "width": 520,
+     "height": 120,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "YSR Kadapa",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "h2",
+     "x": 1370,
+     "y": 270,
+     "text": "2025",
+     "fontSize": 60,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "lv2",
+     "x": 1150,
+     "y": 270,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       730
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "z0",
+     "x": 1250,
+     "y": 380,
+     "width": 520,
+     "height": 120,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "SPSR Nellore",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "z1",
+     "x": 1250,
+     "y": 540,
+     "width": 520,
+     "height": 120,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Polavaram",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "z2",
+     "x": 1250,
+     "y": 700,
+     "width": 520,
+     "height": 120,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Visakhapatnam",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "z3",
+     "x": 1250,
+     "y": 860,
+     "width": 520,
+     "height": 120,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Polavaram",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ],
+   "say": [
+    "In twenty eleven, East Godavari had the most people, and Vizianagaram the fewest.",
+    "Krishna was the densest, and Y S R Kadapa the least dense.",
+    "In twenty twenty five, S P S R Nellore has the most people, and Polavaram the fewest.",
+    "Visakhapatnam is the densest, and Polavaram is the least dense."
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "COMPARE CAREFULLY",
+   "subtitle": "Check the year before you answer",
+   "say": [
+    "Always notice which set of districts a question is about.",
+    "The answers for twenty eleven and twenty twenty five are quite different."
+   ]
+  }
+ ]
+}

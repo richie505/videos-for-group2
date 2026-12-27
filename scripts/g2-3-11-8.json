@@ -1,0 +1,1389 @@
+{
+ "id": "g2-3-11-8",
+ "topic": "Urban Development – Urbanisation Trends, Challenges (housing, Slums, Transport, Waste, Finance)",
+ "title": "Municipal Finance",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Urban Development",
+   "title": "MUNICIPAL FINANCE",
+   "subtitle": "City money and city functions",
+   "highlight": [],
+   "say": [
+    "A city supplies water, guards public health and runs fire services.",
+    "So where does a municipality find its money?"
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 OWN REVENUE",
+   "heading": "Property tax leads",
+   "say": [
+    "Begin with own revenue, the municipality's own sources of money.",
+    "Property tax is the most important own revenue."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "e1",
+     "icon": "fluent-emoji-flat:classical-building",
+     "x": 1360,
+     "y": 430,
+     "width": 260,
+     "height": 260,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "muni",
+     "x": 1290,
+     "y": 740,
+     "width": 400,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Municipality",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e2",
+     "x": 1330,
+     "y": 910,
+     "text": "own revenue",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "e3",
+     "icon": "fluent-emoji-flat:houses",
+     "x": 220,
+     "y": 430,
+     "width": 260,
+     "height": 260,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "ptax",
+     "x": 150,
+     "y": 740,
+     "width": 420,
+     "height": 130,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "PROPERTY TAX",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e4",
+     "x": 590,
+     "y": 805,
+     "width": 680,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       680,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "ptax"
+     },
+     "end": {
+      "id": "muni"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e5",
+     "x": 700,
+     "y": 720,
+     "text": "most important",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "e6",
+     "icon": "fluent-emoji-flat:money-bag",
+     "x": 850,
+     "y": 840,
+     "width": 150,
+     "height": 150,
+     "step": 1
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 OWN REVENUE",
+   "heading": "Other sources",
+   "say": [
+    "Other sources include advertisement tax and professional tax.",
+    "Fees and fines also bring in money.",
+    "State grants are listed among these other sources too."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "m2",
+     "x": 760,
+     "y": 540,
+     "width": 400,
+     "height": 200,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Municipality",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "e7",
+     "icon": "fluent-emoji-flat:megaphone",
+     "x": 150,
+     "y": 290,
+     "width": 160,
+     "height": 160,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "adv",
+     "x": 340,
+     "y": 310,
+     "width": 460,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Advertisement tax",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e8",
+     "x": 700,
+     "y": 440,
+     "width": 130,
+     "height": 90,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       130,
+       90
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 0,
+     "start": {
+      "id": "adv"
+     },
+     "end": {
+      "id": "m2"
+     }
+    },
+    {
+     "type": "image",
+     "id": "e9",
+     "icon": "fluent-emoji-flat:briefcase",
+     "x": 1610,
+     "y": 290,
+     "width": 160,
+     "height": 160,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "pro",
+     "x": 1120,
+     "y": 310,
+     "width": 460,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Professional tax",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e10",
+     "x": 1220,
+     "y": 440,
+     "width": 130,
+     "height": 90,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -130,
+       90
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 0,
+     "start": {
+      "id": "pro"
+     },
+     "end": {
+      "id": "m2"
+     }
+    },
+    {
+     "type": "image",
+     "id": "e11",
+     "icon": "fluent-emoji-flat:receipt",
+     "x": 150,
+     "y": 850,
+     "width": 150,
+     "height": 150,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "fee",
+     "x": 340,
+     "y": 860,
+     "width": 460,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Fees and fines",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e12",
+     "x": 700,
+     "y": 850,
+     "width": 130,
+     "height": 100,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       130,
+       -100
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "fee"
+     },
+     "end": {
+      "id": "m2"
+     }
+    },
+    {
+     "type": "image",
+     "id": "e13",
+     "icon": "fluent-emoji-flat:classical-building",
+     "x": 1610,
+     "y": 840,
+     "width": 170,
+     "height": 170,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "sg",
+     "x": 1120,
+     "y": 860,
+     "width": 460,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "State grants",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e14",
+     "x": 1220,
+     "y": 850,
+     "width": 130,
+     "height": 100,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -130,
+       -100
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "sg"
+     },
+     "end": {
+      "id": "m2"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 OWN REVENUE",
+   "heading": "Octroi: now inside GST",
+   "say": [
+    "Octroi was a tax levied and collected by local bodies.",
+    "It is now subsumed in the Goods and Services Tax."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "e15",
+     "x": 290,
+     "y": 300,
+     "text": "OCTROI",
+     "fontSize": 72,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "e16",
+     "icon": "fluent-emoji-flat:money-bag",
+     "x": 300,
+     "y": 430,
+     "width": 260,
+     "height": 260,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "lb",
+     "x": 150,
+     "y": 760,
+     "width": 560,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Local bodies levied it",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "e17",
+     "x": 280,
+     "y": 410,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       300,
+       300
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 8,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "e18",
+     "x": 580,
+     "y": 410,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -300,
+       300
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 8,
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "e19",
+     "x": 720,
+     "y": 560,
+     "width": 420,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       420,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e20",
+     "x": 800,
+     "y": 480,
+     "text": "subsumed",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "gst",
+     "x": 1180,
+     "y": 400,
+     "width": 560,
+     "height": 320,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "label": {
+      "text": "GST",
+      "fontSize": 72,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e21",
+     "x": 1190,
+     "y": 780,
+     "text": "Goods and Services Tax",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 CITY FUNCTIONS",
+   "heading": "74th Amendment",
+   "say": [
+    "Now turn to the Seventy Fourth Amendment and the Twelfth Schedule.",
+    "The Schedule lists eighteen functions."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "am",
+     "x": 160,
+     "y": 400,
+     "width": 620,
+     "height": 180,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "74th Amendment",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "e22",
+     "icon": "fluent-emoji-flat:classical-building",
+     "x": 340,
+     "y": 660,
+     "width": 260,
+     "height": 260,
+     "step": 0
+    },
+    {
+     "type": "arrow",
+     "id": "e23",
+     "x": 800,
+     "y": 490,
+     "width": 240,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       240,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "e24",
+     "x": 1080,
+     "y": 290,
+     "width": 620,
+     "height": 710,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "e25",
+     "x": 1190,
+     "y": 340,
+     "text": "Twelfth Schedule",
+     "fontSize": 52,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "e26",
+     "x": 1140,
+     "y": 430,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       500,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e27",
+     "x": 1285,
+     "y": 500,
+     "text": "18",
+     "fontSize": 200,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e28",
+     "x": 1270,
+     "y": 760,
+     "text": "functions",
+     "fontSize": 64,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "e29",
+     "x": 1160,
+     "y": 880,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       460,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "e30",
+     "x": 1160,
+     "y": 940,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       460,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 1
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 CITY FUNCTIONS",
+   "heading": "Eight of the eighteen",
+   "say": [
+    "They include urban planning, water supply, and public health and sanitation.",
+    "Slum improvement and urban poverty alleviation are also on the list.",
+    "So are fire services, urban forestry and vital statistics."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "e31",
+     "x": 80,
+     "y": 270,
+     "width": 400,
+     "height": 330,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "image",
+     "id": "e32",
+     "icon": "fluent-emoji-flat:building-construction",
+     "x": 200,
+     "y": 310,
+     "width": 160,
+     "height": 160,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e33",
+     "x": 230.5,
+     "y": 495,
+     "text": "Urban",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e34",
+     "x": 200.8,
+     "y": 540,
+     "text": "planning",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "e35",
+     "x": 533,
+     "y": 270,
+     "width": 400,
+     "height": 330,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "image",
+     "id": "e36",
+     "icon": "fluent-emoji-flat:potable-water",
+     "x": 653,
+     "y": 310,
+     "width": 160,
+     "height": 160,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e37",
+     "x": 614.2,
+     "y": 495,
+     "text": "Water supply",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "e38",
+     "x": 986,
+     "y": 270,
+     "width": 400,
+     "height": 330,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "image",
+     "id": "e39",
+     "icon": "fluent-emoji-flat:hospital",
+     "x": 1106,
+     "y": 310,
+     "width": 160,
+     "height": 160,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e40",
+     "x": 1057.3,
+     "y": 495,
+     "text": "Public health",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e41",
+     "x": 1047.4,
+     "y": 540,
+     "text": "and sanitation",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "e42",
+     "x": 1440,
+     "y": 270,
+     "width": 400,
+     "height": 330,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "image",
+     "id": "e43",
+     "icon": "fluent-emoji-flat:derelict-house",
+     "x": 1560,
+     "y": 310,
+     "width": 160,
+     "height": 160,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e44",
+     "x": 1600.4,
+     "y": 495,
+     "text": "Slum",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e45",
+     "x": 1531.1,
+     "y": 540,
+     "text": "improvement",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "e46",
+     "x": 80,
+     "y": 670,
+     "width": 400,
+     "height": 330,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "image",
+     "id": "e47",
+     "icon": "fluent-emoji-flat:handshake",
+     "x": 200,
+     "y": 710,
+     "width": 160,
+     "height": 160,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e48",
+     "x": 151.29999999999998,
+     "y": 895,
+     "text": "Urban poverty",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e49",
+     "x": 171.1,
+     "y": 940,
+     "text": "alleviation",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "e50",
+     "x": 533,
+     "y": 670,
+     "width": 400,
+     "height": 330,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "image",
+     "id": "e51",
+     "icon": "fluent-emoji-flat:fire-engine",
+     "x": 653,
+     "y": 710,
+     "width": 160,
+     "height": 160,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e52",
+     "x": 604.3,
+     "y": 895,
+     "text": "Fire services",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "e53",
+     "x": 986,
+     "y": 670,
+     "width": 400,
+     "height": 330,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "image",
+     "id": "e54",
+     "icon": "fluent-emoji-flat:deciduous-tree",
+     "x": 1106,
+     "y": 710,
+     "width": 160,
+     "height": 160,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e55",
+     "x": 1047.4,
+     "y": 895,
+     "text": "Urban forestry",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "e56",
+     "x": 1440,
+     "y": 670,
+     "width": 400,
+     "height": 330,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "image",
+     "id": "e57",
+     "icon": "fluent-emoji-flat:bar-chart",
+     "x": 1560,
+     "y": 710,
+     "width": 160,
+     "height": 160,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e58",
+     "x": 1590.5,
+     "y": 895,
+     "text": "Vital",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e59",
+     "x": 1541.0,
+     "y": 940,
+     "text": "statistics",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 CITY FUNCTIONS",
+   "heading": "The exam trap",
+   "say": [
+    "Remember one trap: police is not one of these functions.",
+    "So keep police outside the list of eighteen."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "e60",
+     "icon": "fluent-emoji-flat:man-police-officer",
+     "x": 330,
+     "y": 420,
+     "width": 260,
+     "height": 260,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "e61",
+     "x": 300,
+     "y": 390,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       320,
+       320
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 10,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "e62",
+     "x": 620,
+     "y": 390,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -320,
+       320
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 10,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e63",
+     "x": 360,
+     "y": 780,
+     "text": "POLICE",
+     "fontSize": 72,
+     "strokeColor": "#ff8787",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "e64",
+     "x": 1050,
+     "y": 320,
+     "width": 660,
+     "height": 620,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "e65",
+     "x": 1205,
+     "y": 380,
+     "text": "Twelfth Schedule",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e66",
+     "x": 1275,
+     "y": 500,
+     "text": "18 functions",
+     "fontSize": 56,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "e67",
+     "icon": "fluent-emoji-flat:potable-water",
+     "x": 1140,
+     "y": 640,
+     "width": 150,
+     "height": 150,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "e68",
+     "icon": "fluent-emoji-flat:fire-engine",
+     "x": 1305,
+     "y": 640,
+     "width": 150,
+     "height": 150,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "e69",
+     "icon": "fluent-emoji-flat:deciduous-tree",
+     "x": 1470,
+     "y": 640,
+     "width": 150,
+     "height": 150,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e70",
+     "x": 1240,
+     "y": 850,
+     "text": "no police here",
+     "fontSize": 44,
+     "strokeColor": "#8ce99a",
+     "step": 1
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 FINANCE COMMISSION",
+   "heading": "15th Finance Commission",
+   "say": [
+    "Finally, look at grants from the Fifteenth Finance Commission.",
+    "Urban local bodies get thirty six percent of local body grants."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "e71",
+     "icon": "fluent-emoji-flat:money-bag",
+     "x": 180,
+     "y": 320,
+     "width": 220,
+     "height": 220,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "fc",
+     "x": 560,
+     "y": 360,
+     "width": 800,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "15th Finance Commission",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e72",
+     "x": 960,
+     "y": 510,
+     "width": 0,
+     "height": 110,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       110
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 0,
+     "start": {
+      "id": "fc"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e73",
+     "x": 700,
+     "y": 640,
+     "text": "Local body grants",
+     "fontSize": 56,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "e74",
+     "x": 160,
+     "y": 740,
+     "width": 576,
+     "height": 160,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "36%",
+      "fontSize": 72,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e75",
+     "x": 736,
+     "y": 740,
+     "width": 1024,
+     "height": 160,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "e76",
+     "x": 240,
+     "y": 940,
+     "text": "Urban local bodies",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "e77",
+     "icon": "fluent-emoji-flat:houses",
+     "x": 1590,
+     "y": 330,
+     "width": 200,
+     "height": 200,
+     "step": 1
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "REMEMBER",
+   "subtitle": "Property tax, 18 functions, 36 percent",
+   "say": [
+    "Property tax leads own revenue, and octroi now sits inside GST.",
+    "The Twelfth Schedule has eighteen functions, but police is not among them.",
+    "Urban local bodies receive thirty six percent of local body grants."
+   ]
+  }
+ ]
+}
