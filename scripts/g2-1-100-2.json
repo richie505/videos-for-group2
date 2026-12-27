@@ -1,0 +1,1708 @@
+{
+ "id": "g2-1-100-2",
+ "topic": "Mir Jafar, Mir Qasim and the Battle of Buxar (1764); Treaty of Allahabad (1765) and Diwani",
+ "title": "Mir Qasim (1760-63)",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Indian History",
+   "title": "MIR QASIM",
+   "subtitle": "The Nawab of 1760 to 1763",
+   "highlight": [],
+   "say": [
+    "A new ruler moves his capital away from Calcutta.",
+    "This is the story of Mir Qasim, from 1760 to 1763."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 THE NEW NAWAB",
+   "heading": "Who was Mir Qasim?",
+   "say": [
+    "Mir Qasim was the son-in-law of Mir Jafar.",
+    "In 1760, Governor Vansittart placed him on the throne."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "jafar",
+     "x": 120,
+     "y": 330,
+     "width": 460,
+     "height": 160,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Mir Jafar",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "qasim",
+     "x": 730,
+     "y": 330,
+     "width": 460,
+     "height": 160,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Mir Qasim",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "rel",
+     "x": 580,
+     "y": 410,
+     "width": 150,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       150,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 0,
+     "start": {
+      "id": "jafar"
+     },
+     "end": {
+      "id": "qasim"
+     }
+    },
+    {
+     "type": "text",
+     "id": "son",
+     "x": 407,
+     "y": 520,
+     "text": "son-in-law of Mir Jafar",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "crown",
+     "icon": "fluent-emoji-flat:crown",
+     "x": 860,
+     "y": 620,
+     "width": 190,
+     "height": 190,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "seat",
+     "x": 800,
+     "y": 830,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       320,
+       0
+      ],
+      [
+       320,
+       50
+      ],
+      [
+       0,
+       50
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "legl",
+     "x": 830,
+     "y": 880,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       120
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "legr",
+     "x": 1090,
+     "y": 880,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       120
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "backl",
+     "x": 800,
+     "y": 830,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -200
+      ],
+      [
+       40,
+       -230
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "backr",
+     "x": 1120,
+     "y": 830,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -200
+      ],
+      [
+       -40,
+       -230
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "van",
+     "x": 1360,
+     "y": 640,
+     "width": 440,
+     "height": 160,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Vansittart",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "gov",
+     "x": 1484,
+     "y": 590,
+     "text": "Governor",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "place",
+     "x": 1360,
+     "y": 720,
+     "width": 220,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -220,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "van"
+     }
+    },
+    {
+     "type": "text",
+     "id": "yr",
+     "x": 1494,
+     "y": 840,
+     "text": "1760",
+     "fontSize": 72,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "th",
+     "x": 340,
+     "y": 830,
+     "text": "the throne",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "thp",
+     "x": 730,
+     "y": 855,
+     "width": 60,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       60,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 1
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 BUILDING STRENGTH",
+   "heading": "A new capital",
+   "say": [
+    "He moved his capital from Murshidabad to Munger, also called Monghyr.",
+    "Munger was in Bihar.",
+    "The move took the capital away from Calcutta."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "mur",
+     "x": 960,
+     "y": 520,
+     "width": 400,
+     "height": 190,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "Murshidabad",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "mun",
+     "x": 160,
+     "y": 330,
+     "width": 400,
+     "height": 190,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "Munger",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "monghyr",
+     "x": 216,
+     "y": 545,
+     "text": "also Monghyr",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "arrow",
+     "id": "mv",
+     "x": 965,
+     "y": 590,
+     "width": 410,
+     "height": 135,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -410,
+       -135
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 0,
+     "start": {
+      "id": "mur"
+     },
+     "end": {
+      "id": "mun"
+     }
+    },
+    {
+     "type": "text",
+     "id": "cap",
+     "x": 664,
+     "y": 420,
+     "text": "capital moves",
+     "fontSize": 40,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "castle",
+     "icon": "fluent-emoji-flat:castle",
+     "x": 160,
+     "y": 640,
+     "width": 220,
+     "height": 220,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "bihar",
+     "x": 620,
+     "y": 290,
+     "width": 260,
+     "height": 90,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Bihar",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "bh",
+     "x": 620,
+     "y": 345,
+     "width": 70,
+     "height": 40,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -70,
+       40
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "bihar"
+     },
+     "end": {
+      "id": "mun"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "cal",
+     "x": 1420,
+     "y": 780,
+     "width": 380,
+     "height": 190,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "label": {
+      "text": "Calcutta",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "river",
+     "x": 540,
+     "y": 990,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       200,
+       -60
+      ],
+      [
+       420,
+       -30
+      ],
+      [
+       620,
+       -90
+      ],
+      [
+       840,
+       -40
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 5,
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "away",
+     "x": 1400,
+     "y": 830,
+     "width": 190,
+     "height": 110,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -190,
+       -110
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "cal"
+     },
+     "end": {
+      "id": "mur"
+     }
+    },
+    {
+     "type": "text",
+     "id": "aw",
+     "x": 756,
+     "y": 800,
+     "text": "away from Calcutta",
+     "fontSize": 36,
+     "strokeColor": "#ff8787",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 BUILDING STRENGTH",
+   "heading": "A stronger army",
+   "say": [
+    "He also organised his army on European lines.",
+    "For this work, he had the Armenian, Gurgin Khan.",
+    "There was also a gun factory at Monghyr."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "army",
+     "x": 150,
+     "y": 270,
+     "text": "Army on European lines",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "s00",
+     "x": 170,
+     "y": 370,
+     "width": 80,
+     "height": 80,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "s01",
+     "x": 320,
+     "y": 370,
+     "width": 80,
+     "height": 80,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "s02",
+     "x": 470,
+     "y": 370,
+     "width": 80,
+     "height": 80,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "s03",
+     "x": 620,
+     "y": 370,
+     "width": 80,
+     "height": 80,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "s10",
+     "x": 170,
+     "y": 520,
+     "width": 80,
+     "height": 80,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "s11",
+     "x": 320,
+     "y": 520,
+     "width": 80,
+     "height": 80,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "s12",
+     "x": 470,
+     "y": 520,
+     "width": 80,
+     "height": 80,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "s13",
+     "x": 620,
+     "y": 520,
+     "width": 80,
+     "height": 80,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "s20",
+     "x": 170,
+     "y": 670,
+     "width": 80,
+     "height": 80,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "s21",
+     "x": 320,
+     "y": 670,
+     "width": 80,
+     "height": 80,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "s22",
+     "x": 470,
+     "y": 670,
+     "width": 80,
+     "height": 80,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "s23",
+     "x": 620,
+     "y": 670,
+     "width": 80,
+     "height": 80,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "shield",
+     "icon": "fluent-emoji-flat:shield",
+     "x": 800,
+     "y": 540,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "gurgin",
+     "x": 1190,
+     "y": 300,
+     "width": 500,
+     "height": 160,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Gurgin Khan",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "arm",
+     "x": 1308,
+     "y": 490,
+     "text": "an Armenian",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "lead",
+     "x": 1190,
+     "y": 400,
+     "width": 400,
+     "height": 60,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -400,
+       60
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "gurgin"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "fac",
+     "x": 1150,
+     "y": 720,
+     "width": 620,
+     "height": 270,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "line",
+     "id": "roof",
+     "x": 1150,
+     "y": 720,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       155,
+       -90
+      ],
+      [
+       155,
+       0
+      ],
+      [
+       310,
+       -90
+      ],
+      [
+       310,
+       0
+      ],
+      [
+       465,
+       -90
+      ],
+      [
+       465,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "factory",
+     "icon": "fluent-emoji-flat:factory",
+     "x": 1180,
+     "y": 750,
+     "width": 180,
+     "height": 180,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "gf",
+     "x": 1425,
+     "y": 800,
+     "text": "Gun factory",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "at",
+     "x": 1450,
+     "y": 880,
+     "text": "at Monghyr",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "hammer",
+     "icon": "fluent-emoji-flat:hammer",
+     "x": 820,
+     "y": 780,
+     "width": 180,
+     "height": 180,
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 TRADE AND WAR",
+   "heading": "Trade on equal terms",
+   "say": [
+    "In 1763, Mir Qasim abolished all duties on internal trade.",
+    "Now Indian merchants could compete on equal terms.",
+    "The Company's dastak advantage vanished.",
+    "This led to the war of 1763."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "duty",
+     "x": 660,
+     "y": 270,
+     "width": 600,
+     "height": 130,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Internal trade duties",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "ab",
+     "x": 708,
+     "y": 430,
+     "text": "all abolished in 1763",
+     "fontSize": 40,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "beam",
+     "x": 460,
+     "y": 580,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1000,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 6,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "post",
+     "x": 960,
+     "y": 580,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       200
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 6,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "base",
+     "x": 860,
+     "y": 780,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       200,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 6,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "pl",
+     "x": 460,
+     "y": 580,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       60
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "pr",
+     "x": 1460,
+     "y": 580,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       60
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "ind",
+     "x": 230,
+     "y": 640,
+     "width": 460,
+     "height": 130,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Indian merchants",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "com",
+     "x": 1230,
+     "y": 640,
+     "width": 460,
+     "height": 130,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "The Company",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "eq",
+     "x": 815,
+     "y": 500,
+     "text": "equal terms",
+     "fontSize": 44,
+     "strokeColor": "#8ce99a",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "bags",
+     "icon": "fluent-emoji-flat:shopping-bags",
+     "x": 100,
+     "y": 450,
+     "width": 160,
+     "height": 160,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "das",
+     "x": 1208,
+     "y": 810,
+     "text": "dastak advantage gone",
+     "fontSize": 40,
+     "strokeColor": "#ff8787",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "ship",
+     "icon": "fluent-emoji-flat:ship",
+     "x": 1680,
+     "y": 450,
+     "width": 160,
+     "height": 160,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "war",
+     "x": 660,
+     "y": 870,
+     "width": 600,
+     "height": 130,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "War of 1763",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "swords",
+     "icon": "fluent-emoji-flat:crossed-swords",
+     "x": 440,
+     "y": 840,
+     "width": 160,
+     "height": 160,
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 ROAD TO BUXAR",
+   "heading": "Defeat and flight",
+   "say": [
+    "In 1763, Mir Qasim was defeated at Katwah.",
+    "He was defeated again at Giria, and then at Munger.",
+    "After these defeats, he fled to Awadh."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "road",
+     "x": 120,
+     "y": 700,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       300,
+       -40
+      ],
+      [
+       620,
+       30
+      ],
+      [
+       950,
+       -30
+      ],
+      [
+       1300,
+       20
+      ],
+      [
+       1680,
+       -20
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 8,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "kat",
+     "x": 150,
+     "y": 430,
+     "width": 320,
+     "height": 150,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "Katwah",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 310,
+     "y": 580,
+     "width": 0,
+     "height": 75,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       75
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 0,
+     "start": {
+      "id": "kat"
+     }
+    },
+    {
+     "type": "image",
+     "id": "sw1",
+     "icon": "fluent-emoji-flat:crossed-swords",
+     "x": 230,
+     "y": 750,
+     "width": 160,
+     "height": 160,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "y",
+     "x": 243,
+     "y": 930,
+     "text": "1763",
+     "fontSize": 56,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "gir",
+     "x": 560,
+     "y": 280,
+     "width": 320,
+     "height": 150,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "label": {
+      "text": "Giria",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 720,
+     "y": 430,
+     "width": 0,
+     "height": 270,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       270
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "gir"
+     }
+    },
+    {
+     "type": "image",
+     "id": "sw2",
+     "icon": "fluent-emoji-flat:crossed-swords",
+     "x": 640,
+     "y": 770,
+     "width": 160,
+     "height": 160,
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "mun",
+     "x": 960,
+     "y": 430,
+     "width": 320,
+     "height": 150,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "label": {
+      "text": "Munger",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a3",
+     "x": 1120,
+     "y": 580,
+     "width": 0,
+     "height": 75,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       75
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "mun"
+     }
+    },
+    {
+     "type": "image",
+     "id": "sw3",
+     "icon": "fluent-emoji-flat:crossed-swords",
+     "x": 1040,
+     "y": 750,
+     "width": 160,
+     "height": 160,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "awadh",
+     "x": 1450,
+     "y": 330,
+     "width": 370,
+     "height": 150,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Awadh",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a4",
+     "x": 1635,
+     "y": 660,
+     "width": 0,
+     "height": 175,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -175
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 2,
+     "end": {
+      "id": "awadh"
+     }
+    },
+    {
+     "type": "image",
+     "id": "run",
+     "icon": "fluent-emoji-flat:man-running",
+     "x": 1550,
+     "y": 750,
+     "width": 190,
+     "height": 190,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "fl",
+     "x": 1561,
+     "y": 960,
+     "text": "he fled",
+     "fontSize": 40,
+     "strokeColor": "#8ce99a",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 ROAD TO BUXAR",
+   "heading": "The road to Buxar",
+   "say": [
+    "In Awadh, he formed an alliance with Shuja and Shah Alam.",
+    "This alliance led on to the Battle of Buxar."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "aw",
+     "x": 315,
+     "y": 270,
+     "text": "Alliance in Awadh",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "qa",
+     "x": 360,
+     "y": 370,
+     "width": 400,
+     "height": 170,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "Mir Qasim",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "sh",
+     "x": 110,
+     "y": 790,
+     "width": 380,
+     "height": 170,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "Shuja",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "al",
+     "x": 660,
+     "y": 790,
+     "width": 400,
+     "height": 170,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "Shah Alam",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "l1",
+     "x": 480,
+     "y": 540,
+     "width": 140,
+     "height": 250,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -140,
+       250
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 0,
+     "start": {
+      "id": "qa"
+     },
+     "end": {
+      "id": "sh"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "l2",
+     "x": 640,
+     "y": 540,
+     "width": 160,
+     "height": 250,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       160,
+       250
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 0,
+     "start": {
+      "id": "qa"
+     },
+     "end": {
+      "id": "al"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "l3",
+     "x": 490,
+     "y": 875,
+     "width": 170,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       170,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 0,
+     "start": {
+      "id": "sh"
+     },
+     "end": {
+      "id": "al"
+     }
+    },
+    {
+     "type": "image",
+     "id": "hand",
+     "icon": "fluent-emoji-flat:handshake",
+     "x": 470,
+     "y": 610,
+     "width": 180,
+     "height": 180,
+     "step": 0
+    },
+    {
+     "type": "arrow",
+     "id": "to",
+     "x": 1060,
+     "y": 620,
+     "width": 250,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       250,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "diamond",
+     "id": "bux",
+     "x": 1340,
+     "y": 430,
+     "width": 480,
+     "height": 380,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "label": {
+      "text": "Buxar",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "bt",
+     "x": 1450,
+     "y": 340,
+     "text": "Battle of",
+     "fontSize": 48,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "sw",
+     "icon": "fluent-emoji-flat:crossed-swords",
+     "x": 1490,
+     "y": 830,
+     "width": 180,
+     "height": 180,
+     "step": 1
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "MIR QASIM",
+   "subtitle": "From reform to war",
+   "say": [
+    "Mir Qasim moved his capital, built his army and freed internal trade.",
+    "His trade reform led to war, and defeat followed.",
+    "His path then led towards Buxar."
+   ]
+  }
+ ]
+}
