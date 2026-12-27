@@ -1,0 +1,2238 @@
+{
+ "id": "g2-4-13-4",
+ "topic": "Major Landforms – Glacial, Arid/aeolian, Karst and Coastal Landforms",
+ "title": "Arid (Aeolian) Landforms",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Geography",
+   "title": "ARID LANDFORMS",
+   "subtitle": "How wind shapes the desert",
+   "highlight": [],
+   "say": [
+    "In the Thar near Jaisalmer, some sand dunes are shaped like a crescent moon.",
+    "Today we see how wind builds and carves the arid, or aeolian, landforms."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 WIND AT WORK",
+   "heading": "Who shapes the desert?",
+   "say": [
+    "Desert landforms are made mainly by the wind.",
+    "Wind works in three ways: deflation, abrasion and deposition.",
+    "Sheet floods also help in shaping the desert."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "i1",
+     "icon": "fluent-emoji-flat:wind-face",
+     "x": 100,
+     "y": 270,
+     "width": 220,
+     "height": 220,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "wind",
+     "x": 360,
+     "y": 300,
+     "width": 600,
+     "height": 160,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "WIND: main agent",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i2",
+     "icon": "fluent-emoji-flat:desert",
+     "x": 1560,
+     "y": 270,
+     "width": 240,
+     "height": 240,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "d1",
+     "x": 100,
+     "y": 640,
+     "width": 420,
+     "height": 150,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Deflation",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "d2",
+     "x": 600,
+     "y": 640,
+     "width": 420,
+     "height": 150,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Abrasion",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "d3",
+     "x": 1100,
+     "y": 640,
+     "width": 420,
+     "height": 150,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Deposition",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a3",
+     "x": 480,
+     "y": 460,
+     "width": 170,
+     "height": 180,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -170,
+       180
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "wind"
+     },
+     "end": {
+      "id": "d1"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a4",
+     "x": 690,
+     "y": 460,
+     "width": 120,
+     "height": 180,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       120,
+       180
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "wind"
+     },
+     "end": {
+      "id": "d2"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a5",
+     "x": 900,
+     "y": 460,
+     "width": 390,
+     "height": 180,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       390,
+       180
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "wind"
+     },
+     "end": {
+      "id": "d3"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "sf",
+     "x": 1180,
+     "y": 310,
+     "width": 330,
+     "height": 140,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Sheet floods",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a6",
+     "x": 1180,
+     "y": 380,
+     "width": 220,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -220,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "sf"
+     },
+     "end": {
+      "id": "wind"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t7",
+     "x": 990,
+     "y": 320,
+     "text": "helps",
+     "fontSize": 34,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "l8",
+     "x": 100,
+     "y": 900,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       240,
+       -30
+      ],
+      [
+       480,
+       0
+      ],
+      [
+       720,
+       -30
+      ],
+      [
+       960,
+       0
+      ],
+      [
+       1200,
+       -30
+      ],
+      [
+       1440,
+       0
+      ],
+      [
+       1700,
+       -20
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t9",
+     "x": 760,
+     "y": 940,
+     "text": "Desert floor",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 WIND AT WORK",
+   "heading": "How wind carries material",
+   "say": [
+    "Wind transports material in three ways.",
+    "The first is deflation.",
+    "The second is called saltation.",
+    "The third is surface creep."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "i10",
+     "icon": "fluent-emoji-flat:leaf-fluttering-in-wind",
+     "x": 90,
+     "y": 270,
+     "width": 170,
+     "height": 170,
+     "step": 0
+    },
+    {
+     "type": "arrow",
+     "id": "a11",
+     "x": 320,
+     "y": 320,
+     "width": 1400,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1400,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t12",
+     "x": 880,
+     "y": 345,
+     "text": "Wind direction",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l13",
+     "x": 80,
+     "y": 900,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1760,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 5,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t14",
+     "x": 180,
+     "y": 470,
+     "text": "1. Deflation",
+     "fontSize": 48,
+     "strokeColor": "#74c0fc",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "l15",
+     "x": 200,
+     "y": 880,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       60,
+       -90
+      ],
+      [
+       160,
+       -160
+      ],
+      [
+       280,
+       -230
+      ],
+      [
+       370,
+       -290
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "b16",
+     "x": 590,
+     "y": 560,
+     "width": 24,
+     "height": 24,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "b17",
+     "x": 500,
+     "y": 640,
+     "width": 20,
+     "height": 20,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "b18",
+     "x": 420,
+     "y": 720,
+     "width": 16,
+     "height": 16,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t19",
+     "x": 800,
+     "y": 540,
+     "text": "2. Saltation",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "l20",
+     "x": 720,
+     "y": 890,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       80,
+       -200
+      ],
+      [
+       170,
+       -10
+      ],
+      [
+       250,
+       -180
+      ],
+      [
+       330,
+       -10
+      ],
+      [
+       400,
+       -140
+      ],
+      [
+       470,
+       -10
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "b21",
+     "x": 788,
+     "y": 672,
+     "width": 30,
+     "height": 30,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "b22",
+     "x": 956,
+     "y": 692,
+     "width": 30,
+     "height": 30,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t23",
+     "x": 1300,
+     "y": 720,
+     "text": "3. Surface creep",
+     "fontSize": 48,
+     "strokeColor": "#8ce99a",
+     "step": 3
+    },
+    {
+     "type": "ellipse",
+     "id": "b24",
+     "x": 1360,
+     "y": 830,
+     "width": 66,
+     "height": 66,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3
+    },
+    {
+     "type": "ellipse",
+     "id": "b25",
+     "x": 1500,
+     "y": 840,
+     "width": 56,
+     "height": 56,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3
+    },
+    {
+     "type": "ellipse",
+     "id": "b26",
+     "x": 1630,
+     "y": 848,
+     "width": 48,
+     "height": 48,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3
+    },
+    {
+     "type": "arrow",
+     "id": "a27",
+     "x": 1380,
+     "y": 940,
+     "width": 330,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       330,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 BUILT BY SAND",
+   "heading": "Barchan: the crescent dune",
+   "say": [
+    "First, the landforms that wind builds by deposition.",
+    "A barchan is a crescent shaped dune made by deposition.",
+    "Its two horns point downwind, the way the wind is blowing.",
+    "A well known example is in the Thar desert, at Jaisalmer."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "b28",
+     "x": 90,
+     "y": 270,
+     "width": 380,
+     "height": 110,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Deposition",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a29",
+     "x": 110,
+     "y": 640,
+     "width": 330,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       330,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t30",
+     "x": 200,
+     "y": 570,
+     "text": "Wind",
+     "fontSize": 48,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l31",
+     "x": 1180,
+     "y": 360,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -260,
+       20
+      ],
+      [
+       -450,
+       130
+      ],
+      [
+       -520,
+       270
+      ],
+      [
+       -450,
+       410
+      ],
+      [
+       -260,
+       520
+      ],
+      [
+       0,
+       540
+      ],
+      [
+       -180,
+       450
+      ],
+      [
+       -260,
+       360
+      ],
+      [
+       -285,
+       270
+      ],
+      [
+       -260,
+       180
+      ],
+      [
+       -180,
+       90
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 5,
+     "step": 1,
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid"
+    },
+    {
+     "type": "text",
+     "id": "t32",
+     "x": 780,
+     "y": 930,
+     "text": "BARCHAN",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t33",
+     "x": 1360,
+     "y": 340,
+     "text": "Horn",
+     "fontSize": 44,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "a34",
+     "x": 1340,
+     "y": 365,
+     "width": 140,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -140,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t35",
+     "x": 1360,
+     "y": 870,
+     "text": "Horn",
+     "fontSize": 44,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "a36",
+     "x": 1340,
+     "y": 895,
+     "width": 140,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -140,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "a37",
+     "x": 1150,
+     "y": 630,
+     "width": 300,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       300,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t38",
+     "x": 1180,
+     "y": 560,
+     "text": "Downwind",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "i39",
+     "icon": "fluent-emoji-flat:camel",
+     "x": 1600,
+     "y": 470,
+     "width": 200,
+     "height": 200,
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "b40",
+     "x": 1490,
+     "y": 700,
+     "width": 340,
+     "height": 120,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Jaisalmer",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t41",
+     "x": 1530,
+     "y": 960,
+     "text": "Thar desert",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 BUILT BY SAND",
+   "heading": "Seif, sand dune and loess",
+   "say": [
+    "A sand dune is simply an accumulation of wind blown sand.",
+    "A seif is a long, narrow dune, also called longitudinal, found where sand is scarce.",
+    "Loess is fine silt carried and dropped by the wind.",
+    "The Loess Plateau of China is the example to remember."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "t42",
+     "x": 200,
+     "y": 290,
+     "text": "Sand dune",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l43",
+     "x": 90,
+     "y": 640,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       170,
+       -150
+      ],
+      [
+       290,
+       -230
+      ],
+      [
+       350,
+       -160
+      ],
+      [
+       460,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 4,
+     "step": 0,
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid"
+    },
+    {
+     "type": "text",
+     "id": "t44",
+     "x": 100,
+     "y": 690,
+     "text": "Wind blown sand",
+     "fontSize": 38,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t45",
+     "x": 860,
+     "y": 290,
+     "text": "Seif",
+     "fontSize": 48,
+     "strokeColor": "#8ce99a",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "l46",
+     "x": 720,
+     "y": 420,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       110,
+       -20
+      ],
+      [
+       240,
+       10
+      ],
+      [
+       360,
+       -15
+      ],
+      [
+       480,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 10,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "l47",
+     "x": 720,
+     "y": 520,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       120,
+       15
+      ],
+      [
+       230,
+       -15
+      ],
+      [
+       370,
+       10
+      ],
+      [
+       480,
+       -5
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 10,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "l48",
+     "x": 720,
+     "y": 620,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       100,
+       -15
+      ],
+      [
+       250,
+       15
+      ],
+      [
+       350,
+       -10
+      ],
+      [
+       480,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 10,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t49",
+     "x": 720,
+     "y": 690,
+     "text": "Long and narrow",
+     "fontSize": 38,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t50",
+     "x": 720,
+     "y": 750,
+     "text": "Sand is scarce",
+     "fontSize": 38,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t51",
+     "x": 1480,
+     "y": 290,
+     "text": "Loess",
+     "fontSize": 48,
+     "strokeColor": "#74c0fc",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "b52",
+     "x": 1370,
+     "y": 500,
+     "width": 420,
+     "height": 70,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b53",
+     "x": 1370,
+     "y": 570,
+     "width": 420,
+     "height": 70,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "t54",
+     "x": 1430,
+     "y": 400,
+     "text": "Fine silt",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "a55",
+     "x": 1700,
+     "y": 390,
+     "width": 30,
+     "height": 90,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -30,
+       90
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "b56",
+     "x": 1310,
+     "y": 800,
+     "width": 520,
+     "height": 130,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Loess Plateau, China",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a57",
+     "x": 1580,
+     "y": 660,
+     "width": 0,
+     "height": 120,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       120
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 CARVED AND LEFT",
+   "heading": "Erosion: yardang and inselberg",
+   "say": [
+    "Next, the erosional landforms, where the wind wears rock away.",
+    "A yardang is a streamlined ridge that lies parallel to the wind.",
+    "An inselberg is an isolated hill left behind after erosion, like Uluru.",
+    "A ventifact is also an erosional landform."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "b58",
+     "x": 90,
+     "y": 270,
+     "width": 330,
+     "height": 110,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Erosion",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a59",
+     "x": 90,
+     "y": 500,
+     "width": 480,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       480,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t60",
+     "x": 200,
+     "y": 430,
+     "text": "Wind",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "l61",
+     "x": 90,
+     "y": 800,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       70,
+       -150
+      ],
+      [
+       220,
+       -200
+      ],
+      [
+       420,
+       -150
+      ],
+      [
+       580,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 4,
+     "step": 1,
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid"
+    },
+    {
+     "type": "text",
+     "id": "t62",
+     "x": 240,
+     "y": 850,
+     "text": "Yardang",
+     "fontSize": 48,
+     "strokeColor": "#ff8787",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t63",
+     "x": 120,
+     "y": 930,
+     "text": "Parallel to the wind",
+     "fontSize": 38,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "l64",
+     "x": 760,
+     "y": 800,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       60,
+       -250
+      ],
+      [
+       140,
+       -320
+      ],
+      [
+       300,
+       -330
+      ],
+      [
+       390,
+       -260
+      ],
+      [
+       460,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 2,
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid"
+    },
+    {
+     "type": "line",
+     "id": "l65",
+     "x": 700,
+     "y": 800,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       600,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t66",
+     "x": 860,
+     "y": 850,
+     "text": "Inselberg",
+     "fontSize": 48,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t67",
+     "x": 760,
+     "y": 930,
+     "text": "Residual hill: Uluru",
+     "fontSize": 38,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "l68",
+     "x": 1430,
+     "y": 800,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       50,
+       -150
+      ],
+      [
+       210,
+       -230
+      ],
+      [
+       320,
+       -90
+      ],
+      [
+       340,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 4,
+     "step": 3,
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid"
+    },
+    {
+     "type": "line",
+     "id": "l69",
+     "x": 1640,
+     "y": 570,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -20,
+       230
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "t70",
+     "x": 1490,
+     "y": 850,
+     "text": "Ventifact",
+     "fontSize": 48,
+     "strokeColor": "#8ce99a",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 CARVED AND LEFT",
+   "heading": "Playa: the dry salt lake",
+   "say": [
+    "One more landform is linked to evaporation.",
+    "A playa is the bed of a salt lake that has dried up."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "i71",
+     "icon": "fluent-emoji-flat:sun",
+     "x": 180,
+     "y": 270,
+     "width": 220,
+     "height": 220,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t72",
+     "x": 460,
+     "y": 350,
+     "text": "Evaporation",
+     "fontSize": 56,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "arrow",
+     "id": "a73",
+     "x": 700,
+     "y": 700,
+     "width": 0,
+     "height": 200,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -200
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "arrow",
+     "id": "a74",
+     "x": 960,
+     "y": 700,
+     "width": 0,
+     "height": 200,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -200
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "arrow",
+     "id": "a75",
+     "x": 1220,
+     "y": 700,
+     "width": 0,
+     "height": 200,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -200
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l76",
+     "x": 200,
+     "y": 720,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       250,
+       170
+      ],
+      [
+       760,
+       200
+      ],
+      [
+       1260,
+       170
+      ],
+      [
+       1520,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 5,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "l77",
+     "x": 450,
+     "y": 890,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       120,
+       -40
+      ],
+      [
+       260,
+       -5
+      ],
+      [
+       400,
+       -45
+      ],
+      [
+       560,
+       -5
+      ],
+      [
+       720,
+       -40
+      ],
+      [
+       860,
+       0
+      ],
+      [
+       1010,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "i78",
+     "icon": "fluent-emoji-flat:salt",
+     "x": 1520,
+     "y": 340,
+     "width": 220,
+     "height": 220,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t79",
+     "x": 720,
+     "y": 940,
+     "text": "PLAYA: dry salt lake bed",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 DESERT EDGES",
+   "heading": "Pediment, fan and pediplain",
+   "say": [
+    "At the foot of desert mountains lies the pediment.",
+    "It is a gently sloping surface cut into rock, so it is erosional.",
+    "It may carry a thin cover of debris.",
+    "Its constructional counterpart is the alluvial fan, built up by deposits.",
+    "Pediments can extend further and merge into pediplains."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "l80",
+     "x": 90,
+     "y": 820,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       240,
+       -500
+      ],
+      [
+       340,
+       -360
+      ],
+      [
+       430,
+       -440
+      ],
+      [
+       600,
+       -100
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 0,
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid"
+    },
+    {
+     "type": "text",
+     "id": "t81",
+     "x": 180,
+     "y": 880,
+     "text": "Mountain",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l82",
+     "x": 690,
+     "y": 720,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       600,
+       100
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 7,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t83",
+     "x": 900,
+     "y": 640,
+     "text": "Pediment",
+     "fontSize": 52,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t84",
+     "x": 720,
+     "y": 880,
+     "text": "Rock cut: erosional",
+     "fontSize": 40,
+     "strokeColor": "#ff8787",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "l85",
+     "x": 730,
+     "y": 706,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       40,
+       -10
+      ],
+      [
+       80,
+       10
+      ],
+      [
+       130,
+       2
+      ],
+      [
+       170,
+       28
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 6,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t86",
+     "x": 700,
+     "y": 540,
+     "text": "Thin debris cover",
+     "fontSize": 38,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "b87",
+     "x": 1100,
+     "y": 290,
+     "width": 580,
+     "height": 120,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Alluvial fan",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t88",
+     "x": 1190,
+     "y": 430,
+     "text": "Constructional",
+     "fontSize": 40,
+     "strokeColor": "#8ce99a",
+     "step": 3
+    },
+    {
+     "type": "line",
+     "id": "l89",
+     "x": 1390,
+     "y": 500,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -190,
+       160
+      ],
+      [
+       -60,
+       190
+      ],
+      [
+       60,
+       195
+      ],
+      [
+       190,
+       160
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 4,
+     "step": 3,
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid"
+    },
+    {
+     "type": "line",
+     "id": "l90",
+     "x": 1310,
+     "y": 820,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       520,
+       10
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 7,
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "t91",
+     "x": 1430,
+     "y": 880,
+     "text": "Pediplain",
+     "fontSize": 52,
+     "strokeColor": "#74c0fc",
+     "step": 4
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 DESERT EDGES",
+   "heading": "Built or worn away?",
+   "say": [
+    "Let us sort them for the exam.",
+    "The barchan, seif, sand dune and loess are depositional.",
+    "The yardang, inselberg, ventifact and pediment are erosional.",
+    "The playa is linked to evaporation."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "b92",
+     "x": 660,
+     "y": 265,
+     "width": 600,
+     "height": 110,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Sort by process",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b93",
+     "x": 100,
+     "y": 440,
+     "width": 520,
+     "height": 110,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Deposition",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b94",
+     "x": 100,
+     "y": 580,
+     "width": 520,
+     "height": 90,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Barchan",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b95",
+     "x": 100,
+     "y": 690,
+     "width": 520,
+     "height": 90,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Seif",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b96",
+     "x": 100,
+     "y": 800,
+     "width": 520,
+     "height": 90,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Sand dune",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b97",
+     "x": 100,
+     "y": 910,
+     "width": 520,
+     "height": 90,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Loess",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b98",
+     "x": 700,
+     "y": 440,
+     "width": 520,
+     "height": 110,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Erosion",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b99",
+     "x": 700,
+     "y": 580,
+     "width": 520,
+     "height": 90,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Yardang",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b100",
+     "x": 700,
+     "y": 690,
+     "width": 520,
+     "height": 90,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Inselberg",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b101",
+     "x": 700,
+     "y": 800,
+     "width": 520,
+     "height": 90,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Ventifact",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b102",
+     "x": 700,
+     "y": 910,
+     "width": 520,
+     "height": 90,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Pediment",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b103",
+     "x": 1300,
+     "y": 440,
+     "width": 520,
+     "height": 110,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Evaporation",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b104",
+     "x": 1300,
+     "y": 580,
+     "width": 520,
+     "height": 90,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Playa",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i105",
+     "icon": "fluent-emoji-flat:desert",
+     "x": 1440,
+     "y": 750,
+     "width": 240,
+     "height": 240,
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "WIND SCULPTS",
+   "subtitle": "Builds here, wears away there",
+   "say": [
+    "The same wind that drops sand in one place wears down rock in another.",
+    "So for every landform, ask one question: was it built, worn away or dried out?"
+   ]
+  }
+ ]
+}
