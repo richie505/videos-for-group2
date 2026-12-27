@@ -1,0 +1,1095 @@
+{
+ "id": "g2-4-34-6",
+ "topic": "Rainfall Distribution, Variability, El Nino, Drought and Flood-prone Areas",
+ "title": "ENSO, La Nina and the Indian Monsoon",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Indian Geography",
+   "title": "ENSO AND THE MONSOON",
+   "subtitle": "El Nino, La Nina and our rains",
+   "highlight": [],
+   "say": [
+    "A warm patch of Pacific water can spoil a farmer's season in India.",
+    "How does an ocean so far away reach our monsoon?"
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 THE SEESAW",
+   "heading": "The Southern Oscillation",
+   "say": [
+    "The Southern Oscillation is a pressure seesaw between the Pacific and Indian Oceans.",
+    "It is read between Tahiti in French Polynesia and Port Darwin in northern Australia.",
+    "Sir Gilbert Walker discovered it in the 1920s.",
+    "The Southern Oscillation Index is Tahiti pressure minus Darwin pressure."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "x": 300,
+     "y": 620,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1320,
+       -120
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 8,
+     "id": "e1",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "x": 960,
+     "y": 560,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -80,
+       180
+      ],
+      [
+       80,
+       180
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 4,
+     "id": "e2",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "x": 233,
+     "y": 300,
+     "text": "Indian Ocean side",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "id": "e3",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "x": 1368,
+     "y": 300,
+     "text": "Pacific side",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "id": "e4",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "x": 180,
+     "y": 660,
+     "width": 440,
+     "height": 130,
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Port Darwin",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e5",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "x": 232,
+     "y": 810,
+     "text": "northern Australia",
+     "fontSize": 34,
+     "strokeColor": "#a5d8ff",
+     "id": "e6",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "x": 1340,
+     "y": 540,
+     "width": 440,
+     "height": 130,
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Tahiti",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e7",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "x": 1410,
+     "y": 690,
+     "text": "French Polynesia",
+     "fontSize": 34,
+     "strokeColor": "#a5d8ff",
+     "id": "e8",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:man-scientist",
+     "x": 890,
+     "y": 260,
+     "width": 150,
+     "height": 150,
+     "id": "e9",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "x": 718,
+     "y": 430,
+     "text": "Sir Gilbert Walker, 1920s",
+     "fontSize": 36,
+     "strokeColor": "#ffd43b",
+     "id": "e10",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "x": 420,
+     "y": 890,
+     "width": 1080,
+     "height": 110,
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "SOI = Tahiti pressure - Darwin pressure",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e11",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 THE SEESAW",
+   "heading": "Reading the index",
+   "say": [
+    "A positive index means high pressure at Tahiti and low pressure at Darwin.",
+    "That is La Nina like, and it goes with a good Indian monsoon.",
+    "A sustained negative index points to El Nino and a bad monsoon.",
+    "ENSO joins El Nino with the Southern Oscillation.",
+    "It helps predict weak Indian monsoon years a season ahead.",
+    "The monsoon and ENSO are inversely related."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "x": 328,
+     "y": 270,
+     "text": "Positive SOI",
+     "fontSize": 52,
+     "strokeColor": "#8ce99a",
+     "id": "e1",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "x": 260,
+     "y": 360,
+     "text": "Tahiti HIGH, Darwin LOW",
+     "fontSize": 38,
+     "strokeColor": "#f1f3f5",
+     "id": "e2",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:cloud-with-rain",
+     "x": 400,
+     "y": 430,
+     "width": 200,
+     "height": 200,
+     "id": "e3",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "x": 260,
+     "y": 650,
+     "text": "La Nina-like, good rain",
+     "fontSize": 38,
+     "strokeColor": "#74c0fc",
+     "id": "e4",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "x": 960,
+     "y": 270,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       430
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 2,
+     "id": "e5",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "x": 1163,
+     "y": 270,
+     "text": "Sustained negative",
+     "fontSize": 52,
+     "strokeColor": "#ff8787",
+     "id": "e6",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:sun",
+     "x": 1320,
+     "y": 430,
+     "width": 200,
+     "height": 200,
+     "id": "e7",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "x": 1211,
+     "y": 650,
+     "text": "El Nino, bad monsoon",
+     "fontSize": 38,
+     "strokeColor": "#ffa94d",
+     "id": "e8",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "x": 140,
+     "y": 760,
+     "width": 620,
+     "height": 110,
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "ENSO = El Nino + SO",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e9",
+     "step": 3
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:crystal-ball",
+     "x": 830,
+     "y": 750,
+     "width": 130,
+     "height": 130,
+     "id": "e10",
+     "step": 4
+    },
+    {
+     "type": "text",
+     "x": 990,
+     "y": 770,
+     "text": "Seasonal forecast of",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "id": "e11",
+     "step": 4
+    },
+    {
+     "type": "text",
+     "x": 990,
+     "y": 820,
+     "text": "weak monsoon years",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "id": "e12",
+     "step": 4
+    },
+    {
+     "type": "rectangle",
+     "x": 520,
+     "y": 910,
+     "width": 880,
+     "height": 100,
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "ENSO up, monsoon down: inverse",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e13",
+     "step": 5
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 TWO PHASES",
+   "heading": "El Nino against La Nina",
+   "say": [
+    "In El Nino, the central and east Pacific becomes warmer.",
+    "The trade winds weaken or reverse, and the Walker circulation weakens and shifts east.",
+    "The Indian monsoon turns weak and below normal, bringing drought.",
+    "In La Nina, the same waters turn cooler, with strong upwelling.",
+    "Trade winds grow stronger than usual, and the Walker circulation strengthens.",
+    "The monsoon is then normal or above normal, with good rain."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "x": 960,
+     "y": 260,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       740
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 2,
+     "id": "e1",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "x": 392,
+     "y": 260,
+     "text": "EL NINO",
+     "fontSize": 56,
+     "strokeColor": "#ff8787",
+     "id": "e2",
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "x": 280,
+     "y": 350,
+     "width": 440,
+     "height": 160,
+     "strokeColor": "#ff8787",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "label": {
+      "text": "Warmer sea",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e3",
+     "step": 0
+    },
+    {
+     "type": "arrow",
+     "x": 640,
+     "y": 580,
+     "width": 280,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -280,
+       0
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "id": "e4",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "x": 248,
+     "y": 600,
+     "text": "Trade winds weak / reversed",
+     "fontSize": 34,
+     "strokeColor": "#f1f3f5",
+     "id": "e5",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "x": 248,
+     "y": 660,
+     "text": "Walker: weaker, shifts east",
+     "fontSize": 34,
+     "strokeColor": "#a5d8ff",
+     "id": "e6",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:sun",
+     "x": 420,
+     "y": 730,
+     "width": 150,
+     "height": 150,
+     "id": "e7",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "x": 269,
+     "y": 910,
+     "text": "Weak monsoon, drought",
+     "fontSize": 40,
+     "strokeColor": "#ffa94d",
+     "id": "e8",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "x": 1312,
+     "y": 260,
+     "text": "LA NINA",
+     "fontSize": 56,
+     "strokeColor": "#74c0fc",
+     "id": "e9",
+     "step": 3
+    },
+    {
+     "type": "ellipse",
+     "x": 1100,
+     "y": 350,
+     "width": 640,
+     "height": 160,
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "label": {
+      "text": "Cooler sea, upwelling",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e10",
+     "step": 3
+    },
+    {
+     "type": "arrow",
+     "x": 1700,
+     "y": 580,
+     "width": 570,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -570,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "id": "e11",
+     "step": 4
+    },
+    {
+     "type": "text",
+     "x": 1233,
+     "y": 600,
+     "text": "Trade winds stronger",
+     "fontSize": 34,
+     "strokeColor": "#f1f3f5",
+     "id": "e12",
+     "step": 4
+    },
+    {
+     "type": "text",
+     "x": 1242,
+     "y": 660,
+     "text": "Walker: strengthens",
+     "fontSize": 34,
+     "strokeColor": "#a5d8ff",
+     "id": "e13",
+     "step": 4
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:cloud-with-rain",
+     "x": 1340,
+     "y": 730,
+     "width": 150,
+     "height": 150,
+     "id": "e14",
+     "step": 5
+    },
+    {
+     "type": "text",
+     "x": 1211,
+     "y": 910,
+     "text": "Normal to more rain",
+     "fontSize": 40,
+     "strokeColor": "#8ce99a",
+     "id": "e15",
+     "step": 5
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 TWO PHASES",
+   "heading": "La Nina and India",
+   "say": [
+    "La Nina cools the central and eastern equatorial Pacific, not the Indian Ocean.",
+    "It affects our monsoon favourably.",
+    "Over India, El Nino warns of drought, while La Nina brings rain.",
+    "The Pacific opposite of El Nino is La Nina.",
+    "Both are climate patterns, not storms."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "x": 140,
+     "y": 420,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1640,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "id": "e1",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "x": 1615,
+     "y": 370,
+     "text": "Equator",
+     "fontSize": 34,
+     "strokeColor": "#ffd43b",
+     "id": "e2",
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "x": 160,
+     "y": 310,
+     "width": 700,
+     "height": 230,
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "label": {
+      "text": "Cooling: C and E Pacific",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e3",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "x": 1070,
+     "y": 470,
+     "text": "Not the Indian Ocean",
+     "fontSize": 40,
+     "strokeColor": "#ff8787",
+     "id": "e4",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:seedling",
+     "x": 900,
+     "y": 560,
+     "width": 100,
+     "height": 100,
+     "id": "e5",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "x": 1070,
+     "y": 540,
+     "text": "Good for the monsoon",
+     "fontSize": 40,
+     "strokeColor": "#8ce99a",
+     "id": "e6",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "x": 140,
+     "y": 660,
+     "width": 700,
+     "height": 120,
+     "strokeColor": "#ff8787",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "El Nino: warns of drought",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e7",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "x": 1080,
+     "y": 660,
+     "width": 700,
+     "height": 120,
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "La Nina: brings rain",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e8",
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "x": 860,
+     "y": 720,
+     "width": 200,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       200,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "id": "e9",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "x": 871,
+     "y": 800,
+     "text": "opposites",
+     "fontSize": 36,
+     "strokeColor": "#ffd43b",
+     "id": "e10",
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "x": 460,
+     "y": 890,
+     "width": 1000,
+     "height": 110,
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Climate patterns, not storms",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e11",
+     "step": 4
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 NOT A SIMPLE RULE",
+   "heading": "El Nino does not always mean drought",
+   "say": [
+    "About six of ten El Nino years brought weak rainfall to India.",
+    "In 1997 to 98, a strong El Nino caused no drought, thanks to a positive Indian Ocean Dipole.",
+    "Yet the moderate El Nino of 2002 caused severe drought.",
+    "So a positive Indian Ocean Dipole can offset El Nino."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "x": 190,
+     "y": 290,
+     "width": 120,
+     "height": 120,
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "id": "e1",
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "x": 348,
+     "y": 290,
+     "width": 120,
+     "height": 120,
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "id": "e2",
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "x": 506,
+     "y": 290,
+     "width": 120,
+     "height": 120,
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "id": "e3",
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "x": 664,
+     "y": 290,
+     "width": 120,
+     "height": 120,
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "id": "e4",
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "x": 822,
+     "y": 290,
+     "width": 120,
+     "height": 120,
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "id": "e5",
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "x": 980,
+     "y": 290,
+     "width": 120,
+     "height": 120,
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "id": "e6",
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "x": 1138,
+     "y": 290,
+     "width": 120,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "id": "e7",
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "x": 1296,
+     "y": 290,
+     "width": 120,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "id": "e8",
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "x": 1454,
+     "y": 290,
+     "width": 120,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "id": "e9",
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "x": 1612,
+     "y": 290,
+     "width": 120,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "id": "e10",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "x": 500,
+     "y": 440,
+     "text": "About 6 of 10 El Nino years: weak rain",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "id": "e11",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "x": 140,
+     "y": 560,
+     "width": 760,
+     "height": 130,
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "1997-98: strong El Nino",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e12",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "x": 259,
+     "y": 710,
+     "text": "No drought (positive IOD)",
+     "fontSize": 38,
+     "strokeColor": "#8ce99a",
+     "id": "e13",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "x": 1020,
+     "y": 560,
+     "width": 760,
+     "height": 130,
+     "strokeColor": "#ff8787",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "2002: moderate El Nino",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e14",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "x": 1254,
+     "y": 710,
+     "text": "Severe drought",
+     "fontSize": 38,
+     "strokeColor": "#ff8787",
+     "id": "e15",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "x": 250,
+     "y": 850,
+     "width": 420,
+     "height": 120,
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Positive IOD",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e16",
+     "step": 3
+    },
+    {
+     "type": "arrow",
+     "x": 690,
+     "y": 910,
+     "width": 480,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       480,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "id": "e17",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "x": 831,
+     "y": 850,
+     "text": "can offset",
+     "fontSize": 36,
+     "strokeColor": "#8ce99a",
+     "id": "e18",
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "x": 1190,
+     "y": 850,
+     "width": 420,
+     "height": 120,
+     "strokeColor": "#ff8787",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "El Nino",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e19",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "SEESAW",
+   "subtitle": "Watch the Pacific to read our rain",
+   "say": [
+    "A warm Pacific often means a thirsty India, but not always.",
+    "Read the index, then remember the Indian Ocean has its say."
+   ]
+  }
+ ]
+}
