@@ -1,0 +1,1346 @@
+{
+ "id": "g2-4-43-11",
+ "topic": "Hydrological Disasters – Floods, Flash Floods, Cloudbursts, Droughts, Tsunamis, Storm Surges",
+ "title": "Seismic Zoning Map of India",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Disaster Management",
+   "title": "SEISMIC ZONES",
+   "subtitle": "India's earthquake risk map",
+   "highlight": [],
+   "say": [
+    "A quake in a so-called low-risk area once forced India to redraw its map.",
+    "Which zone is your town in today?"
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 THE MAP",
+   "heading": "Who prepares it?",
+   "say": [
+    "The seismic zoning map is prepared by the Bureau of Indian Standards, or B I S.",
+    "The standard is I S 1893, which gives the seismic design criteria.",
+    "The map has four zones: two, three, four and five.",
+    "Zone five means very high damage risk, at M S K intensity nine and above."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:world-map",
+     "x": 110,
+     "y": 290,
+     "width": 300,
+     "height": 300,
+     "step": 0,
+     "id": "e1"
+    },
+    {
+     "type": "rectangle",
+     "x": 480,
+     "y": 330,
+     "width": 560,
+     "height": 180,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Bureau of Indian\nStandards (BIS)",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e2"
+    },
+    {
+     "type": "arrow",
+     "x": 1060,
+     "y": 420,
+     "width": 140,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       140,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "id": "e3"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:scroll",
+     "x": 1220,
+     "y": 300,
+     "width": 190,
+     "height": 190,
+     "step": 1,
+     "id": "e4"
+    },
+    {
+     "type": "text",
+     "x": 1440,
+     "y": 350,
+     "text": "IS 1893",
+     "fontSize": 64,
+     "strokeColor": "#ffd43b",
+     "step": 1,
+     "id": "e5"
+    },
+    {
+     "type": "text",
+     "x": 1440,
+     "y": 450,
+     "text": "Seismic design",
+     "fontSize": 38,
+     "strokeColor": "#f1f3f5",
+     "step": 1,
+     "id": "e6"
+    },
+    {
+     "type": "rectangle",
+     "x": 160,
+     "y": 860,
+     "width": 270,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "II",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e7"
+    },
+    {
+     "type": "rectangle",
+     "x": 460,
+     "y": 790,
+     "width": 270,
+     "height": 190,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "III",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e8"
+    },
+    {
+     "type": "rectangle",
+     "x": 760,
+     "y": 720,
+     "width": 270,
+     "height": 260,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "IV",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e9"
+    },
+    {
+     "type": "rectangle",
+     "x": 1060,
+     "y": 650,
+     "width": 270,
+     "height": 330,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "V",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e10"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:warning",
+     "x": 1430,
+     "y": 640,
+     "width": 170,
+     "height": 170,
+     "step": 3,
+     "id": "e11"
+    },
+    {
+     "type": "text",
+     "x": 1400,
+     "y": 830,
+     "text": "Very high risk",
+     "fontSize": 46,
+     "strokeColor": "#ff8787",
+     "step": 3,
+     "id": "e12"
+    },
+    {
+     "type": "text",
+     "x": 1400,
+     "y": 900,
+     "text": "MSK IX and above",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 3,
+     "id": "e13"
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 THE MAP",
+   "heading": "The 2002 revision",
+   "say": [
+    "Before 2002, there was also a Zone one.",
+    "In 1993, the Killari, or Latur, earthquake struck an area marked low risk.",
+    "So the 2002 revision merged Zone one into Zone two."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "x": 120,
+     "y": 300,
+     "width": 300,
+     "height": 130,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Zone I",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e1"
+    },
+    {
+     "type": "rectangle",
+     "x": 460,
+     "y": 300,
+     "width": 300,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Zone II",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e2"
+    },
+    {
+     "type": "rectangle",
+     "x": 800,
+     "y": 300,
+     "width": 300,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Zone III",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e3"
+    },
+    {
+     "type": "rectangle",
+     "x": 1140,
+     "y": 300,
+     "width": 300,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Zone IV",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e4"
+    },
+    {
+     "type": "rectangle",
+     "x": 1480,
+     "y": 300,
+     "width": 300,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Zone V",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e5"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:collision",
+     "x": 180,
+     "y": 600,
+     "width": 230,
+     "height": 230,
+     "step": 1,
+     "id": "e6"
+    },
+    {
+     "type": "rectangle",
+     "x": 470,
+     "y": 610,
+     "width": 700,
+     "height": 190,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Killari (Latur), 1993\nquake in a low-risk area",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e7"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:derelict-house",
+     "x": 1220,
+     "y": 610,
+     "width": 190,
+     "height": 190,
+     "step": 1,
+     "id": "e8"
+    },
+    {
+     "type": "line",
+     "x": 270,
+     "y": 430,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       70
+      ],
+      [
+       340,
+       70
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 4,
+     "step": 2,
+     "id": "e9"
+    },
+    {
+     "type": "arrow",
+     "x": 610,
+     "y": 500,
+     "width": 0,
+     "height": 64,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -64
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 2,
+     "id": "e10"
+    },
+    {
+     "type": "text",
+     "x": 660,
+     "y": 475,
+     "text": "merged into Zone II",
+     "fontSize": 40,
+     "strokeColor": "#ffd43b",
+     "step": 2,
+     "id": "e11"
+    },
+    {
+     "type": "rectangle",
+     "x": 380,
+     "y": 880,
+     "width": 1160,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "2002 revision: four zones, II to V",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e12"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:spiral-calendar",
+     "x": 180,
+     "y": 870,
+     "width": 130,
+     "height": 130,
+     "step": 2,
+     "id": "e13"
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 THE ZONES",
+   "heading": "Zone V: about 11 percent",
+   "say": [
+    "Zone five covers about 11 percent of the area.",
+    "It includes the entire North-East, for example Meghalaya, along with Guwahati and Aizawl.",
+    "Jammu and Kashmir, Ladakh, Himachal Pradesh and Uttarakhand fall in it.",
+    "So do Kutch and North Bihar, and the Andaman and Nicobar Islands."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "x": 130,
+     "y": 330,
+     "width": 480,
+     "height": 480,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "Zone V\nabout 11%",
+      "fontSize": 60,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e1"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:warning",
+     "x": 300,
+     "y": 820,
+     "width": 140,
+     "height": 140,
+     "step": 0,
+     "id": "e2"
+    },
+    {
+     "type": "rectangle",
+     "x": 720,
+     "y": 280,
+     "width": 1100,
+     "height": 200,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Entire North-East (Meghalaya)\nGuwahati, Aizawl",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e3"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:snow-capped-mountain",
+     "x": 720,
+     "y": 530,
+     "width": 170,
+     "height": 170,
+     "step": 2,
+     "id": "e4"
+    },
+    {
+     "type": "rectangle",
+     "x": 920,
+     "y": 530,
+     "width": 900,
+     "height": 170,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "J&K, Ladakh,\nHimachal, Uttarakhand",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e5"
+    },
+    {
+     "type": "rectangle",
+     "x": 720,
+     "y": 760,
+     "width": 430,
+     "height": 130,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Kutch",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e6"
+    },
+    {
+     "type": "rectangle",
+     "x": 1180,
+     "y": 760,
+     "width": 430,
+     "height": 130,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "North Bihar",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e7"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:desert-island",
+     "x": 1650,
+     "y": 750,
+     "width": 160,
+     "height": 160,
+     "step": 3,
+     "id": "e8"
+    },
+    {
+     "type": "text",
+     "x": 980,
+     "y": 930,
+     "text": "Andaman and Nicobar",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 3,
+     "id": "e9"
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 THE ZONES",
+   "heading": "Zones IV and III",
+   "say": [
+    "Zone four covers about 18 percent.",
+    "Delhi and parts of Jammu and Kashmir and Himachal lie in it.",
+    "Srinagar is shown between zones four and five.",
+    "Zone three covers about 30 percent.",
+    "It takes in the Indo-Gangetic plains, the coasts, Kerala, Goa and the Amaravati region.",
+    "The Indo-Gangetic plain is prone to liquefaction during earthquakes."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "x": 100,
+     "y": 280,
+     "width": 740,
+     "height": 130,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Zone IV: about 18%",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e1"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:classical-building",
+     "x": 110,
+     "y": 450,
+     "width": 170,
+     "height": 170,
+     "step": 1,
+     "id": "e2"
+    },
+    {
+     "type": "text",
+     "x": 310,
+     "y": 480,
+     "text": "Delhi",
+     "fontSize": 56,
+     "strokeColor": "#ffd43b",
+     "step": 1,
+     "id": "e3"
+    },
+    {
+     "type": "text",
+     "x": 310,
+     "y": 560,
+     "text": "Parts of J&K and Himachal",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 1,
+     "id": "e4"
+    },
+    {
+     "type": "rectangle",
+     "x": 110,
+     "y": 680,
+     "width": 730,
+     "height": 110,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Srinagar: Zone IV to V",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e5"
+    },
+    {
+     "type": "line",
+     "x": 930,
+     "y": 280,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       720
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 3,
+     "id": "e6"
+    },
+    {
+     "type": "rectangle",
+     "x": 1020,
+     "y": 280,
+     "width": 800,
+     "height": 130,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Zone III: about 30%",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e7"
+    },
+    {
+     "type": "rectangle",
+     "x": 1020,
+     "y": 440,
+     "width": 800,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Indo-Gangetic plains",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e8"
+    },
+    {
+     "type": "rectangle",
+     "x": 1020,
+     "y": 570,
+     "width": 800,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Coasts, Kerala, Goa",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e9"
+    },
+    {
+     "type": "rectangle",
+     "x": 1020,
+     "y": 700,
+     "width": 800,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Amaravati region",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e10"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:water-wave",
+     "x": 1020,
+     "y": 840,
+     "width": 150,
+     "height": 150,
+     "step": 5,
+     "id": "e11"
+    },
+    {
+     "type": "text",
+     "x": 1190,
+     "y": 860,
+     "text": "Indo-Gangetic plain:\nliquefaction risk",
+     "fontSize": 40,
+     "strokeColor": "#ffd43b",
+     "step": 5,
+     "id": "e12"
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 THE ZONES",
+   "heading": "Zone II and our State",
+   "say": [
+    "Zone two is the largest single zone, about 41 percent of the area.",
+    "It covers most of the stable peninsula, including Hyderabad, which is least prone.",
+    "Zone three is often said to cover most of India, but Zone two is the largest.",
+    "Karnataka, Maharashtra and Kerala have no area in Zone five.",
+    "Andhra Pradesh lies only in Zones two and three."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "x": 110,
+     "y": 310,
+     "text": "II",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 0,
+     "id": "e1"
+    },
+    {
+     "type": "rectangle",
+     "x": 220,
+     "y": 290,
+     "width": 902,
+     "height": 80,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "41%",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e2"
+    },
+    {
+     "type": "text",
+     "x": 110,
+     "y": 415,
+     "text": "III",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 0,
+     "id": "e3"
+    },
+    {
+     "type": "rectangle",
+     "x": 220,
+     "y": 395,
+     "width": 660,
+     "height": 80,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "30%",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e4"
+    },
+    {
+     "type": "text",
+     "x": 110,
+     "y": 520,
+     "text": "IV",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 0,
+     "id": "e5"
+    },
+    {
+     "type": "rectangle",
+     "x": 220,
+     "y": 500,
+     "width": 396,
+     "height": 80,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "18%",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e6"
+    },
+    {
+     "type": "text",
+     "x": 110,
+     "y": 625,
+     "text": "V",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 0,
+     "id": "e7"
+    },
+    {
+     "type": "rectangle",
+     "x": 220,
+     "y": 605,
+     "width": 242,
+     "height": 80,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "11%",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e8"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:1st-place-medal",
+     "x": 1170,
+     "y": 290,
+     "width": 130,
+     "height": 130,
+     "step": 0,
+     "id": "e9"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:mosque",
+     "x": 1420,
+     "y": 280,
+     "width": 170,
+     "height": 170,
+     "step": 1,
+     "id": "e10"
+    },
+    {
+     "type": "text",
+     "x": 1340,
+     "y": 480,
+     "text": "Hyderabad: least prone",
+     "fontSize": 38,
+     "strokeColor": "#8ce99a",
+     "step": 1,
+     "id": "e11"
+    },
+    {
+     "type": "text",
+     "x": 1340,
+     "y": 540,
+     "text": "Stable peninsula",
+     "fontSize": 38,
+     "strokeColor": "#f1f3f5",
+     "step": 1,
+     "id": "e12"
+    },
+    {
+     "type": "text",
+     "x": 110,
+     "y": 730,
+     "text": "MoES shares: II, not III, is largest",
+     "fontSize": 40,
+     "strokeColor": "#ff8787",
+     "step": 2,
+     "id": "e13"
+    },
+    {
+     "type": "rectangle",
+     "x": 110,
+     "y": 830,
+     "width": 820,
+     "height": 140,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Karnataka, Maharashtra, Kerala\nnot in Zone V",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e14"
+    },
+    {
+     "type": "rectangle",
+     "x": 1020,
+     "y": 780,
+     "width": 800,
+     "height": 200,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Andhra Pradesh\nZones II and III only",
+      "fontSize": 54,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e15"
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 QUAKES AND CODES",
+   "heading": "Three quakes to remember",
+   "say": [
+    "Koyna in Maharashtra, in 1967, is a case of reservoir-induced earthquake.",
+    "Killari in Latur, in 1993, was an intraplate quake, away from plate edges.",
+    "Bhuj in Kutch was struck on 26 January 2001.",
+    "That disaster led on to the Disaster Management Act of 2005."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "x": 100,
+     "y": 620,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1720,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 6,
+     "step": 0,
+     "id": "e1"
+    },
+    {
+     "type": "ellipse",
+     "x": 325,
+     "y": 595,
+     "width": 50,
+     "height": 50,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "id": "e2"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:water-wave",
+     "x": 260,
+     "y": 300,
+     "width": 180,
+     "height": 180,
+     "step": 0,
+     "id": "e5"
+    },
+    {
+     "type": "text",
+     "x": 288,
+     "y": 500,
+     "text": "1967",
+     "fontSize": 56,
+     "strokeColor": "#ffd43b",
+     "step": 0,
+     "id": "e6"
+    },
+    {
+     "type": "rectangle",
+     "x": 120,
+     "y": 690,
+     "width": 460,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Koyna\nReservoir-induced",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e7"
+    },
+    {
+     "type": "ellipse",
+     "x": 935,
+     "y": 595,
+     "width": 50,
+     "height": 50,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "id": "e3"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:collision",
+     "x": 870,
+     "y": 300,
+     "width": 180,
+     "height": 180,
+     "step": 1,
+     "id": "e8"
+    },
+    {
+     "type": "text",
+     "x": 898,
+     "y": 500,
+     "text": "1993",
+     "fontSize": 56,
+     "strokeColor": "#ffd43b",
+     "step": 1,
+     "id": "e9"
+    },
+    {
+     "type": "rectangle",
+     "x": 730,
+     "y": 690,
+     "width": 460,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Killari (Latur)\nIntraplate",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e10"
+    },
+    {
+     "type": "ellipse",
+     "x": 1545,
+     "y": 595,
+     "width": 50,
+     "height": 50,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "id": "e4"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:derelict-house",
+     "x": 1480,
+     "y": 300,
+     "width": 180,
+     "height": 180,
+     "step": 2,
+     "id": "e11"
+    },
+    {
+     "type": "text",
+     "x": 1401,
+     "y": 500,
+     "text": "26 Jan 2001",
+     "fontSize": 56,
+     "strokeColor": "#ffd43b",
+     "step": 2,
+     "id": "e12"
+    },
+    {
+     "type": "rectangle",
+     "x": 1340,
+     "y": 690,
+     "width": 460,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Bhuj (Kutch)",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e13"
+    },
+    {
+     "type": "arrow",
+     "x": 1570,
+     "y": 850,
+     "width": 0,
+     "height": 50,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       50
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3,
+     "id": "e14"
+    },
+    {
+     "type": "rectangle",
+     "x": 1250,
+     "y": 910,
+     "width": 560,
+     "height": 100,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "DM Act, 2005",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e15"
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "KNOW YOUR ZONE",
+   "subtitle": "Four zones, one code: IS 1893",
+   "say": [
+    "Four zones, from two to five, map India's earthquake risk.",
+    "Andhra Pradesh sits in two and three, so safe building still matters."
+   ]
+  }
+ ]
+}
