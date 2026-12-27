@@ -1,0 +1,1516 @@
+{
+ "id": "g2-1-145-14",
+ "topic": "Champaran, Ahmedabad Mill and Kheda Satyagrahas; Rowlatt Satyagraha and Jallianwala Bagh",
+ "title": "Rowlatt Satyagraha",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Indian History",
+   "title": "ROWLATT SATYAGRAHA",
+   "subtitle": "1919: Gandhi's first all-India struggle",
+   "highlight": [],
+   "say": [
+    "A nationwide hartal, a massacre at Amritsar, and a movement called off.",
+    "All of this happened in April 1919, during the Rowlatt Satyagraha."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 THE ACT",
+   "heading": "A Sabha, then an Act",
+   "say": [
+    "On 24 February 1919, the Satyagraha Sabha was formed at Bombay.",
+    "Its members were mostly young radicals of the Home Rule League, along with Pan-Islamists.",
+    "In March, the Rowlatt Act was passed.",
+    "The basis of this Act was the Sedition Committee."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "d1",
+     "x": 160,
+     "y": 270,
+     "text": "24 February 1919, Bombay",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "sabha",
+     "x": 140,
+     "y": 360,
+     "width": 640,
+     "height": 220,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "label": {
+      "text": "Satyagraha Sabha",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "hrl",
+     "x": 100,
+     "y": 800,
+     "width": 460,
+     "height": 170,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "label": {
+      "text": "Young radicals of\nHome Rule League",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "pan",
+     "x": 620,
+     "y": 800,
+     "width": 360,
+     "height": 170,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "label": {
+      "text": "Pan-Islamists",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 330,
+     "y": 800,
+     "width": 60,
+     "height": 225,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       60,
+       -225
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "hrl"
+     },
+     "end": {
+      "id": "sabha"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 750,
+     "y": 800,
+     "width": 130,
+     "height": 235,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -130,
+       -235
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "pan"
+     },
+     "end": {
+      "id": "sabha"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i1",
+     "icon": "fluent-emoji-flat:scroll",
+     "x": 1330,
+     "y": 280,
+     "width": 190,
+     "height": 190,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "act",
+     "x": 1140,
+     "y": 500,
+     "width": 580,
+     "height": 170,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "label": {
+      "text": "Rowlatt Act\npassed in March",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "sed",
+     "x": 1180,
+     "y": 830,
+     "width": 500,
+     "height": 130,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "label": {
+      "text": "Sedition Committee",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 3,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a3",
+     "x": 1430,
+     "y": 830,
+     "width": 0,
+     "height": 160,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -160
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "sed"
+     },
+     "end": {
+      "id": "act"
+     }
+    },
+    {
+     "type": "text",
+     "id": "d2",
+     "x": 1480,
+     "y": 730,
+     "text": "basis",
+     "fontSize": 40,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 THE ACT",
+   "heading": "Gandhi's first all-India struggle",
+   "say": [
+    "This was Gandhi's first all-India struggle.",
+    "He used the network of the Home Rule League.",
+    "The movement was mainly urban.",
+    "On 6 April came a nationwide hartal, with fasting and prayer.",
+    "It was the first all-India mass strike."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "gan",
+     "x": 120,
+     "y": 290,
+     "width": 620,
+     "height": 200,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "label": {
+      "text": "First all-India\nstruggle",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "net",
+     "x": 1100,
+     "y": 310,
+     "width": 660,
+     "height": 160,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "label": {
+      "text": "Home Rule League\nnetwork",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 1100,
+     "y": 390,
+     "width": 360,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -360,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "net"
+     },
+     "end": {
+      "id": "gan"
+     }
+    },
+    {
+     "type": "line",
+     "id": "bld",
+     "x": 120,
+     "y": 780,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -170
+      ],
+      [
+       120,
+       -170
+      ],
+      [
+       120,
+       -80
+      ],
+      [
+       200,
+       -80
+      ],
+      [
+       200,
+       -220
+      ],
+      [
+       330,
+       -220
+      ],
+      [
+       330,
+       -130
+      ],
+      [
+       440,
+       -130
+      ],
+      [
+       440,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#a5d8ff",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "u1",
+     "x": 180,
+     "y": 830,
+     "text": "Mainly urban",
+     "fontSize": 48,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "har",
+     "x": 840,
+     "y": 600,
+     "width": 520,
+     "height": 180,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "label": {
+      "text": "6 April hartal\nfasting and prayer",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 3,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "image",
+     "id": "i1",
+     "icon": "fluent-emoji-flat:folded-hands",
+     "x": 1500,
+     "y": 590,
+     "width": 200,
+     "height": 200,
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "first",
+     "x": 840,
+     "y": 870,
+     "width": 880,
+     "height": 120,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "label": {
+      "text": "First all-India mass strike",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 4,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1100,
+     "y": 780,
+     "width": 0,
+     "height": 90,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       90
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 4,
+     "start": {
+      "id": "har"
+     },
+     "end": {
+      "id": "first"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "map",
+   "chapter": "02 ANDHRA STIRS",
+   "heading": "Peaceful hartal in Andhra",
+   "view": "ap",
+   "say": [
+    "In Andhra, the 6 April hartal was peaceful at Visakhapatnam and Rajahmundry.",
+    "It was also observed peacefully at Guntur and Vijayawada.",
+    "Nellore observed it too."
+   ],
+   "pins": [
+    {
+     "place": "Visakhapatnam, Visakhapatnam",
+     "label": "Visakhapatnam",
+     "sub": "ANDHRA PRADESH",
+     "detail": "Peaceful hartal on 6 April",
+     "at": 0
+    },
+    {
+     "place": "Rajahmundry, East Godavari",
+     "label": "Rajahmundry",
+     "sub": "ANDHRA PRADESH",
+     "detail": "Peaceful hartal on 6 April",
+     "at": 0
+    },
+    {
+     "place": "Vijayawada, Krishna",
+     "label": "Vijayawada and Guntur",
+     "sub": "ANDHRA PRADESH",
+     "detail": "Peaceful hartal on 6 April",
+     "at": 1
+    },
+    {
+     "place": "Nellore, Nellore",
+     "label": "Nellore",
+     "sub": "ANDHRA PRADESH",
+     "detail": "Also observed the hartal",
+     "at": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 ANDHRA STIRS",
+   "heading": "Gandhi at Vijayawada",
+   "say": [
+    "On 8 April 1919, Gandhi was at Vijayawada.",
+    "Ayyadevara Kaleswara Rao translated his speech there.",
+    "Two newspapers, Andhra Patrika and Krishna Patrika, opposed the Act."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "d1",
+     "x": 140,
+     "y": 280,
+     "text": "8 April 1919",
+     "fontSize": 56,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "gv",
+     "x": 140,
+     "y": 400,
+     "width": 500,
+     "height": 200,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "label": {
+      "text": "Gandhi at\nVijayawada",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "i1",
+     "icon": "fluent-emoji-flat:megaphone",
+     "x": 750,
+     "y": 400,
+     "width": 190,
+     "height": 190,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "akr",
+     "x": 1060,
+     "y": 400,
+     "width": 700,
+     "height": 200,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "label": {
+      "text": "Ayyadevara Kaleswara Rao\ntranslated the speech",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 960,
+     "y": 500,
+     "width": 100,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       100,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 1,
+     "end": {
+      "id": "akr"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i2",
+     "icon": "fluent-emoji-flat:newspaper",
+     "x": 180,
+     "y": 750,
+     "width": 210,
+     "height": 210,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "ap",
+     "x": 500,
+     "y": 780,
+     "width": 480,
+     "height": 160,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "label": {
+      "text": "Andhra Patrika",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "kp",
+     "x": 1040,
+     "y": 780,
+     "width": 480,
+     "height": 160,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "label": {
+      "text": "Krishna Patrika",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "d2",
+     "x": 660,
+     "y": 680,
+     "text": "Both opposed the Rowlatt Act",
+     "fontSize": 42,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 PUNJAB TURNS",
+   "heading": "Arrests, then massacre",
+   "say": [
+    "On 9 April, Kitchlew and Satyapal were arrested in Amritsar.",
+    "On 13 April came the Jallianwala Bagh massacre.",
+    "It happened in the context of the Rowlatt Satyagraha.",
+    "It came soon after the Rowlatt Act and the 6 April hartal."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "d1",
+     "x": 150,
+     "y": 280,
+     "text": "9 April, Amritsar",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "arr",
+     "x": 140,
+     "y": 380,
+     "width": 600,
+     "height": 180,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "label": {
+      "text": "Kitchlew and Satyapal\narrested",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "image",
+     "id": "i1",
+     "icon": "fluent-emoji-flat:locked",
+     "x": 340,
+     "y": 610,
+     "width": 180,
+     "height": 180,
+     "step": 0
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 740,
+     "y": 470,
+     "width": 300,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       300,
+       0
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "arr"
+     },
+     "end": {
+      "id": "mas"
+     }
+    },
+    {
+     "type": "text",
+     "id": "d2",
+     "x": 1200,
+     "y": 280,
+     "text": "13 April",
+     "fontSize": 56,
+     "strokeColor": "#ff8787",
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "mas",
+     "x": 1040,
+     "y": 370,
+     "width": 720,
+     "height": 220,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "label": {
+      "text": "Jallianwala Bagh\nmassacre",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "ctx",
+     "x": 1060,
+     "y": 680,
+     "width": 680,
+     "height": 130,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "label": {
+      "text": "Rowlatt Satyagraha",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1400,
+     "y": 680,
+     "width": 0,
+     "height": 90,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -90
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "ctx"
+     },
+     "end": {
+      "id": "mas"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "act",
+     "x": 140,
+     "y": 860,
+     "width": 520,
+     "height": 130,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "label": {
+      "text": "Rowlatt Act passed",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 3,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "har",
+     "x": 760,
+     "y": 860,
+     "width": 420,
+     "height": 130,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "label": {
+      "text": "6 April hartal",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 3,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a3",
+     "x": 660,
+     "y": 925,
+     "width": 100,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       100,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "act"
+     },
+     "end": {
+      "id": "har"
+     }
+    },
+    {
+     "type": "text",
+     "id": "d3",
+     "x": 1240,
+     "y": 900,
+     "text": "came just before",
+     "fontSize": 42,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 PUNJAB TURNS",
+   "heading": "Gandhi calls it off",
+   "say": [
+    "Violence broke out in Punjab and in Ahmedabad.",
+    "So on 18 April, Gandhi's Satyagraha was withdrawn.",
+    "Gandhi called it his Himalayan blunder."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "pun",
+     "x": 140,
+     "y": 300,
+     "width": 460,
+     "height": 190,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "label": {
+      "text": "Punjab",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "ahm",
+     "x": 140,
+     "y": 740,
+     "width": 460,
+     "height": 190,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "label": {
+      "text": "Ahmedabad",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "v",
+     "x": 230,
+     "y": 590,
+     "text": "Violence",
+     "fontSize": 56,
+     "strokeColor": "#ff8787",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "wd",
+     "x": 820,
+     "y": 510,
+     "width": 460,
+     "height": 220,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "label": {
+      "text": "18 April\nSatyagraha\nwithdrawn",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 600,
+     "y": 395,
+     "width": 220,
+     "height": 160,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       220,
+       160
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "pun"
+     },
+     "end": {
+      "id": "wd"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 600,
+     "y": 835,
+     "width": 220,
+     "height": 160,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       220,
+       -160
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "ahm"
+     },
+     "end": {
+      "id": "wd"
+     }
+    },
+    {
+     "type": "line",
+     "id": "m",
+     "x": 1340,
+     "y": 900,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       140,
+       -260
+      ],
+      [
+       190,
+       -190
+      ],
+      [
+       270,
+       -340
+      ],
+      [
+       360,
+       -190
+      ],
+      [
+       400,
+       -240
+      ],
+      [
+       480,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#a5d8ff",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "h",
+     "x": 1300,
+     "y": 400,
+     "text": "\"Himalayan blunder\"",
+     "fontSize": 40,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "h2",
+     "x": 1460,
+     "y": 940,
+     "text": "Gandhi",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 THE PROTEST",
+   "heading": "Andhra speaks up",
+   "say": [
+    "The district conferences of Ganjam, Godavari and Krishna condemned the massacre.",
+    "A meeting at Nellore in September 1919, linked with Prakasam, demanded fundamental rights.",
+    "The Guntur Bar Association, under Konda Venkatappayya, demanded that General Dyer be jailed."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "i1",
+     "icon": "fluent-emoji-flat:classical-building",
+     "x": 230,
+     "y": 280,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "dc",
+     "x": 100,
+     "y": 540,
+     "width": 500,
+     "height": 240,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "label": {
+      "text": "Ganjam, Godavari\nand Krishna\nconferences",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "t1",
+     "x": 110,
+     "y": 850,
+     "text": "Condemned massacre",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "i2",
+     "icon": "fluent-emoji-flat:scroll",
+     "x": 860,
+     "y": 280,
+     "width": 200,
+     "height": 200,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "nl",
+     "x": 680,
+     "y": 540,
+     "width": 540,
+     "height": 240,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "label": {
+      "text": "Nellore meeting\nSeptember 1919\nPrakasam",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "t2",
+     "x": 700,
+     "y": 850,
+     "text": "Fundamental rights",
+     "fontSize": 40,
+     "strokeColor": "#8ce99a",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "i3",
+     "icon": "fluent-emoji-flat:balance-scale",
+     "x": 1470,
+     "y": 280,
+     "width": 200,
+     "height": 200,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "gb",
+     "x": 1300,
+     "y": 540,
+     "width": 540,
+     "height": 240,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "label": {
+      "text": "Guntur Bar Association\nKonda Venkatappayya",
+      "fontSize": 32,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "t3",
+     "x": 1360,
+     "y": 850,
+     "text": "Jail General Dyer",
+     "fontSize": 40,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 THE PROTEST",
+   "heading": "Later in 1919",
+   "say": [
+    "On 31 May, Tagore renounced his knighthood.",
+    "On 14 October, the Hunter Committee was announced.",
+    "In December, the Congress session met at Amritsar, linked with Motilal Nehru."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "road1",
+     "x": 100,
+     "y": 640,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       95,
+       -6
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 8,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "road2",
+     "x": 525,
+     "y": 628,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       120,
+       14
+      ],
+      [
+       250,
+       4
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 8,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "road3",
+     "x": 1145,
+     "y": 636,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       110,
+       -12
+      ],
+      [
+       230,
+       4
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 8,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "road4",
+     "x": 1755,
+     "y": 640,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       80,
+       -6
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 8,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "i1",
+     "icon": "fluent-emoji-flat:military-medal",
+     "x": 270,
+     "y": 290,
+     "width": 190,
+     "height": 190,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "d1",
+     "x": 210,
+     "y": 570,
+     "width": 300,
+     "height": 130,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "label": {
+      "text": "31 May",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "tg",
+     "x": 110,
+     "y": 790,
+     "width": 500,
+     "height": 170,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "label": {
+      "text": "Tagore renounced\nknighthood",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "image",
+     "id": "i2",
+     "icon": "fluent-emoji-flat:memo",
+     "x": 870,
+     "y": 290,
+     "width": 190,
+     "height": 190,
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "d2",
+     "x": 790,
+     "y": 570,
+     "width": 340,
+     "height": 130,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "label": {
+      "text": "14 October",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "hc",
+     "x": 710,
+     "y": 790,
+     "width": 500,
+     "height": 170,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "label": {
+      "text": "Hunter Committee\nannounced",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "image",
+     "id": "i3",
+     "icon": "fluent-emoji-flat:classical-building",
+     "x": 1470,
+     "y": 290,
+     "width": 190,
+     "height": 190,
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "d3",
+     "x": 1390,
+     "y": 570,
+     "width": 350,
+     "height": 130,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "label": {
+      "text": "December",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "cs",
+     "x": 1310,
+     "y": 790,
+     "width": 520,
+     "height": 170,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "label": {
+      "text": "Amritsar Congress\nMotilal Nehru",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "REMEMBER 1919",
+   "subtitle": "Hartal, massacre and a hard lesson",
+   "say": [
+    "Within days in April, a peaceful hartal was followed by arrests, massacre and withdrawal.",
+    "Why did Gandhi call it a Himalayan blunder?",
+    "Keep the order of those dates clear in your mind."
+   ]
+  }
+ ]
+}
