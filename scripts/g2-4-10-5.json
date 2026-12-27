@@ -1,0 +1,2630 @@
+{
+ "id": "g2-4-10-5",
+ "topic": "Volcanoes – Types, Materials, Landforms, Global Distribution",
+ "title": "Global Distribution of Volcanoes",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Geography",
+   "title": "WHERE VOLCANOES ARE",
+   "subtitle": "Global distribution of volcanoes",
+   "highlight": [],
+   "say": [
+    "The Himalayas have great mountains, yet they have no extrusive volcanoes.",
+    "So where on Earth do the volcanoes actually lie?"
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 THE RING OF FIRE",
+   "heading": "Five great belts",
+   "say": [
+    "We can sort the world's volcanoes into five groups.",
+    "The first is the Circum-Pacific belt.",
+    "Next come the Mid-Atlantic belt and the Mediterranean belt.",
+    "The last two are intraplate hotspots and the East African Rift."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "hub",
+     "x": 760,
+     "y": 520,
+     "width": 400,
+     "height": 220,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "Volcano belts",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i1",
+     "icon": "fluent-emoji-flat:volcano",
+     "x": 890,
+     "y": 270,
+     "width": 140,
+     "height": 140,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "b1",
+     "x": 110,
+     "y": 300,
+     "width": 560,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Circum-Pacific",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 800,
+     "y": 575,
+     "width": -280,
+     "height": -135,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -280,
+       -135
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "hub"
+     },
+     "end": {
+      "id": "b1"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b2",
+     "x": 1250,
+     "y": 300,
+     "width": 560,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Mid-Atlantic",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a3",
+     "x": 1120,
+     "y": 575,
+     "width": 280,
+     "height": -135,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       280,
+       -135
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "hub"
+     },
+     "end": {
+      "id": "b2"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b3",
+     "x": 110,
+     "y": 840,
+     "width": 520,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Mediterranean",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a4",
+     "x": 820,
+     "y": 700,
+     "width": -320,
+     "height": 140,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -320,
+       140
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "hub"
+     },
+     "end": {
+      "id": "b3"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b4",
+     "x": 700,
+     "y": 860,
+     "width": 520,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Intraplate hotspots",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a5",
+     "x": 960,
+     "y": 740,
+     "width": 0,
+     "height": 120,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       120
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "hub"
+     },
+     "end": {
+      "id": "b4"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b5",
+     "x": 1290,
+     "y": 840,
+     "width": 520,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "East African Rift",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a6",
+     "x": 1100,
+     "y": 700,
+     "width": 320,
+     "height": 140,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       320,
+       140
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "hub"
+     },
+     "end": {
+      "id": "b5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 THE RING OF FIRE",
+   "heading": "The Ring of Fire",
+   "say": [
+    "The Circum-Pacific belt has a famous name.",
+    "It is called the Ring of Fire.",
+    "Most of the world's eruptions happen here.",
+    "Most earthquakes happen here too."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "ring",
+     "x": 610,
+     "y": 330,
+     "width": 700,
+     "height": 620,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t7",
+     "x": 760,
+     "y": 540,
+     "text": "Circum-Pacific",
+     "fontSize": 52,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t8",
+     "x": 749,
+     "y": 640,
+     "text": "Ring of Fire",
+     "fontSize": 64,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "i9",
+     "icon": "fluent-emoji-flat:volcano",
+     "x": 1275,
+     "y": 717,
+     "width": 110,
+     "height": 110,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "i10",
+     "icon": "fluent-emoji-flat:volcano",
+     "x": 1058,
+     "y": 904,
+     "width": 110,
+     "height": 110,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "i11",
+     "icon": "fluent-emoji-flat:volcano",
+     "x": 752,
+     "y": 904,
+     "width": 110,
+     "height": 110,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "i12",
+     "icon": "fluent-emoji-flat:volcano",
+     "x": 535,
+     "y": 717,
+     "width": 110,
+     "height": 110,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "i13",
+     "icon": "fluent-emoji-flat:volcano",
+     "x": 535,
+     "y": 453,
+     "width": 110,
+     "height": 110,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "i14",
+     "icon": "fluent-emoji-flat:volcano",
+     "x": 752,
+     "y": 266,
+     "width": 110,
+     "height": 110,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "i15",
+     "icon": "fluent-emoji-flat:volcano",
+     "x": 1058,
+     "y": 266,
+     "width": 110,
+     "height": 110,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "i16",
+     "icon": "fluent-emoji-flat:volcano",
+     "x": 1275,
+     "y": 453,
+     "width": 110,
+     "height": 110,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "s17",
+     "x": 90,
+     "y": 520,
+     "width": 360,
+     "height": 200,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Most eruptions",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a19",
+     "x": 608,
+     "y": 620,
+     "width": -153,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -153,
+       0
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "s18",
+     "x": 1470,
+     "y": 520,
+     "width": 360,
+     "height": 200,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Most earthquakes",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a20",
+     "x": 1312,
+     "y": 620,
+     "width": 153,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       153,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 THE RING OF FIRE",
+   "heading": "Volcanoes on the Ring",
+   "say": [
+    "The ring includes Fuji and Saint Helens.",
+    "It also has Cotopaxi and Tungurahua.",
+    "Fuego and Mayon belong to it.",
+    "So do Pinatubo and Krakatau.",
+    "Whakaari and Popocatepetl complete our list of ten."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "l21",
+     "x": 102,
+     "y": 520,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       110,
+       -180
+      ],
+      [
+       140,
+       -145
+      ],
+      [
+       165,
+       -175
+      ],
+      [
+       190,
+       -180
+      ],
+      [
+       300,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l22",
+     "x": 247,
+     "y": 335,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -25,
+       -35
+      ],
+      [
+       -5,
+       -45
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t23",
+     "x": 208,
+     "y": 550,
+     "text": "Fuji",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l24",
+     "x": 102,
+     "y": 890,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       110,
+       -180
+      ],
+      [
+       140,
+       -145
+      ],
+      [
+       165,
+       -175
+      ],
+      [
+       190,
+       -180
+      ],
+      [
+       300,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l25",
+     "x": 247,
+     "y": 705,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -25,
+       -35
+      ],
+      [
+       -5,
+       -45
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t26",
+     "x": 142,
+     "y": 920,
+     "text": "St. Helens",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l27",
+     "x": 456,
+     "y": 520,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       110,
+       -180
+      ],
+      [
+       140,
+       -145
+      ],
+      [
+       165,
+       -175
+      ],
+      [
+       190,
+       -180
+      ],
+      [
+       300,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "l28",
+     "x": 601,
+     "y": 335,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -25,
+       -35
+      ],
+      [
+       -5,
+       -45
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t29",
+     "x": 518,
+     "y": 550,
+     "text": "Cotopaxi",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "l30",
+     "x": 456,
+     "y": 890,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       110,
+       -180
+      ],
+      [
+       140,
+       -145
+      ],
+      [
+       165,
+       -175
+      ],
+      [
+       190,
+       -180
+      ],
+      [
+       300,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "l31",
+     "x": 601,
+     "y": 705,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -25,
+       -35
+      ],
+      [
+       -5,
+       -45
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t32",
+     "x": 496,
+     "y": 920,
+     "text": "Tungurahua",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "l33",
+     "x": 810,
+     "y": 520,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       110,
+       -180
+      ],
+      [
+       140,
+       -145
+      ],
+      [
+       165,
+       -175
+      ],
+      [
+       190,
+       -180
+      ],
+      [
+       300,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "l34",
+     "x": 955,
+     "y": 335,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -25,
+       -35
+      ],
+      [
+       -5,
+       -45
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t35",
+     "x": 905,
+     "y": 550,
+     "text": "Fuego",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "l36",
+     "x": 810,
+     "y": 890,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       110,
+       -180
+      ],
+      [
+       140,
+       -145
+      ],
+      [
+       165,
+       -175
+      ],
+      [
+       190,
+       -180
+      ],
+      [
+       300,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "l37",
+     "x": 955,
+     "y": 705,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -25,
+       -35
+      ],
+      [
+       -5,
+       -45
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t38",
+     "x": 905,
+     "y": 920,
+     "text": "Mayon",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "l39",
+     "x": 1164,
+     "y": 520,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       110,
+       -180
+      ],
+      [
+       140,
+       -145
+      ],
+      [
+       165,
+       -175
+      ],
+      [
+       190,
+       -180
+      ],
+      [
+       300,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 3
+    },
+    {
+     "type": "line",
+     "id": "l40",
+     "x": 1309,
+     "y": 335,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -25,
+       -35
+      ],
+      [
+       -5,
+       -45
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "t41",
+     "x": 1226,
+     "y": 550,
+     "text": "Pinatubo",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "line",
+     "id": "l42",
+     "x": 1164,
+     "y": 890,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       110,
+       -180
+      ],
+      [
+       140,
+       -145
+      ],
+      [
+       165,
+       -175
+      ],
+      [
+       190,
+       -180
+      ],
+      [
+       300,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 4,
+     "step": 3
+    },
+    {
+     "type": "line",
+     "id": "l43",
+     "x": 1309,
+     "y": 705,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -25,
+       -35
+      ],
+      [
+       -5,
+       -45
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "t44",
+     "x": 1226,
+     "y": 920,
+     "text": "Krakatau",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "line",
+     "id": "l45",
+     "x": 1518,
+     "y": 520,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       110,
+       -180
+      ],
+      [
+       140,
+       -145
+      ],
+      [
+       165,
+       -175
+      ],
+      [
+       190,
+       -180
+      ],
+      [
+       300,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 4
+    },
+    {
+     "type": "line",
+     "id": "l46",
+     "x": 1663,
+     "y": 335,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -25,
+       -35
+      ],
+      [
+       -5,
+       -45
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "t47",
+     "x": 1580,
+     "y": 550,
+     "text": "Whakaari",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 4
+    },
+    {
+     "type": "line",
+     "id": "l48",
+     "x": 1518,
+     "y": 890,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       110,
+       -180
+      ],
+      [
+       140,
+       -145
+      ],
+      [
+       165,
+       -175
+      ],
+      [
+       190,
+       -180
+      ],
+      [
+       300,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 4,
+     "step": 4
+    },
+    {
+     "type": "line",
+     "id": "l49",
+     "x": 1663,
+     "y": 705,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -25,
+       -35
+      ],
+      [
+       -5,
+       -45
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "t50",
+     "x": 1536,
+     "y": 920,
+     "text": "Popocatepetl",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 4
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 FOUR MORE GROUPS",
+   "heading": "Atlantic and Mediterranean",
+   "say": [
+    "The second group is the Mid-Atlantic belt.",
+    "Here the page points to Iceland.",
+    "Its example volcano is Hekla.",
+    "The Mediterranean belt includes Vesuvius.",
+    "It also includes Etna.",
+    "And it includes Stromboli, a name worth remembering."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "l51",
+     "x": 480,
+     "y": 300,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -40,
+       100
+      ],
+      [
+       30,
+       200
+      ],
+      [
+       -30,
+       300
+      ],
+      [
+       40,
+       400
+      ],
+      [
+       -20,
+       500
+      ],
+      [
+       20,
+       590
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 6,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t52",
+     "x": 265,
+     "y": 940,
+     "text": "Mid-Atlantic belt",
+     "fontSize": 46,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "ice",
+     "x": 160,
+     "y": 520,
+     "width": 230,
+     "height": 150,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "label": {
+      "text": "Iceland",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "hek",
+     "x": 600,
+     "y": 530,
+     "width": 240,
+     "height": 130,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Hekla",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a53",
+     "x": 392,
+     "y": 595,
+     "width": 206,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       206,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "ice"
+     },
+     "end": {
+      "id": "hek"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i54",
+     "icon": "fluent-emoji-flat:volcano",
+     "x": 650,
+     "y": 350,
+     "width": 140,
+     "height": 140,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "l55",
+     "x": 960,
+     "y": 270,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       730
+      ]
+     ],
+     "strokeColor": "#a5d8ff",
+     "strokeWidth": 2,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "t56",
+     "x": 1172,
+     "y": 940,
+     "text": "Mediterranean belt",
+     "fontSize": 46,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "s57",
+     "x": 1190,
+     "y": 290,
+     "width": 420,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Vesuvius",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i60",
+     "icon": "fluent-emoji-flat:volcano",
+     "x": 1650,
+     "y": 295,
+     "width": 120,
+     "height": 120,
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "s58",
+     "x": 1190,
+     "y": 520,
+     "width": 420,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Etna",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i61",
+     "icon": "fluent-emoji-flat:volcano",
+     "x": 1650,
+     "y": 525,
+     "width": 120,
+     "height": 120,
+     "step": 4
+    },
+    {
+     "type": "rectangle",
+     "id": "s59",
+     "x": 1190,
+     "y": 750,
+     "width": 420,
+     "height": 130,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 5,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Stromboli",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i62",
+     "icon": "fluent-emoji-flat:volcano",
+     "x": 1650,
+     "y": 755,
+     "width": 120,
+     "height": 120,
+     "step": 5
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 FOUR MORE GROUPS",
+   "heading": "Hotspots and the Rift",
+   "say": [
+    "Intraplate hotspots form the fourth group on our list.",
+    "The example is Mauna Loa in Hawaii.",
+    "The last group is the East African Rift.",
+    "Kilimanjaro belongs here.",
+    "So does the Afar triple junction, our last example."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "t63",
+     "x": 229,
+     "y": 280,
+     "text": "Intraplate hotspots",
+     "fontSize": 48,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l64",
+     "x": 110,
+     "y": 720,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       210,
+       0
+      ],
+      [
+       370,
+       -270
+      ],
+      [
+       530,
+       0
+      ],
+      [
+       740,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "hs",
+     "x": 360,
+     "y": 820,
+     "width": 240,
+     "height": 150,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "Hotspot",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a65",
+     "x": 480,
+     "y": 818,
+     "width": 0,
+     "height": -198,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -198
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 0,
+     "start": {
+      "id": "hs"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t66",
+     "x": 171,
+     "y": 480,
+     "text": "Hawaii",
+     "fontSize": 48,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t67",
+     "x": 621,
+     "y": 480,
+     "text": "Mauna Loa",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "l68",
+     "x": 960,
+     "y": 270,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       730
+      ]
+     ],
+     "strokeColor": "#a5d8ff",
+     "strokeWidth": 2,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t69",
+     "x": 1176,
+     "y": 280,
+     "text": "East African Rift",
+     "fontSize": 48,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "l70",
+     "x": 1180,
+     "y": 370,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       60,
+       100
+      ],
+      [
+       20,
+       200
+      ],
+      [
+       80,
+       290
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 5,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "l71",
+     "x": 1280,
+     "y": 370,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       60,
+       100
+      ],
+      [
+       20,
+       200
+      ],
+      [
+       80,
+       290
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 5,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "s72",
+     "x": 1470,
+     "y": 450,
+     "width": 340,
+     "height": 120,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Kilimanjaro",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i73",
+     "icon": "fluent-emoji-flat:volcano",
+     "x": 1575,
+     "y": 590,
+     "width": 130,
+     "height": 130,
+     "step": 3
+    },
+    {
+     "type": "line",
+     "id": "l74",
+     "x": 1400,
+     "y": 860,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -100
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 7,
+     "step": 4
+    },
+    {
+     "type": "line",
+     "id": "l75",
+     "x": 1400,
+     "y": 860,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -100,
+       100
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 7,
+     "step": 4
+    },
+    {
+     "type": "line",
+     "id": "l76",
+     "x": 1400,
+     "y": 860,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       110,
+       100
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 7,
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "t77",
+     "x": 1612,
+     "y": 820,
+     "text": "Afar",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "t78",
+     "x": 1520,
+     "y": 880,
+     "text": "triple junction",
+     "fontSize": 34,
+     "strokeColor": "#f1f3f5",
+     "step": 4
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 THE HIMALAYAS",
+   "heading": "Why no volcanoes here?",
+   "say": [
+    "In the Himalayas, one continent meets another.",
+    "Geographers call this a continent to continent collision.",
+    "But such a collision yields no magma.",
+    "So the Himalayas have no extrusive volcanoes."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "c1",
+     "x": 120,
+     "y": 640,
+     "width": 500,
+     "height": 150,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Continent",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "c2",
+     "x": 1300,
+     "y": 640,
+     "width": 500,
+     "height": 150,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Continent",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a79",
+     "x": 625,
+     "y": 715,
+     "width": 155,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       155,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "c1"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a80",
+     "x": 1295,
+     "y": 715,
+     "width": -155,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -155,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "c2"
+     }
+    },
+    {
+     "type": "line",
+     "id": "l81",
+     "x": 640,
+     "y": 640,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       180,
+       -200
+      ],
+      [
+       250,
+       -120
+      ],
+      [
+       320,
+       -300
+      ],
+      [
+       400,
+       -140
+      ],
+      [
+       470,
+       -210
+      ],
+      [
+       640,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 5,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t82",
+     "x": 831,
+     "y": 260,
+     "text": "Himalayas",
+     "fontSize": 52,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "nm",
+     "x": 710,
+     "y": 830,
+     "width": 500,
+     "height": 150,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "No magma",
+      "fontSize": 50,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "s83",
+     "x": 100,
+     "y": 290,
+     "width": 480,
+     "height": 170,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "No extrusive volcanoes",
+      "fontSize": 32,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i84",
+     "icon": "fluent-emoji-flat:mountain",
+     "x": 1500,
+     "y": 290,
+     "width": 180,
+     "height": 180,
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 THE HIMALAYAS",
+   "heading": "A different kind of edge",
+   "say": [
+    "Compare this with a subduction margin.",
+    "Alaska lies on such a margin.",
+    "The Rockies do too.",
+    "And so do the Andes."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "op",
+     "x": 120,
+     "y": 720,
+     "width": 600,
+     "height": 170,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Plate",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "ct",
+     "x": 1000,
+     "y": 600,
+     "width": 800,
+     "height": 170,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Continent",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a85",
+     "x": 725,
+     "y": 800,
+     "width": 125,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       125,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 0,
+     "start": {
+      "id": "op"
+     }
+    },
+    {
+     "type": "line",
+     "id": "l86",
+     "x": 860,
+     "y": 800,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       140,
+       50
+      ],
+      [
+       340,
+       140
+      ],
+      [
+       490,
+       200
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 8,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t87",
+     "x": 274,
+     "y": 930,
+     "text": "Subduction margin",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "s88",
+     "x": 140,
+     "y": 300,
+     "width": 420,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Alaska",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i91",
+     "icon": "fluent-emoji-flat:mountain",
+     "x": 285,
+     "y": 460,
+     "width": 130,
+     "height": 130,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "s89",
+     "x": 750,
+     "y": 300,
+     "width": 420,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Rockies",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i92",
+     "icon": "fluent-emoji-flat:mountain",
+     "x": 895,
+     "y": 440,
+     "width": 130,
+     "height": 130,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "s90",
+     "x": 1360,
+     "y": 300,
+     "width": 420,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Andes",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i93",
+     "icon": "fluent-emoji-flat:mountain",
+     "x": 1505,
+     "y": 440,
+     "width": 130,
+     "height": 130,
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 THE HIMALAYAS",
+   "heading": "Quick recall",
+   "say": [
+    "Ring of Fire, with Fuji and nine others.",
+    "Mid-Atlantic belt, with Hekla in Iceland.",
+    "Mediterranean belt, with Vesuvius, Etna and Stromboli.",
+    "Hotspots, with Mauna Loa in Hawaii.",
+    "East African Rift, with Kilimanjaro and Afar."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "r0",
+     "x": 130,
+     "y": 270,
+     "width": 620,
+     "height": 110,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Ring of Fire",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "q0",
+     "x": 980,
+     "y": 270,
+     "width": 810,
+     "height": 110,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Fuji and nine more",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a94",
+     "x": 755,
+     "y": 325,
+     "width": 220,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       220,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 0,
+     "start": {
+      "id": "r0"
+     },
+     "end": {
+      "id": "q0"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r1",
+     "x": 130,
+     "y": 420,
+     "width": 620,
+     "height": 110,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Mid-Atlantic",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "q1",
+     "x": 980,
+     "y": 420,
+     "width": 810,
+     "height": 110,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Hekla",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a95",
+     "x": 755,
+     "y": 475,
+     "width": 220,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       220,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "r1"
+     },
+     "end": {
+      "id": "q1"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r2",
+     "x": 130,
+     "y": 570,
+     "width": 620,
+     "height": 110,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Mediterranean",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "q2",
+     "x": 980,
+     "y": 570,
+     "width": 810,
+     "height": 110,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Vesuvius, Etna, Stromboli",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a96",
+     "x": 755,
+     "y": 625,
+     "width": 220,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       220,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "r2"
+     },
+     "end": {
+      "id": "q2"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r3",
+     "x": 130,
+     "y": 720,
+     "width": 620,
+     "height": 110,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Hotspots",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "q3",
+     "x": 980,
+     "y": 720,
+     "width": 810,
+     "height": 110,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Mauna Loa",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a97",
+     "x": 755,
+     "y": 775,
+     "width": 220,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       220,
+       0
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "r3"
+     },
+     "end": {
+      "id": "q3"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r4",
+     "x": 130,
+     "y": 870,
+     "width": 620,
+     "height": 110,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "East African Rift",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "q4",
+     "x": 980,
+     "y": 870,
+     "width": 810,
+     "height": 110,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Kilimanjaro, Afar",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a98",
+     "x": 755,
+     "y": 925,
+     "width": 220,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       220,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 4,
+     "start": {
+      "id": "r4"
+     },
+     "end": {
+      "id": "q4"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "KEEP EXPLORING",
+   "subtitle": "Five groups, one telling gap",
+   "say": [
+    "Tall mountains do not always mean volcanoes.",
+    "When you picture a volcano, ask which belt it belongs to.",
+    "And remember why the Himalayas stay without one."
+   ]
+  }
+ ]
+}
