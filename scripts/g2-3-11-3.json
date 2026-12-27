@@ -1,0 +1,866 @@
+{
+ "id": "g2-3-11-3",
+ "topic": "Urban Development – Urbanisation Trends, Challenges (housing, Slums, Transport, Waste, Finance)",
+ "title": "Global Urbanisation and Projections",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Urban Development",
+   "title": "THE URBAN WORLD",
+   "subtitle": "Global urbanisation and projections",
+   "highlight": [],
+   "say": [
+    "Cities sit on only a tiny slice of the world's land.",
+    "Yet they shape its people, its energy and its climate."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 AN URBAN WORLD",
+   "heading": "Where is the world heading?",
+   "say": [
+    "Start with the United Nations report called World Urbanization Prospects.",
+    "Its 2018 edition says about sixty eight percent of people will be urban by twenty fifty.",
+    "Earlier estimates had put that share at about seventy percent."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "i1",
+     "icon": "fluent-emoji-flat:globe-showing-asia-australia",
+     "x": 180,
+     "y": 420,
+     "width": 260,
+     "height": 260,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t2",
+     "x": 100,
+     "y": 720,
+     "text": "UN World Urbanization",
+     "fontSize": 42,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t3",
+     "x": 100,
+     "y": 780,
+     "text": "Prospects",
+     "fontSize": 42,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "p68",
+     "x": 920,
+     "y": 320,
+     "width": 620,
+     "height": 420,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t4",
+     "x": 1120,
+     "y": 420,
+     "text": "68%",
+     "fontSize": 120,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t5",
+     "x": 1090,
+     "y": 590,
+     "text": "urban by 2050",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a6",
+     "x": 600,
+     "y": 540,
+     "width": 300,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       300,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 1,
+     "end": {
+      "id": "p68"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i7",
+     "icon": "fluent-emoji-flat:cityscape",
+     "x": 1600,
+     "y": 430,
+     "width": 220,
+     "height": 220,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t8",
+     "x": 1140,
+     "y": 760,
+     "text": "WUP 2018",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "s9",
+     "x": 940,
+     "y": 860,
+     "width": 580,
+     "height": 130,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Earlier: about 70%",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 AN URBAN WORLD",
+   "heading": "The urban share so far",
+   "say": [
+    "Now see how large the urban share of the world already is.",
+    "It was fifty four point five percent in twenty sixteen.",
+    "By twenty twenty, it had reached fifty six point two percent.",
+    "The notes cite the World Cities Report 2024 for these figures.",
+    "Compare that with the projection of about sixty eight percent."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "l10",
+     "x": 200,
+     "y": 920,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1500,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l11",
+     "x": 200,
+     "y": 920,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -640
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "i12",
+     "icon": "fluent-emoji-flat:houses",
+     "x": 1620,
+     "y": 270,
+     "width": 180,
+     "height": 180,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t13",
+     "x": 240,
+     "y": 270,
+     "text": "World urban share",
+     "fontSize": 48,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "s14",
+     "x": 330,
+     "y": 488,
+     "width": 240,
+     "height": 432,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "t15",
+     "x": 370,
+     "y": 415,
+     "text": "54.5%",
+     "fontSize": 56,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t16",
+     "x": 390,
+     "y": 945,
+     "text": "2016",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "s17",
+     "x": 720,
+     "y": 474,
+     "width": 240,
+     "height": 446,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "t18",
+     "x": 760,
+     "y": 401,
+     "text": "56.2%",
+     "fontSize": 56,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t19",
+     "x": 780,
+     "y": 945,
+     "text": "2020",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t20",
+     "x": 760,
+     "y": 268,
+     "text": "Source cited:",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "t21",
+     "x": 760,
+     "y": 322,
+     "text": "World Cities Report 2024",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "s22",
+     "x": 1340,
+     "y": 376,
+     "width": 240,
+     "height": 544,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "t23",
+     "x": 1620,
+     "y": 500,
+     "text": "68%",
+     "fontSize": 60,
+     "strokeColor": "#ffa94d",
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "t24",
+     "x": 1390,
+     "y": 945,
+     "text": "2050",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "t25",
+     "x": 1620,
+     "y": 590,
+     "text": "projected",
+     "fontSize": 34,
+     "strokeColor": "#ffa94d",
+     "step": 4
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 AN URBAN WORLD",
+   "heading": "When did urban overtake rural?",
+   "say": [
+    "When did city dwellers first outnumber villagers?",
+    "The crossover is commonly dated to two thousand and nine.",
+    "The 2009 Revision counted three point four two billion urban people.",
+    "Rural people numbered three point four one billion.",
+    "Later United Nations revisions place the crossover in two thousand seven or eight."
+   ],
+   "elements": [
+    {
+     "type": "diamond",
+     "id": "s26",
+     "x": 860,
+     "y": 700,
+     "width": 200,
+     "height": 150,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l27",
+     "x": 410,
+     "y": 680,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1100,
+       40
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 6,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "i28",
+     "icon": "fluent-emoji-flat:balance-scale",
+     "x": 885,
+     "y": 290,
+     "width": 150,
+     "height": 150,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "s29",
+     "x": 790,
+     "y": 470,
+     "width": 340,
+     "height": 110,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "2009",
+      "fontSize": 64,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i30",
+     "icon": "fluent-emoji-flat:cityscape",
+     "x": 300,
+     "y": 330,
+     "width": 180,
+     "height": 180,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "s31",
+     "x": 210,
+     "y": 530,
+     "width": 400,
+     "height": 140,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Urban 3.42 bn",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i32",
+     "icon": "fluent-emoji-flat:sheaf-of-rice",
+     "x": 1440,
+     "y": 370,
+     "width": 180,
+     "height": 180,
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "s33",
+     "x": 1310,
+     "y": 570,
+     "width": 400,
+     "height": 140,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Rural 3.41 bn",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "s34",
+     "x": 560,
+     "y": 890,
+     "width": 800,
+     "height": 110,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Later UN revisions: 2007-08",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 INDIA AND FOOTPRINT",
+   "heading": "India's urban future",
+   "say": [
+    "Now bring the story home to India.",
+    "About sixty crore Indians are expected to be urban by twenty thirty one.",
+    "That is a very large number of people living in towns and cities."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "l35",
+     "x": 100,
+     "y": 900,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       500,
+       -30
+      ],
+      [
+       1000,
+       10
+      ],
+      [
+       1700,
+       -40
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 8,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "i36",
+     "icon": "fluent-emoji-flat:house",
+     "x": 180,
+     "y": 620,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "i37",
+     "icon": "fluent-emoji-flat:houses",
+     "x": 440,
+     "y": 610,
+     "width": 220,
+     "height": 220,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t38",
+     "x": 130,
+     "y": 300,
+     "text": "India",
+     "fontSize": 72,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "in",
+     "x": 740,
+     "y": 300,
+     "width": 600,
+     "height": 380,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t39",
+     "x": 885,
+     "y": 385,
+     "text": "60 crore",
+     "fontSize": 80,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t40",
+     "x": 920,
+     "y": 530,
+     "text": "urban by 2031",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a41",
+     "x": 470,
+     "y": 480,
+     "width": 250,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       250,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 1,
+     "end": {
+      "id": "in"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i42",
+     "icon": "fluent-emoji-flat:cityscape",
+     "x": 1400,
+     "y": 600,
+     "width": 240,
+     "height": 240,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "i43",
+     "icon": "fluent-emoji-flat:busts-in-silhouette",
+     "x": 1650,
+     "y": 640,
+     "width": 180,
+     "height": 180,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t44",
+     "x": 1420,
+     "y": 400,
+     "text": "Towns and cities",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 INDIA AND FOOTPRINT",
+   "heading": "SDG 11: small land, big footprint",
+   "say": [
+    "Sustainable Development Goal eleven is the United Nations goal on cities.",
+    "Cities occupy only about three percent of the land.",
+    "But they account for sixty to eighty percent of energy use.",
+    "They also produce about seventy five percent of carbon emissions."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "t45",
+     "x": 100,
+     "y": 270,
+     "text": "UN SDG 11",
+     "fontSize": 60,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "i46",
+     "icon": "fluent-emoji-flat:cityscape",
+     "x": 470,
+     "y": 250,
+     "width": 130,
+     "height": 130,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "s47",
+     "x": 100,
+     "y": 400,
+     "width": 600,
+     "height": 500,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "s48",
+     "x": 130,
+     "y": 430,
+     "width": 100,
+     "height": 90,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "t49",
+     "x": 130,
+     "y": 930,
+     "text": "Cities: about 3% of land",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "i50",
+     "icon": "fluent-emoji-flat:high-voltage",
+     "x": 850,
+     "y": 330,
+     "width": 180,
+     "height": 180,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "s51",
+     "x": 820,
+     "y": 560,
+     "width": 420,
+     "height": 260,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "60-80%",
+      "fontSize": 72,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t52",
+     "x": 890,
+     "y": 860,
+     "text": "of energy use",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "i53",
+     "icon": "fluent-emoji-flat:factory",
+     "x": 1480,
+     "y": 330,
+     "width": 180,
+     "height": 180,
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "s54",
+     "x": 1380,
+     "y": 560,
+     "width": 420,
+     "height": 260,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "About 75%",
+      "fontSize": 64,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t55",
+     "x": 1400,
+     "y": 860,
+     "text": "of carbon emissions",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "URBAN WORLD",
+   "subtitle": "Little land, a heavy footprint",
+   "say": [
+    "The world has already turned more urban than rural.",
+    "So how we build cities will matter for everyone.",
+    "Keep the years and the percentages clear in your mind."
+   ]
+  }
+ ]
+}
