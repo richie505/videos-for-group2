@@ -1,0 +1,1210 @@
+{
+ "id": "g2-3-21-4",
+ "topic": "Malnutrition and Food Security – Indicators, Poshan Abhiyaan, Fortification, Pm Poshan",
+ "title": "Food Fortification, GHI and SOFI",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Food Security",
+   "title": "FOOD AND HUNGER",
+   "subtitle": "Fortification, GHI and SOFI",
+   "highlight": [],
+   "say": [
+    "A plate of rice and a pinch of salt can carry extra nutrition.",
+    "Today we study food fortification, and two reports on hunger."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 FORTIFIED FOOD",
+   "heading": "The plus F mark",
+   "say": [
+    "Picture a food packet on a shop shelf, marked with a small plus F.",
+    "That plus F is the F S S A I logo for fortified food."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "pack",
+     "x": 260,
+     "y": 330,
+     "width": 520,
+     "height": 620,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "line",
+     "id": "fold",
+     "x": 260,
+     "y": 430,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       520,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "food",
+     "x": 399,
+     "y": 360,
+     "text": "FOOD PACKET",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "rice",
+     "icon": "fluent-emoji-flat:cooked-rice",
+     "x": 400,
+     "y": 480,
+     "width": 240,
+     "height": 240,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "mark",
+     "x": 440,
+     "y": 760,
+     "width": 160,
+     "height": 130,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "+F",
+      "fontSize": 64,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 640,
+     "y": 825,
+     "width": 440,
+     "height": 200,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       440,
+       -200
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "mark"
+     },
+     "end": {
+      "id": "logo"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "logo",
+     "x": 1100,
+     "y": 480,
+     "width": 640,
+     "height": 260,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "+F logo",
+      "fontSize": 72,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "fs",
+     "x": 1235,
+     "y": 780,
+     "text": "F S S A I logo",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "ff",
+     "x": 1200,
+     "y": 860,
+     "text": "means fortified food",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 FORTIFIED FOOD",
+   "heading": "Fortified rice: Phase One",
+   "say": [
+    "Fortified rice was introduced in phases.",
+    "Phase One came in the year 2021 to 22.",
+    "It covered two programmes, the I C D S and PM POSHAN."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "sheaf",
+     "icon": "fluent-emoji-flat:sheaf-of-rice",
+     "x": 120,
+     "y": 300,
+     "width": 220,
+     "height": 220,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "bowl",
+     "icon": "fluent-emoji-flat:cooked-rice",
+     "x": 420,
+     "y": 300,
+     "width": 220,
+     "height": 220,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "fr",
+     "x": 184,
+     "y": 560,
+     "text": "Fortified rice",
+     "fontSize": 56,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "road",
+     "x": 120,
+     "y": 720,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       500,
+       0
+      ],
+      [
+       800,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 6,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "p1",
+     "x": 940,
+     "y": 620,
+     "width": 360,
+     "height": 200,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Phase I",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "yr",
+     "x": 1012,
+     "y": 860,
+     "text": "2021-22",
+     "fontSize": 56,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 1320,
+     "y": 670,
+     "width": 130,
+     "height": 200,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       130,
+       -200
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "p1"
+     },
+     "end": {
+      "id": "icds"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1320,
+     "y": 770,
+     "width": 130,
+     "height": 130,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       130,
+       130
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "p1"
+     },
+     "end": {
+      "id": "poshan"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "icds",
+     "x": 1470,
+     "y": 330,
+     "width": 350,
+     "height": 200,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "ICDS",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "poshan",
+     "x": 1470,
+     "y": 820,
+     "width": 350,
+     "height": 180,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "PM POSHAN",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "child",
+     "icon": "fluent-emoji-flat:child",
+     "x": 1570,
+     "y": 590,
+     "width": 160,
+     "height": 160,
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 FORTIFIED FOOD",
+   "heading": "Double-fortified salt",
+   "say": [
+    "Salt can be fortified too.",
+    "Double-fortified salt carries two nutrients.",
+    "Those two are iodine and iron."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "salt",
+     "icon": "fluent-emoji-flat:salt",
+     "x": 840,
+     "y": 300,
+     "width": 240,
+     "height": 240,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "st",
+     "x": 898,
+     "y": 570,
+     "text": "Salt",
+     "fontSize": 56,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "dfs",
+     "x": 660,
+     "y": 680,
+     "width": 600,
+     "height": 160,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Double-fortified salt",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 660,
+     "y": 760,
+     "width": 190,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -190,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "dfs"
+     },
+     "end": {
+      "id": "iod"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1260,
+     "y": 760,
+     "width": 190,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       190,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "dfs"
+     },
+     "end": {
+      "id": "iron"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "iod",
+     "x": 130,
+     "y": 620,
+     "width": 320,
+     "height": 280,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "label": {
+      "text": "Iodine",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "iron",
+     "x": 1470,
+     "y": 620,
+     "width": 320,
+     "height": 280,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "label": {
+      "text": "Iron",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "plus",
+     "x": 760,
+     "y": 900,
+     "text": "Iodine + iron",
+     "fontSize": 56,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 FORTIFIED FOOD",
+   "heading": "Why iodised salt matters",
+   "say": [
+    "For iodine, the best dietary source is iodised salt.",
+    "It is India's main means of preventing goitre.",
+    "It also prevents other iodine deficiency disorders."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "salt",
+     "icon": "fluent-emoji-flat:salt",
+     "x": 180,
+     "y": 420,
+     "width": 260,
+     "height": 260,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "is",
+     "x": 100,
+     "y": 720,
+     "width": 440,
+     "height": 150,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Iodised salt",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "best",
+     "x": 122,
+     "y": 920,
+     "text": "Best iodine source",
+     "fontSize": 40,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 560,
+     "y": 760,
+     "width": 300,
+     "height": 270,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       300,
+       -270
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "is"
+     },
+     "end": {
+      "id": "g"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "g",
+     "x": 880,
+     "y": 340,
+     "width": 860,
+     "height": 240,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Prevents goitre",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "sh",
+     "icon": "fluent-emoji-flat:shield",
+     "x": 620,
+     "y": 300,
+     "width": 160,
+     "height": 160,
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 560,
+     "y": 820,
+     "width": 300,
+     "height": 20,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       300,
+       20
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "is"
+     },
+     "end": {
+      "id": "d"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "d",
+     "x": 880,
+     "y": 720,
+     "width": 860,
+     "height": 240,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Prevents iodine disorders",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "main",
+     "x": 1072,
+     "y": 620,
+     "text": "India's main means",
+     "fontSize": 48,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 GLOBAL HUNGER INDEX",
+   "heading": "Global Hunger Index 2025",
+   "say": [
+    "Now let us measure hunger, with the Global Hunger Index of 2025.",
+    "India's score in this index is 25.8.",
+    "India ranked 102nd out of 123.",
+    "This places India in the serious category."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "globe",
+     "icon": "fluent-emoji-flat:globe-showing-asia-australia",
+     "x": 150,
+     "y": 320,
+     "width": 260,
+     "height": 260,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "gh",
+     "x": 157,
+     "y": 620,
+     "text": "GHI 2025",
+     "fontSize": 56,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "score",
+     "x": 520,
+     "y": 330,
+     "width": 480,
+     "height": 300,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "25.8",
+      "fontSize": 72,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "sl",
+     "x": 603,
+     "y": 660,
+     "text": "India's score",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "rank",
+     "x": 1120,
+     "y": 330,
+     "width": 640,
+     "height": 300,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "102nd of 123",
+      "fontSize": 72,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "rl",
+     "x": 1295,
+     "y": 660,
+     "text": "India's rank",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "b2",
+     "x": 720,
+     "y": 800,
+     "width": 480,
+     "height": 150,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "SERIOUS",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "warn",
+     "icon": "fluent-emoji-flat:warning",
+     "x": 1260,
+     "y": 810,
+     "width": 130,
+     "height": 130,
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 GLOBAL HUNGER INDEX",
+   "heading": "The government's objection",
+   "say": [
+    "The government has objected to this index.",
+    "Its point is that some indicators look only at children.",
+    "Child-only indicators, it says, cannot measure hunger in the whole population."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "gov",
+     "x": 100,
+     "y": 480,
+     "width": 420,
+     "height": 260,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Government",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "obj",
+     "x": 202,
+     "y": 800,
+     "text": "objects",
+     "fontSize": 56,
+     "strokeColor": "#ff8787",
+     "step": 0
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 540,
+     "y": 610,
+     "width": 240,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       240,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "gov"
+     },
+     "end": {
+      "id": "kid"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "kid",
+     "x": 800,
+     "y": 420,
+     "width": 380,
+     "height": 380,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "child",
+     "icon": "fluent-emoji-flat:child",
+     "x": 870,
+     "y": 490,
+     "width": 240,
+     "height": 240,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "co",
+     "x": 736,
+     "y": 850,
+     "text": "Child-only indicators",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1200,
+     "y": 610,
+     "width": 150,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       150,
+       0
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "kid"
+     },
+     "end": {
+      "id": "all"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "all",
+     "x": 1370,
+     "y": 340,
+     "width": 460,
+     "height": 540,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "image",
+     "id": "p1",
+     "icon": "fluent-emoji-flat:child",
+     "x": 1410,
+     "y": 400,
+     "width": 150,
+     "height": 150,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "p2",
+     "icon": "fluent-emoji-flat:woman",
+     "x": 1620,
+     "y": 400,
+     "width": 150,
+     "height": 150,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "p3",
+     "icon": "fluent-emoji-flat:man",
+     "x": 1515,
+     "y": 590,
+     "width": 150,
+     "height": 150,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "wp",
+     "x": 1442,
+     "y": 780,
+     "text": "Whole population",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "no",
+     "x": 1210,
+     "y": 930,
+     "text": "Cannot measure all of it",
+     "fontSize": 44,
+     "strokeColor": "#ff8787",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 UNDERNOURISHMENT",
+   "heading": "SOFI 2026, by the FAO",
+   "say": [
+    "Our second report is SOFI 2026, from the F A O.",
+    "It puts India's undernourished population at about 142.5 million.",
+    "That is 9.8 percent, for the years 2023 to 25.",
+    "The page also gives an F A O 2012 figure of about 245 million."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "books",
+     "icon": "fluent-emoji-flat:books",
+     "x": 120,
+     "y": 300,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "so",
+     "x": 101,
+     "y": 540,
+     "text": "SOFI 2026",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "fao",
+     "x": 110,
+     "y": 620,
+     "text": "FAO report",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "base",
+     "x": 520,
+     "y": 900,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1300,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "new",
+     "x": 1300,
+     "y": 620,
+     "width": 320,
+     "height": 280,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "nv",
+     "x": 1274,
+     "y": 530,
+     "text": "142.5 million",
+     "fontSize": 52,
+     "strokeColor": "#8ce99a",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "nl",
+     "x": 1361,
+     "y": 930,
+     "text": "SOFI 2026",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "pc",
+     "x": 1381,
+     "y": 340,
+     "text": "9.8%",
+     "fontSize": 72,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "yr",
+     "x": 1375,
+     "y": 440,
+     "text": "2023-25",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "old",
+     "x": 700,
+     "y": 420,
+     "width": 320,
+     "height": 480,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "ov",
+     "x": 703,
+     "y": 340,
+     "text": "245 million",
+     "fontSize": 52,
+     "strokeColor": "#ffa94d",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "ol",
+     "x": 695,
+     "y": 930,
+     "text": "FAO 2012 figure",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "image",
+     "id": "bowl",
+     "icon": "fluent-emoji-flat:bowl-with-spoon",
+     "x": 260,
+     "y": 760,
+     "width": 150,
+     "height": 150,
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "EAT WELL",
+   "subtitle": "Fortify food, measure hunger",
+   "say": [
+    "Fortified rice and salt try to put missing nutrients into daily food.",
+    "The index and the SOFI report ask how many still go without.",
+    "Remember the numbers, and remember what each one measures."
+   ]
+  }
+ ]
+}
