@@ -1,0 +1,1282 @@
+{
+ "id": "g2-4-17-2",
+ "topic": "Insolation and Heat Budget; Distribution of Temperature, Inversion",
+ "title": "Cloudy and Clear Nights; Range of Temperature",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Geography",
+   "title": "NIGHTS AND RANGE",
+   "subtitle": "Clouds, coasts, deserts and interiors",
+   "highlight": [],
+   "say": [
+    "Why is a cloudy night warmer than a clear one?",
+    "Let us follow the heat, and then see where temperature swings the most."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 CLOUDY AND CLEAR",
+   "heading": "A cloudy night",
+   "say": [
+    "First, remember one simple fact: cloudy nights are warmer.",
+    "At night, the Earth gives off heat as terrestrial radiation.",
+    "Clouds reflect this heat, or send it back towards the ground.",
+    "So they hinder the escape of terrestrial radiation.",
+    "In effect, the clouds work like a blanket."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "i1",
+     "icon": "fluent-emoji-flat:crescent-moon",
+     "x": 120,
+     "y": 270,
+     "width": 160,
+     "height": 160,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t2",
+     "x": 663,
+     "y": 270,
+     "text": "Cloudy night: warmer",
+     "fontSize": 54,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l3",
+     "x": 100,
+     "y": 960,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1720,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t4",
+     "x": 910,
+     "y": 980,
+     "text": "Earth",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a5",
+     "x": 520,
+     "y": 930,
+     "width": 0,
+     "height": 300,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -300
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a6",
+     "x": 800,
+     "y": 930,
+     "width": 0,
+     "height": 300,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -300
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t7",
+     "x": 120,
+     "y": 760,
+     "text": "Heat from Earth",
+     "fontSize": 38,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "i8",
+     "icon": "fluent-emoji-flat:cloud",
+     "x": 440,
+     "y": 400,
+     "width": 210,
+     "height": 210,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "i9",
+     "icon": "fluent-emoji-flat:cloud",
+     "x": 720,
+     "y": 390,
+     "width": 230,
+     "height": 230,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "i10",
+     "icon": "fluent-emoji-flat:cloud",
+     "x": 1010,
+     "y": 400,
+     "width": 210,
+     "height": 210,
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "a11",
+     "x": 1080,
+     "y": 630,
+     "width": 0,
+     "height": 300,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       300
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "a12",
+     "x": 1320,
+     "y": 630,
+     "width": 0,
+     "height": 300,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       300
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t13",
+     "x": 1370,
+     "y": 760,
+     "text": "Sent back down",
+     "fontSize": 38,
+     "strokeColor": "#ff8787",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t14",
+     "x": 1300,
+     "y": 470,
+     "text": "Escape hindered",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "s15",
+     "x": 810,
+     "y": 720,
+     "width": 240,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 4,
+     "label": {
+      "text": "Blanket",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 CLOUDY AND CLEAR",
+   "heading": "A clear night",
+   "say": [
+    "A clear night is the opposite, and it is colder.",
+    "With no cloud cover, terrestrial radiation escapes freely to space.",
+    "Clear skies therefore give the greatest night cooling.",
+    "They also favour dew.",
+    "And they favour frost."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "i16",
+     "icon": "fluent-emoji-flat:crescent-moon",
+     "x": 120,
+     "y": 270,
+     "width": 160,
+     "height": 160,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t17",
+     "x": 677,
+     "y": 270,
+     "text": "Clear night: colder",
+     "fontSize": 54,
+     "strokeColor": "#74c0fc",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l18",
+     "x": 100,
+     "y": 860,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1720,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "arrow",
+     "id": "a19",
+     "x": 480,
+     "y": 830,
+     "width": 0,
+     "height": 380,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -380
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a20",
+     "x": 720,
+     "y": 830,
+     "width": 0,
+     "height": 380,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -380
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a21",
+     "x": 960,
+     "y": 830,
+     "width": 0,
+     "height": 380,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -380
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t22",
+     "x": 500,
+     "y": 380,
+     "text": "Free escape to space",
+     "fontSize": 40,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "s23",
+     "x": 1180,
+     "y": 480,
+     "width": 620,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Greatest night cooling",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i24",
+     "icon": "fluent-emoji-flat:thermometer",
+     "x": 1400,
+     "y": 650,
+     "width": 170,
+     "height": 170,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "i25",
+     "icon": "fluent-emoji-flat:droplet",
+     "x": 330,
+     "y": 890,
+     "width": 120,
+     "height": 120,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "t26",
+     "x": 480,
+     "y": 925,
+     "text": "Dew",
+     "fontSize": 48,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    },
+    {
+     "type": "image",
+     "id": "i27",
+     "icon": "fluent-emoji-flat:snowflake",
+     "x": 1100,
+     "y": 890,
+     "width": 120,
+     "height": 120,
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "t28",
+     "x": 1250,
+     "y": 925,
+     "text": "Frost",
+     "fontSize": 48,
+     "strokeColor": "#a5d8ff",
+     "step": 4
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 COAST AND INTERIOR",
+   "heading": "Interior versus coast",
+   "say": [
+    "Now let us turn to the range of temperature.",
+    "Interior, or continental, areas have a large daily range.",
+    "Their annual range is large too.",
+    "Coasts are different, because they are equable.",
+    "Their range of temperature stays small."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "t29",
+     "x": 674,
+     "y": 270,
+     "text": "Range of temperature",
+     "fontSize": 52,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l30",
+     "x": 960,
+     "y": 360,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       640
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t31",
+     "x": 233,
+     "y": 380,
+     "text": "Interior / continental",
+     "fontSize": 44,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "i32",
+     "icon": "fluent-emoji-flat:sun",
+     "x": 400,
+     "y": 460,
+     "width": 170,
+     "height": 170,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "l33",
+     "x": 130,
+     "y": 750,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       150,
+       -130
+      ],
+      [
+       300,
+       100
+      ],
+      [
+       450,
+       -130
+      ],
+      [
+       600,
+       100
+      ],
+      [
+       750,
+       -60
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 5,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t34",
+     "x": 294,
+     "y": 875,
+     "text": "Large daily range",
+     "fontSize": 44,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "s35",
+     "x": 220,
+     "y": 945,
+     "width": 560,
+     "height": 75,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Large annual range",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t36",
+     "x": 1359,
+     "y": 380,
+     "text": "Coast",
+     "fontSize": 44,
+     "strokeColor": "#74c0fc",
+     "step": 3
+    },
+    {
+     "type": "image",
+     "id": "i37",
+     "icon": "fluent-emoji-flat:water-wave",
+     "x": 1330,
+     "y": 460,
+     "width": 170,
+     "height": 170,
+     "step": 3
+    },
+    {
+     "type": "line",
+     "id": "l38",
+     "x": 1040,
+     "y": 780,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       150,
+       -30
+      ],
+      [
+       300,
+       20
+      ],
+      [
+       450,
+       -30
+      ],
+      [
+       600,
+       20
+      ],
+      [
+       760,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 5,
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "t39",
+     "x": 1178,
+     "y": 930,
+     "text": "Equable, small range",
+     "fontSize": 44,
+     "strokeColor": "#74c0fc",
+     "step": 4
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 COAST AND INTERIOR",
+   "heading": "Where India swings most",
+   "say": [
+    "Where in India does the temperature change most within a day?",
+    "The highest daily range is in the desert areas of Rajasthan.",
+    "In winter, the question points to a wider region.",
+    "The highest winter diurnal range, that is daily range, is in north-west India."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "t40",
+     "x": 559,
+     "y": 270,
+     "text": "Biggest change within a day?",
+     "fontSize": 52,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "i41",
+     "icon": "fluent-emoji-flat:desert",
+     "x": 300,
+     "y": 420,
+     "width": 240,
+     "height": 240,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "i42",
+     "icon": "fluent-emoji-flat:camel",
+     "x": 600,
+     "y": 460,
+     "width": 190,
+     "height": 190,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "s43",
+     "x": 180,
+     "y": 720,
+     "width": 760,
+     "height": 200,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t44",
+     "x": 271,
+     "y": 755,
+     "text": "Desert areas of Rajasthan",
+     "fontSize": 42,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t45",
+     "x": 282,
+     "y": 840,
+     "text": "Highest daily range in India",
+     "fontSize": 36,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "i46",
+     "icon": "fluent-emoji-flat:snowflake",
+     "x": 1330,
+     "y": 430,
+     "width": 200,
+     "height": 200,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "s47",
+     "x": 1040,
+     "y": 720,
+     "width": 760,
+     "height": 200,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "t48",
+     "x": 1226,
+     "y": 755,
+     "text": "North-west India",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "t49",
+     "x": 1142,
+     "y": 840,
+     "text": "Highest winter diurnal range",
+     "fontSize": 36,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 SEASONAL RANGE",
+   "heading": "Latitude and the seasons",
+   "say": [
+    "Next comes the seasonal range of temperature.",
+    "It is at its maximum in high latitudes.",
+    "It is at its minimum at the Equator."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "s50",
+     "x": 560,
+     "y": 300,
+     "width": 800,
+     "height": 700,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t51",
+     "x": 759,
+     "y": 590,
+     "text": "Seasonal range",
+     "fontSize": 52,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l52",
+     "x": 700,
+     "y": 420,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       520,
+       0
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t53",
+     "x": 806,
+     "y": 350,
+     "text": "High latitudes",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t54",
+     "x": 1420,
+     "y": 390,
+     "text": "Maximum",
+     "fontSize": 56,
+     "strokeColor": "#ff8787",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a55",
+     "x": 1400,
+     "y": 420,
+     "width": 150,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -150,
+       0
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "l56",
+     "x": 570,
+     "y": 720,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       780,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t57",
+     "x": 883,
+     "y": 750,
+     "text": "Equator",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t58",
+     "x": 1500,
+     "y": 690,
+     "text": "Minimum",
+     "fontSize": 56,
+     "strokeColor": "#8ce99a",
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "a59",
+     "x": 1480,
+     "y": 720,
+     "width": 100,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -100,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 SEASONAL RANGE",
+   "heading": "The largest annual range",
+   "say": [
+    "Which places have the largest annual range of all?",
+    "The answer is the interiors of continents.",
+    "Siberia is a good example."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "t60",
+     "x": 674,
+     "y": 270,
+     "text": "Largest annual range",
+     "fontSize": 52,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "i61",
+     "icon": "fluent-emoji-flat:thermometer",
+     "x": 120,
+     "y": 270,
+     "width": 160,
+     "height": 160,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "i62",
+     "icon": "fluent-emoji-flat:globe-showing-asia-australia",
+     "x": 1640,
+     "y": 270,
+     "width": 160,
+     "height": 160,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "s63",
+     "x": 330,
+     "y": 380,
+     "width": 1260,
+     "height": 600,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t64",
+     "x": 682,
+     "y": 470,
+     "text": "Continental interiors",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "s65",
+     "x": 710,
+     "y": 600,
+     "width": 500,
+     "height": 240,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Siberia",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i66",
+     "icon": "fluent-emoji-flat:snowflake",
+     "x": 480,
+     "y": 640,
+     "width": 160,
+     "height": 160,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "i67",
+     "icon": "fluent-emoji-flat:thermometer",
+     "x": 1280,
+     "y": 640,
+     "width": 160,
+     "height": 160,
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "a68",
+     "x": 960,
+     "y": 540,
+     "width": 0,
+     "height": 45,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       45
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 ANDHRA PRADESH",
+   "heading": "The same pattern in AP",
+   "say": [
+    "Andhra Pradesh shows the same contrast.",
+    "Interior Rayalaseema has a high daily range.",
+    "On the coast, take Visakhapatnam and Kakinada.",
+    "There the range is small.",
+    "The reason is the sea breezes."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "t69",
+     "x": 573,
+     "y": 270,
+     "text": "Interior versus coast in AP",
+     "fontSize": 52,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l70",
+     "x": 960,
+     "y": 370,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -40,
+       160
+      ],
+      [
+       30,
+       320
+      ],
+      [
+       -30,
+       480
+      ],
+      [
+       0,
+       630
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 5,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t71",
+     "x": 226,
+     "y": 400,
+     "text": "Interior Rayalaseema",
+     "fontSize": 46,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "i72",
+     "icon": "fluent-emoji-flat:sun",
+     "x": 390,
+     "y": 490,
+     "width": 180,
+     "height": 180,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "s73",
+     "x": 190,
+     "y": 760,
+     "width": 580,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "High daily range",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t74",
+     "x": 1376,
+     "y": 400,
+     "text": "Coast",
+     "fontSize": 46,
+     "strokeColor": "#74c0fc",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "s75",
+     "x": 1070,
+     "y": 480,
+     "width": 350,
+     "height": 100,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Visakhapatnam",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "s76",
+     "x": 1470,
+     "y": 480,
+     "width": 330,
+     "height": 100,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Kakinada",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "s77",
+     "x": 1150,
+     "y": 760,
+     "width": 580,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "Small range",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i78",
+     "icon": "fluent-emoji-flat:water-wave",
+     "x": 1610,
+     "y": 610,
+     "width": 130,
+     "height": 130,
+     "step": 4
+    },
+    {
+     "type": "arrow",
+     "id": "a79",
+     "x": 1580,
+     "y": 680,
+     "width": 420,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -420,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "t80",
+     "x": 1249,
+     "y": 625,
+     "text": "Sea breezes",
+     "fontSize": 40,
+     "strokeColor": "#74c0fc",
+     "step": 4
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "THE BLANKET",
+   "subtitle": "Clouds, seas and interiors",
+   "say": [
+    "So think of clouds as a blanket at night, and clear skies as an open window.",
+    "Then remember that coasts stay even, while interiors swing widely.",
+    "Siberia, Rajasthan and Rayalaseema can help you fix that picture."
+   ]
+  }
+ ]
+}
