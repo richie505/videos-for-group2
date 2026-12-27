@@ -1,0 +1,1565 @@
+{
+ "id": "g2-4-21-6",
+ "topic": "Atmospheric Disturbances – Tropical Cyclones, Temperate Cyclones, Anticyclones, Thunderstorms, Tornadoes",
+ "title": "Warnings, Detection and Naming",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Indian Geography",
+   "title": "CYCLONE WARNINGS",
+   "subtitle": "Warnings, detection and naming",
+   "highlight": [],
+   "say": [
+    "A cyclone is moving towards the coast, and people need to know what to do.",
+    "So who warns them, how is the storm tracked, and who names it?"
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 WARNINGS",
+   "heading": "The IMD four-stage warning",
+   "elements": [
+    {
+     "type": "image",
+     "id": "i1",
+     "icon": "fluent-emoji-flat:megaphone",
+     "x": 140,
+     "y": 300,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t0",
+     "x": 380,
+     "y": 340,
+     "text": "IMD: four warning stages",
+     "fontSize": 48,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "s1",
+     "x": 85,
+     "y": 780,
+     "width": 422,
+     "height": 130,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Pre-Cyclone Watch",
+      "fontSize": 30,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "cs1",
+     "x": 195,
+     "y": 935,
+     "text": "No colour",
+     "fontSize": 48,
+     "strokeColor": "#74c0fc",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "s2",
+     "x": 530,
+     "y": 650,
+     "width": 422,
+     "height": 130,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Cyclone Alert",
+      "fontSize": 30,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "cs2",
+     "x": 640,
+     "y": 805,
+     "text": "Yellow",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "a0",
+     "x": 385,
+     "y": 770,
+     "width": 135,
+     "height": -55,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       135,
+       -55
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "s1"
+     },
+     "end": {
+      "id": "s2"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "s3",
+     "x": 975,
+     "y": 520,
+     "width": 422,
+     "height": 130,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "Cyclone Warning",
+      "fontSize": 30,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "cs3",
+     "x": 1085,
+     "y": 675,
+     "text": "Orange",
+     "fontSize": 48,
+     "strokeColor": "#ffa94d",
+     "step": 3
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 830,
+     "y": 640,
+     "width": 135,
+     "height": -55,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       135,
+       -55
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "s2"
+     },
+     "end": {
+      "id": "s3"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "s4",
+     "x": 1418,
+     "y": 390,
+     "width": 422,
+     "height": 130,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 4,
+     "label": {
+      "text": "Post-landfall Outlook",
+      "fontSize": 30,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "cs4",
+     "x": 1528,
+     "y": 545,
+     "text": "Red",
+     "fontSize": 48,
+     "strokeColor": "#ff8787",
+     "step": 4
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1275,
+     "y": 510,
+     "width": 133,
+     "height": -55,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       133,
+       -55
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 4,
+     "start": {
+      "id": "s3"
+     },
+     "end": {
+      "id": "s4"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i2",
+     "icon": "fluent-emoji-flat:bell",
+     "x": 1550,
+     "y": 800,
+     "width": 160,
+     "height": 160,
+     "step": 4
+    }
+   ],
+   "say": [
+    "The India Meteorological Department, or IMD, warns in four stages.",
+    "First comes the Pre-Cyclone Watch, with no colour given to it.",
+    "Next is the Cyclone Alert, and its colour is yellow.",
+    "Then comes the Cyclone Warning, which is marked orange.",
+    "The last stage is the Post-landfall Outlook, and it is red."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 WARNINGS",
+   "heading": "What each colour asks of you",
+   "elements": [
+    {
+     "type": "line",
+     "id": "pole",
+     "x": 130,
+     "y": 290,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1650,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t0",
+     "x": 700,
+     "y": 315,
+     "text": "General colour code",
+     "fontSize": 48,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "g",
+     "x": 150,
+     "y": 420,
+     "width": 300,
+     "height": 240,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Green",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "mg",
+     "x": 185,
+     "y": 710,
+     "text": "No warning",
+     "fontSize": 42,
+     "strokeColor": "#8ce99a",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "ig",
+     "icon": "fluent-emoji-flat:sun",
+     "x": 225,
+     "y": 820,
+     "width": 150,
+     "height": 150,
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "y",
+     "x": 590,
+     "y": 420,
+     "width": 300,
+     "height": 240,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Yellow",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "my",
+     "x": 648,
+     "y": 710,
+     "text": "Be aware",
+     "fontSize": 42,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "iy",
+     "icon": "fluent-emoji-flat:eyes",
+     "x": 665,
+     "y": 820,
+     "width": 150,
+     "height": 150,
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "a0",
+     "x": 460,
+     "y": 540,
+     "width": 110,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       110,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "g"
+     },
+     "end": {
+      "id": "y"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "o",
+     "x": 1030,
+     "y": 420,
+     "width": 300,
+     "height": 240,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "Orange",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "mo",
+     "x": 1053,
+     "y": 710,
+     "text": "Be prepared",
+     "fontSize": 42,
+     "strokeColor": "#ffa94d",
+     "step": 3
+    },
+    {
+     "type": "image",
+     "id": "io",
+     "icon": "fluent-emoji-flat:backpack",
+     "x": 1105,
+     "y": 820,
+     "width": 150,
+     "height": 150,
+     "step": 3
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 900,
+     "y": 540,
+     "width": 110,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       110,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "y"
+     },
+     "end": {
+      "id": "o"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "r",
+     "x": 1470,
+     "y": 420,
+     "width": 300,
+     "height": 240,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 4,
+     "label": {
+      "text": "Red",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "mr",
+     "x": 1493,
+     "y": 710,
+     "text": "Take action",
+     "fontSize": 42,
+     "strokeColor": "#ff8787",
+     "step": 4
+    },
+    {
+     "type": "image",
+     "id": "ir",
+     "icon": "fluent-emoji-flat:police-car-light",
+     "x": 1545,
+     "y": 820,
+     "width": 150,
+     "height": 150,
+     "step": 4
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1340,
+     "y": 540,
+     "width": 110,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       110,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 4,
+     "start": {
+      "id": "o"
+     },
+     "end": {
+      "id": "r"
+     }
+    }
+   ],
+   "say": [
+    "There is also a general colour code for warnings.",
+    "Green means there is no warning.",
+    "Yellow tells you to be aware.",
+    "Orange tells you to be prepared.",
+    "And red means you must take action."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 DETECTION",
+   "heading": "How cyclones are detected",
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "storm",
+     "x": 760,
+     "y": 340,
+     "width": 400,
+     "height": 300,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Cyclone",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "cy",
+     "icon": "fluent-emoji-flat:cyclone",
+     "x": 885,
+     "y": 660,
+     "width": 150,
+     "height": 150,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "sea",
+     "x": 100,
+     "y": 860,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       120,
+       -25
+      ],
+      [
+       240,
+       0
+      ],
+      [
+       360,
+       -25
+      ],
+      [
+       480,
+       0
+      ],
+      [
+       600,
+       -25
+      ],
+      [
+       720,
+       0
+      ],
+      [
+       840,
+       -25
+      ],
+      [
+       960,
+       0
+      ],
+      [
+       1080,
+       -25
+      ],
+      [
+       1200,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "sat",
+     "icon": "fluent-emoji-flat:satellite",
+     "x": 180,
+     "y": 300,
+     "width": 240,
+     "height": 240,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "tsat",
+     "x": 210,
+     "y": 560,
+     "text": "Satellites",
+     "fontSize": 48,
+     "strokeColor": "#74c0fc",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 440,
+     "y": 430,
+     "width": 300,
+     "height": 50,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       300,
+       50
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 1,
+     "end": {
+      "id": "storm"
+     }
+    },
+    {
+     "type": "line",
+     "id": "coast",
+     "x": 1300,
+     "y": 860,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       100,
+       -60
+      ],
+      [
+       520,
+       -60
+      ],
+      [
+       520,
+       100
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "rad",
+     "icon": "fluent-emoji-flat:satellite-antenna",
+     "x": 1530,
+     "y": 560,
+     "width": 220,
+     "height": 220,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "trad",
+     "x": 1190,
+     "y": 900,
+     "text": "Coastal Doppler radars",
+     "fontSize": 44,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1510,
+     "y": 640,
+     "width": -340,
+     "height": -110,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -340,
+       -110
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "end": {
+      "id": "storm"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "imd",
+     "x": 1340,
+     "y": 290,
+     "width": 440,
+     "height": 130,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "Both serve the IMD",
+      "fontSize": 32,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ],
+   "say": [
+    "Now, how does anyone spot a cyclone out at sea?",
+    "Satellites watch the storm from above.",
+    "Coastal weather radars, called Doppler radars, watch it from the shore.",
+    "Both of these serve the IMD."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 DETECTION",
+   "heading": "What geo-informatics can do",
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "geo",
+     "x": 700,
+     "y": 540,
+     "width": 520,
+     "height": 230,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Geo-informatics",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "tg",
+     "x": 775,
+     "y": 800,
+     "text": "GIS and remote sensing",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "p",
+     "x": 90,
+     "y": 300,
+     "width": 480,
+     "height": 140,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Predicts track",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "tp",
+     "x": 180,
+     "y": 465,
+     "text": "and intensity",
+     "fontSize": 40,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 760,
+     "y": 575,
+     "width": -250,
+     "height": -125,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -250,
+       -125
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "geo"
+     },
+     "end": {
+      "id": "p"
+     }
+    },
+    {
+     "type": "image",
+     "id": "ip",
+     "icon": "fluent-emoji-flat:compass",
+     "x": 230,
+     "y": 560,
+     "width": 180,
+     "height": 180,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "v",
+     "x": 720,
+     "y": 280,
+     "width": 480,
+     "height": 140,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Maps vulnerability",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 960,
+     "y": 530,
+     "width": 0,
+     "height": -100,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -100
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "geo"
+     },
+     "end": {
+      "id": "v"
+     }
+    },
+    {
+     "type": "image",
+     "id": "iv",
+     "icon": "fluent-emoji-flat:world-map",
+     "x": 460,
+     "y": 800,
+     "width": 170,
+     "height": 170,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "e",
+     "x": 1350,
+     "y": 300,
+     "width": 480,
+     "height": 140,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "Supports evacuation",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "te",
+     "x": 1480,
+     "y": 465,
+     "text": "and relief",
+     "fontSize": 40,
+     "strokeColor": "#8ce99a",
+     "step": 3
+    },
+    {
+     "type": "arrow",
+     "id": "a3",
+     "x": 1160,
+     "y": 575,
+     "width": 250,
+     "height": -125,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       250,
+       -125
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "geo"
+     },
+     "end": {
+      "id": "e"
+     }
+    },
+    {
+     "type": "image",
+     "id": "ie",
+     "icon": "fluent-emoji-flat:ambulance",
+     "x": 1500,
+     "y": 560,
+     "width": 180,
+     "height": 180,
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "limit",
+     "x": 1340,
+     "y": 810,
+     "width": 500,
+     "height": 160,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 4,
+     "label": {
+      "text": "Has limits",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ],
+   "say": [
+    "Geo-informatics, meaning GIS and remote sensing, adds another layer of help.",
+    "It predicts the track and the intensity of a cyclone.",
+    "It maps the places that are vulnerable.",
+    "It also supports evacuation and relief work.",
+    "But it has limits."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 DETECTION",
+   "heading": "What it cannot do",
+   "elements": [
+    {
+     "type": "image",
+     "id": "h",
+     "icon": "fluent-emoji-flat:house",
+     "x": 150,
+     "y": 420,
+     "width": 260,
+     "height": 260,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "cy",
+     "icon": "fluent-emoji-flat:cyclone",
+     "x": 520,
+     "y": 420,
+     "width": 260,
+     "height": 260,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "th",
+     "x": 250,
+     "y": 750,
+     "text": "Impact on land",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "ground",
+     "x": 100,
+     "y": 710,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       760,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "diamond",
+     "id": "q",
+     "x": 1000,
+     "y": 330,
+     "width": 760,
+     "height": 420,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Death count?",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "tq",
+     "x": 1140,
+     "y": 800,
+     "text": "Cannot be predicted",
+     "fontSize": 48,
+     "strokeColor": "#ff8787",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 810,
+     "y": 540,
+     "width": 180,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       180,
+       0
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 1,
+     "end": {
+      "id": "q"
+     }
+    },
+    {
+     "type": "image",
+     "id": "qm",
+     "icon": "fluent-emoji-flat:red-question-mark",
+     "x": 860,
+     "y": 300,
+     "width": 120,
+     "height": 120,
+     "step": 1
+    }
+   ],
+   "say": [
+    "It cannot predict all the impacts of a cyclone.",
+    "For example, it cannot tell us the death count in advance."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 NAMING",
+   "heading": "Who names cyclones worldwide",
+   "elements": [
+    {
+     "type": "image",
+     "id": "gl",
+     "icon": "fluent-emoji-flat:globe-showing-asia-australia",
+     "x": 130,
+     "y": 300,
+     "width": 240,
+     "height": 240,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "wmo",
+     "x": 580,
+     "y": 300,
+     "width": 760,
+     "height": 150,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "World Meteorological Organization",
+      "fontSize": 32,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "tw",
+     "x": 1400,
+     "y": 350,
+     "text": "WMO",
+     "fontSize": 56,
+     "strokeColor": "#74c0fc",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "rsmc",
+     "x": 200,
+     "y": 610,
+     "width": 700,
+     "height": 170,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "6 RSMCs",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "tr",
+     "x": 210,
+     "y": 815,
+     "text": "Regional Specialised Met Centres",
+     "fontSize": 36,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 800,
+     "y": 460,
+     "width": -200,
+     "height": 140,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -200,
+       140
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "wmo"
+     },
+     "end": {
+      "id": "rsmc"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "tcwc",
+     "x": 1020,
+     "y": 610,
+     "width": 700,
+     "height": 170,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "5 TCWCs",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "tt",
+     "x": 1090,
+     "y": 815,
+     "text": "Tropical Cyclone Warning Centres",
+     "fontSize": 36,
+     "strokeColor": "#8ce99a",
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1120,
+     "y": 460,
+     "width": 200,
+     "height": 140,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       200,
+       140
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "wmo"
+     },
+     "end": {
+      "id": "tcwc"
+     }
+    },
+    {
+     "type": "image",
+     "id": "tag",
+     "icon": "fluent-emoji-flat:label",
+     "x": 890,
+     "y": 875,
+     "width": 130,
+     "height": 130,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "tn",
+     "x": 440,
+     "y": 900,
+     "text": "They name cyclones",
+     "fontSize": 36,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "tn2",
+     "x": 1060,
+     "y": 900,
+     "text": "all over the world",
+     "fontSize": 36,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    }
+   ],
+   "say": [
+    "Under the World Meteorological Organization, or WMO, centres share the naming work.",
+    "There are six Regional Specialised Meteorological Centres.",
+    "There are also five Tropical Cyclone Warning Centres.",
+    "Together, these centres name cyclones all over the world."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 NAMING",
+   "heading": "India's role in naming",
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "del",
+     "x": 660,
+     "y": 300,
+     "width": 600,
+     "height": 240,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "IMD New Delhi",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "td",
+     "x": 1330,
+     "y": 390,
+     "text": "An RSMC",
+     "fontSize": 48,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "off",
+     "icon": "fluent-emoji-flat:office-building",
+     "x": 240,
+     "y": 310,
+     "width": 220,
+     "height": 220,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "as",
+     "x": 160,
+     "y": 740,
+     "width": 620,
+     "height": 190,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Arabian Sea",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "bob",
+     "x": 1140,
+     "y": 740,
+     "width": 620,
+     "height": 190,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Bay of Bengal",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 760,
+     "y": 530,
+     "width": -260,
+     "height": 200,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -260,
+       200
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "del"
+     },
+     "end": {
+      "id": "as"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1160,
+     "y": 530,
+     "width": 260,
+     "height": 200,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       260,
+       200
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "del"
+     },
+     "end": {
+      "id": "bob"
+     }
+    },
+    {
+     "type": "image",
+     "id": "t1",
+     "icon": "fluent-emoji-flat:label",
+     "x": 870,
+     "y": 760,
+     "width": 180,
+     "height": 180,
+     "step": 1
+    }
+   ],
+   "say": [
+    "For India, the IMD in New Delhi is one of these regional centres.",
+    "It names the cyclones of the Arabian Sea and the Bay of Bengal."
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "STAY ALERT",
+   "subtitle": "Watch, Alert, Warning, Outlook",
+   "say": [
+    "A warning is useful only when people understand it and act on it.",
+    "So remember the four stages, the colours, and the limits of our tools.",
+    "And when you hear a cyclone's name, you know who gave it."
+   ]
+  }
+ ]
+}
