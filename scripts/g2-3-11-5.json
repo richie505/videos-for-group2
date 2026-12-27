@@ -1,0 +1,1693 @@
+{
+ "id": "g2-3-11-5",
+ "topic": "Urban Development – Urbanisation Trends, Challenges (housing, Slums, Transport, Waste, Finance)",
+ "title": "Census Definitions – Urban Area, Towns and Size Classes",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Urban Development",
+   "title": "WHAT MAKES A TOWN?",
+   "subtitle": "Census definitions and size classes",
+   "highlight": [],
+   "say": [
+    "A place has five thousand people, crowded streets and busy workers.",
+    "But does the Census call it a town or a village?"
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 URBAN OR RURAL",
+   "heading": "The first kind: statutory town",
+   "say": [
+    "The first kind of urban place is the statutory town.",
+    "The State notifies it by law.",
+    "It may have a municipal corporation or a municipality.",
+    "It may have a nagar panchayat or a cantonment board.",
+    "A notified town area also counts."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "law",
+     "icon": "fluent-emoji-flat:scroll",
+     "x": 150,
+     "y": 270,
+     "width": 220,
+     "height": 220,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "st",
+     "x": 620,
+     "y": 270,
+     "width": 640,
+     "height": 130,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Statutory town",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "lawt",
+     "x": 150,
+     "y": 510,
+     "text": "Notified by law",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "bld",
+     "icon": "fluent-emoji-flat:classical-building",
+     "x": 1500,
+     "y": 280,
+     "width": 220,
+     "height": 220,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "trunk",
+     "x": 940,
+     "y": 400,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       180
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "bus",
+     "x": 370,
+     "y": 580,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1160,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "b0",
+     "x": 140,
+     "y": 660,
+     "width": 480,
+     "height": 120,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Municipal corporation",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b1",
+     "x": 720,
+     "y": 660,
+     "width": 480,
+     "height": 120,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Municipality",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "d0",
+     "x": 370,
+     "y": 580,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       80
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "d1",
+     "x": 960,
+     "y": 580,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       80
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "b2",
+     "x": 1300,
+     "y": 660,
+     "width": 480,
+     "height": 120,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Nagar panchayat",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b3",
+     "x": 430,
+     "y": 860,
+     "width": 480,
+     "height": 120,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Cantonment board",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "d2",
+     "x": 1530,
+     "y": 580,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       80
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "line",
+     "id": "d3",
+     "x": 670,
+     "y": 580,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       280
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "b4",
+     "x": 1010,
+     "y": 860,
+     "width": 480,
+     "height": 120,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Notified town area",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "d4",
+     "x": 1250,
+     "y": 580,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       280
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 4
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 URBAN OR RURAL",
+   "heading": "The second kind: census town",
+   "say": [
+    "The second kind is the census town, tested in the Census of 2001 and 2011.",
+    "First, the population must be five thousand or more.",
+    "Second, at least seventy-five percent of male main workers must do non-agricultural work.",
+    "Third, the density must be at least four hundred people per square kilometre.",
+    "A census town must pass all three tests."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "hd",
+     "x": 100,
+     "y": 900,
+     "text": "Census 2001 and 2011",
+     "fontSize": 36,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "ppl",
+     "icon": "fluent-emoji-flat:busts-in-silhouette",
+     "x": 230,
+     "y": 270,
+     "width": 180,
+     "height": 180,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "c1",
+     "x": 100,
+     "y": 480,
+     "width": 440,
+     "height": 220,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "5,000 or more",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "c1t",
+     "x": 210,
+     "y": 720,
+     "text": "Population",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "fac",
+     "icon": "fluent-emoji-flat:factory",
+     "x": 870,
+     "y": 270,
+     "width": 180,
+     "height": 180,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "c2",
+     "x": 740,
+     "y": 480,
+     "width": 440,
+     "height": 220,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "75% or more",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "c2t",
+     "x": 750,
+     "y": 720,
+     "text": "Male main workers",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "c2u",
+     "x": 750,
+     "y": 775,
+     "text": "outside farming",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "rul",
+     "icon": "fluent-emoji-flat:triangular-ruler",
+     "x": 1510,
+     "y": 270,
+     "width": 180,
+     "height": 180,
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "c3",
+     "x": 1380,
+     "y": 480,
+     "width": 440,
+     "height": 220,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "400 or more",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "c3t",
+     "x": 1440,
+     "y": 720,
+     "text": "People per sq km",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "ct",
+     "x": 660,
+     "y": 890,
+     "width": 600,
+     "height": 120,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "All 3 = Census town",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 440,
+     "y": 800,
+     "width": 220,
+     "height": 120,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       220,
+       120
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 4,
+     "end": {
+      "id": "ct"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 960,
+     "y": 835,
+     "width": 0,
+     "height": 55,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       55
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 4,
+     "end": {
+      "id": "ct"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a3",
+     "x": 1480,
+     "y": 800,
+     "width": 220,
+     "height": 120,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -220,
+       120
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 4,
+     "end": {
+      "id": "ct"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 URBAN OR RURAL",
+   "heading": "Rural areas and what is not needed",
+   "say": [
+    "Every area that is not urban is a rural area.",
+    "There, three quarters or more are engaged in primary activities.",
+    "Remember, the urban area test has no minimum area.",
+    "It also has no electricity criterion.",
+    "And the male worker test stands at seventy-five percent."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "ru",
+     "x": 100,
+     "y": 280,
+     "width": 800,
+     "height": 120,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Rural area",
+      "fontSize": 54,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "r1",
+     "x": 150,
+     "y": 760,
+     "text": "All areas that are not urban",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "farm",
+     "icon": "fluent-emoji-flat:farmer",
+     "x": 160,
+     "y": 450,
+     "width": 240,
+     "height": 240,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "trac",
+     "icon": "fluent-emoji-flat:tractor",
+     "x": 450,
+     "y": 450,
+     "width": 240,
+     "height": 240,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "rice",
+     "icon": "fluent-emoji-flat:sheaf-of-rice",
+     "x": 700,
+     "y": 500,
+     "width": 180,
+     "height": 180,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "r2",
+     "x": 150,
+     "y": 860,
+     "width": 700,
+     "height": 130,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "3/4 or more in primary work",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "div",
+     "x": 960,
+     "y": 280,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       720
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "no",
+     "x": 1020,
+     "y": 280,
+     "width": 800,
+     "height": 120,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Not in the urban test",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "n1",
+     "x": 1080,
+     "y": 480,
+     "width": 680,
+     "height": 160,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "No minimum area",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "n2",
+     "x": 1080,
+     "y": 700,
+     "width": 680,
+     "height": 160,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "No electricity rule",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "k",
+     "x": 1100,
+     "y": 920,
+     "text": "Male worker test: 75%",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 4
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 CENSUS 2027",
+   "heading": "Old test, new Census",
+   "say": [
+    "Census 2027 keeps the census town criteria of 1981.",
+    "The Registrar General of India retained them.",
+    "This was despite an objection from the Ministry of Housing and Urban Affairs.",
+    "The objection came before the Parliamentary Standing Committee on Housing and Urban Affairs.",
+    "Its chair is Magunta Sreenivasulu Reddy."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "y81",
+     "x": 100,
+     "y": 300,
+     "width": 480,
+     "height": 180,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "1981 criteria",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "y27",
+     "x": 1340,
+     "y": 300,
+     "width": 480,
+     "height": 180,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Census 2027",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "k1",
+     "x": 580,
+     "y": 390,
+     "width": 760,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       760,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 0,
+     "start": {
+      "id": "y81"
+     },
+     "end": {
+      "id": "y27"
+     }
+    },
+    {
+     "type": "text",
+     "id": "kp",
+     "x": 810,
+     "y": 320,
+     "text": "kept",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "rgi",
+     "x": 1340,
+     "y": 620,
+     "width": 480,
+     "height": 160,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "RGI retained them",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "k2",
+     "x": 1580,
+     "y": 620,
+     "width": 0,
+     "height": 140,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -140
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "rgi"
+     },
+     "end": {
+      "id": "y27"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "moh",
+     "x": 100,
+     "y": 620,
+     "width": 480,
+     "height": 160,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "MoHUA objected",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "com",
+     "x": 720,
+     "y": 580,
+     "width": 480,
+     "height": 240,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "label": {
+      "text": "Committee",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "k3",
+     "x": 580,
+     "y": 700,
+     "width": 140,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       140,
+       0
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "moh"
+     },
+     "end": {
+      "id": "com"
+     }
+    },
+    {
+     "type": "text",
+     "id": "p1",
+     "x": 600,
+     "y": 850,
+     "text": "Parliamentary Standing Committee",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "p2",
+     "x": 680,
+     "y": 905,
+     "text": "on Housing and Urban Affairs",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    },
+    {
+     "type": "image",
+     "id": "bal",
+     "icon": "fluent-emoji-flat:balance-scale",
+     "x": 885,
+     "y": 420,
+     "width": 150,
+     "height": 150,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "ch",
+     "x": 600,
+     "y": 970,
+     "text": "Chair: Magunta Sreenivasulu Reddy",
+     "fontSize": 36,
+     "strokeColor": "#ffd43b",
+     "step": 4
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 SIZE CLASSES",
+   "heading": "Six classes by population",
+   "say": [
+    "The Census also sorts urban places into six size classes.",
+    "Class One has one lakh people and above.",
+    "Class Two starts at fifty thousand, and Class Three at twenty thousand.",
+    "Class Four starts at ten thousand, and Class Five at five thousand.",
+    "Class Six is below five thousand."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "base",
+     "x": 90,
+     "y": 985,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1750,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "six",
+     "x": 1120,
+     "y": 280,
+     "text": "Six size classes",
+     "fontSize": 60,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "city",
+     "icon": "fluent-emoji-flat:cityscape",
+     "x": 1650,
+     "y": 260,
+     "width": 160,
+     "height": 160,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "s0",
+     "x": 100,
+     "y": 380,
+     "width": 270,
+     "height": 600,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Class I",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "r0",
+     "x": 160.2,
+     "y": 325,
+     "text": "1 lakh +",
+     "fontSize": 34,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "s1",
+     "x": 390,
+     "y": 470,
+     "width": 270,
+     "height": 510,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Class II",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "r1",
+     "x": 403.45,
+     "y": 415,
+     "text": "50,000-99,999",
+     "fontSize": 34,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "s2",
+     "x": 680,
+     "y": 560,
+     "width": 270,
+     "height": 420,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Class III",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "r2",
+     "x": 693.45,
+     "y": 505,
+     "text": "20,000-49,999",
+     "fontSize": 34,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "s3",
+     "x": 970,
+     "y": 650,
+     "width": 270,
+     "height": 330,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Class IV",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "r3",
+     "x": 983.45,
+     "y": 595,
+     "text": "10,000-19,999",
+     "fontSize": 34,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "s4",
+     "x": 1260,
+     "y": 740,
+     "width": 270,
+     "height": 240,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Class V",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "r4",
+     "x": 1292.15,
+     "y": 685,
+     "text": "5,000-9,999",
+     "fontSize": 34,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "s5",
+     "x": 1550,
+     "y": 830,
+     "width": 270,
+     "height": 150,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Class VI",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "r5",
+     "x": 1582.15,
+     "y": 775,
+     "text": "below 5,000",
+     "fontSize": 34,
+     "strokeColor": "#f1f3f5",
+     "step": 4
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 SIZE CLASSES",
+   "heading": "Class I carries the most weight",
+   "say": [
+    "Class One is the giant of urban India.",
+    "In 2011, it had 468 urban agglomerations and towns.",
+    "Together, they held about seventy percent of the urban population."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "city",
+     "icon": "fluent-emoji-flat:cityscape",
+     "x": 150,
+     "y": 280,
+     "width": 260,
+     "height": 260,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "one",
+     "x": 100,
+     "y": 600,
+     "width": 460,
+     "height": 180,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Class I",
+      "fontSize": 60,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "cnt",
+     "x": 750,
+     "y": 320,
+     "text": "468",
+     "fontSize": 72,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "cnt2",
+     "x": 750,
+     "y": 420,
+     "text": "UAs and towns in 2011",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "u",
+     "x": 750,
+     "y": 640,
+     "text": "Urban population",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "p70",
+     "x": 750,
+     "y": 720,
+     "width": 742,
+     "height": 150,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Class I: about 70%",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "p30",
+     "x": 1492,
+     "y": 720,
+     "width": 318,
+     "height": 150,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Others",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "go",
+     "x": 560,
+     "y": 690,
+     "width": 190,
+     "height": 90,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       190,
+       90
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "one"
+     },
+     "end": {
+      "id": "p70"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 SIZE CLASSES",
+   "heading": "Small towns and slums",
+   "say": [
+    "Class Four, Five and Six are called small towns.",
+    "They all have fewer than twenty thousand people.",
+    "The Census also defines a slum.",
+    "It is a compact area of at least three hundred people, or about sixty to seventy households.",
+    "Its tenements are poorly built, congested and unhygienic."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "sm",
+     "x": 100,
+     "y": 280,
+     "width": 800,
+     "height": 120,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Small towns",
+      "fontSize": 54,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "v4",
+     "x": 100,
+     "y": 480,
+     "width": 240,
+     "height": 160,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Class IV",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "v5",
+     "x": 380,
+     "y": 480,
+     "width": 240,
+     "height": 160,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Class V",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "v6",
+     "x": 660,
+     "y": 480,
+     "width": 240,
+     "height": 160,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Class VI",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "hs",
+     "icon": "fluent-emoji-flat:houses",
+     "x": 380,
+     "y": 690,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "u20",
+     "x": 300,
+     "y": 940,
+     "text": "All under 20,000",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "div",
+     "x": 960,
+     "y": 280,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       720
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "sl",
+     "x": 1020,
+     "y": 280,
+     "width": 800,
+     "height": 120,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Slum (Census)",
+      "fontSize": 54,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "h1",
+     "icon": "fluent-emoji-flat:derelict-house",
+     "x": 1060,
+     "y": 450,
+     "width": 200,
+     "height": 200,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "h2",
+     "icon": "fluent-emoji-flat:hut",
+     "x": 1320,
+     "y": 450,
+     "width": 200,
+     "height": 200,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "h3",
+     "icon": "fluent-emoji-flat:derelict-house",
+     "x": 1580,
+     "y": 450,
+     "width": 200,
+     "height": 200,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "m1",
+     "x": 1020,
+     "y": 700,
+     "width": 370,
+     "height": 140,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "300 people",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "or",
+     "x": 1400,
+     "y": 745,
+     "text": "or",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "m2",
+     "x": 1450,
+     "y": 700,
+     "width": 370,
+     "height": 140,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "60-70 homes",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "q1",
+     "x": 1070,
+     "y": 890,
+     "text": "Compact, congested, poorly built",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "q2",
+     "x": 1190,
+     "y": 950,
+     "text": "Unhygienic conditions",
+     "fontSize": 40,
+     "strokeColor": "#ff8787",
+     "step": 4
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "COUNT CAREFULLY",
+   "subtitle": "Law, three tests and six classes",
+   "say": [
+    "A town can be made by law, or recognised by its people, work and density.",
+    "Keep the numbers clear: five thousand, seventy-five percent and four hundred.",
+    "Behind every number is a real place that needs planning."
+   ]
+  }
+ ]
+}
