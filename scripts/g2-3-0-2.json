@@ -1,0 +1,1841 @@
+{
+ "id": "g2-3-0-2",
+ "topic": "Irrigation – Sources, Projects, Groundwater, Micro-irrigation, Pmksy and Watershed Development",
+ "title": "Canals and Projects – State and Source",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Irrigation",
+   "title": "CANALS AND PROJECTS",
+   "subtitle": "Match each project with state and source",
+   "highlight": [
+    "Rajasthan"
+   ],
+   "say": [
+    "One canal has turned part of the Thar Desert into irrigated land.",
+    "Let us match each canal and project with its state and source."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 LONGEST CANAL",
+   "heading": "Indira Gandhi Canal",
+   "say": [
+    "The Indira Gandhi Canal is in Rajasthan.",
+    "It begins at the Harike Barrage.",
+    "This barrage is linked with two rivers, the Sutlej and the Beas.",
+    "The canal has turned part of the Thar Desert into irrigated land."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "x": 714,
+     "y": 270,
+     "text": "State: Rajasthan",
+     "fontSize": 56,
+     "strokeColor": "#ffd43b",
+     "step": 0,
+     "id": "e1"
+    },
+    {
+     "type": "rectangle",
+     "x": 110,
+     "y": 520,
+     "width": 460,
+     "height": 200,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Harike Barrage",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "harike"
+    },
+    {
+     "type": "text",
+     "x": 132,
+     "y": 750,
+     "text": "The canal starts here",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 1,
+     "id": "e3"
+    },
+    {
+     "type": "line",
+     "x": 110,
+     "y": 390,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       90,
+       40
+      ],
+      [
+       190,
+       60
+      ],
+      [
+       230,
+       130
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 2,
+     "id": "e4"
+    },
+    {
+     "type": "line",
+     "x": 570,
+     "y": 390,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -90,
+       40
+      ],
+      [
+       -190,
+       60
+      ],
+      [
+       -230,
+       130
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 2,
+     "id": "e5"
+    },
+    {
+     "type": "text",
+     "x": 107,
+     "y": 310,
+     "text": "Sutlej",
+     "fontSize": 44,
+     "strokeColor": "#74c0fc",
+     "step": 2,
+     "id": "e6"
+    },
+    {
+     "type": "text",
+     "x": 492,
+     "y": 310,
+     "text": "Beas",
+     "fontSize": 44,
+     "strokeColor": "#74c0fc",
+     "step": 2,
+     "id": "e7"
+    },
+    {
+     "type": "rectangle",
+     "x": 1280,
+     "y": 470,
+     "width": 540,
+     "height": 300,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Thar Desert",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "thar"
+    },
+    {
+     "type": "arrow",
+     "x": 585,
+     "y": 620,
+     "width": 680,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       680,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 3,
+     "start": {
+      "id": "harike"
+     },
+     "end": {
+      "id": "thar"
+     },
+     "id": "e9"
+    },
+    {
+     "type": "text",
+     "x": 695,
+     "y": 540,
+     "text": "Indira Gandhi Canal",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 3,
+     "id": "e10"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:desert",
+     "x": 1300,
+     "y": 810,
+     "width": 190,
+     "height": 190,
+     "step": 3,
+     "id": "e11"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:sheaf-of-rice",
+     "x": 1610,
+     "y": 810,
+     "width": 190,
+     "height": 190,
+     "step": 3,
+     "id": "e12"
+    },
+    {
+     "type": "text",
+     "x": 716,
+     "y": 660,
+     "text": "Water for irrigation",
+     "fontSize": 38,
+     "strokeColor": "#8ce99a",
+     "step": 3,
+     "id": "e13"
+    }
+   ]
+  },
+  {
+   "kind": "stat",
+   "chapter": "01 LONGEST CANAL",
+   "value": "650",
+   "unit": "km",
+   "label": "Indira Gandhi Canal",
+   "note": "Longest canal of India, about 650 km",
+   "view": "india",
+   "highlight": [
+    "Rajasthan"
+   ],
+   "say": [
+    "The Indira Gandhi Canal is the longest canal in India.",
+    "Its length is about six hundred and fifty kilometres."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 SOUTH AND CENTRE",
+   "heading": "Nagarjuna Sagar on the Krishna",
+   "say": [
+    "Nagarjuna Sagar belongs to Andhra Pradesh and Telangana.",
+    "It is a project on the Krishna river.",
+    "Its right canal is called the Jawahar Canal.",
+    "Its left canal is called the Lal Bahadur Shastri Canal.",
+    "So remember, right is Jawahar and left is Shastri."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "x": 130,
+     "y": 280,
+     "width": 620,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Andhra Pradesh",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e1"
+    },
+    {
+     "type": "rectangle",
+     "x": 1170,
+     "y": 280,
+     "width": 620,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Telangana",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e2"
+    },
+    {
+     "type": "rectangle",
+     "x": 610,
+     "y": 650,
+     "width": 700,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Nagarjuna Sagar dam",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e4"
+    },
+    {
+     "type": "ellipse",
+     "x": 660,
+     "y": 860,
+     "width": 600,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "label": {
+      "text": "Krishna river",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e3"
+    },
+    {
+     "type": "arrow",
+     "x": 960,
+     "y": 852,
+     "width": 0,
+     "height": -80,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -80
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 1,
+     "id": "e5"
+    },
+    {
+     "type": "line",
+     "x": 1325,
+     "y": 705,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       175,
+       -65
+      ],
+      [
+       175,
+       -165
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 6,
+     "step": 2,
+     "id": "e6"
+    },
+    {
+     "type": "text",
+     "x": 1328,
+     "y": 470,
+     "text": "Jawahar Canal",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 2,
+     "id": "e7"
+    },
+    {
+     "type": "text",
+     "x": 1427,
+     "y": 720,
+     "text": "RIGHT canal",
+     "fontSize": 44,
+     "strokeColor": "#ffa94d",
+     "step": 2,
+     "id": "e8"
+    },
+    {
+     "type": "line",
+     "x": 595,
+     "y": 705,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -175,
+       -65
+      ],
+      [
+       -175,
+       -165
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 6,
+     "step": 3,
+     "id": "e9"
+    },
+    {
+     "type": "text",
+     "x": 131,
+     "y": 470,
+     "text": "Lal Bahadur Shastri Canal",
+     "fontSize": 42,
+     "strokeColor": "#ffd43b",
+     "step": 3,
+     "id": "e10"
+    },
+    {
+     "type": "text",
+     "x": 239,
+     "y": 720,
+     "text": "LEFT canal",
+     "fontSize": 44,
+     "strokeColor": "#ffa94d",
+     "step": 3,
+     "id": "e11"
+    },
+    {
+     "type": "text",
+     "x": 783,
+     "y": 450,
+     "text": "Right: Jawahar",
+     "fontSize": 46,
+     "strokeColor": "#8ce99a",
+     "step": 4,
+     "id": "e12"
+    },
+    {
+     "type": "text",
+     "x": 796,
+     "y": 530,
+     "text": "Left: Shastri",
+     "fontSize": 46,
+     "strokeColor": "#8ce99a",
+     "step": 4,
+     "id": "e13"
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 SOUTH AND CENTRE",
+   "heading": "Tawa Project",
+   "say": [
+    "The Tawa Project is in Madhya Pradesh.",
+    "It is on the Tawa, a tributary of the Narmada river.",
+    "The project is in Narmadapuram."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "x": 637,
+     "y": 265,
+     "text": "State: Madhya Pradesh",
+     "fontSize": 56,
+     "strokeColor": "#ffd43b",
+     "step": 0,
+     "id": "e1"
+    },
+    {
+     "type": "rectangle",
+     "x": 840,
+     "y": 500,
+     "width": 320,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Tawa Project",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e5"
+    },
+    {
+     "type": "line",
+     "x": 120,
+     "y": 860,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       380,
+       -30
+      ],
+      [
+       780,
+       10
+      ],
+      [
+       1180,
+       -20
+      ],
+      [
+       1680,
+       10
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 8,
+     "step": 1,
+     "id": "e2"
+    },
+    {
+     "type": "text",
+     "x": 158,
+     "y": 900,
+     "text": "Narmada river",
+     "fontSize": 48,
+     "strokeColor": "#74c0fc",
+     "step": 1,
+     "id": "e3"
+    },
+    {
+     "type": "line",
+     "x": 1400,
+     "y": 380,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -120,
+       120
+      ],
+      [
+       -220,
+       160
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 6,
+     "step": 1,
+     "id": "e4"
+    },
+    {
+     "type": "line",
+     "x": 1000,
+     "y": 625,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -50,
+       95
+      ],
+      [
+       0,
+       235
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 6,
+     "step": 1,
+     "id": "e6"
+    },
+    {
+     "type": "text",
+     "x": 1424,
+     "y": 330,
+     "text": "Tawa river",
+     "fontSize": 46,
+     "strokeColor": "#74c0fc",
+     "step": 1,
+     "id": "e7"
+    },
+    {
+     "type": "text",
+     "x": 1130,
+     "y": 700,
+     "text": "Tributary of Narmada",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 1,
+     "id": "e8"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:round-pushpin",
+     "x": 300,
+     "y": 430,
+     "width": 170,
+     "height": 170,
+     "step": 2,
+     "id": "e9"
+    },
+    {
+     "type": "text",
+     "x": 227,
+     "y": 630,
+     "text": "Narmadapuram",
+     "fontSize": 48,
+     "strokeColor": "#8ce99a",
+     "step": 2,
+     "id": "e10"
+    },
+    {
+     "type": "arrow",
+     "x": 600,
+     "y": 555,
+     "width": 220,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       220,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 2,
+     "id": "e11"
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 MORE PROJECTS",
+   "heading": "Parwan in Rajasthan",
+   "say": [
+    "Parwan is another project in Rajasthan.",
+    "It is a multipurpose project.",
+    "So Rajasthan has both Parwan and the Indira Gandhi Canal."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "x": 710,
+     "y": 290,
+     "width": 500,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Rajasthan",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "raj"
+    },
+    {
+     "type": "rectangle",
+     "x": 1130,
+     "y": 640,
+     "width": 520,
+     "height": 170,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Parwan",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "par"
+    },
+    {
+     "type": "arrow",
+     "x": 1080,
+     "y": 450,
+     "width": 260,
+     "height": 180,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       260,
+       180
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 0,
+     "start": {
+      "id": "raj"
+     },
+     "end": {
+      "id": "par"
+     },
+     "id": "e3"
+    },
+    {
+     "type": "text",
+     "x": 1137,
+     "y": 850,
+     "text": "Multipurpose project",
+     "fontSize": 46,
+     "strokeColor": "#8ce99a",
+     "step": 1,
+     "id": "e4"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:droplet",
+     "x": 885,
+     "y": 650,
+     "width": 150,
+     "height": 150,
+     "step": 1,
+     "id": "e8"
+    },
+    {
+     "type": "rectangle",
+     "x": 270,
+     "y": 640,
+     "width": 520,
+     "height": 170,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Indira Gandhi Canal",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "igc"
+    },
+    {
+     "type": "arrow",
+     "x": 840,
+     "y": 450,
+     "width": -260,
+     "height": 180,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -260,
+       180
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 2,
+     "start": {
+      "id": "raj"
+     },
+     "end": {
+      "id": "igc"
+     },
+     "id": "e6"
+    },
+    {
+     "type": "text",
+     "x": 276,
+     "y": 850,
+     "text": "Longest canal of India",
+     "fontSize": 42,
+     "strokeColor": "#a5d8ff",
+     "step": 2,
+     "id": "e7"
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 MORE PROJECTS",
+   "heading": "Renukaji Dam on the Giri",
+   "say": [
+    "Renukaji Dam is in Himachal Pradesh.",
+    "It is a national project on the Giri river.",
+    "The Giri is part of the Yamuna basin."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "x": 606,
+     "y": 265,
+     "text": "State: Himachal Pradesh",
+     "fontSize": 56,
+     "strokeColor": "#ffd43b",
+     "step": 0,
+     "id": "e1"
+    },
+    {
+     "type": "line",
+     "x": 100,
+     "y": 700,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       230,
+       -300
+      ],
+      [
+       360,
+       -140
+      ],
+      [
+       520,
+       -340
+      ],
+      [
+       750,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 0,
+     "id": "e2"
+    },
+    {
+     "type": "rectangle",
+     "x": 800,
+     "y": 480,
+     "width": 400,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Renukaji Dam",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e3"
+    },
+    {
+     "type": "text",
+     "x": 806,
+     "y": 400,
+     "text": "National project",
+     "fontSize": 44,
+     "strokeColor": "#8ce99a",
+     "step": 1,
+     "id": "e4"
+    },
+    {
+     "type": "line",
+     "x": 180,
+     "y": 770,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       320,
+       -30
+      ],
+      [
+       620,
+       -130
+      ],
+      [
+       720,
+       -145
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 8,
+     "step": 1,
+     "id": "e5"
+    },
+    {
+     "type": "text",
+     "x": 288,
+     "y": 810,
+     "text": "Giri river",
+     "fontSize": 48,
+     "strokeColor": "#74c0fc",
+     "step": 1,
+     "id": "e6"
+    },
+    {
+     "type": "line",
+     "x": 1100,
+     "y": 625,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       150,
+       95
+      ],
+      [
+       350,
+       175
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 8,
+     "step": 2,
+     "id": "e7"
+    },
+    {
+     "type": "line",
+     "x": 1450,
+     "y": 400,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       70,
+       200
+      ],
+      [
+       0,
+       400
+      ],
+      [
+       100,
+       590
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 10,
+     "step": 2,
+     "id": "e8"
+    },
+    {
+     "type": "text",
+     "x": 1611,
+     "y": 620,
+     "text": "Yamuna",
+     "fontSize": 48,
+     "strokeColor": "#74c0fc",
+     "step": 2,
+     "id": "e9"
+    },
+    {
+     "type": "text",
+     "x": 942,
+     "y": 900,
+     "text": "Yamuna basin",
+     "fontSize": 48,
+     "strokeColor": "#ffa94d",
+     "step": 2,
+     "id": "e10"
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 MORE PROJECTS",
+   "heading": "Lakhwar on the Yamuna",
+   "say": [
+    "Lakhwar is in Uttarakhand.",
+    "It is a multipurpose project on the Yamuna river.",
+    "So both Lakhwar and Renukaji are connected with the Yamuna system."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "x": 683,
+     "y": 265,
+     "text": "State: Uttarakhand",
+     "fontSize": 56,
+     "strokeColor": "#ffd43b",
+     "step": 0,
+     "id": "e1"
+    },
+    {
+     "type": "rectangle",
+     "x": 760,
+     "y": 660,
+     "width": 400,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Lakhwar",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e3"
+    },
+    {
+     "type": "line",
+     "x": 960,
+     "y": 370,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -60,
+       130
+      ],
+      [
+       0,
+       270
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 10,
+     "step": 1,
+     "id": "e2"
+    },
+    {
+     "type": "line",
+     "x": 960,
+     "y": 800,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       50,
+       100
+      ],
+      [
+       0,
+       210
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 10,
+     "step": 1,
+     "id": "e4"
+    },
+    {
+     "type": "text",
+     "x": 1022,
+     "y": 440,
+     "text": "Yamuna river",
+     "fontSize": 48,
+     "strokeColor": "#74c0fc",
+     "step": 1,
+     "id": "e5"
+    },
+    {
+     "type": "text",
+     "x": 1302,
+     "y": 690,
+     "text": "Multipurpose",
+     "fontSize": 48,
+     "strokeColor": "#8ce99a",
+     "step": 1,
+     "id": "e6"
+    },
+    {
+     "type": "arrow",
+     "x": 1290,
+     "y": 720,
+     "width": -110,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -110,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 4,
+     "step": 1,
+     "id": "e7"
+    },
+    {
+     "type": "rectangle",
+     "x": 150,
+     "y": 460,
+     "width": 500,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Renukaji Dam",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e8"
+    },
+    {
+     "type": "text",
+     "x": 279,
+     "y": 620,
+     "text": "On the Giri",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 2,
+     "id": "e9"
+    },
+    {
+     "type": "text",
+     "x": 255,
+     "y": 690,
+     "text": "Yamuna basin",
+     "fontSize": 44,
+     "strokeColor": "#ffa94d",
+     "step": 2,
+     "id": "e10"
+    },
+    {
+     "type": "text",
+     "x": 224,
+     "y": 800,
+     "text": "Himachal Pradesh",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 2,
+     "id": "e11"
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 LINK AND RECALL",
+   "heading": "Ken-Betwa link",
+   "say": [
+    "The Ken Betwa link is for Madhya Pradesh and Uttar Pradesh.",
+    "It is the first river link project.",
+    "As the name shows, it links the Ken and Betwa rivers."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "x": 200,
+     "y": 290,
+     "width": 620,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Madhya Pradesh",
+      "fontSize": 50,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e1"
+    },
+    {
+     "type": "rectangle",
+     "x": 1100,
+     "y": 290,
+     "width": 620,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Uttar Pradesh",
+      "fontSize": 50,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e2"
+    },
+    {
+     "type": "text",
+     "x": 577,
+     "y": 460,
+     "text": "First river-link project",
+     "fontSize": 58,
+     "strokeColor": "#ffd43b",
+     "step": 1,
+     "id": "e3"
+    },
+    {
+     "type": "line",
+     "x": 500,
+     "y": 580,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -60,
+       120
+      ],
+      [
+       20,
+       250
+      ],
+      [
+       -30,
+       410
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 10,
+     "step": 2,
+     "id": "e4"
+    },
+    {
+     "type": "line",
+     "x": 1420,
+     "y": 580,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       60,
+       120
+      ],
+      [
+       -20,
+       250
+      ],
+      [
+       30,
+       410
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 10,
+     "step": 2,
+     "id": "e5"
+    },
+    {
+     "type": "text",
+     "x": 214,
+     "y": 760,
+     "text": "Ken",
+     "fontSize": 56,
+     "strokeColor": "#74c0fc",
+     "step": 2,
+     "id": "e6"
+    },
+    {
+     "type": "text",
+     "x": 1583,
+     "y": 760,
+     "text": "Betwa",
+     "fontSize": 56,
+     "strokeColor": "#74c0fc",
+     "step": 2,
+     "id": "e7"
+    },
+    {
+     "type": "arrow",
+     "x": 540,
+     "y": 780,
+     "width": 820,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       820,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 4,
+     "step": 2,
+     "id": "e8"
+    },
+    {
+     "type": "text",
+     "x": 750,
+     "y": 690,
+     "text": "Ken-Betwa link",
+     "fontSize": 52,
+     "strokeColor": "#8ce99a",
+     "step": 2,
+     "id": "e9"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:link",
+     "x": 865,
+     "y": 830,
+     "width": 190,
+     "height": 190,
+     "step": 2,
+     "id": "e10"
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 LINK AND RECALL",
+   "heading": "Match the state and the project",
+   "say": [
+    "Now let us recall them state by state.",
+    "Rajasthan has the Indira Gandhi Canal and Parwan.",
+    "Andhra Pradesh and Telangana share Nagarjuna Sagar.",
+    "Madhya Pradesh has the Tawa Project.",
+    "Himachal Pradesh has Renukaji Dam, and Uttarakhand has Lakhwar.",
+    "Madhya Pradesh and Uttar Pradesh have the Ken Betwa link."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "x": 150,
+     "y": 270,
+     "width": 620,
+     "height": 100,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Rajasthan",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "l0"
+    },
+    {
+     "type": "rectangle",
+     "x": 1000,
+     "y": 270,
+     "width": 770,
+     "height": 100,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Indira Gandhi Canal, Parwan",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "r0"
+    },
+    {
+     "type": "arrow",
+     "x": 785,
+     "y": 320,
+     "width": 200,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       200,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 1,
+     "start": {
+      "id": "l0"
+     },
+     "end": {
+      "id": "r0"
+     },
+     "id": "e3"
+    },
+    {
+     "type": "rectangle",
+     "x": 150,
+     "y": 396,
+     "width": 620,
+     "height": 100,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Andhra and Telangana",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "l1"
+    },
+    {
+     "type": "rectangle",
+     "x": 1000,
+     "y": 396,
+     "width": 770,
+     "height": 100,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Nagarjuna Sagar",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "r1"
+    },
+    {
+     "type": "arrow",
+     "x": 785,
+     "y": 446,
+     "width": 200,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       200,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 2,
+     "start": {
+      "id": "l1"
+     },
+     "end": {
+      "id": "r1"
+     },
+     "id": "e6"
+    },
+    {
+     "type": "rectangle",
+     "x": 150,
+     "y": 522,
+     "width": 620,
+     "height": 100,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Madhya Pradesh",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "l2"
+    },
+    {
+     "type": "rectangle",
+     "x": 1000,
+     "y": 522,
+     "width": 770,
+     "height": 100,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Tawa Project",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "r2"
+    },
+    {
+     "type": "arrow",
+     "x": 785,
+     "y": 572,
+     "width": 200,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       200,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 3,
+     "start": {
+      "id": "l2"
+     },
+     "end": {
+      "id": "r2"
+     },
+     "id": "e9"
+    },
+    {
+     "type": "rectangle",
+     "x": 150,
+     "y": 648,
+     "width": 620,
+     "height": 100,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Himachal Pradesh",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "l3"
+    },
+    {
+     "type": "rectangle",
+     "x": 1000,
+     "y": 648,
+     "width": 770,
+     "height": 100,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Renukaji Dam",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "r3"
+    },
+    {
+     "type": "arrow",
+     "x": 785,
+     "y": 698,
+     "width": 200,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       200,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 4,
+     "start": {
+      "id": "l3"
+     },
+     "end": {
+      "id": "r3"
+     },
+     "id": "e12"
+    },
+    {
+     "type": "rectangle",
+     "x": 150,
+     "y": 774,
+     "width": 620,
+     "height": 100,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Uttarakhand",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "l4"
+    },
+    {
+     "type": "rectangle",
+     "x": 1000,
+     "y": 774,
+     "width": 770,
+     "height": 100,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Lakhwar",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "r4"
+    },
+    {
+     "type": "arrow",
+     "x": 785,
+     "y": 824,
+     "width": 200,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       200,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 4,
+     "start": {
+      "id": "l4"
+     },
+     "end": {
+      "id": "r4"
+     },
+     "id": "e15"
+    },
+    {
+     "type": "rectangle",
+     "x": 150,
+     "y": 900,
+     "width": 620,
+     "height": 100,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 5,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "MP and UP",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "l5"
+    },
+    {
+     "type": "rectangle",
+     "x": 1000,
+     "y": 900,
+     "width": 770,
+     "height": 100,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 5,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Ken-Betwa link",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "r5"
+    },
+    {
+     "type": "arrow",
+     "x": 785,
+     "y": 950,
+     "width": 200,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       200,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 5,
+     "start": {
+      "id": "l5"
+     },
+     "end": {
+      "id": "r5"
+     },
+     "id": "e18"
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "WELL MATCHED",
+   "subtitle": "State first, then the water source",
+   "say": [
+    "Every project becomes easier when you place it in its state.",
+    "Then connect it with its river or its special feature.",
+    "Say each pair aloud once, and it will stay with you."
+   ]
+  }
+ ]
+}
