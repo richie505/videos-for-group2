@@ -1,0 +1,1959 @@
+{
+ "id": "g2-4-1-6",
+ "topic": "Earth – Shape, Size, Geoid; Latitudes and Longitudes, the Graticule",
+ "title": "Indian Standard Time and the Standard Meridian",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Indian Geography",
+   "title": "INDIAN STANDARD TIME",
+   "subtitle": "One meridian that sets India's clocks",
+   "highlight": [],
+   "say": [
+    "Every clock in India follows a single line on the globe.",
+    "Which line is it, and which places does it pass?"
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 STANDARD MERIDIAN",
+   "heading": "How standard time is fixed",
+   "say": [
+    "Standard time is the local time of a chosen longitude.",
+    "Usually, this is the central meridian of a country.",
+    "The time is counted from Greenwich.",
+    "India's central meridian is eighty two and a half degrees east."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "x": 160,
+     "y": 290,
+     "width": 700,
+     "height": 700,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "id": "s1e1"
+    },
+    {
+     "type": "line",
+     "x": 180,
+     "y": 640,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       660,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 2,
+     "step": 0,
+     "id": "s1e2"
+    },
+    {
+     "type": "text",
+     "x": 960,
+     "y": 330,
+     "text": "Local time of a chosen longitude",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 0,
+     "id": "s1e3"
+    },
+    {
+     "type": "line",
+     "x": 510,
+     "y": 292,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       100,
+       150
+      ],
+      [
+       130,
+       348
+      ],
+      [
+       100,
+       546
+      ],
+      [
+       0,
+       696
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 5,
+     "step": 1,
+     "id": "s1e4"
+    },
+    {
+     "type": "text",
+     "x": 960,
+     "y": 480,
+     "text": "Usually the central meridian",
+     "fontSize": 48,
+     "strokeColor": "#ffa94d",
+     "step": 1,
+     "id": "s1e5"
+    },
+    {
+     "type": "line",
+     "x": 510,
+     "y": 292,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -100,
+       150
+      ],
+      [
+       -130,
+       348
+      ],
+      [
+       -100,
+       546
+      ],
+      [
+       0,
+       696
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 5,
+     "step": 2,
+     "id": "s1e6"
+    },
+    {
+     "type": "text",
+     "x": 960,
+     "y": 630,
+     "text": "Counted from Greenwich",
+     "fontSize": 48,
+     "strokeColor": "#8ce99a",
+     "step": 2,
+     "id": "s1e7"
+    },
+    {
+     "type": "rectangle",
+     "x": 960,
+     "y": 780,
+     "width": 780,
+     "height": 160,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "India: 82°30'E (82.5°E)",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "s1e8"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:globe-showing-asia-australia",
+     "x": 1650,
+     "y": 590,
+     "width": 140,
+     "height": 140,
+     "step": 3,
+     "id": "s1e9"
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 STANDARD MERIDIAN",
+   "heading": "IST is five and a half hours ahead",
+   "say": [
+    "Each degree is counted as four minutes of time.",
+    "Eighty two and a half times four gives three hundred and thirty minutes.",
+    "So Indian Standard Time is GMT plus five hours and thirty minutes.",
+    "It is five and a half hours ahead.",
+    "When it is zero hours UTC, India reads five thirty in the morning."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "x": 100,
+     "y": 290,
+     "width": 400,
+     "height": 180,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "1° = 4 minutes",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "s2e1"
+    },
+    {
+     "type": "arrow",
+     "x": 520,
+     "y": 380,
+     "width": 110,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       110,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "id": "s2e2"
+    },
+    {
+     "type": "rectangle",
+     "x": 650,
+     "y": 290,
+     "width": 560,
+     "height": 180,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "82.5 × 4 = 330 min",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "s2e3"
+    },
+    {
+     "type": "arrow",
+     "x": 1230,
+     "y": 380,
+     "width": 110,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       110,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "id": "s2e4"
+    },
+    {
+     "type": "rectangle",
+     "x": 1360,
+     "y": 290,
+     "width": 460,
+     "height": 180,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "GMT + 5 h 30 min",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "s2e5"
+    },
+    {
+     "type": "text",
+     "x": 683,
+     "y": 540,
+     "text": "5½ hours ahead",
+     "fontSize": 72,
+     "strokeColor": "#ffd43b",
+     "step": 3,
+     "id": "s2e6"
+    },
+    {
+     "type": "ellipse",
+     "x": 300,
+     "y": 690,
+     "width": 300,
+     "height": 300,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "label": {
+      "text": "00:00",
+      "fontSize": 60,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "s2e7"
+    },
+    {
+     "type": "text",
+     "x": 417,
+     "y": 640,
+     "text": "UTC",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 4,
+     "id": "s2e8"
+    },
+    {
+     "type": "arrow",
+     "x": 640,
+     "y": 840,
+     "width": 600,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       600,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 4,
+     "id": "s2e9"
+    },
+    {
+     "type": "text",
+     "x": 808,
+     "y": 780,
+     "text": "+ 5 h 30 min",
+     "fontSize": 40,
+     "strokeColor": "#ffa94d",
+     "step": 4,
+     "id": "s2e10"
+    },
+    {
+     "type": "ellipse",
+     "x": 1280,
+     "y": 690,
+     "width": 300,
+     "height": 300,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "label": {
+      "text": "5:30 am",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "s2e11"
+    },
+    {
+     "type": "text",
+     "x": 1397,
+     "y": 640,
+     "text": "IST",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 4,
+     "id": "s2e12"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:sunrise",
+     "x": 1650,
+     "y": 760,
+     "width": 170,
+     "height": 170,
+     "step": 4,
+     "id": "s2e13"
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 STANDARD MERIDIAN",
+   "heading": "Places on the line",
+   "say": [
+    "The reference town is Mirzapur in Uttar Pradesh, known for its clock tower.",
+    "The meridian passes just east of Prayagraj, also called Allahabad, near Naini.",
+    "The city closest to remember is Rewa, in Madhya Pradesh.",
+    "Rewa lies at about eighty one degrees eighteen minutes east."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "x": 1000,
+     "y": 330,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       690
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 6,
+     "step": 0,
+     "id": "s3e1"
+    },
+    {
+     "type": "text",
+     "x": 921,
+     "y": 265,
+     "text": "82.5°E",
+     "fontSize": 48,
+     "strokeColor": "#ffa94d",
+     "step": 0,
+     "id": "s3e2"
+    },
+    {
+     "type": "line",
+     "x": 1040,
+     "y": 500,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -130
+      ],
+      [
+       45,
+       -175
+      ],
+      [
+       90,
+       -130
+      ],
+      [
+       90,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 0,
+     "id": "s3e3"
+    },
+    {
+     "type": "ellipse",
+     "x": 1060,
+     "y": 390,
+     "width": 50,
+     "height": 50,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#f1f3f5",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "id": "s3e4"
+    },
+    {
+     "type": "text",
+     "x": 1180,
+     "y": 390,
+     "text": "Mirzapur, UP",
+     "fontSize": 52,
+     "strokeColor": "#f1f3f5",
+     "step": 0,
+     "id": "s3e5"
+    },
+    {
+     "type": "text",
+     "x": 1180,
+     "y": 465,
+     "text": "Reference town, clock tower",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 0,
+     "id": "s3e6"
+    },
+    {
+     "type": "ellipse",
+     "x": 910,
+     "y": 580,
+     "width": 40,
+     "height": 40,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#74c0fc",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "id": "s3e7"
+    },
+    {
+     "type": "text",
+     "x": 170,
+     "y": 560,
+     "text": "Prayagraj (Allahabad - Naini)",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 1,
+     "id": "s3e8"
+    },
+    {
+     "type": "text",
+     "x": 170,
+     "y": 630,
+     "text": "Line passes just east of it",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 1,
+     "id": "s3e9"
+    },
+    {
+     "type": "ellipse",
+     "x": 850,
+     "y": 820,
+     "width": 44,
+     "height": 44,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "id": "s3e10"
+    },
+    {
+     "type": "text",
+     "x": 470,
+     "y": 815,
+     "text": "Rewa, MP",
+     "fontSize": 52,
+     "strokeColor": "#8ce99a",
+     "step": 2,
+     "id": "s3e11"
+    },
+    {
+     "type": "text",
+     "x": 470,
+     "y": 890,
+     "text": "about 81°18'E",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 3,
+     "id": "s3e12"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:alarm-clock",
+     "x": 1500,
+     "y": 720,
+     "width": 200,
+     "height": 200,
+     "step": 3,
+     "id": "s3e13"
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 ACROSS THE STATES",
+   "heading": "Five states, west to east",
+   "say": [
+    "From west to east, the Indian Standard Time line crosses five states.",
+    "First come Uttar Pradesh and Madhya Pradesh.",
+    "Then come Chhattisgarh and Odisha.",
+    "The last state is Andhra Pradesh, in Kakinada district.",
+    "West Bengal is not on the list, because it lies east of the line."
+   ],
+   "elements": [
+    {
+     "type": "arrow",
+     "x": 100,
+     "y": 330,
+     "width": 1700,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1700,
+       0
+      ]
+     ],
+     "strokeColor": "#a5d8ff",
+     "strokeWidth": 3,
+     "step": 0,
+     "id": "s4e1"
+    },
+    {
+     "type": "text",
+     "x": 100,
+     "y": 265,
+     "text": "West",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 0,
+     "id": "s4e2"
+    },
+    {
+     "type": "text",
+     "x": 1700,
+     "y": 265,
+     "text": "East",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 0,
+     "id": "s4e3"
+    },
+    {
+     "type": "rectangle",
+     "x": 80,
+     "y": 420,
+     "width": 320,
+     "height": 220,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Uttar\nPradesh",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "s4e4"
+    },
+    {
+     "type": "rectangle",
+     "x": 435,
+     "y": 420,
+     "width": 320,
+     "height": 220,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Madhya\nPradesh",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "s4e5"
+    },
+    {
+     "type": "text",
+     "x": 303,
+     "y": 860,
+     "text": "Five states in all",
+     "fontSize": 60,
+     "strokeColor": "#ffa94d",
+     "step": 1,
+     "id": "s4e6"
+    },
+    {
+     "type": "rectangle",
+     "x": 790,
+     "y": 420,
+     "width": 320,
+     "height": 220,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Chhattisgarh",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "s4e7"
+    },
+    {
+     "type": "rectangle",
+     "x": 1145,
+     "y": 420,
+     "width": 320,
+     "height": 220,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Odisha",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "s4e8"
+    },
+    {
+     "type": "rectangle",
+     "x": 1500,
+     "y": 420,
+     "width": 320,
+     "height": 220,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Andhra\nPradesh",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "s4e9"
+    },
+    {
+     "type": "text",
+     "x": 1550,
+     "y": 670,
+     "text": "Last state",
+     "fontSize": 40,
+     "strokeColor": "#ffd43b",
+     "step": 3,
+     "id": "s4e10"
+    },
+    {
+     "type": "text",
+     "x": 1510,
+     "y": 730,
+     "text": "Kakinada district",
+     "fontSize": 32,
+     "strokeColor": "#f1f3f5",
+     "step": 3,
+     "id": "s4e11"
+    },
+    {
+     "type": "rectangle",
+     "x": 1180,
+     "y": 830,
+     "width": 560,
+     "height": 130,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "West Bengal: east of the line",
+      "fontSize": 32,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "s4e12"
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 ACROSS THE STATES",
+   "heading": "Where two famous lines meet",
+   "say": [
+    "The Tropic of Cancer crosses eight states, while the time line crosses five.",
+    "Chhattisgarh is on both lists.",
+    "The two lines intersect on the Baghelkhand plateau.",
+    "That point is in Koriya district of Chhattisgarh."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "x": 100,
+     "y": 620,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       760,
+       0
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 5,
+     "step": 0,
+     "id": "s5e1"
+    },
+    {
+     "type": "line",
+     "x": 1060,
+     "y": 620,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       760,
+       0
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 5,
+     "step": 0,
+     "id": "s5e2"
+    },
+    {
+     "type": "text",
+     "x": 110,
+     "y": 540,
+     "text": "Tropic of Cancer: 8 states",
+     "fontSize": 44,
+     "strokeColor": "#ff8787",
+     "step": 0,
+     "id": "s5e3"
+    },
+    {
+     "type": "line",
+     "x": 960,
+     "y": 300,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       270
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 5,
+     "step": 0,
+     "id": "s5e4"
+    },
+    {
+     "type": "line",
+     "x": 960,
+     "y": 670,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       330
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 5,
+     "step": 0,
+     "id": "s5e5"
+    },
+    {
+     "type": "text",
+     "x": 1000,
+     "y": 310,
+     "text": "IST line: 5 states",
+     "fontSize": 44,
+     "strokeColor": "#ffa94d",
+     "step": 0,
+     "id": "s5e6"
+    },
+    {
+     "type": "ellipse",
+     "x": 910,
+     "y": 570,
+     "width": 100,
+     "height": 100,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#ffd43b",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "id": "s5e7"
+    },
+    {
+     "type": "rectangle",
+     "x": 1180,
+     "y": 710,
+     "width": 600,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Chhattisgarh: on both",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "s5e8"
+    },
+    {
+     "type": "arrow",
+     "x": 1180,
+     "y": 740,
+     "width": 170,
+     "height": 90,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -170,
+       -90
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 1,
+     "id": "s5e9"
+    },
+    {
+     "type": "text",
+     "x": 130,
+     "y": 730,
+     "text": "Baghelkhand plateau",
+     "fontSize": 52,
+     "strokeColor": "#f1f3f5",
+     "step": 2,
+     "id": "s5e10"
+    },
+    {
+     "type": "line",
+     "x": 140,
+     "y": 990,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       90,
+       -100
+      ],
+      [
+       150,
+       -100
+      ],
+      [
+       220,
+       -30
+      ],
+      [
+       300,
+       -110
+      ],
+      [
+       390,
+       -110
+      ],
+      [
+       480,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 2,
+     "id": "s5e11"
+    },
+    {
+     "type": "text",
+     "x": 130,
+     "y": 805,
+     "text": "Koriya district",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 3,
+     "id": "s5e12"
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 CITIES AND SPAN",
+   "heading": "Longitudes of major cities",
+   "say": [
+    "Delhi is at about seventy seven degrees twelve minutes east.",
+    "The city closest to Delhi's longitude is Bengaluru, at seventy seven degrees thirty five.",
+    "Hyderabad is near seventy eight degrees twenty nine, and Nagpur near seventy nine degrees five.",
+    "Pune, near seventy three degrees fifty one, is well west of the time line."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "x": 100,
+     "y": 640,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1720,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 0,
+     "id": "s6e1"
+    },
+    {
+     "type": "ellipse",
+     "x": 816,
+     "y": 622,
+     "width": 36,
+     "height": 36,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#ffa94d",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "id": "s6e2"
+    },
+    {
+     "type": "line",
+     "x": 834,
+     "y": 622,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -230
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 2,
+     "step": 0,
+     "id": "s6e3"
+    },
+    {
+     "type": "text",
+     "x": 779,
+     "y": 287,
+     "text": "Delhi",
+     "fontSize": 40,
+     "strokeColor": "#ffa94d",
+     "step": 0,
+     "id": "s6e4"
+    },
+    {
+     "type": "text",
+     "x": 769,
+     "y": 342,
+     "text": "77°12'E",
+     "fontSize": 34,
+     "strokeColor": "#a5d8ff",
+     "step": 0,
+     "id": "s6e5"
+    },
+    {
+     "type": "ellipse",
+     "x": 884,
+     "y": 622,
+     "width": 36,
+     "height": 36,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#8ce99a",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "id": "s6e6"
+    },
+    {
+     "type": "line",
+     "x": 902,
+     "y": 658,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       90
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 2,
+     "step": 1,
+     "id": "s6e7"
+    },
+    {
+     "type": "text",
+     "x": 803,
+     "y": 763,
+     "text": "Bengaluru",
+     "fontSize": 40,
+     "strokeColor": "#8ce99a",
+     "step": 1,
+     "id": "s6e8"
+    },
+    {
+     "type": "text",
+     "x": 827,
+     "y": 818,
+     "text": "~77°35'E",
+     "fontSize": 34,
+     "strokeColor": "#a5d8ff",
+     "step": 1,
+     "id": "s6e9"
+    },
+    {
+     "type": "ellipse",
+     "x": 1034,
+     "y": 622,
+     "width": 36,
+     "height": 36,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#ffd43b",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "id": "s6e10"
+    },
+    {
+     "type": "line",
+     "x": 1052,
+     "y": 622,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -80
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 2,
+     "step": 2,
+     "id": "s6e11"
+    },
+    {
+     "type": "text",
+     "x": 953,
+     "y": 437,
+     "text": "Hyderabad",
+     "fontSize": 40,
+     "strokeColor": "#ffd43b",
+     "step": 2,
+     "id": "s6e12"
+    },
+    {
+     "type": "text",
+     "x": 977,
+     "y": 492,
+     "text": "~78°29'E",
+     "fontSize": 34,
+     "strokeColor": "#a5d8ff",
+     "step": 2,
+     "id": "s6e13"
+    },
+    {
+     "type": "ellipse",
+     "x": 1136,
+     "y": 622,
+     "width": 36,
+     "height": 36,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#74c0fc",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "id": "s6e14"
+    },
+    {
+     "type": "line",
+     "x": 1154,
+     "y": 658,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       230
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 2,
+     "step": 2,
+     "id": "s6e15"
+    },
+    {
+     "type": "text",
+     "x": 1088,
+     "y": 903,
+     "text": "Nagpur",
+     "fontSize": 40,
+     "strokeColor": "#74c0fc",
+     "step": 2,
+     "id": "s6e16"
+    },
+    {
+     "type": "text",
+     "x": 1079,
+     "y": 958,
+     "text": "~79°05'E",
+     "fontSize": 34,
+     "strokeColor": "#a5d8ff",
+     "step": 2,
+     "id": "s6e17"
+    },
+    {
+     "type": "ellipse",
+     "x": 246,
+     "y": 622,
+     "width": 36,
+     "height": 36,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#ff8787",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "id": "s6e18"
+    },
+    {
+     "type": "line",
+     "x": 264,
+     "y": 622,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -110
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 2,
+     "step": 3,
+     "id": "s6e19"
+    },
+    {
+     "type": "text",
+     "x": 220,
+     "y": 407,
+     "text": "Pune",
+     "fontSize": 40,
+     "strokeColor": "#ff8787",
+     "step": 3,
+     "id": "s6e20"
+    },
+    {
+     "type": "text",
+     "x": 189,
+     "y": 462,
+     "text": "~73°51'E",
+     "fontSize": 34,
+     "strokeColor": "#a5d8ff",
+     "step": 3,
+     "id": "s6e21"
+    },
+    {
+     "type": "ellipse",
+     "x": 1717,
+     "y": 622,
+     "width": 36,
+     "height": 36,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#ffa94d",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "id": "s6e22"
+    },
+    {
+     "type": "line",
+     "x": 1735,
+     "y": 658,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       90
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 2,
+     "step": 3,
+     "id": "s6e23"
+    },
+    {
+     "type": "text",
+     "x": 1647,
+     "y": 763,
+     "text": "IST line",
+     "fontSize": 40,
+     "strokeColor": "#ffa94d",
+     "step": 3,
+     "id": "s6e24"
+    },
+    {
+     "type": "text",
+     "x": 1670,
+     "y": 818,
+     "text": "82°30'E",
+     "fontSize": 34,
+     "strokeColor": "#a5d8ff",
+     "step": 3,
+     "id": "s6e25"
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 CITIES AND SPAN",
+   "heading": "East to west: about two hours",
+   "say": [
+    "In longitude, India begins at sixty eight degrees seven minutes east, at Guhar Moti in Kutch.",
+    "It stretches to ninety seven degrees twenty five minutes east, in Arunachal Pradesh.",
+    "The easternmost point lies between ninety seven twenty five and ninety seven thirty.",
+    "The spread is about twenty nine degrees, or roughly one hundred and sixteen minutes.",
+    "So there is about two hours between Arunachal and Gujarat."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "x": 230,
+     "y": 560,
+     "width": 50,
+     "height": 50,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#ffa94d",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "id": "s7e1"
+    },
+    {
+     "type": "text",
+     "x": 143,
+     "y": 640,
+     "text": "Guhar Moti, Kutch",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 0,
+     "id": "s7e2"
+    },
+    {
+     "type": "text",
+     "x": 251,
+     "y": 700,
+     "text": "68°7'E",
+     "fontSize": 48,
+     "strokeColor": "#ffa94d",
+     "step": 0,
+     "id": "s7e3"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:sun",
+     "x": 1600,
+     "y": 270,
+     "width": 170,
+     "height": 170,
+     "step": 1,
+     "id": "s7e4"
+    },
+    {
+     "type": "arrow",
+     "x": 300,
+     "y": 585,
+     "width": 1320,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1320,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "id": "s7e5"
+    },
+    {
+     "type": "ellipse",
+     "x": 1640,
+     "y": 560,
+     "width": 50,
+     "height": 50,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#8ce99a",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "id": "s7e6"
+    },
+    {
+     "type": "text",
+     "x": 1413,
+     "y": 640,
+     "text": "Arunachal Pradesh",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 1,
+     "id": "s7e7"
+    },
+    {
+     "type": "text",
+     "x": 1508,
+     "y": 700,
+     "text": "97°25'E",
+     "fontSize": 48,
+     "strokeColor": "#8ce99a",
+     "step": 1,
+     "id": "s7e8"
+    },
+    {
+     "type": "text",
+     "x": 1220,
+     "y": 770,
+     "text": "Easternmost: 97°25' to 97°30'E",
+     "fontSize": 34,
+     "strokeColor": "#a5d8ff",
+     "step": 2,
+     "id": "s7e9"
+    },
+    {
+     "type": "text",
+     "x": 631,
+     "y": 480,
+     "text": "about 29° ≈ 116 minutes",
+     "fontSize": 52,
+     "strokeColor": "#ffd43b",
+     "step": 3,
+     "id": "s7e10"
+    },
+    {
+     "type": "rectangle",
+     "x": 520,
+     "y": 850,
+     "width": 880,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "About 2 hours: Arunachal vs Gujarat",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "s7e11"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:hourglass-not-done",
+     "x": 250,
+     "y": 830,
+     "width": 160,
+     "height": 160,
+     "step": 4,
+     "id": "s7e12"
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 CITIES AND SPAN",
+   "heading": "South to north",
+   "say": [
+    "In latitude, the mainland starts at eight degrees four minutes north, at Kanyakumari.",
+    "It reaches thirty seven degrees six minutes north, at Indira Col.",
+    "So both the latitude and longitude extents are about thirty degrees.",
+    "Older texts give eight degrees, four minutes and twenty eight seconds north.",
+    "They end at thirty seven degrees, seventeen minutes and fifty three seconds north."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "x": 560,
+     "y": 330,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       620
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 5,
+     "step": 0,
+     "id": "s8e1"
+    },
+    {
+     "type": "ellipse",
+     "x": 535,
+     "y": 930,
+     "width": 50,
+     "height": 50,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#ffa94d",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "id": "s8e2"
+    },
+    {
+     "type": "text",
+     "x": 630,
+     "y": 930,
+     "text": "Kanyakumari: 8°4'N",
+     "fontSize": 48,
+     "strokeColor": "#ffa94d",
+     "step": 0,
+     "id": "s8e3"
+    },
+    {
+     "type": "ellipse",
+     "x": 535,
+     "y": 300,
+     "width": 50,
+     "height": 50,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#8ce99a",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "id": "s8e4"
+    },
+    {
+     "type": "text",
+     "x": 630,
+     "y": 300,
+     "text": "Indira Col: 37°6'N",
+     "fontSize": 48,
+     "strokeColor": "#8ce99a",
+     "step": 1,
+     "id": "s8e5"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:sunrise-over-mountains",
+     "x": 230,
+     "y": 260,
+     "width": 180,
+     "height": 180,
+     "step": 1,
+     "id": "s8e6"
+    },
+    {
+     "type": "rectangle",
+     "x": 680,
+     "y": 550,
+     "width": 960,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Latitude and longitude: about 30° each",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "s8e7"
+    },
+    {
+     "type": "text",
+     "x": 1297,
+     "y": 740,
+     "text": "Older texts",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 3,
+     "id": "s8e8"
+    },
+    {
+     "type": "text",
+     "x": 1333,
+     "y": 820,
+     "text": "8°4'28\"N",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 3,
+     "id": "s8e9"
+    },
+    {
+     "type": "text",
+     "x": 1273,
+     "y": 900,
+     "text": "to 37°17'53\"N",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 4,
+     "id": "s8e10"
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 CITIES AND SPAN",
+   "heading": "The span of Andhra Pradesh",
+   "say": [
+    "Now look at our own state.",
+    "Andhra Pradesh runs from twelve degrees forty one minutes north.",
+    "It goes up to nineteen degrees seven minutes north.",
+    "In longitude, it spreads from about seventy seven degrees east.",
+    "It reaches eighty four degrees forty minutes east."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "x": 560,
+     "y": 400,
+     "width": 800,
+     "height": 460,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Andhra Pradesh",
+      "fontSize": 60,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "s9e1"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:compass",
+     "x": 1600,
+     "y": 290,
+     "width": 180,
+     "height": 180,
+     "step": 0,
+     "id": "s9e2"
+    },
+    {
+     "type": "text",
+     "x": 860,
+     "y": 910,
+     "text": "12°41'N",
+     "fontSize": 52,
+     "strokeColor": "#ffa94d",
+     "step": 1,
+     "id": "s9e3"
+    },
+    {
+     "type": "text",
+     "x": 860,
+     "y": 300,
+     "text": "19°07'N",
+     "fontSize": 52,
+     "strokeColor": "#8ce99a",
+     "step": 2,
+     "id": "s9e4"
+    },
+    {
+     "type": "text",
+     "x": 187,
+     "y": 600,
+     "text": "about 77°E",
+     "fontSize": 52,
+     "strokeColor": "#ffd43b",
+     "step": 3,
+     "id": "s9e5"
+    },
+    {
+     "type": "text",
+     "x": 1500,
+     "y": 600,
+     "text": "84°40'E",
+     "fontSize": 52,
+     "strokeColor": "#74c0fc",
+     "step": 4,
+     "id": "s9e6"
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 TIME ZONE DEBATE",
+   "heading": "Should India change its clocks?",
+   "say": [
+    "One time line creates a problem for the North East.",
+    "The sun rises early there, and the region loses daylight hours.",
+    "One proposal is to advance Indian Standard Time by thirty minutes.",
+    "Another is a second time zone, about one hour ahead."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "x": 120,
+     "y": 290,
+     "width": 620,
+     "height": 170,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "North-East India",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "s10e1"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:sunrise",
+     "x": 850,
+     "y": 290,
+     "width": 170,
+     "height": 170,
+     "step": 1,
+     "id": "s10e2"
+    },
+    {
+     "type": "text",
+     "x": 1100,
+     "y": 340,
+     "text": "Daylight hours are lost",
+     "fontSize": 52,
+     "strokeColor": "#ffd43b",
+     "step": 1,
+     "id": "s10e3"
+    },
+    {
+     "type": "arrow",
+     "x": 430,
+     "y": 480,
+     "width": 0,
+     "height": 150,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       150
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "id": "s10e4"
+    },
+    {
+     "type": "rectangle",
+     "x": 120,
+     "y": 660,
+     "width": 760,
+     "height": 200,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Advance IST by 30 min",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "s10e5"
+    },
+    {
+     "type": "arrow",
+     "x": 700,
+     "y": 480,
+     "width": 500,
+     "height": 160,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       500,
+       160
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 3,
+     "id": "s10e6"
+    },
+    {
+     "type": "rectangle",
+     "x": 1040,
+     "y": 660,
+     "width": 760,
+     "height": 200,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Second zone about 1 h ahead",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "s10e7"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:balance-scale",
+     "x": 870,
+     "y": 880,
+     "width": 140,
+     "height": 140,
+     "step": 3,
+     "id": "s10e8"
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "ONE LINE",
+   "subtitle": "82.5°E keeps India's time",
+   "say": [
+    "Remember eighty two and a half degrees east, and five and a half hours ahead.",
+    "Five states carry that line, and Andhra Pradesh is the last.",
+    "A country about two hours wide still keeps one clock."
+   ]
+  }
+ ]
+}
