@@ -1,0 +1,1236 @@
+{
+ "id": "g2-2-1-3",
+ "topic": "Globalisation and Society – Culture, Migration, Labour, Inequality; the Anti-globalisation Critique",
+ "title": "MNCs and Impact on Groups",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Indian Society",
+   "title": "MNCs AND PEOPLE",
+   "subtitle": "Harms, gains and the groups affected",
+   "highlight": [],
+   "say": [
+    "A young shopper gets more choice, while an artisan may lose work.",
+    "What do multinational companies change, and for whom?"
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 EFFECTS OF MNCS",
+   "heading": "Negative effects: the money",
+   "say": [
+    "First, the negative effects of multinational companies, or MNCs.",
+    "One is large dividend remittances, which means big sums of dividend being sent out.",
+    "Another is the crowding out of domestic saving.",
+    "Domestic investment also gets crowded out."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "mnc",
+     "x": 120,
+     "y": 430,
+     "width": 520,
+     "height": 360,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "e1",
+     "icon": "fluent-emoji-flat:office-building",
+     "x": 270,
+     "y": 460,
+     "width": 220,
+     "height": 220,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e2",
+     "x": 311,
+     "y": 715,
+     "text": "MNCs",
+     "fontSize": 56,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "out",
+     "x": 1300,
+     "y": 290,
+     "width": 480,
+     "height": 240,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Sent out",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e3",
+     "x": 660,
+     "y": 500,
+     "width": 620,
+     "height": 80,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       620,
+       -80
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "mnc"
+     },
+     "end": {
+      "id": "out"
+     }
+    },
+    {
+     "type": "image",
+     "id": "e4",
+     "icon": "fluent-emoji-flat:money-bag",
+     "x": 880,
+     "y": 270,
+     "width": 150,
+     "height": 150,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e5",
+     "x": 720,
+     "y": 540,
+     "text": "Large dividend remittances",
+     "fontSize": 40,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "sav",
+     "x": 1080,
+     "y": 660,
+     "width": 320,
+     "height": 150,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Saving",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "inv",
+     "x": 1460,
+     "y": 660,
+     "width": 340,
+     "height": 150,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "Investment",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e6",
+     "x": 1270,
+     "y": 590,
+     "text": "Domestic",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "e7",
+     "x": 660,
+     "y": 735,
+     "width": 400,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       400,
+       0
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "mnc"
+     },
+     "end": {
+      "id": "sav"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e8",
+     "x": 720,
+     "y": 760,
+     "text": "crowd out",
+     "fontSize": 40,
+     "strokeColor": "#ff8787",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e9",
+     "x": 1100,
+     "y": 850,
+     "text": "squeezed",
+     "fontSize": 36,
+     "strokeColor": "#ff8787",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e10",
+     "x": 1500,
+     "y": 850,
+     "text": "squeezed too",
+     "fontSize": 36,
+     "strokeColor": "#ff8787",
+     "step": 3
+    },
+    {
+     "type": "line",
+     "id": "e11",
+     "x": 1090,
+     "y": 910,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       300,
+       0
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "e12",
+     "x": 1470,
+     "y": 910,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       320,
+       0
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 4,
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 EFFECTS OF MNCS",
+   "heading": "Key sectors and lost livelihoods",
+   "say": [
+    "MNCs can also gain influence in key sectors.",
+    "They are linked with layoffs of artisans.",
+    "Domestic firms are hit by these layoffs as well."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "inf",
+     "x": 670,
+     "y": 270,
+     "width": 580,
+     "height": 190,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Influence of MNCs",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "key",
+     "x": 130,
+     "y": 330,
+     "width": 400,
+     "height": 200,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Key sectors",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e13",
+     "x": 700,
+     "y": 370,
+     "width": 160,
+     "height": 40,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -160,
+       40
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 0,
+     "start": {
+      "id": "inf"
+     },
+     "end": {
+      "id": "key"
+     }
+    },
+    {
+     "type": "image",
+     "id": "e14",
+     "icon": "fluent-emoji-flat:factory",
+     "x": 220,
+     "y": 570,
+     "width": 220,
+     "height": 220,
+     "step": 0
+    },
+    {
+     "type": "diamond",
+     "id": "lay",
+     "x": 760,
+     "y": 560,
+     "width": 400,
+     "height": 230,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Layoffs",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e15",
+     "x": 960,
+     "y": 470,
+     "width": 0,
+     "height": 80,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       80
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "inf"
+     },
+     "end": {
+      "id": "lay"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "art",
+     "x": 150,
+     "y": 850,
+     "width": 440,
+     "height": 150,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Artisans",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e16",
+     "x": 770,
+     "y": 720,
+     "width": 260,
+     "height": 120,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -260,
+       120
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "lay"
+     },
+     "end": {
+      "id": "art"
+     }
+    },
+    {
+     "type": "image",
+     "id": "e17",
+     "icon": "fluent-emoji-flat:amphora",
+     "x": 610,
+     "y": 860,
+     "width": 140,
+     "height": 140,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "dom",
+     "x": 1330,
+     "y": 850,
+     "width": 460,
+     "height": 150,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Domestic firms",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e18",
+     "x": 1150,
+     "y": 720,
+     "width": 270,
+     "height": 120,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       270,
+       120
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "lay"
+     },
+     "end": {
+      "id": "dom"
+     }
+    },
+    {
+     "type": "image",
+     "id": "e19",
+     "icon": "fluent-emoji-flat:office-building",
+     "x": 1450,
+     "y": 590,
+     "width": 200,
+     "height": 200,
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 EFFECTS OF MNCS",
+   "heading": "One positive effect",
+   "say": [
+    "Not every effect is negative.",
+    "Fulfilling export obligations is a positive effect.",
+    "So weigh this gain against the harms we just saw."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "e20",
+     "x": 960,
+     "y": 450,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       470
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 6,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "e21",
+     "x": 820,
+     "y": 920,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       280,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 6,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "e22",
+     "x": 420,
+     "y": 540,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1080,
+       -180
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 6,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "e23",
+     "x": 420,
+     "y": 540,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -200,
+       230
+      ],
+      [
+       200,
+       230
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "e24",
+     "x": 1500,
+     "y": 360,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -220,
+       220
+      ],
+      [
+       220,
+       220
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e25",
+     "x": 350,
+     "y": 800,
+     "text": "Harms",
+     "fontSize": 56,
+     "strokeColor": "#ff8787",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "e26",
+     "icon": "fluent-emoji-flat:warning",
+     "x": 355,
+     "y": 625,
+     "width": 130,
+     "height": 130,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "e27",
+     "icon": "fluent-emoji-flat:ship",
+     "x": 1440,
+     "y": 452,
+     "width": 120,
+     "height": 120,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e28",
+     "x": 1250,
+     "y": 620,
+     "text": "Export obligations",
+     "fontSize": 48,
+     "strokeColor": "#8ce99a",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e29",
+     "x": 1330,
+     "y": 690,
+     "text": "are fulfilled",
+     "fontSize": 44,
+     "strokeColor": "#8ce99a",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e30",
+     "x": 1240,
+     "y": 850,
+     "text": "Positive effect",
+     "fontSize": 52,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e31",
+     "x": 180,
+     "y": 900,
+     "text": "Weigh both sides",
+     "fontSize": 48,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 CONSUMERS AND YOUTH",
+   "heading": "Consumers and youth",
+   "say": [
+    "Now see the impact on groups, starting with consumers and youth.",
+    "They get more choice and global brands.",
+    "They also experience cultural fusion, a mixing of cultures.",
+    "But there is a risk of mindless aping, or copying without thought."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "yth",
+     "x": 660,
+     "y": 500,
+     "width": 600,
+     "height": 250,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Consumers, youth",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "e32",
+     "icon": "fluent-emoji-flat:shopping-bags",
+     "x": 870,
+     "y": 270,
+     "width": 180,
+     "height": 180,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "ch",
+     "x": 100,
+     "y": 300,
+     "width": 440,
+     "height": 160,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "More choice",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "br",
+     "x": 1380,
+     "y": 300,
+     "width": 440,
+     "height": 160,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Global brands",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e33",
+     "x": 730,
+     "y": 550,
+     "width": 180,
+     "height": 110,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -180,
+       -110
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "yth"
+     },
+     "end": {
+      "id": "ch"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e34",
+     "x": 1190,
+     "y": 550,
+     "width": 180,
+     "height": 110,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       180,
+       -110
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "yth"
+     },
+     "end": {
+      "id": "br"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "fu",
+     "x": 100,
+     "y": 800,
+     "width": 520,
+     "height": 170,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Cultural fusion",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e35",
+     "x": 750,
+     "y": 710,
+     "width": 210,
+     "height": 80,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -210,
+       80
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "yth"
+     },
+     "end": {
+      "id": "fu"
+     }
+    },
+    {
+     "type": "image",
+     "id": "e36",
+     "icon": "fluent-emoji-flat:globe-showing-asia-australia",
+     "x": 180,
+     "y": 550,
+     "width": 190,
+     "height": 190,
+     "step": 2
+    },
+    {
+     "type": "diamond",
+     "id": "ap",
+     "x": 1220,
+     "y": 755,
+     "width": 620,
+     "height": 265,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "Mindless aping",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e37",
+     "x": 1150,
+     "y": 710,
+     "width": 180,
+     "height": 90,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       180,
+       90
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "yth"
+     },
+     "end": {
+      "id": "ap"
+     }
+    },
+    {
+     "type": "image",
+     "id": "e38",
+     "icon": "fluent-emoji-flat:mirror",
+     "x": 1560,
+     "y": 520,
+     "width": 170,
+     "height": 170,
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 FARMERS",
+   "heading": "Farmers in the WTO era",
+   "say": [
+    "The second group is farmers.",
+    "This is about the era of the World Trade Organization, or WTO.",
+    "In this era, debt led many farmers into severe distress and suicide.",
+    "The states named are Maharashtra and Andhra Pradesh."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "e39",
+     "icon": "fluent-emoji-flat:farmer",
+     "x": 160,
+     "y": 330,
+     "width": 260,
+     "height": 260,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e40",
+     "x": 180,
+     "y": 630,
+     "text": "Farmers",
+     "fontSize": 60,
+     "strokeColor": "#8ce99a",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "e41",
+     "x": 100,
+     "y": 740,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       420,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "e42",
+     "icon": "fluent-emoji-flat:sheaf-of-rice",
+     "x": 200,
+     "y": 780,
+     "width": 180,
+     "height": 180,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "wto",
+     "x": 680,
+     "y": 330,
+     "width": 440,
+     "height": 170,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "WTO era",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "debt",
+     "x": 680,
+     "y": 610,
+     "width": 440,
+     "height": 170,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Debt",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e43",
+     "x": 900,
+     "y": 510,
+     "width": 0,
+     "height": 90,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       90
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "wto"
+     },
+     "end": {
+      "id": "debt"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "sui",
+     "x": 1290,
+     "y": 570,
+     "width": 540,
+     "height": 250,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Farmer suicides",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e44",
+     "x": 1130,
+     "y": 695,
+     "width": 160,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       160,
+       0
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "debt"
+     },
+     "end": {
+      "id": "sui"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "mh",
+     "x": 640,
+     "y": 870,
+     "width": 520,
+     "height": 140,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "Maharashtra",
+      "fontSize": 50,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "apx",
+     "x": 1250,
+     "y": 870,
+     "width": 570,
+     "height": 140,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "Andhra Pradesh",
+      "fontSize": 50,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "WHO GAINS?",
+   "subtitle": "Choice for some, distress for others",
+   "say": [
+    "MNCs bring harms, though fulfilling export obligations is a positive.",
+    "Consumers gain choice but risk aping, while farmers faced debt-linked suicides.",
+    "When you judge globalisation, ask which group you are looking at."
+   ]
+  }
+ ]
+}
