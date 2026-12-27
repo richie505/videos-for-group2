@@ -1,0 +1,1952 @@
+{
+ "id": "g2-2-89-5",
+ "topic": "Parliamentary Devices – Question Hour, Zero Hour, Motions (adjournment, No-confidence, Censure, Calling Attention)",
+ "title": "Parliamentary Questions – Starred, Unstarred, Short Notice",
+ "scenes": [
+  {
+   "kind": "title",
+   "say": [
+    "A member rises in the House and wants an answer from a minister.",
+    "How that question is asked decides how it will be answered."
+   ],
+   "kicker": "Indian Polity",
+   "title": "PARLIAMENTARY QUESTIONS",
+   "subtitle": "Starred, Unstarred and Short Notice",
+   "highlight": []
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 THREE KINDS",
+   "say": [
+    "Questions in Parliament fall into three primary categories.",
+    "The first is the starred question, which carries an asterisk mark.",
+    "The second is the unstarred question, which has no mark.",
+    "The third is the short notice question."
+   ],
+   "heading": "Three primary categories",
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "root",
+     "x": 660,
+     "y": 280,
+     "width": 600,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "QUESTIONS",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "q",
+     "icon": "fluent-emoji-flat:red-question-mark",
+     "x": 470,
+     "y": 290,
+     "width": 120,
+     "height": 120,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "h",
+     "icon": "fluent-emoji-flat:classical-building",
+     "x": 1330,
+     "y": 290,
+     "width": 130,
+     "height": 130,
+     "step": 0
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 760,
+     "y": 425,
+     "width": 380,
+     "height": 165,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -380,
+       165
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "root"
+     },
+     "end": {
+      "id": "s"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "s",
+     "x": 100,
+     "y": 600,
+     "width": 520,
+     "height": 200,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "STARRED",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "st",
+     "x": 161,
+     "y": 850,
+     "text": "* asterisk mark",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 960,
+     "y": 425,
+     "width": 0,
+     "height": 165,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       165
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "root"
+     },
+     "end": {
+      "id": "u"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "u",
+     "x": 700,
+     "y": 600,
+     "width": 520,
+     "height": 200,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "UNSTARRED",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "ut",
+     "x": 867,
+     "y": 850,
+     "text": "no mark",
+     "fontSize": 48,
+     "strokeColor": "#74c0fc",
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "a3",
+     "x": 1160,
+     "y": 425,
+     "width": 380,
+     "height": 165,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       380,
+       165
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "root"
+     },
+     "end": {
+      "id": "n"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "n",
+     "x": 1300,
+     "y": 600,
+     "width": 520,
+     "height": 200,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "SHORT NOTICE",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "nt",
+     "x": 1378,
+     "y": 850,
+     "text": "at short notice",
+     "fontSize": 44,
+     "strokeColor": "#8ce99a",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 ANSWERS",
+   "say": [
+    "A starred question gets an oral answer, spoken on the floor of the House.",
+    "An unstarred question gets a written answer.",
+    "That written answer is laid on the Table of the House.",
+    "A short notice question, like a starred one, is answered orally."
+   ],
+   "heading": "How is each one answered?",
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "s",
+     "x": 100,
+     "y": 270,
+     "width": 520,
+     "height": 120,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "STARRED *",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "mic",
+     "icon": "fluent-emoji-flat:microphone",
+     "x": 250,
+     "y": 440,
+     "width": 220,
+     "height": 220,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "o1",
+     "x": 190,
+     "y": 720,
+     "text": "ORAL answer",
+     "fontSize": 56,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "u",
+     "x": 700,
+     "y": 270,
+     "width": 520,
+     "height": 120,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "UNSTARRED",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "memo",
+     "icon": "fluent-emoji-flat:memo",
+     "x": 860,
+     "y": 430,
+     "width": 200,
+     "height": 200,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "w1",
+     "x": 744,
+     "y": 720,
+     "text": "WRITTEN answer",
+     "fontSize": 56,
+     "strokeColor": "#74c0fc",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "tb",
+     "x": 720,
+     "y": 880,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       480,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 5,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "l1",
+     "x": 748,
+     "y": 885,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       110
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "l2",
+     "x": 1172,
+     "y": 885,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       110
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "dn",
+     "x": 960,
+     "y": 790,
+     "width": 0,
+     "height": 75,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       75
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "tbl",
+     "x": 782,
+     "y": 920,
+     "text": "laid on the Table",
+     "fontSize": 38,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "n",
+     "x": 1300,
+     "y": 270,
+     "width": 520,
+     "height": 120,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "SHORT NOTICE",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "sp",
+     "icon": "fluent-emoji-flat:speech-balloon",
+     "x": 1450,
+     "y": 440,
+     "width": 220,
+     "height": 220,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "o2",
+     "x": 1390,
+     "y": 720,
+     "text": "ORAL answer",
+     "fontSize": 56,
+     "strokeColor": "#8ce99a",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 ANSWERS",
+   "say": [
+    "Supplementary questions are follow-up questions asked after an answer.",
+    "For a starred question, supplementaries are allowed.",
+    "For an unstarred question, they are not allowed.",
+    "For a short notice question, they are allowed."
+   ],
+   "heading": "Can members ask follow-up questions?",
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "q",
+     "x": 130,
+     "y": 280,
+     "width": 460,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Question",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "f1",
+     "x": 600,
+     "y": 355,
+     "width": 120,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       120,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 0,
+     "start": {
+      "id": "q"
+     },
+     "end": {
+      "id": "an"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "an",
+     "x": 730,
+     "y": 280,
+     "width": 460,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Answer",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "f2",
+     "x": 1200,
+     "y": 355,
+     "width": 120,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       120,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 0,
+     "start": {
+      "id": "an"
+     },
+     "end": {
+      "id": "fu"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "fu",
+     "x": 1330,
+     "y": 280,
+     "width": 460,
+     "height": 150,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Follow-up?",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "s",
+     "x": 100,
+     "y": 540,
+     "width": 520,
+     "height": 400,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "sh",
+     "x": 259,
+     "y": 580,
+     "text": "STARRED",
+     "fontSize": 52,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "sy",
+     "x": 300,
+     "y": 720,
+     "text": "YES",
+     "fontSize": 72,
+     "strokeColor": "#8ce99a",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "sa",
+     "x": 279,
+     "y": 850,
+     "text": "allowed",
+     "fontSize": 42,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "u",
+     "x": 700,
+     "y": 540,
+     "width": 520,
+     "height": 400,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "uh",
+     "x": 831,
+     "y": 580,
+     "text": "UNSTARRED",
+     "fontSize": 52,
+     "strokeColor": "#74c0fc",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "un",
+     "x": 920,
+     "y": 720,
+     "text": "NO",
+     "fontSize": 72,
+     "strokeColor": "#ff8787",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "ua",
+     "x": 832,
+     "y": 850,
+     "text": "not allowed",
+     "fontSize": 42,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "n",
+     "x": 1300,
+     "y": 540,
+     "width": 520,
+     "height": 400,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "nh",
+     "x": 1401,
+     "y": 580,
+     "text": "SHORT NOTICE",
+     "fontSize": 48,
+     "strokeColor": "#8ce99a",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "ny",
+     "x": 1500,
+     "y": 720,
+     "text": "YES",
+     "fontSize": 72,
+     "strokeColor": "#8ce99a",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "na",
+     "x": 1479,
+     "y": 850,
+     "text": "allowed",
+     "fontSize": 42,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 NOTICE AND LIMITS",
+   "say": [
+    "A starred question needs a notice of fifteen clear days.",
+    "An unstarred question also needs fifteen clear days.",
+    "A short notice question can come with less than ten days of notice.",
+    "But it must be about a matter of urgent public importance."
+   ],
+   "heading": "How much notice is needed?",
+   "elements": [
+    {
+     "type": "image",
+     "id": "cal",
+     "icon": "fluent-emoji-flat:calendar",
+     "x": 130,
+     "y": 280,
+     "width": 180,
+     "height": 180,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "s",
+     "x": 420,
+     "y": 300,
+     "width": 620,
+     "height": 130,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "STARRED",
+      "fontSize": 50,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "r1",
+     "x": 1070,
+     "y": 365,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       230,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 6,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "d1",
+     "x": 1369,
+     "y": 335,
+     "text": "15 clear days",
+     "fontSize": 56,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "u",
+     "x": 420,
+     "y": 480,
+     "width": 620,
+     "height": 130,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "UNSTARRED",
+      "fontSize": 50,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "r2",
+     "x": 1070,
+     "y": 545,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       230,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 6,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "d2",
+     "x": 1369,
+     "y": 515,
+     "text": "15 clear days",
+     "fontSize": 56,
+     "strokeColor": "#74c0fc",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "hg",
+     "icon": "fluent-emoji-flat:hourglass-not-done",
+     "x": 130,
+     "y": 700,
+     "width": 180,
+     "height": 180,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "n",
+     "x": 420,
+     "y": 720,
+     "width": 620,
+     "height": 130,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "SHORT NOTICE",
+      "fontSize": 50,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "r3",
+     "x": 1070,
+     "y": 785,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       150,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 6,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "d3",
+     "x": 1286,
+     "y": 755,
+     "text": "less than 10 days",
+     "fontSize": 52,
+     "strokeColor": "#8ce99a",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "urg",
+     "x": 520,
+     "y": 900,
+     "width": 1040,
+     "height": 110,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "URGENT PUBLIC IMPORTANCE",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 NOTICE AND LIMITS",
+   "say": [
+    "Only twenty starred questions are listed for oral answer in a day.",
+    "In the Lok Sabha, unstarred questions are capped at 230 a day.",
+    "For short notice questions, it is at the discretion of the presiding officer.",
+    "That means the Speaker or the Chairman decides."
+   ],
+   "heading": "How many in a day?",
+   "elements": [
+    {
+     "type": "text",
+     "id": "sh",
+     "x": 254,
+     "y": 290,
+     "text": "STARRED",
+     "fontSize": 52,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "c00",
+     "x": 130,
+     "y": 420,
+     "width": 75,
+     "height": 75,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "c01",
+     "x": 225,
+     "y": 420,
+     "width": 75,
+     "height": 75,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "c02",
+     "x": 320,
+     "y": 420,
+     "width": 75,
+     "height": 75,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "c03",
+     "x": 415,
+     "y": 420,
+     "width": 75,
+     "height": 75,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "c04",
+     "x": 510,
+     "y": 420,
+     "width": 75,
+     "height": 75,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "c10",
+     "x": 130,
+     "y": 515,
+     "width": 75,
+     "height": 75,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "c11",
+     "x": 225,
+     "y": 515,
+     "width": 75,
+     "height": 75,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "c12",
+     "x": 320,
+     "y": 515,
+     "width": 75,
+     "height": 75,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "c13",
+     "x": 415,
+     "y": 515,
+     "width": 75,
+     "height": 75,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "c14",
+     "x": 510,
+     "y": 515,
+     "width": 75,
+     "height": 75,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "c20",
+     "x": 130,
+     "y": 610,
+     "width": 75,
+     "height": 75,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "c21",
+     "x": 225,
+     "y": 610,
+     "width": 75,
+     "height": 75,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "c22",
+     "x": 320,
+     "y": 610,
+     "width": 75,
+     "height": 75,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "c23",
+     "x": 415,
+     "y": 610,
+     "width": 75,
+     "height": 75,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "c24",
+     "x": 510,
+     "y": 610,
+     "width": 75,
+     "height": 75,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "c30",
+     "x": 130,
+     "y": 705,
+     "width": 75,
+     "height": 75,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "c31",
+     "x": 225,
+     "y": 705,
+     "width": 75,
+     "height": 75,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "c32",
+     "x": 320,
+     "y": 705,
+     "width": 75,
+     "height": 75,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "c33",
+     "x": 415,
+     "y": 705,
+     "width": 75,
+     "height": 75,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "c34",
+     "x": 510,
+     "y": 705,
+     "width": 75,
+     "height": 75,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "s20",
+     "x": 214,
+     "y": 850,
+     "text": "20 a day",
+     "fontSize": 64,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "uh",
+     "x": 831,
+     "y": 290,
+     "text": "UNSTARRED",
+     "fontSize": 52,
+     "strokeColor": "#74c0fc",
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "inf",
+     "x": 760,
+     "y": 420,
+     "width": 400,
+     "height": 360,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "label": {
+      "text": "230 A DAY",
+      "fontSize": 60,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "ul",
+     "x": 786,
+     "y": 850,
+     "text": "written answers",
+     "fontSize": 42,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "nh",
+     "x": 1388,
+     "y": 290,
+     "text": "SHORT NOTICE",
+     "fontSize": 52,
+     "strokeColor": "#8ce99a",
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "back",
+     "x": 1460,
+     "y": 420,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       200,
+       0
+      ],
+      [
+       200,
+       230
+      ],
+      [
+       0,
+       230
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 5,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "seat",
+     "x": 1420,
+     "y": 660,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       280,
+       0
+      ],
+      [
+       280,
+       60
+      ],
+      [
+       0,
+       60
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 5,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "lg",
+     "x": 1450,
+     "y": 725,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       80
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       220,
+       0
+      ],
+      [
+       220,
+       80
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 5,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "sp",
+     "x": 1292,
+     "y": 850,
+     "text": "Speaker or Chairman decides",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 SPECIAL CASES",
+   "say": [
+    "Short notice questions are called the most important questions allowed by the Speaker.",
+    "This is because they deal with urgent public importance.",
+    "A question can also be put to a private member, who is not a minister.",
+    "It is answered just as it would be for a minister."
+   ],
+   "heading": "Which questions matter most?",
+   "elements": [
+    {
+     "type": "image",
+     "id": "st",
+     "icon": "fluent-emoji-flat:glowing-star",
+     "x": 370,
+     "y": 270,
+     "width": 180,
+     "height": 180,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "sn",
+     "x": 140,
+     "y": 480,
+     "width": 640,
+     "height": 160,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "SHORT NOTICE",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "mi",
+     "x": 244,
+     "y": 670,
+     "text": "MOST IMPORTANT",
+     "fontSize": 56,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "arrow",
+     "id": "u1",
+     "x": 460,
+     "y": 760,
+     "width": 0,
+     "height": 70,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       70
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "urg",
+     "x": 140,
+     "y": 850,
+     "width": 640,
+     "height": 140,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Urgent public matter",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "div",
+     "x": 960,
+     "y": 270,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       730
+      ]
+     ],
+     "strokeColor": "#a5d8ff",
+     "strokeWidth": 2,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "m",
+     "x": 1140,
+     "y": 300,
+     "width": 520,
+     "height": 180,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Private member",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "nm",
+     "x": 1246,
+     "y": 510,
+     "text": "not a minister",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "same",
+     "x": 1400,
+     "y": 580,
+     "width": 0,
+     "height": 200,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       200
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "sm",
+     "x": 1532,
+     "y": 655,
+     "text": "same way",
+     "fontSize": 40,
+     "strokeColor": "#ffa94d",
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "min",
+     "x": 1140,
+     "y": 800,
+     "width": 520,
+     "height": 180,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "As for a minister",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 SPECIAL CASES",
+   "say": [
+    "Now, one official paper that you should know is the White Paper.",
+    "It is an official Government document.",
+    "It explains the government's policy on a subject.",
+    "India and the United Kingdom are the countries noted for it."
+   ],
+   "heading": "Official papers: White Paper",
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "paper",
+     "x": 160,
+     "y": 270,
+     "width": 560,
+     "height": 720,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#f1f3f5",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "wp",
+     "x": 285,
+     "y": 320,
+     "text": "WHITE PAPER",
+     "fontSize": 52,
+     "strokeColor": "#1b3a5c",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "p1",
+     "x": 240,
+     "y": 440,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       400,
+       0
+      ]
+     ],
+     "strokeColor": "#1864ab",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "p2",
+     "x": 240,
+     "y": 520,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       400,
+       0
+      ]
+     ],
+     "strokeColor": "#1864ab",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "p3",
+     "x": 240,
+     "y": 600,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       400,
+       0
+      ]
+     ],
+     "strokeColor": "#1864ab",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "p4",
+     "x": 240,
+     "y": 680,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       260,
+       0
+      ]
+     ],
+     "strokeColor": "#1864ab",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "bld",
+     "icon": "fluent-emoji-flat:classical-building",
+     "x": 370,
+     "y": 760,
+     "width": 160,
+     "height": 160,
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "g1",
+     "x": 740,
+     "y": 400,
+     "width": 200,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       200,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "gov",
+     "x": 960,
+     "y": 330,
+     "width": 840,
+     "height": 140,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Official Government document",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "g2",
+     "x": 740,
+     "y": 610,
+     "width": 200,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       200,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "pol",
+     "x": 960,
+     "y": 540,
+     "width": 840,
+     "height": 140,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Explains POLICY on a subject",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "in",
+     "x": 1000,
+     "y": 790,
+     "width": 340,
+     "height": 150,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "India",
+      "fontSize": 54,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "uk",
+     "x": 1420,
+     "y": 790,
+     "width": 340,
+     "height": 150,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "UK",
+      "fontSize": 54,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "say": [
+    "Remember the pattern. Starred means oral with follow-ups, and unstarred means written without them.",
+    "Short notice is for urgent matters and is answered orally.",
+    "And a White Paper explains government policy."
+   ],
+   "title": "WELL DONE",
+   "subtitle": "Star, speak and follow up"
+  }
+ ]
+}
