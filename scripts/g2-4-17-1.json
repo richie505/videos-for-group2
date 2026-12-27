@@ -1,0 +1,2167 @@
+{
+ "id": "g2-4-17-1",
+ "topic": "Insolation and Heat Budget; Distribution of Temperature, Inversion",
+ "title": "Albedo, Heat Budget and Greenhouse Effect",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Geography",
+   "title": "ALBEDO AND HEAT BUDGET",
+   "subtitle": "Reflection, balance and the greenhouse",
+   "highlight": [],
+   "say": [
+    "Why does fresh snow look so bright, while water looks dark?",
+    "The answer begins with how much sunlight each surface sends back."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 ALBEDO",
+   "heading": "What is albedo?",
+   "say": [
+    "Albedo means the reflecting power of a surface.",
+    "It is the share of incoming radiation that the surface reflects.",
+    "So a high albedo means more sunlight is sent back."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "i1",
+     "icon": "fluent-emoji-flat:sun",
+     "x": 120,
+     "y": 270,
+     "width": 240,
+     "height": 240,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "s2",
+     "x": 160,
+     "y": 860,
+     "width": 1600,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "A surface",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a3",
+     "x": 380,
+     "y": 470,
+     "width": 520,
+     "height": 370,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       520,
+       370
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 6,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t4",
+     "x": 170,
+     "y": 725,
+     "text": "Incoming radiation",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a5",
+     "x": 940,
+     "y": 840,
+     "width": 520,
+     "height": 370,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       520,
+       -370
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 6,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t6",
+     "x": 1330,
+     "y": 660,
+     "text": "Reflected share",
+     "fontSize": 44,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "s7",
+     "x": 1430,
+     "y": 270,
+     "width": 380,
+     "height": 180,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "label": {
+      "text": "Albedo",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t8",
+     "x": 720,
+     "y": 330,
+     "text": "More reflected,",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t9",
+     "x": 720,
+     "y": 400,
+     "text": "higher albedo",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 ALBEDO",
+   "heading": "Order of albedo",
+   "say": [
+    "Surfaces can be ranked from the most reflective to the least.",
+    "Fresh snow has the highest albedo.",
+    "Sand comes next, followed by grass.",
+    "Then comes forest.",
+    "Water has the lowest albedo of them all."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "l10",
+     "x": 120,
+     "y": 850,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1680,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t11",
+     "x": 1100,
+     "y": 300,
+     "text": "Highest to lowest",
+     "fontSize": 48,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "arrow",
+     "id": "a12",
+     "x": 1100,
+     "y": 390,
+     "width": 600,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       600,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "s13",
+     "x": 160,
+     "y": 330,
+     "width": 260,
+     "height": 520,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "image",
+     "id": "i14",
+     "icon": "fluent-emoji-flat:snow-capped-mountain",
+     "x": 230,
+     "y": 260,
+     "width": 120,
+     "height": 120,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t15",
+     "x": 174,
+     "y": 890,
+     "text": "Fresh snow",
+     "fontSize": 42,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "s16",
+     "x": 490,
+     "y": 430,
+     "width": 260,
+     "height": 420,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "image",
+     "id": "i17",
+     "icon": "fluent-emoji-flat:desert",
+     "x": 560,
+     "y": 290,
+     "width": 120,
+     "height": 120,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t18",
+     "x": 574,
+     "y": 890,
+     "text": "Sand",
+     "fontSize": 42,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "s19",
+     "x": 820,
+     "y": 520,
+     "width": 260,
+     "height": 330,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "image",
+     "id": "i20",
+     "icon": "fluent-emoji-flat:herb",
+     "x": 890,
+     "y": 380,
+     "width": 120,
+     "height": 120,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t21",
+     "x": 892,
+     "y": 890,
+     "text": "Grass",
+     "fontSize": 42,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "s22",
+     "x": 1150,
+     "y": 600,
+     "width": 260,
+     "height": 250,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "image",
+     "id": "i23",
+     "icon": "fluent-emoji-flat:deciduous-tree",
+     "x": 1220,
+     "y": 460,
+     "width": 120,
+     "height": 120,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "t24",
+     "x": 1211,
+     "y": 890,
+     "text": "Forest",
+     "fontSize": 42,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "s25",
+     "x": 1480,
+     "y": 680,
+     "width": 260,
+     "height": 170,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "image",
+     "id": "i26",
+     "icon": "fluent-emoji-flat:water-wave",
+     "x": 1550,
+     "y": 540,
+     "width": 120,
+     "height": 120,
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "t27",
+     "x": 1552,
+     "y": 890,
+     "text": "Water",
+     "fontSize": 42,
+     "strokeColor": "#f1f3f5",
+     "step": 4
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 ALBEDO",
+   "heading": "How much do they reflect?",
+   "say": [
+    "Here are some approximate values.",
+    "Fresh snow reflects about seventy-five to ninety-five percent.",
+    "Dry sand or desert reflects about twenty to forty percent.",
+    "Water, when the sun is high, reflects below ten percent."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "t28",
+     "x": 660,
+     "y": 270,
+     "text": "Approximate albedo",
+     "fontSize": 52,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "i29",
+     "icon": "fluent-emoji-flat:sun",
+     "x": 160,
+     "y": 260,
+     "width": 160,
+     "height": 160,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "s30",
+     "x": 120,
+     "y": 420,
+     "width": 500,
+     "height": 460,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "image",
+     "id": "i31",
+     "icon": "fluent-emoji-flat:snow-capped-mountain",
+     "x": 270,
+     "y": 460,
+     "width": 200,
+     "height": 200,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t32",
+     "x": 249,
+     "y": 690,
+     "text": "Fresh snow",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t33",
+     "x": 264,
+     "y": 780,
+     "text": "75–95%",
+     "fontSize": 64,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "s34",
+     "x": 710,
+     "y": 420,
+     "width": 500,
+     "height": 460,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "image",
+     "id": "i35",
+     "icon": "fluent-emoji-flat:desert",
+     "x": 860,
+     "y": 460,
+     "width": 200,
+     "height": 200,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t36",
+     "x": 773,
+     "y": 690,
+     "text": "Dry sand / desert",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t37",
+     "x": 854,
+     "y": 780,
+     "text": "20–40%",
+     "fontSize": 64,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "s38",
+     "x": 1300,
+     "y": 420,
+     "width": 500,
+     "height": 460,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "image",
+     "id": "i39",
+     "icon": "fluent-emoji-flat:water-wave",
+     "x": 1450,
+     "y": 460,
+     "width": 200,
+     "height": 200,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "t40",
+     "x": 1385,
+     "y": 690,
+     "text": "Water, sun high",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "t41",
+     "x": 1392,
+     "y": 780,
+     "text": "Below 10%",
+     "fontSize": 64,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "t42",
+     "x": 560,
+     "y": 940,
+     "text": "Snow reflects most, water least",
+     "fontSize": 42,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 ALBEDO",
+   "heading": "Two kinds of clouds",
+   "say": [
+    "Clouds do not all behave in the same way.",
+    "Low, thick clouds reflect sunlight back.",
+    "So they have a cooling effect.",
+    "High, thin clouds trap heat.",
+    "So they have a warming effect."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "l43",
+     "x": 120,
+     "y": 950,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1680,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 5,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l44",
+     "x": 960,
+     "y": 280,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       640
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 2,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "i45",
+     "icon": "fluent-emoji-flat:sun",
+     "x": 130,
+     "y": 260,
+     "width": 160,
+     "height": 160,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "i46",
+     "icon": "fluent-emoji-flat:cloud",
+     "x": 300,
+     "y": 540,
+     "width": 260,
+     "height": 260,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "i47",
+     "icon": "fluent-emoji-flat:cloud",
+     "x": 420,
+     "y": 540,
+     "width": 260,
+     "height": 260,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t48",
+     "x": 330,
+     "y": 830,
+     "text": "Low, thick clouds",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a49",
+     "x": 320,
+     "y": 400,
+     "width": 150,
+     "height": 160,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       150,
+       160
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 6,
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a50",
+     "x": 560,
+     "y": 530,
+     "width": 150,
+     "height": 170,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       150,
+       -170
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 6,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t51",
+     "x": 600,
+     "y": 285,
+     "text": "Reflect",
+     "fontSize": 44,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "s52",
+     "x": 700,
+     "y": 650,
+     "width": 230,
+     "height": 110,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Cooling",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i53",
+     "icon": "fluent-emoji-flat:cloud",
+     "x": 1200,
+     "y": 300,
+     "width": 160,
+     "height": 160,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "t54",
+     "x": 1370,
+     "y": 350,
+     "text": "High, thin clouds",
+     "fontSize": 42,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "arrow",
+     "id": "a55",
+     "x": 1260,
+     "y": 920,
+     "width": 0,
+     "height": 430,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -430
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 6,
+     "step": 3
+    },
+    {
+     "type": "arrow",
+     "id": "a56",
+     "x": 1360,
+     "y": 490,
+     "width": 0,
+     "height": 430,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       430
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 6,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "t57",
+     "x": 1400,
+     "y": 650,
+     "text": "Heat trapped",
+     "fontSize": 44,
+     "strokeColor": "#ff8787",
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "s58",
+     "x": 1420,
+     "y": 780,
+     "width": 280,
+     "height": 110,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Warming",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 HEAT BUDGET",
+   "heading": "A budget of 100 units",
+   "say": [
+    "Now imagine the incoming sunlight as one hundred units.",
+    "Thirty-five units are reflected back to space.",
+    "Fourteen units are absorbed by the atmosphere.",
+    "Fifty-one units are absorbed by the surface."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "i59",
+     "icon": "fluent-emoji-flat:sun",
+     "x": 130,
+     "y": 480,
+     "width": 220,
+     "height": 220,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "src",
+     "x": 420,
+     "y": 560,
+     "width": 340,
+     "height": 150,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "100 units",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a60",
+     "x": 370,
+     "y": 635,
+     "width": 40,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       40,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "s61",
+     "x": 1180,
+     "y": 270,
+     "width": 600,
+     "height": 170,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Space: 35",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a64",
+     "x": 780,
+     "y": 590,
+     "width": 380,
+     "height": 230,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       380,
+       -230
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 10,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t67",
+     "x": 800,
+     "y": 300,
+     "text": "Reflected",
+     "fontSize": 44,
+     "strokeColor": "#e7f5ff",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "s62",
+     "x": 1180,
+     "y": 550,
+     "width": 600,
+     "height": 170,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Atmosphere: 14",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a65",
+     "x": 780,
+     "y": 635,
+     "width": 380,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       380,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 6,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t68",
+     "x": 850,
+     "y": 570,
+     "text": "Absorbed",
+     "fontSize": 42,
+     "strokeColor": "#74c0fc",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "s63",
+     "x": 1180,
+     "y": 830,
+     "width": 600,
+     "height": 170,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Surface: 51",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a66",
+     "x": 780,
+     "y": 680,
+     "width": 380,
+     "height": 235,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       380,
+       235
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 14,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "t69",
+     "x": 700,
+     "y": 880,
+     "text": "Absorbed",
+     "fontSize": 44,
+     "strokeColor": "#8ce99a",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 HEAT BUDGET",
+   "heading": "Where do the 35 units go from?",
+   "say": [
+    "Look closely at the thirty-five reflected units.",
+    "Clouds send back twenty-seven of them.",
+    "Scattering accounts for six.",
+    "Snow and ice reflect the remaining two.",
+    "This total of thirty-five is called the planetary albedo."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "s70",
+     "x": 120,
+     "y": 450,
+     "width": 340,
+     "height": 340,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "35 units",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "s71",
+     "x": 640,
+     "y": 270,
+     "width": 620,
+     "height": 170,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Clouds: 27",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i72",
+     "icon": "fluent-emoji-flat:cloud",
+     "x": 1330,
+     "y": 280,
+     "width": 150,
+     "height": 150,
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a77",
+     "x": 470,
+     "y": 540,
+     "width": 150,
+     "height": 180,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       150,
+       -180
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "s73",
+     "x": 640,
+     "y": 490,
+     "width": 620,
+     "height": 170,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Scattering: 6",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i74",
+     "icon": "fluent-emoji-flat:sun-behind-small-cloud",
+     "x": 1330,
+     "y": 500,
+     "width": 150,
+     "height": 150,
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "a78",
+     "x": 480,
+     "y": 610,
+     "width": 140,
+     "height": 30,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       140,
+       -30
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "s75",
+     "x": 640,
+     "y": 710,
+     "width": 620,
+     "height": 170,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Snow and ice: 2",
+      "fontSize": 50,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i76",
+     "icon": "fluent-emoji-flat:snow-capped-mountain",
+     "x": 1330,
+     "y": 720,
+     "width": 150,
+     "height": 150,
+     "step": 3
+    },
+    {
+     "type": "arrow",
+     "id": "a79",
+     "x": 470,
+     "y": 690,
+     "width": 150,
+     "height": 100,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       150,
+       100
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "t80",
+     "x": 520,
+     "y": 940,
+     "text": "27 + 6 + 2 = 35, planetary albedo",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 4
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 HEAT BUDGET",
+   "heading": "The heat balance",
+   "say": [
+    "In round terms, the Earth's albedo is about thirty to thirty-five percent.",
+    "That much sunlight goes back to space without heating the Earth.",
+    "The heat balance is written as thirty-five plus seventeen plus forty-eight.",
+    "Together they make one hundred, the same as what came in.",
+    "So the Earth neither warms nor cools."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "i81",
+     "icon": "fluent-emoji-flat:globe-showing-asia-australia",
+     "x": 150,
+     "y": 280,
+     "width": 240,
+     "height": 240,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t82",
+     "x": 460,
+     "y": 310,
+     "text": "Earth's albedo: about 30–35%",
+     "fontSize": 52,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t83",
+     "x": 460,
+     "y": 410,
+     "text": "Goes to space without heating Earth",
+     "fontSize": 42,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "s84",
+     "x": 130,
+     "y": 540,
+     "width": 330,
+     "height": 160,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "35",
+      "fontSize": 64,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t85",
+     "x": 510,
+     "y": 585,
+     "text": "+",
+     "fontSize": 72,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "s86",
+     "x": 600,
+     "y": 540,
+     "width": 330,
+     "height": 160,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "17",
+      "fontSize": 64,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t87",
+     "x": 980,
+     "y": 585,
+     "text": "+",
+     "fontSize": 72,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "s88",
+     "x": 1070,
+     "y": 540,
+     "width": 330,
+     "height": 160,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "48",
+      "fontSize": 64,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t89",
+     "x": 1455,
+     "y": 585,
+     "text": "=",
+     "fontSize": 72,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "s90",
+     "x": 1550,
+     "y": 540,
+     "width": 250,
+     "height": 160,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "100",
+      "fontSize": 64,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "l91",
+     "x": 960,
+     "y": 860,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -70,
+       120
+      ],
+      [
+       70,
+       120
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 4
+    },
+    {
+     "type": "line",
+     "id": "l92",
+     "x": 560,
+     "y": 860,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       800,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 6,
+     "step": 4
+    },
+    {
+     "type": "rectangle",
+     "id": "s93",
+     "x": 580,
+     "y": 760,
+     "width": 240,
+     "height": 90,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "In: 100",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "s94",
+     "x": 1100,
+     "y": 760,
+     "width": 240,
+     "height": 90,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Out: 100",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t95",
+     "x": 1420,
+     "y": 810,
+     "text": "No warming,",
+     "fontSize": 42,
+     "strokeColor": "#8ce99a",
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "t96",
+     "x": 1420,
+     "y": 880,
+     "text": "no cooling",
+     "fontSize": 42,
+     "strokeColor": "#8ce99a",
+     "step": 4
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 GREENHOUSE",
+   "heading": "The greenhouse effect",
+   "say": [
+    "The atmosphere lets short waves pass through easily.",
+    "But it is opaque to long waves.",
+    "Greenhouse gases send part of the long-wave heat back down."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "i97",
+     "icon": "fluent-emoji-flat:sun",
+     "x": 120,
+     "y": 260,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "s98",
+     "x": 120,
+     "y": 560,
+     "width": 1680,
+     "height": 130,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Atmosphere with greenhouse gases",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "s99",
+     "x": 120,
+     "y": 900,
+     "width": 1680,
+     "height": 100,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Earth",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a100",
+     "x": 360,
+     "y": 420,
+     "width": 260,
+     "height": 470,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       260,
+       470
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 7,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t101",
+     "x": 560,
+     "y": 360,
+     "text": "Short waves pass through",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "arrow",
+     "id": "a102",
+     "x": 1000,
+     "y": 890,
+     "width": 0,
+     "height": 180,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -180
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 7,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t103",
+     "x": 1030,
+     "y": 760,
+     "text": "Long waves blocked",
+     "fontSize": 44,
+     "strokeColor": "#ff8787",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a104",
+     "x": 1540,
+     "y": 710,
+     "width": 0,
+     "height": 180,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       180
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 7,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t105",
+     "x": 1450,
+     "y": 440,
+     "text": "Part sent back",
+     "fontSize": 44,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 GREENHOUSE",
+   "heading": "Without greenhouse gases",
+   "say": [
+    "Without the greenhouse effect, the Earth would be about minus eighteen degrees Celsius.",
+    "With it, the temperature is about plus fifteen degrees Celsius.",
+    "Without it, the gap between day and night extremes would also increase."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "s106",
+     "x": 250,
+     "y": 330,
+     "width": 110,
+     "height": 520,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "s107",
+     "x": 275,
+     "y": 670,
+     "width": 60,
+     "height": 160,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "s108",
+     "x": 230,
+     "y": 820,
+     "width": 150,
+     "height": 150,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t109",
+     "x": 430,
+     "y": 520,
+     "text": "−18°C",
+     "fontSize": 72,
+     "strokeColor": "#74c0fc",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t110",
+     "x": 430,
+     "y": 630,
+     "text": "Without it",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "s111",
+     "x": 900,
+     "y": 330,
+     "width": 110,
+     "height": 520,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "s112",
+     "x": 925,
+     "y": 460,
+     "width": 60,
+     "height": 370,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "s113",
+     "x": 880,
+     "y": 820,
+     "width": 150,
+     "height": 150,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t114",
+     "x": 1080,
+     "y": 520,
+     "text": "+15°C",
+     "fontSize": 72,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t115",
+     "x": 1080,
+     "y": 630,
+     "text": "With it",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "i116",
+     "icon": "fluent-emoji-flat:sun",
+     "x": 1520,
+     "y": 300,
+     "width": 200,
+     "height": 200,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "i117",
+     "icon": "fluent-emoji-flat:crescent-moon",
+     "x": 1520,
+     "y": 740,
+     "width": 200,
+     "height": 200,
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "a118",
+     "x": 1620,
+     "y": 520,
+     "width": 0,
+     "height": 200,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       200
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "a119",
+     "x": 1620,
+     "y": 720,
+     "width": 0,
+     "height": 200,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -200
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t120",
+     "x": 1100,
+     "y": 955,
+     "text": "Day–night extremes increase",
+     "fontSize": 36,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 GREENHOUSE",
+   "heading": "The greenhouse gases",
+   "say": [
+    "Water vapour is the most abundant greenhouse gas.",
+    "It also acts as a feedback.",
+    "Carbon dioxide has about sixty percent share of the effect.",
+    "Methane, also called marsh gas, has about twenty percent.",
+    "CFCs have about fifteen percent.",
+    "And nitrous oxide has about five percent."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "i121",
+     "icon": "fluent-emoji-flat:droplet",
+     "x": 130,
+     "y": 265,
+     "width": 150,
+     "height": 150,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t122",
+     "x": 320,
+     "y": 285,
+     "text": "Water vapour: most abundant greenhouse gas",
+     "fontSize": 44,
+     "strokeColor": "#74c0fc",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t123",
+     "x": 320,
+     "y": 355,
+     "text": "It also acts as a feedback",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "i124",
+     "icon": "fluent-emoji-flat:factory",
+     "x": 1600,
+     "y": 270,
+     "width": 180,
+     "height": 180,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t125",
+     "x": 130,
+     "y": 522,
+     "text": "CO₂",
+     "fontSize": 46,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "s126",
+     "x": 480,
+     "y": 500,
+     "width": 900,
+     "height": 90,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "t127",
+     "x": 1420,
+     "y": 522,
+     "text": "~60%",
+     "fontSize": 46,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t128",
+     "x": 130,
+     "y": 652,
+     "text": "Methane",
+     "fontSize": 46,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "s129",
+     "x": 480,
+     "y": 630,
+     "width": 300,
+     "height": 90,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "t130",
+     "x": 820,
+     "y": 652,
+     "text": "~20%",
+     "fontSize": 46,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    },
+    {
+     "type": "image",
+     "id": "i137",
+     "icon": "fluent-emoji-flat:cow",
+     "x": 1620,
+     "y": 610,
+     "width": 150,
+     "height": 150,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "t138",
+     "x": 990,
+     "y": 652,
+     "text": "Marsh gas",
+     "fontSize": 42,
+     "strokeColor": "#8ce99a",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "t131",
+     "x": 130,
+     "y": 782,
+     "text": "CFCs",
+     "fontSize": 46,
+     "strokeColor": "#f1f3f5",
+     "step": 4
+    },
+    {
+     "type": "rectangle",
+     "id": "s132",
+     "x": 480,
+     "y": 760,
+     "width": 225,
+     "height": 90,
+     "strokeColor": "#a5d8ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "t133",
+     "x": 745,
+     "y": 782,
+     "text": "~15%",
+     "fontSize": 46,
+     "strokeColor": "#ffd43b",
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "t134",
+     "x": 130,
+     "y": 912,
+     "text": "N₂O",
+     "fontSize": 46,
+     "strokeColor": "#f1f3f5",
+     "step": 5
+    },
+    {
+     "type": "rectangle",
+     "id": "s135",
+     "x": 480,
+     "y": 890,
+     "width": 75,
+     "height": 90,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 5,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "t136",
+     "x": 595,
+     "y": 912,
+     "text": "~5%",
+     "fontSize": 46,
+     "strokeColor": "#ffd43b",
+     "step": 5
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "BALANCE",
+   "subtitle": "Reflect, absorb, trap and balance",
+   "say": [
+    "Albedo decides how much sunlight a surface sends back.",
+    "The heat budget shows that what comes in is balanced by what goes out.",
+    "And the greenhouse effect keeps our planet warm enough, at about fifteen degrees Celsius."
+   ]
+  }
+ ]
+}
