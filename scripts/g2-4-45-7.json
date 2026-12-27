@@ -1,0 +1,1861 @@
+{
+ "id": "g2-4-45-7",
+ "topic": "Disaster Management Framework – Dm Act 2005, Ndma, Ndrf, Early Warning Systems",
+ "title": "Technology – GIS and Remote Sensing",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Disaster Management",
+   "title": "GIS AND REMOTE SENSING",
+   "subtitle": "Mapping hazards and guiding rescue",
+   "highlight": [],
+   "say": [
+    "A flood is spreading, and rescue teams must know where to go.",
+    "How can maps, satellites and computers help them?"
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 WHAT GIS DOES",
+   "heading": "What is GIS?",
+   "say": [
+    "GIS stands for Geographic Information System.",
+    "It is a tool of disaster management.",
+    "In disaster assessment, it collects spatial data on hazards and damage.",
+    "It also stores, analyses and presents that spatial data."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "e1",
+     "x": 140,
+     "y": 290,
+     "width": 420,
+     "height": 230,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "GIS",
+      "fontSize": 72,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e2",
+     "x": 640,
+     "y": 340,
+     "text": "Geographic Information System",
+     "fontSize": 56,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e3",
+     "x": 640,
+     "y": 450,
+     "text": "A tool of disaster management",
+     "fontSize": 44,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "e4",
+     "icon": "fluent-emoji-flat:world-map",
+     "x": 1600,
+     "y": 440,
+     "width": 190,
+     "height": 190,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "e5",
+     "x": 100,
+     "y": 680,
+     "width": 340,
+     "height": 180,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Collect",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e6",
+     "x": 150,
+     "y": 900,
+     "text": "Hazards and damage",
+     "fontSize": 30,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "e7",
+     "x": 560,
+     "y": 680,
+     "width": 340,
+     "height": 180,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Store",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e8",
+     "x": 1020,
+     "y": 680,
+     "width": 340,
+     "height": 180,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Analyse",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e9",
+     "x": 1480,
+     "y": 680,
+     "width": 340,
+     "height": 180,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Present",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e10",
+     "x": 445,
+     "y": 770,
+     "width": 110,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       110,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "e5"
+     },
+     "end": {
+      "id": "e7"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e11",
+     "x": 905,
+     "y": 770,
+     "width": 110,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       110,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "e7"
+     },
+     "end": {
+      "id": "e8"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e12",
+     "x": 1365,
+     "y": 770,
+     "width": 110,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       110,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "e8"
+     },
+     "end": {
+      "id": "e9"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e13",
+     "x": 790,
+     "y": 950,
+     "text": "All of it is spatial data",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 WHAT GIS DOES",
+   "heading": "Where the maps help",
+   "say": [
+    "GIS maps hazard zones and vulnerable people.",
+    "In floods, it analyses flood patterns and topography.",
+    "It can also monitor hazard-prone areas, track oil spills and manage waterlogging.",
+    "But it cannot give details of individual victims.",
+    "Nor can it completely resolve social issues."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "e14",
+     "x": 100,
+     "y": 290,
+     "width": 500,
+     "height": 340,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "e15",
+     "x": 180,
+     "y": 345,
+     "width": 340,
+     "height": 230,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "e16",
+     "icon": "fluent-emoji-flat:house",
+     "x": 215,
+     "y": 400,
+     "width": 120,
+     "height": 120,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "e17",
+     "icon": "fluent-emoji-flat:warning",
+     "x": 365,
+     "y": 400,
+     "width": 120,
+     "height": 120,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e18",
+     "x": 130,
+     "y": 650,
+     "text": "Hazard zones and people",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "e19",
+     "x": 690,
+     "y": 560,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       90,
+       -180
+      ],
+      [
+       190,
+       -20
+      ],
+      [
+       270,
+       -130
+      ],
+      [
+       370,
+       20
+      ],
+      [
+       490,
+       30
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "e20",
+     "x": 700,
+     "y": 610,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       60,
+       -15
+      ],
+      [
+       120,
+       0
+      ],
+      [
+       180,
+       -15
+      ],
+      [
+       240,
+       0
+      ],
+      [
+       300,
+       -15
+      ],
+      [
+       360,
+       0
+      ],
+      [
+       420,
+       -15
+      ],
+      [
+       480,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e21",
+     "x": 660,
+     "y": 650,
+     "text": "Flood patterns, topography",
+     "fontSize": 34,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "e22",
+     "icon": "fluent-emoji-flat:magnifying-glass-tilted-left",
+     "x": 1240,
+     "y": 290,
+     "width": 110,
+     "height": 110,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e23",
+     "x": 1380,
+     "y": 325,
+     "text": "Hazard-prone areas",
+     "fontSize": 38,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "e24",
+     "icon": "fluent-emoji-flat:oil-drum",
+     "x": 1240,
+     "y": 430,
+     "width": 110,
+     "height": 110,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e25",
+     "x": 1380,
+     "y": 465,
+     "text": "Oil spills",
+     "fontSize": 38,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "e26",
+     "icon": "fluent-emoji-flat:water-wave",
+     "x": 1240,
+     "y": 570,
+     "width": 110,
+     "height": 110,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e27",
+     "x": 1380,
+     "y": 605,
+     "text": "Waterlogging",
+     "fontSize": 38,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "e28",
+     "x": 100,
+     "y": 800,
+     "width": 800,
+     "height": 160,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#5a1f2a",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "No individual victim details",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e29",
+     "x": 1020,
+     "y": 800,
+     "width": 800,
+     "height": 160,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#5a1f2a",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Social issues not fully solved",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 WHAT GIS DOES",
+   "heading": "GIS works with GPS",
+   "say": [
+    "GIS joins hands with GPS to guide rescue teams.",
+    "Together they build emergency databases of people needing help.",
+    "Yet remote sensing and GIS cannot solve all natural disasters.",
+    "GIS-based decision tools allow what-if analysis.",
+    "We vary the parameters to generate alternative scenarios."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "e30",
+     "x": 100,
+     "y": 280,
+     "width": 240,
+     "height": 150,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "GIS",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "e31",
+     "x": 100,
+     "y": 500,
+     "width": 240,
+     "height": 150,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "GPS",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e32",
+     "x": 520,
+     "y": 390,
+     "width": 400,
+     "height": 150,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Rescue teams",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e33",
+     "x": 345,
+     "y": 370,
+     "width": 170,
+     "height": 65,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       170,
+       65
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 0,
+     "start": {
+      "id": "e30"
+     },
+     "end": {
+      "id": "e32"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e34",
+     "x": 345,
+     "y": 560,
+     "width": 170,
+     "height": 65,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       170,
+       -65
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 0,
+     "start": {
+      "id": "e31"
+     },
+     "end": {
+      "id": "e32"
+     }
+    },
+    {
+     "type": "image",
+     "id": "e35",
+     "icon": "fluent-emoji-flat:helicopter",
+     "x": 650,
+     "y": 260,
+     "width": 120,
+     "height": 120,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "e36",
+     "icon": "fluent-emoji-flat:card-file-box",
+     "x": 1140,
+     "y": 330,
+     "width": 170,
+     "height": 170,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "e37",
+     "x": 1360,
+     "y": 390,
+     "width": 460,
+     "height": 150,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Emergency database",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e38",
+     "x": 1390,
+     "y": 570,
+     "text": "People needing help",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "e39",
+     "x": 330,
+     "y": 660,
+     "width": 1260,
+     "height": 100,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#5a1f2a",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Cannot solve all natural disasters",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "diamond",
+     "id": "e40",
+     "x": 120,
+     "y": 808,
+     "width": 440,
+     "height": 205,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "label": {
+      "text": "What if?",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e41",
+     "x": 150,
+     "y": 766,
+     "text": "Decision tools",
+     "fontSize": 32,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "e42",
+     "x": 800,
+     "y": 850,
+     "width": 290,
+     "height": 120,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Scenario A",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e43",
+     "x": 1150,
+     "y": 850,
+     "width": 290,
+     "height": 120,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Scenario B",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e44",
+     "x": 1500,
+     "y": 850,
+     "width": 290,
+     "height": 120,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Scenario C",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e45",
+     "x": 800,
+     "y": 790,
+     "text": "Change the parameters, compare the results",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 4
+    },
+    {
+     "type": "arrow",
+     "id": "e46",
+     "x": 570,
+     "y": 910,
+     "width": 220,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       220,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 4,
+     "start": {
+      "id": "e40"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 MAPPING THE ZONES",
+   "heading": "Landslide Hazard Zonation",
+   "say": [
+    "Hill slopes can slide, so they must be mapped with care.",
+    "Landslide Hazard Zonation divides hill areas into homogeneous zones.",
+    "The zones are ranked by degree of susceptibility, hazard or risk.",
+    "Susceptibility mapping for landslides is linked with GSI and NLSM."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "e47",
+     "x": 80,
+     "y": 960,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       480,
+       -690
+      ],
+      [
+       960,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "e48",
+     "icon": "fluent-emoji-flat:warning",
+     "x": 760,
+     "y": 300,
+     "width": 150,
+     "height": 150,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "e49",
+     "x": 430,
+     "y": 480,
+     "width": 260,
+     "height": 90,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#7a2b35",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Zone 3",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e50",
+     "x": 335,
+     "y": 640,
+     "width": 450,
+     "height": 90,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Zone 2",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e51",
+     "x": 240,
+     "y": 800,
+     "width": 640,
+     "height": 90,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Zone 1",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e52",
+     "x": 1180,
+     "y": 290,
+     "text": "Ranked by degree of",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "e53",
+     "x": 1180,
+     "y": 370,
+     "width": 600,
+     "height": 110,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Susceptibility",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e54",
+     "x": 1180,
+     "y": 520,
+     "width": 600,
+     "height": 110,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Hazard",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e55",
+     "x": 1180,
+     "y": 670,
+     "width": 600,
+     "height": 110,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#7a2b35",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Risk",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e56",
+     "x": 1180,
+     "y": 850,
+     "text": "Susceptibility mapping:",
+     "fontSize": 38,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "e57",
+     "x": 1180,
+     "y": 915,
+     "text": "GSI NLSM",
+     "fontSize": 56,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 BEFORE AND AFTER",
+   "heading": "GIS across the disaster cycle",
+   "say": [
+    "GIS helps in every phase of a disaster.",
+    "For prevention and mitigation, it supports hazard zonation.",
+    "It also maps vulnerability and risk.",
+    "For preparedness, it plans evacuation routes and maps resources.",
+    "For response and recovery, it assesses damage in real time.",
+    "It also supports the goal of Build Back Better."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "e58",
+     "x": 80,
+     "y": 560,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       65,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 6,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "e59",
+     "x": 615,
+     "y": 560,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       110,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 6,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "e60",
+     "x": 1195,
+     "y": 560,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       110,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 6,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "e61",
+     "x": 1775,
+     "y": 560,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       65,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 6,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e62",
+     "x": 720,
+     "y": 265,
+     "text": "One map, three phases",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "e63",
+     "x": 150,
+     "y": 480,
+     "width": 460,
+     "height": 160,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "label": {
+      "text": "Prevention",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e64",
+     "x": 210,
+     "y": 370,
+     "text": "Mitigation too",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "e65",
+     "x": 140,
+     "y": 710,
+     "width": 480,
+     "height": 100,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Hazard zonation",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e66",
+     "x": 140,
+     "y": 850,
+     "width": 480,
+     "height": 100,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Vulnerability, risk",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "e67",
+     "x": 730,
+     "y": 480,
+     "width": 460,
+     "height": 160,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "label": {
+      "text": "Preparedness",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "e68",
+     "icon": "fluent-emoji-flat:compass",
+     "x": 895,
+     "y": 330,
+     "width": 130,
+     "height": 130,
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "e69",
+     "x": 720,
+     "y": 710,
+     "width": 480,
+     "height": 100,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Evacuation routes",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e70",
+     "x": 720,
+     "y": 850,
+     "width": 480,
+     "height": 100,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Resource mapping",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "e71",
+     "x": 1310,
+     "y": 480,
+     "width": 460,
+     "height": 160,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "label": {
+      "text": "Response",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e72",
+     "x": 1420,
+     "y": 370,
+     "text": "Recovery too",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 4
+    },
+    {
+     "type": "rectangle",
+     "id": "e73",
+     "x": 1300,
+     "y": 710,
+     "width": 480,
+     "height": 100,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Real-time damage",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e74",
+     "x": 1300,
+     "y": 850,
+     "width": 480,
+     "height": 100,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 5,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Build Back Better",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 HAZARDS AND TOOLS",
+   "heading": "Cyclones, landslides and tsunamis",
+   "say": [
+    "Each hazard has its own use of GIS.",
+    "For cyclones, GIS helps in track monitoring.",
+    "It also helps in storm surge modelling.",
+    "For landslides, it helps in susceptibility mapping.",
+    "For tsunamis, INCOIS does inundation modelling."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "e75",
+     "x": 100,
+     "y": 280,
+     "width": 480,
+     "height": 110,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Cyclone",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e76",
+     "x": 720,
+     "y": 280,
+     "width": 480,
+     "height": 110,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Landslide",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e77",
+     "x": 1340,
+     "y": 280,
+     "width": 480,
+     "height": 110,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Tsunami",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "e78",
+     "icon": "fluent-emoji-flat:cyclone",
+     "x": 120,
+     "y": 440,
+     "width": 170,
+     "height": 170,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "e79",
+     "x": 300,
+     "y": 540,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       80,
+       -40
+      ],
+      [
+       160,
+       -20
+      ],
+      [
+       260,
+       -90
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e80",
+     "x": 170,
+     "y": 650,
+     "text": "Track monitoring",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "e81",
+     "x": 110,
+     "y": 850,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       80,
+       -40
+      ],
+      [
+       160,
+       0
+      ],
+      [
+       240,
+       -50
+      ],
+      [
+       320,
+       -10
+      ],
+      [
+       400,
+       -80
+      ],
+      [
+       470,
+       -60
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 5,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e82",
+     "x": 150,
+     "y": 900,
+     "text": "Storm surge model",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "e83",
+     "icon": "fluent-emoji-flat:mountain",
+     "x": 850,
+     "y": 480,
+     "width": 220,
+     "height": 220,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "e84",
+     "x": 750,
+     "y": 760,
+     "text": "Susceptibility maps",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "image",
+     "id": "e85",
+     "icon": "fluent-emoji-flat:water-wave",
+     "x": 1360,
+     "y": 460,
+     "width": 190,
+     "height": 190,
+     "step": 4
+    },
+    {
+     "type": "line",
+     "id": "e86",
+     "x": 1580,
+     "y": 640,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       20,
+       -70
+      ],
+      [
+       120,
+       -100
+      ],
+      [
+       230,
+       -100
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 5,
+     "step": 4
+    },
+    {
+     "type": "image",
+     "id": "e87",
+     "icon": "fluent-emoji-flat:houses",
+     "x": 1670,
+     "y": 420,
+     "width": 110,
+     "height": 110,
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "e88",
+     "x": 1310,
+     "y": 760,
+     "text": "Inundation modelling",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "e89",
+     "x": 1480,
+     "y": 830,
+     "text": "by INCOIS",
+     "fontSize": 40,
+     "strokeColor": "#ffd43b",
+     "step": 4
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 HAZARDS AND TOOLS",
+   "heading": "Tools for satellite-based mapping",
+   "say": [
+    "INSAT three D and three D R satellites track cyclones.",
+    "NDEM, from ISRO, is a GIS repository, or store of data.",
+    "Google Earth Engine supports rapid flood mapping.",
+    "It draws on large archives of satellite images."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "e90",
+     "icon": "fluent-emoji-flat:satellite",
+     "x": 200,
+     "y": 290,
+     "width": 230,
+     "height": 230,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "e91",
+     "x": 100,
+     "y": 640,
+     "width": 500,
+     "height": 140,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "INSAT-3D / 3DR",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "e92",
+     "icon": "fluent-emoji-flat:cyclone",
+     "x": 260,
+     "y": 830,
+     "width": 160,
+     "height": 160,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "e93",
+     "icon": "fluent-emoji-flat:card-file-box",
+     "x": 845,
+     "y": 320,
+     "width": 230,
+     "height": 230,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "e94",
+     "x": 710,
+     "y": 640,
+     "width": 500,
+     "height": 140,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "NDEM (ISRO)",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e95",
+     "x": 830,
+     "y": 820,
+     "text": "GIS repository",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "e96",
+     "icon": "fluent-emoji-flat:globe-showing-asia-australia",
+     "x": 1455,
+     "y": 290,
+     "width": 230,
+     "height": 230,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "e97",
+     "x": 1290,
+     "y": 640,
+     "width": 550,
+     "height": 140,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Google Earth Engine",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e98",
+     "x": 1330,
+     "y": 820,
+     "text": "Rapid flood maps",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "e99",
+     "x": 1320,
+     "y": 900,
+     "width": 500,
+     "height": 100,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Satellite archives",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e100",
+     "x": 1780,
+     "y": 895,
+     "width": 0,
+     "height": 110,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -110
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "e99"
+     },
+     "end": {
+      "id": "e97"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "MAP AND ACT",
+   "subtitle": "Prevent, prepare, respond, recover",
+   "say": [
+    "GIS turns spatial data into maps that guide action.",
+    "It helps before and after a disaster strikes.",
+    "But remember its limits, because it cannot solve everything."
+   ]
+  }
+ ]
+}
