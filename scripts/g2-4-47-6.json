@@ -1,0 +1,2055 @@
+{
+ "id": "g2-4-47-6",
+ "topic": "Continental Resources – Land, Forest, Water, Mineral and Energy Resources; Conservation",
+ "title": "Water Resources – Availability, Groundwater and Irrigation",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Indian Geography",
+   "title": "INDIA'S WATER",
+   "subtitle": "Availability, groundwater and irrigation",
+   "highlight": [],
+   "say": [
+    "India is home to over eighteen percent of the world's people.",
+    "Yet it has only four percent of the world's renewable water."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 AVAILABILITY",
+   "say": [
+    "India receives about three thousand eight hundred and eighty billion cubic metres of rainfall water a year.",
+    "The largest user of water is agriculture, mainly for irrigation."
+   ],
+   "heading": "Rain in, farms out",
+   "elements": [
+    {
+     "type": "image",
+     "id": "cl",
+     "icon": "fluent-emoji-flat:cloud-with-rain",
+     "x": 240,
+     "y": 290,
+     "width": 260,
+     "height": 260,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "r1",
+     "x": 280,
+     "y": 580,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -30,
+       90
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "r2",
+     "x": 370,
+     "y": 580,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -30,
+       90
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "r3",
+     "x": 460,
+     "y": 580,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -30,
+       90
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "rain",
+     "x": 160,
+     "y": 720,
+     "width": 520,
+     "height": 230,
+     "step": 0,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "label": {
+      "text": "3,880 bcm a year",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "rl",
+     "x": 270,
+     "y": 965,
+     "text": "rainfall water",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "agri",
+     "x": 1120,
+     "y": 480,
+     "width": 620,
+     "height": 260,
+     "step": 1,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Agriculture",
+      "fontSize": 60,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 700,
+     "y": 800,
+     "width": 400,
+     "height": 170,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       400,
+       -170
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "rain"
+     },
+     "end": {
+      "id": "agri"
+     }
+    },
+    {
+     "type": "image",
+     "id": "rice",
+     "icon": "fluent-emoji-flat:sheaf-of-rice",
+     "x": 1330,
+     "y": 755,
+     "width": 200,
+     "height": 200,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "il",
+     "x": 1230,
+     "y": 380,
+     "text": "Largest water user",
+     "fontSize": 48,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "il2",
+     "x": 1300,
+     "y": 970,
+     "text": "irrigation",
+     "fontSize": 34,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 AVAILABILITY",
+   "say": [
+    "At Independence, each person had over five thousand cubic metres of water.",
+    "By twenty twenty six, this fell to about fourteen hundred cubic metres."
+   ],
+   "heading": "Water for each person",
+   "elements": [
+    {
+     "type": "line",
+     "id": "base",
+     "x": 200,
+     "y": 900,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1500,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "b1",
+     "x": 380,
+     "y": 360,
+     "width": 300,
+     "height": 540,
+     "step": 0,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "v1",
+     "x": 350,
+     "y": 285,
+     "text": "over 5,000 m³",
+     "fontSize": 52,
+     "strokeColor": "#74c0fc",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "l1",
+     "x": 390,
+     "y": 935,
+     "text": "Independence",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "b2",
+     "x": 1200,
+     "y": 749,
+     "width": 300,
+     "height": 151,
+     "step": 1,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "v2",
+     "x": 1155,
+     "y": 670,
+     "text": "about 1,400 m³",
+     "fontSize": 52,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "l2",
+     "x": 1300,
+     "y": 935,
+     "text": "2026",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 760,
+     "y": 420,
+     "width": 380,
+     "height": 280,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       380,
+       280
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "h",
+     "icon": "fluent-emoji-flat:hourglass-not-done",
+     "x": 1550,
+     "y": 340,
+     "width": 200,
+     "height": 200,
+     "step": 1
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 AVAILABILITY",
+   "say": [
+    "India holds four percent of the world's renewable water.",
+    "It has two point four percent of the world's land.",
+    "But it supports over eighteen percent of the world's people."
+   ],
+   "heading": "India's share of the world",
+   "elements": [
+    {
+     "type": "text",
+     "id": "wn",
+     "x": 140,
+     "y": 365,
+     "text": "Renewable water",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "w",
+     "x": 620,
+     "y": 330,
+     "width": 200,
+     "height": 120,
+     "step": 0,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "wp",
+     "x": 840,
+     "y": 362,
+     "text": "4%",
+     "fontSize": 50,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "ax",
+     "x": 610,
+     "y": 300,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       610
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "d",
+     "icon": "fluent-emoji-flat:droplet",
+     "x": 1500,
+     "y": 300,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "ln",
+     "x": 140,
+     "y": 575,
+     "text": "Land",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "l",
+     "x": 620,
+     "y": 540,
+     "width": 120,
+     "height": 120,
+     "step": 1,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "lp",
+     "x": 760,
+     "y": 572,
+     "text": "2.4%",
+     "fontSize": 50,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "g",
+     "icon": "fluent-emoji-flat:deciduous-tree",
+     "x": 1500,
+     "y": 520,
+     "width": 180,
+     "height": 180,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "pn",
+     "x": 140,
+     "y": 785,
+     "text": "People",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "p",
+     "x": 620,
+     "y": 750,
+     "width": 900,
+     "height": 120,
+     "step": 2,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "pp",
+     "x": 1540,
+     "y": 782,
+     "text": "over 18%",
+     "fontSize": 50,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 GROUNDWATER",
+   "say": [
+    "India is the world's largest user of groundwater.",
+    "It draws about a quarter of all the groundwater extracted in the world."
+   ],
+   "heading": "World's largest groundwater user",
+   "elements": [
+    {
+     "type": "line",
+     "id": "gr",
+     "x": 140,
+     "y": 520,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       300,
+       -20
+      ],
+      [
+       600,
+       10
+      ],
+      [
+       1000,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "aq",
+     "x": 140,
+     "y": 720,
+     "width": 1000,
+     "height": 240,
+     "step": 0,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Groundwater",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "pump",
+     "x": 560,
+     "y": 340,
+     "width": 160,
+     "height": 120,
+     "step": 0,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Pump",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "pipe",
+     "x": 640,
+     "y": 460,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       260
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 8,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "b",
+     "icon": "fluent-emoji-flat:bucket",
+     "x": 800,
+     "y": 330,
+     "width": 150,
+     "height": 150,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t",
+     "x": 170,
+     "y": 285,
+     "text": "India: No. 1 user",
+     "fontSize": 52,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "pie",
+     "x": 1300,
+     "y": 430,
+     "width": 440,
+     "height": 440,
+     "step": 1,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1
+    },
+    {
+     "type": "line",
+     "id": "s1",
+     "x": 1520,
+     "y": 650,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -220
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 5,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "s2",
+     "x": 1520,
+     "y": 650,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       220,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 5,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "q",
+     "x": 1555,
+     "y": 340,
+     "text": "about 1/4",
+     "fontSize": 52,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "wl",
+     "x": 1330,
+     "y": 910,
+     "text": "of world extraction",
+     "fontSize": 38,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 GROUNDWATER",
+   "say": [
+    "Among the peninsular basins, the Godavari has the highest groundwater potential.",
+    "The Cauvery has the highest utilisation of groundwater, at fifty five percent."
+   ],
+   "heading": "Two peninsular basins",
+   "elements": [
+    {
+     "type": "line",
+     "id": "god",
+     "x": 140,
+     "y": 450,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       180,
+       60
+      ],
+      [
+       380,
+       10
+      ],
+      [
+       560,
+       90
+      ],
+      [
+       760,
+       70
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 8,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "gn",
+     "x": 240,
+     "y": 340,
+     "text": "Godavari",
+     "fontSize": 64,
+     "strokeColor": "#74c0fc",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "gp",
+     "x": 200,
+     "y": 640,
+     "width": 620,
+     "height": 200,
+     "step": 0,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Highest potential",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "d",
+     "icon": "fluent-emoji-flat:water-wave",
+     "x": 420,
+     "y": 860,
+     "width": 150,
+     "height": 150,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "mid",
+     "x": 960,
+     "y": 300,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       700
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 2,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "cau",
+     "x": 1100,
+     "y": 450,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       160,
+       -50
+      ],
+      [
+       340,
+       40
+      ],
+      [
+       500,
+       -10
+      ],
+      [
+       680,
+       50
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 8,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "cn",
+     "x": 1310,
+     "y": 300,
+     "text": "Cauvery",
+     "fontSize": 64,
+     "strokeColor": "#8ce99a",
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "cu",
+     "x": 1210,
+     "y": 580,
+     "width": 440,
+     "height": 300,
+     "step": 1,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "label": {
+      "text": "55%",
+      "fontSize": 72,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "cl",
+     "x": 1220,
+     "y": 920,
+     "text": "Highest utilisation",
+     "fontSize": 44,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 GROUNDWATER",
+   "say": [
+    "Groundwater gets depleted by excessive pumping.",
+    "Loss of forests and concrete cover also cause depletion.",
+    "Planting forests, called afforestation, helps to recharge it."
+   ],
+   "heading": "Why groundwater runs down",
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "c1",
+     "x": 120,
+     "y": 320,
+     "width": 480,
+     "height": 140,
+     "step": 0,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Excessive pumping",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "gw",
+     "x": 820,
+     "y": 500,
+     "width": 420,
+     "height": 260,
+     "step": 0,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "label": {
+      "text": "Water falls",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 620,
+     "y": 390,
+     "width": 240,
+     "height": 140,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       240,
+       140
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 0,
+     "start": {
+      "id": "c1"
+     },
+     "end": {
+      "id": "gw"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "c2",
+     "x": 120,
+     "y": 560,
+     "width": 480,
+     "height": 140,
+     "step": 1,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Loss of forests",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "c3",
+     "x": 120,
+     "y": 800,
+     "width": 480,
+     "height": 140,
+     "step": 1,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Concrete cover",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 620,
+     "y": 630,
+     "width": 180,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       180,
+       0
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "c2"
+     },
+     "end": {
+      "id": "gw"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a3",
+     "x": 620,
+     "y": 870,
+     "width": 240,
+     "height": 140,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       240,
+       -140
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "c3"
+     },
+     "end": {
+      "id": "gw"
+     }
+    },
+    {
+     "type": "image",
+     "id": "br",
+     "icon": "fluent-emoji-flat:brick",
+     "x": 620,
+     "y": 880,
+     "width": 120,
+     "height": 120,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "af",
+     "x": 1440,
+     "y": 540,
+     "width": 380,
+     "height": 180,
+     "step": 2,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Afforestation",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a4",
+     "x": 1420,
+     "y": 630,
+     "width": 160,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -160,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "af"
+     },
+     "end": {
+      "id": "gw"
+     }
+    },
+    {
+     "type": "text",
+     "id": "rc",
+     "x": 1260,
+     "y": 800,
+     "text": "recharges it",
+     "fontSize": 44,
+     "strokeColor": "#8ce99a",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "t1",
+     "icon": "fluent-emoji-flat:deciduous-tree",
+     "x": 1450,
+     "y": 300,
+     "width": 200,
+     "height": 200,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "t2",
+     "icon": "fluent-emoji-flat:evergreen-tree",
+     "x": 1630,
+     "y": 320,
+     "width": 180,
+     "height": 180,
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 GROUNDWATER",
+   "say": [
+    "Over exploitation of groundwater is worst in Punjab and Haryana.",
+    "Rajasthan and Delhi are also among the worst affected."
+   ],
+   "heading": "Worst over-exploitation",
+   "elements": [
+    {
+     "type": "line",
+     "id": "gr",
+     "x": 100,
+     "y": 760,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1720,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "p",
+     "x": 200,
+     "y": 340,
+     "width": 620,
+     "height": 200,
+     "step": 0,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Punjab",
+      "fontSize": 60,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "h",
+     "x": 1100,
+     "y": 340,
+     "width": 620,
+     "height": 200,
+     "step": 0,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Haryana",
+      "fontSize": 60,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "w",
+     "x": 690,
+     "y": 620,
+     "text": "Worst over-exploited",
+     "fontSize": 48,
+     "strokeColor": "#ff8787",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "dr",
+     "icon": "fluent-emoji-flat:droplet",
+     "x": 300,
+     "y": 590,
+     "width": 150,
+     "height": 150,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "r",
+     "x": 200,
+     "y": 790,
+     "width": 620,
+     "height": 200,
+     "step": 1,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Rajasthan",
+      "fontSize": 60,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "d",
+     "x": 1100,
+     "y": 790,
+     "width": 620,
+     "height": 200,
+     "step": 1,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Delhi",
+      "fontSize": 60,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "dr2",
+     "icon": "fluent-emoji-flat:droplet",
+     "x": 1500,
+     "y": 590,
+     "width": 150,
+     "height": 150,
+     "step": 1
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 IRRIGATION",
+   "say": [
+    "Tubewells and wells irrigate the largest area.",
+    "Uttar Pradesh has the largest area irrigated this way."
+   ],
+   "heading": "Tubewells and wells",
+   "elements": [
+    {
+     "type": "line",
+     "id": "gr",
+     "x": 100,
+     "y": 600,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1000,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "aq",
+     "x": 100,
+     "y": 830,
+     "width": 1000,
+     "height": 150,
+     "step": 0,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Groundwater",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "pm",
+     "x": 260,
+     "y": 440,
+     "width": 180,
+     "height": 160,
+     "step": 0,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Pump",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "pi",
+     "x": 350,
+     "y": 600,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       230
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 8,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "ch",
+     "x": 440,
+     "y": 520,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       240,
+       0
+      ],
+      [
+       240,
+       70
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 6,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "r1",
+     "icon": "fluent-emoji-flat:sheaf-of-rice",
+     "x": 640,
+     "y": 420,
+     "width": 170,
+     "height": 170,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "r2",
+     "icon": "fluent-emoji-flat:sheaf-of-rice",
+     "x": 830,
+     "y": 420,
+     "width": 170,
+     "height": 170,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t",
+     "x": 140,
+     "y": 300,
+     "text": "Largest irrigated area",
+     "fontSize": 52,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "up",
+     "x": 1220,
+     "y": 480,
+     "width": 580,
+     "height": 300,
+     "step": 1,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Uttar Pradesh",
+      "fontSize": 60,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "u2",
+     "x": 1420,
+     "y": 815,
+     "text": "first",
+     "fontSize": 56,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 IRRIGATION",
+   "say": [
+    "Tank irrigation is found in Peninsular India.",
+    "Andhra Pradesh is first, with twenty eight to twenty nine percent.",
+    "Tamil Nadu has over twenty three percent, and calls its tanks eris.",
+    "Tamil Nadu is followed by Odisha, West Bengal and Karnataka."
+   ],
+   "heading": "Tank irrigation",
+   "elements": [
+    {
+     "type": "line",
+     "id": "bank",
+     "x": 120,
+     "y": 360,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       140,
+       220
+      ],
+      [
+       560,
+       220
+      ],
+      [
+       700,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 6,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "wat",
+     "x": 265,
+     "y": 440,
+     "width": 400,
+     "height": 130,
+     "step": 0,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Tank",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "pi",
+     "x": 230,
+     "y": 290,
+     "text": "Peninsular India",
+     "fontSize": 48,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "ap",
+     "x": 960,
+     "y": 300,
+     "width": 850,
+     "height": 160,
+     "step": 1,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "1. Andhra Pradesh: 28-29%",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "tn",
+     "x": 960,
+     "y": 510,
+     "width": 850,
+     "height": 160,
+     "step": 2,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "2. Tamil Nadu: over 23%",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "er",
+     "x": 290,
+     "y": 650,
+     "width": 360,
+     "height": 130,
+     "step": 2,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "label": {
+      "text": "tanks = eris",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "nx",
+     "x": 120,
+     "y": 840,
+     "text": "Then:",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "od",
+     "x": 330,
+     "y": 820,
+     "width": 400,
+     "height": 150,
+     "step": 3,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Odisha",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "wb",
+     "x": 830,
+     "y": 820,
+     "width": 460,
+     "height": 150,
+     "step": 3,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "West Bengal",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "ka",
+     "x": 1390,
+     "y": 820,
+     "width": 420,
+     "height": 150,
+     "step": 3,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Karnataka",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 INSTITUTIONS",
+   "say": [
+    "The C W C looks after surface water and flood control.",
+    "The C G W B looks after groundwater.",
+    "The N W D A works on interlinking of rivers."
+   ],
+   "heading": "Who looks after water",
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "a",
+     "x": 200,
+     "y": 300,
+     "width": 420,
+     "height": 170,
+     "step": 0,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "CWC",
+      "fontSize": 60,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "ar",
+     "x": 960,
+     "y": 300,
+     "width": 840,
+     "height": 170,
+     "step": 0,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Surface water, flood control",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "aa",
+     "x": 640,
+     "y": 385,
+     "width": 300,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       300,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 0,
+     "start": {
+      "id": "a"
+     },
+     "end": {
+      "id": "ar"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b",
+     "x": 200,
+     "y": 540,
+     "width": 420,
+     "height": 170,
+     "step": 1,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "CGWB",
+      "fontSize": 60,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "br",
+     "x": 960,
+     "y": 540,
+     "width": 840,
+     "height": 170,
+     "step": 1,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Groundwater",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "ba",
+     "x": 640,
+     "y": 625,
+     "width": 300,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       300,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "b"
+     },
+     "end": {
+      "id": "br"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "c",
+     "x": 200,
+     "y": 780,
+     "width": 420,
+     "height": 170,
+     "step": 2,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "NWDA",
+      "fontSize": 60,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "cr",
+     "x": 960,
+     "y": 780,
+     "width": 840,
+     "height": 170,
+     "step": 2,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Interlinking of rivers",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "ca",
+     "x": 640,
+     "y": 865,
+     "width": 300,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       300,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "c"
+     },
+     "end": {
+      "id": "cr"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 INSTITUTIONS",
+   "say": [
+    "The U N sets a minimum water need for each person.",
+    "It is fifty litres a day.",
+    "This covers drinking, washing, cooking and hygiene."
+   ],
+   "heading": "Minimum water per person",
+   "elements": [
+    {
+     "type": "image",
+     "id": "tap",
+     "icon": "fluent-emoji-flat:potable-water",
+     "x": 180,
+     "y": 330,
+     "width": 240,
+     "height": 240,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "un",
+     "x": 130,
+     "y": 620,
+     "text": "UN minimum",
+     "fontSize": 56,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "l",
+     "x": 700,
+     "y": 360,
+     "width": 520,
+     "height": 420,
+     "step": 1,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "label": {
+      "text": "50 litres",
+      "fontSize": 72,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "pd",
+     "x": 760,
+     "y": 830,
+     "text": "per person per day",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "d",
+     "x": 1400,
+     "y": 300,
+     "width": 400,
+     "height": 130,
+     "step": 2,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Drinking",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "w",
+     "x": 1400,
+     "y": 480,
+     "width": 400,
+     "height": 130,
+     "step": 2,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Washing",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "c",
+     "x": 1400,
+     "y": 660,
+     "width": 400,
+     "height": 130,
+     "step": 2,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Cooking",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "h",
+     "x": 1400,
+     "y": 840,
+     "width": 400,
+     "height": 130,
+     "step": 2,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Hygiene",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "EVERY DROP",
+   "subtitle": "Use less, recharge more",
+   "say": [
+    "Rain is plentiful, but each person's share has shrunk sharply.",
+    "Groundwater is being pumped hard, and forests help to refill it.",
+    "So every drop deserves care."
+   ]
+  }
+ ]
+}
