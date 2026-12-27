@@ -1,0 +1,485 @@
+{
+ "id": "g2-4-88-8",
+ "topic": "India - Scheduled Tribe Population: Distribution, Major Tribes and Tribal Regions",
+ "title": "No Notified SC Population and Concentration",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Indian Society",
+   "title": "NO NOTIFIED SCs",
+   "subtitle": "Where the 2011 list is empty",
+   "highlight": [],
+   "say": [
+    "In some parts of India, no Scheduled Caste is notified at all.",
+    "Can you name those states and Union Territories?"
+   ]
+  },
+  {
+   "kind": "map",
+   "chapter": "01 NONE NOTIFIED",
+   "heading": "No notified SC population, 2011",
+   "view": "india",
+   "pins": [
+    {
+     "place": "Itanagar, Papum Pare",
+     "label": "Arunachal Pradesh",
+     "sub": "ARUNACHAL PRADESH",
+     "detail": "State with no notified SCs",
+     "at": 1
+    },
+    {
+     "place": "Kohima, Kohima",
+     "label": "Nagaland",
+     "sub": "NAGALAND",
+     "detail": "State with no notified SCs",
+     "at": 2
+    },
+    {
+     "place": "Port Blair",
+     "label": "Andaman and Nicobar",
+     "sub": "ANDAMAN AND NICOBAR",
+     "detail": "Union Territory with no notified SCs",
+     "at": 3
+    },
+    {
+     "place": "Kavaratti, Lakshadweep",
+     "label": "Lakshadweep",
+     "sub": "LAKSHADWEEP",
+     "detail": "Union Territory with no notified SCs",
+     "at": 4
+    }
+   ],
+   "say": [
+    "Census 2011 shows two states and two Union Territories with no notified Scheduled Caste population.",
+    "The first is Arunachal Pradesh, in the far north east.",
+    "The second is Nagaland.",
+    "Then come the Andaman and Nicobar Islands.",
+    "The last is Lakshadweep."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 NONE NOTIFIED",
+   "heading": "Sort them into two pairs",
+   "say": [
+    "So the list has four names.",
+    "Two are north eastern states, Arunachal Pradesh and Nagaland.",
+    "Two are island Union Territories, Andaman and Nicobar, and Lakshadweep."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "x": 645,
+     "y": 280,
+     "text": "Four names to remember",
+     "fontSize": 52,
+     "strokeColor": "#a5d8ff",
+     "step": 0,
+     "id": "e1"
+    },
+    {
+     "type": "text",
+     "x": 314,
+     "y": 390,
+     "text": "North East states",
+     "fontSize": 44,
+     "strokeColor": "#8ce99a",
+     "step": 1,
+     "id": "e2"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:mountain",
+     "x": 420,
+     "y": 460,
+     "width": 200,
+     "height": 200,
+     "step": 1,
+     "id": "e3"
+    },
+    {
+     "type": "rectangle",
+     "x": 120,
+     "y": 690,
+     "width": 380,
+     "height": 200,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Arunachal\nPradesh",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e4"
+    },
+    {
+     "type": "rectangle",
+     "x": 540,
+     "y": 690,
+     "width": 380,
+     "height": 200,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Nagaland",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e5"
+    },
+    {
+     "type": "text",
+     "x": 1299,
+     "y": 390,
+     "text": "Island UTs",
+     "fontSize": 44,
+     "strokeColor": "#74c0fc",
+     "step": 2,
+     "id": "e6"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:desert-island",
+     "x": 1320,
+     "y": 460,
+     "width": 200,
+     "height": 200,
+     "step": 2,
+     "id": "e7"
+    },
+    {
+     "type": "rectangle",
+     "x": 1010,
+     "y": 690,
+     "width": 380,
+     "height": 200,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Andaman and\nNicobar",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e8"
+    },
+    {
+     "type": "rectangle",
+     "x": 1430,
+     "y": 690,
+     "width": 380,
+     "height": 200,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Lakshadweep",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e9"
+    },
+    {
+     "type": "line",
+     "x": 965,
+     "y": 390,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       550
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 2,
+     "id": "e10"
+    }
+   ]
+  },
+  {
+   "kind": "map",
+   "chapter": "02 SCs PRESENT",
+   "heading": "Notified SCs are present here",
+   "view": "india",
+   "pins": [
+    {
+     "place": "Imphal, Imphal West",
+     "label": "Manipur",
+     "sub": "MANIPUR",
+     "detail": "Notified SCs present",
+     "at": 1
+    },
+    {
+     "place": "Gangtok, East Sikkim",
+     "label": "Sikkim",
+     "sub": "SIKKIM",
+     "detail": "Notified SCs present",
+     "at": 2
+    },
+    {
+     "place": "Agartala, West Tripura",
+     "label": "Tripura",
+     "sub": "TRIPURA",
+     "detail": "Notified SCs present",
+     "at": 3
+    }
+   ],
+   "say": [
+    "Do not assume every north eastern state is on that list.",
+    "Manipur has notified Scheduled Castes.",
+    "So does Sikkim.",
+    "Tripura does too."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 SCs PRESENT",
+   "heading": "The north eastern trap",
+   "say": [
+    "Here is the trap in one picture.",
+    "Arunachal Pradesh and Nagaland have no notified Scheduled Castes.",
+    "Manipur, Sikkim and Tripura do have them."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "x": 960,
+     "y": 300,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       680
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 0,
+     "id": "e1"
+    },
+    {
+     "type": "line",
+     "x": 300,
+     "y": 300,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1320,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 0,
+     "id": "e2"
+    },
+    {
+     "type": "text",
+     "x": 223,
+     "y": 950,
+     "text": "North East: check each state",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 0,
+     "id": "e3"
+    },
+    {
+     "type": "text",
+     "x": 328,
+     "y": 340,
+     "text": "NOT notified",
+     "fontSize": 52,
+     "strokeColor": "#ff8787",
+     "step": 1,
+     "id": "e4"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:cross-mark",
+     "x": 430,
+     "y": 420,
+     "width": 140,
+     "height": 140,
+     "step": 1,
+     "id": "e5"
+    },
+    {
+     "type": "rectangle",
+     "x": 180,
+     "y": 600,
+     "width": 640,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Arunachal Pradesh",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e6"
+    },
+    {
+     "type": "rectangle",
+     "x": 180,
+     "y": 780,
+     "width": 640,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Nagaland",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e7"
+    },
+    {
+     "type": "text",
+     "x": 1306,
+     "y": 340,
+     "text": "Notified",
+     "fontSize": 52,
+     "strokeColor": "#8ce99a",
+     "step": 2,
+     "id": "e8"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:check-mark-button",
+     "x": 1350,
+     "y": 420,
+     "width": 140,
+     "height": 140,
+     "step": 2,
+     "id": "e9"
+    },
+    {
+     "type": "rectangle",
+     "x": 1100,
+     "y": 580,
+     "width": 640,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Manipur",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e10"
+    },
+    {
+     "type": "rectangle",
+     "x": 1100,
+     "y": 720,
+     "width": 640,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Sikkim",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e11"
+    },
+    {
+     "type": "rectangle",
+     "x": 1100,
+     "y": 860,
+     "width": 640,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Tripura",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e12"
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "FOUR WITHOUT",
+   "subtitle": "Two states and two island UTs",
+   "say": [
+    "Arunachal, Nagaland, Andaman and Nicobar, and Lakshadweep.",
+    "Keep Manipur, Sikkim and Tripura on the other side.",
+    "Those three do have notified Scheduled Castes."
+   ]
+  }
+ ]
+}
