@@ -1,0 +1,1700 @@
+{
+ "id": "g2-2-73-5",
+ "topic": "Reservation – Constitutional Basis, Indra Sawhney, Creamy Layer, Ews, Promotion",
+ "title": "Creamy Layer and EWS Reservation",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Indian Constitution",
+   "title": "CREAMY LAYER AND EWS",
+   "subtitle": "Who is left out, and who gets ten percent",
+   "highlight": [],
+   "say": [
+    "Two children may both belong to a backward class, yet only one may get the quota.",
+    "The idea that separates them is called the creamy layer."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 CREAMY LAYER",
+   "heading": "Cream floats to the top",
+   "say": [
+    "Think of a glass of milk, where the cream settles on top.",
+    "In the same way, the better off among Other Backward Classes form a creamy layer.",
+    "This creamy layer is excluded from reservation.",
+    "But remember, not all children from these classes are excluded."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "milk",
+     "icon": "fluent-emoji-flat:glass-of-milk",
+     "x": 130,
+     "y": 300,
+     "width": 220,
+     "height": 220,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "cup",
+     "x": 520,
+     "y": 350,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       60,
+       620
+      ],
+      [
+       540,
+       620
+      ],
+      [
+       600,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "milkbody",
+     "x": 590,
+     "y": 520,
+     "width": 460,
+     "height": 430,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "cream",
+     "x": 580,
+     "y": 390,
+     "width": 480,
+     "height": 110,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "CREAMY LAYER",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "obc",
+     "x": 660,
+     "y": 690,
+     "text": "Other Backward Classes",
+     "fontSize": 30,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "out",
+     "x": 1280,
+     "y": 360,
+     "width": 500,
+     "height": 170,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Excluded",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 1062,
+     "y": 445,
+     "width": 216,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       216,
+       0
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "cream"
+     },
+     "end": {
+      "id": "out"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "in",
+     "x": 1280,
+     "y": 720,
+     "width": 500,
+     "height": 170,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Still eligible",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1052,
+     "y": 805,
+     "width": 226,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       226,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "milkbody"
+     },
+     "end": {
+      "id": "in"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 CREAMY LAYER",
+   "heading": "Excluded by the parents' status",
+   "say": [
+    "Some children are excluded because of the status of their parents.",
+    "Children of people holding constitutional posts fall in this group.",
+    "So do children of Class One officers.",
+    "The same applies when both parents are Class Two officers."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "child",
+     "x": 660,
+     "y": 850,
+     "width": 600,
+     "height": 130,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Children: creamy layer",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "fam1",
+     "icon": "fluent-emoji-flat:classical-building",
+     "x": 250,
+     "y": 280,
+     "width": 180,
+     "height": 180,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "p1",
+     "x": 110,
+     "y": 500,
+     "width": 500,
+     "height": 160,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Constitutional post",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 360,
+     "y": 662,
+     "width": 400,
+     "height": 186,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       400,
+       186
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "p1"
+     },
+     "end": {
+      "id": "child"
+     }
+    },
+    {
+     "type": "image",
+     "id": "fam2",
+     "icon": "fluent-emoji-flat:office-building",
+     "x": 870,
+     "y": 280,
+     "width": 180,
+     "height": 180,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "p2",
+     "x": 710,
+     "y": 500,
+     "width": 500,
+     "height": 160,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Class One officer",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 960,
+     "y": 662,
+     "width": 0,
+     "height": 186,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       186
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "p2"
+     },
+     "end": {
+      "id": "child"
+     }
+    },
+    {
+     "type": "image",
+     "id": "fam3",
+     "icon": "fluent-emoji-flat:man-office-worker",
+     "x": 1400,
+     "y": 280,
+     "width": 180,
+     "height": 180,
+     "step": 3
+    },
+    {
+     "type": "image",
+     "id": "fam4",
+     "icon": "fluent-emoji-flat:woman-office-worker",
+     "x": 1590,
+     "y": 280,
+     "width": 180,
+     "height": 180,
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "p3",
+     "x": 1310,
+     "y": 500,
+     "width": 500,
+     "height": 160,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Both: Class Two",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a3",
+     "x": 1560,
+     "y": 662,
+     "width": 400,
+     "height": 186,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -400,
+       186
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "p3"
+     },
+     "end": {
+      "id": "child"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 CREAMY LAYER",
+   "heading": "Others in the creamy layer",
+   "say": [
+    "Children of senior armed forces officers are excluded too.",
+    "Children of large landowners also come under the creamy layer.",
+    "And so do children of high earners."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "i1",
+     "icon": "fluent-emoji-flat:military-medal",
+     "x": 260,
+     "y": 300,
+     "width": 230,
+     "height": 230,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "b1",
+     "x": 110,
+     "y": 600,
+     "width": 520,
+     "height": 200,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Senior armed forces",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t1",
+     "x": 250,
+     "y": 840,
+     "text": "officers",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "i2",
+     "icon": "fluent-emoji-flat:tractor",
+     "x": 845,
+     "y": 300,
+     "width": 230,
+     "height": 230,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "b2",
+     "x": 700,
+     "y": 600,
+     "width": 520,
+     "height": 200,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Large landowners",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "field",
+     "x": 710,
+     "y": 880,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       120,
+       -30
+      ],
+      [
+       260,
+       0
+      ],
+      [
+       390,
+       -30
+      ],
+      [
+       500,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "i3",
+     "icon": "fluent-emoji-flat:money-bag",
+     "x": 1430,
+     "y": 300,
+     "width": 230,
+     "height": 230,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "b3",
+     "x": 1290,
+     "y": 600,
+     "width": 520,
+     "height": 200,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "High earners",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 CREAMY LAYER",
+   "heading": "The income ceiling keeps rising",
+   "say": [
+    "The income limit for the creamy layer has been raised several times.",
+    "In 1993, it was one lakh rupees a year.",
+    "In 2004, it became two and a half lakh rupees.",
+    "In 2008, it rose to four and a half lakh rupees.",
+    "In 2013, it was six lakh rupees.",
+    "In 2017, it reached eight lakh rupees.",
+    "That figure of eight lakh is still current."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "cap",
+     "x": 100,
+     "y": 280,
+     "text": "Income limit per year, in rupees",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "bag",
+     "icon": "fluent-emoji-flat:money-bag",
+     "x": 150,
+     "y": 400,
+     "width": 180,
+     "height": 180,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "base",
+     "x": 80,
+     "y": 950,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1760,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "s0",
+     "x": 120,
+     "y": 850,
+     "width": 300,
+     "height": 100,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "1 lakh",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "y0",
+     "x": 220,
+     "y": 970,
+     "text": "1993",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "s1",
+     "x": 465,
+     "y": 760,
+     "width": 300,
+     "height": 190,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "2.5 lakh",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "y1",
+     "x": 565,
+     "y": 970,
+     "text": "2004",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "s2",
+     "x": 810,
+     "y": 640,
+     "width": 300,
+     "height": 310,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "4.5 lakh",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "y2",
+     "x": 910,
+     "y": 970,
+     "text": "2008",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "s3",
+     "x": 1155,
+     "y": 530,
+     "width": 300,
+     "height": 420,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "6 lakh",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "y3",
+     "x": 1255,
+     "y": 970,
+     "text": "2013",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 4
+    },
+    {
+     "type": "rectangle",
+     "id": "s4",
+     "x": 1500,
+     "y": 420,
+     "width": 300,
+     "height": 530,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 5,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "8 lakh",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "y4",
+     "x": 1600,
+     "y": 970,
+     "text": "2017",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 5
+    },
+    {
+     "type": "text",
+     "id": "cur",
+     "x": 1520,
+     "y": 335,
+     "text": "still current",
+     "fontSize": 40,
+     "strokeColor": "#ffd43b",
+     "step": 6
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 EWS QUOTA",
+   "heading": "103rd Amendment, 2019",
+   "say": [
+    "Now we come to the Economically Weaker Sections, called E W S.",
+    "The one hundred and third Amendment of 2019 brought in this quota.",
+    "It serves weaker families not covered by the S C, S T or O B C quotas.",
+    "The quota can be up to ten percent.",
+    "It is over and above the existing reservation, outside the fifty percent cap."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "scroll",
+     "icon": "fluent-emoji-flat:scroll",
+     "x": 130,
+     "y": 290,
+     "width": 190,
+     "height": 190,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "ews",
+     "x": 380,
+     "y": 300,
+     "width": 560,
+     "height": 150,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "EWS",
+      "fontSize": 60,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "amd",
+     "x": 1100,
+     "y": 300,
+     "width": 680,
+     "height": 150,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "103rd Amendment, 2019",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a0",
+     "x": 1098,
+     "y": 375,
+     "width": 156,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -156,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "amd"
+     },
+     "end": {
+      "id": "ews"
+     }
+    },
+    {
+     "type": "text",
+     "id": "who",
+     "x": 380,
+     "y": 500,
+     "text": "Not covered by SC, ST or OBC quotas",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "old",
+     "x": 120,
+     "y": 700,
+     "width": 1000,
+     "height": 200,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "SC, ST and OBC quotas",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "new",
+     "x": 1360,
+     "y": 700,
+     "width": 380,
+     "height": 200,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Up to 10%",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "cap",
+     "x": 1240,
+     "y": 610,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       340
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 5,
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "captxt",
+     "x": 1140,
+     "y": 560,
+     "text": "50% cap",
+     "fontSize": 40,
+     "strokeColor": "#ff8787",
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "in",
+     "x": 440,
+     "y": 930,
+     "text": "inside the cap",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "outt",
+     "x": 1410,
+     "y": 930,
+     "text": "outside the cap",
+     "fontSize": 36,
+     "strokeColor": "#ffa94d",
+     "step": 4
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 EWS QUOTA",
+   "heading": "Where does it apply?",
+   "say": [
+    "The E W S quota applies to jobs and to education.",
+    "In education, this includes private institutions too.",
+    "It is enabling, not mandatory.",
+    "This means a State is allowed to give it, but is not forced to."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "job",
+     "icon": "fluent-emoji-flat:briefcase",
+     "x": 320,
+     "y": 290,
+     "width": 220,
+     "height": 220,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "j",
+     "x": 180,
+     "y": 540,
+     "width": 500,
+     "height": 150,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Jobs",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "edu",
+     "icon": "fluent-emoji-flat:school",
+     "x": 1380,
+     "y": 290,
+     "width": 220,
+     "height": 220,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "e",
+     "x": 1240,
+     "y": 540,
+     "width": 500,
+     "height": 150,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Education",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "pv",
+     "x": 710,
+     "y": 360,
+     "width": 500,
+     "height": 150,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Private too",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1210,
+     "y": 480,
+     "width": 80,
+     "height": 58,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       80,
+       58
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "pv"
+     },
+     "end": {
+      "id": "e"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "en",
+     "x": 560,
+     "y": 760,
+     "width": 800,
+     "height": 120,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Enabling, not mandatory",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "may",
+     "x": 430,
+     "y": 930,
+     "text": "A State may give it. It is not forced to.",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 EWS QUOTA",
+   "heading": "Who counts as weaker?",
+   "say": [
+    "To qualify, the family income must be below eight lakh rupees.",
+    "Agricultural land must be below five acres.",
+    "A flat must be below one thousand square feet."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "m",
+     "icon": "fluent-emoji-flat:money-bag",
+     "x": 250,
+     "y": 300,
+     "width": 220,
+     "height": 220,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "c1",
+     "x": 110,
+     "y": 580,
+     "width": 500,
+     "height": 170,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Below 8 lakh",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "l1",
+     "x": 210,
+     "y": 800,
+     "text": "family income",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "r",
+     "icon": "fluent-emoji-flat:sheaf-of-rice",
+     "x": 850,
+     "y": 300,
+     "width": 220,
+     "height": 220,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "c2",
+     "x": 710,
+     "y": 580,
+     "width": 500,
+     "height": 170,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Below 5 acres",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "l2",
+     "x": 780,
+     "y": 800,
+     "text": "agricultural land",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "h",
+     "icon": "fluent-emoji-flat:office-building",
+     "x": 1450,
+     "y": 300,
+     "width": 220,
+     "height": 220,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "c3",
+     "x": 1310,
+     "y": 580,
+     "width": 500,
+     "height": 170,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Below 1,000 sq ft",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "l3",
+     "x": 1500,
+     "y": 800,
+     "text": "flat size",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "g",
+     "x": 110,
+     "y": 920,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1700,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 EWS QUOTA",
+   "heading": "The first State to implement",
+   "say": [
+    "Gujarat was the first State to implement the E W S quota.",
+    "It did so from 14 January 2019."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "road",
+     "x": 100,
+     "y": 800,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       400,
+       -60
+      ],
+      [
+       850,
+       20
+      ],
+      [
+       1300,
+       -50
+      ],
+      [
+       1720,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 6,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "flag",
+     "icon": "fluent-emoji-flat:triangular-flag",
+     "x": 330,
+     "y": 330,
+     "width": 220,
+     "height": 220,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "gj",
+     "x": 620,
+     "y": 340,
+     "width": 720,
+     "height": 200,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Gujarat: first",
+      "fontSize": 64,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "dt",
+     "x": 620,
+     "y": 850,
+     "width": 720,
+     "height": 140,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "14 January 2019",
+      "fontSize": 54,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a",
+     "x": 980,
+     "y": 542,
+     "width": 0,
+     "height": 306,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       306
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "gj"
+     },
+     "end": {
+      "id": "dt"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 THE VERDICT",
+   "heading": "Janhit Abhiyan v. Union of India, 2022",
+   "say": [
+    "In 2022, a five judge bench decided Janhit Abhiyan versus Union of India.",
+    "By three votes to two, it upheld the E W S quota.",
+    "Chief Justice U. U. Lalit and Justice S. Ravindra Bhat dissented."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "sc",
+     "icon": "fluent-emoji-flat:balance-scale",
+     "x": 160,
+     "y": 270,
+     "width": 170,
+     "height": 170,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "bench",
+     "x": 560,
+     "y": 290,
+     "width": 800,
+     "height": 120,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Five judge bench",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "desk",
+     "x": 110,
+     "y": 830,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1700,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 5,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "j0",
+     "icon": "fluent-emoji-flat:judge",
+     "x": 180,
+     "y": 470,
+     "width": 180,
+     "height": 180,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "v0",
+     "x": 140,
+     "y": 680,
+     "width": 260,
+     "height": 110,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Upheld",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "j1",
+     "icon": "fluent-emoji-flat:judge",
+     "x": 525,
+     "y": 470,
+     "width": 180,
+     "height": 180,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "v1",
+     "x": 485,
+     "y": 680,
+     "width": 260,
+     "height": 110,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Upheld",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "j2",
+     "icon": "fluent-emoji-flat:judge",
+     "x": 870,
+     "y": 470,
+     "width": 180,
+     "height": 180,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "v2",
+     "x": 830,
+     "y": 680,
+     "width": 260,
+     "height": 110,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Upheld",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "j3",
+     "icon": "fluent-emoji-flat:judge",
+     "x": 1215,
+     "y": 470,
+     "width": 180,
+     "height": 180,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "v3",
+     "x": 1175,
+     "y": 680,
+     "width": 260,
+     "height": 110,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Dissent",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "j4",
+     "icon": "fluent-emoji-flat:judge",
+     "x": 1560,
+     "y": 470,
+     "width": 180,
+     "height": 180,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "v4",
+     "x": 1520,
+     "y": 680,
+     "width": 260,
+     "height": 110,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Dissent",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "n1",
+     "x": 1100,
+     "y": 880,
+     "text": "CJI U.U. Lalit",
+     "fontSize": 36,
+     "strokeColor": "#ff8787",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "n2",
+     "x": 1470,
+     "y": 880,
+     "text": "Justice Bhat",
+     "fontSize": 36,
+     "strokeColor": "#ff8787",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "FAIR SHARE",
+   "subtitle": "Status, income and the ten percent",
+   "say": [
+    "The creamy layer asks who among the backward classes has already moved ahead.",
+    "The E W S quota asks who else is struggling economically.",
+    "Together, they make us think about what fairness really means."
+   ]
+  }
+ ]
+}
