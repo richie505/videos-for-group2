@@ -1,0 +1,2289 @@
+{
+ "id": "g2-1-102-0",
+ "topic": "Anglo-maratha and Anglo-sikh Wars; Conquest of Sindh; Doctrine of Lapse and Annexations",
+ "title": "Dalhousie (1848-56) – Doctrine of Lapse and Annexations",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Indian History",
+   "title": "DOCTRINE OF LAPSE",
+   "subtitle": "Dalhousie and the annexations, 1848 to 1856",
+   "highlight": [],
+   "say": [
+    "Imagine a ruler with no natural son, who adopts a boy as his heir.",
+    "Under Lord Dalhousie, the British could refuse that boy the throne and take the kingdom."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 THE RULE",
+   "heading": "The lapse rule",
+   "say": [
+    "Lord Dalhousie was in charge from 1848 to 1856.",
+    "Under the Doctrine of Lapse, an adopted son could inherit the ruler's private property.",
+    "But he could not inherit the state.",
+    "A dependent state without a natural heir lapsed to the Company."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "t1",
+     "x": 120,
+     "y": 270,
+     "text": "Lord Dalhousie, 1848 to 1856",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "i2",
+     "icon": "fluent-emoji-flat:scroll",
+     "x": 1600,
+     "y": 260,
+     "width": 160,
+     "height": 160,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "son",
+     "x": 120,
+     "y": 520,
+     "width": 420,
+     "height": 220,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Adopted son",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i3",
+     "icon": "fluent-emoji-flat:boy",
+     "x": 245,
+     "y": 780,
+     "width": 170,
+     "height": 170,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "prop",
+     "x": 760,
+     "y": 380,
+     "width": 500,
+     "height": 160,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Private property",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i4",
+     "icon": "fluent-emoji-flat:money-bag",
+     "x": 1330,
+     "y": 380,
+     "width": 150,
+     "height": 150,
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a5",
+     "x": 540,
+     "y": 590,
+     "width": 220,
+     "height": 130,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       220,
+       -130
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "son"
+     },
+     "end": {
+      "id": "prop"
+     },
+     "label": {
+      "text": "yes",
+      "fontSize": 30
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "state",
+     "x": 760,
+     "y": 720,
+     "width": 500,
+     "height": 160,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "The state",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a6",
+     "x": 540,
+     "y": 670,
+     "width": 220,
+     "height": 130,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       220,
+       130
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "son"
+     },
+     "end": {
+      "id": "state"
+     },
+     "label": {
+      "text": "no",
+      "fontSize": 30
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "co",
+     "x": 1460,
+     "y": 720,
+     "width": 360,
+     "height": 160,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "Company",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a7",
+     "x": 1260,
+     "y": 800,
+     "width": 200,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       200,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "state"
+     },
+     "end": {
+      "id": "co"
+     },
+     "label": {
+      "text": "lapses",
+      "fontSize": 30
+     }
+    },
+    {
+     "type": "image",
+     "id": "i8",
+     "icon": "fluent-emoji-flat:castle",
+     "x": 1540,
+     "y": 520,
+     "width": 180,
+     "height": 180,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "t9",
+     "x": 760,
+     "y": 930,
+     "text": "Dependent state, no natural heir",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 THE RULE",
+   "heading": "Older than Dalhousie",
+   "say": [
+    "Dalhousie applied this doctrine, but he did not originate it.",
+    "Kittur, in 1824, is an earlier case.",
+    "There the British refused to recognise the adopted son of Rani Chennamma.",
+    "So Rani Chennamma rose against them."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "s10",
+     "x": 120,
+     "y": 290,
+     "width": 640,
+     "height": 150,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Dalhousie: applied it",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t11",
+     "x": 840,
+     "y": 340,
+     "text": "not its originator",
+     "fontSize": 48,
+     "strokeColor": "#ff8787",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l12",
+     "x": 120,
+     "y": 720,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1680,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 5,
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "kit",
+     "x": 160,
+     "y": 640,
+     "width": 400,
+     "height": 160,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Kittur 1824",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "s13",
+     "x": 1380,
+     "y": 640,
+     "width": 400,
+     "height": 160,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "1848 to 1856",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t14",
+     "x": 1400,
+     "y": 840,
+     "text": "Dalhousie's time",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "i15",
+     "icon": "fluent-emoji-flat:castle",
+     "x": 260,
+     "y": 460,
+     "width": 160,
+     "height": 160,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "ref",
+     "x": 700,
+     "y": 580,
+     "width": 520,
+     "height": 130,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Adopted son refused",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a16",
+     "x": 540,
+     "y": 690,
+     "width": 160,
+     "height": 45,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       160,
+       -45
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "kit"
+     },
+     "end": {
+      "id": "ref"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i17",
+     "icon": "fluent-emoji-flat:prince",
+     "x": 1500,
+     "y": 400,
+     "width": 170,
+     "height": 170,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "ris",
+     "x": 700,
+     "y": 850,
+     "width": 520,
+     "height": 140,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "Chennamma rises",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a18",
+     "x": 960,
+     "y": 710,
+     "width": 0,
+     "height": 140,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       140
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "ref"
+     },
+     "end": {
+      "id": "ris"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i19",
+     "icon": "fluent-emoji-flat:crossed-swords",
+     "x": 500,
+     "y": 850,
+     "width": 150,
+     "height": 150,
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 LAPSED STATES",
+   "heading": "Which states lapsed?",
+   "say": [
+    "Satara, in 1848, was the first state to lapse under Dalhousie.",
+    "Jaitpur and Sambalpur followed in 1849.",
+    "Jhansi came in 1853, and Nagpur in 1854.",
+    "Another list of lapse cases reads Satara 1848 and Baghat 1850.",
+    "It then adds Udaipur in Chhattisgarh in 1852, and Jhansi in 1853 to 1854."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "l20",
+     "x": 100,
+     "y": 500,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1720,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 8,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "s21",
+     "x": 130,
+     "y": 440,
+     "width": 120,
+     "height": 120,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t22",
+     "x": 110,
+     "y": 360,
+     "text": "1848",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t23",
+     "x": 110,
+     "y": 600,
+     "text": "Satara (first)",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "s24",
+     "x": 580,
+     "y": 440,
+     "width": 120,
+     "height": 120,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t25",
+     "x": 580,
+     "y": 360,
+     "text": "1849",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t26",
+     "x": 480,
+     "y": 600,
+     "text": "Jaitpur, Sambalpur",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "s27",
+     "x": 1080,
+     "y": 440,
+     "width": 120,
+     "height": 120,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t28",
+     "x": 1080,
+     "y": 360,
+     "text": "1853",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t29",
+     "x": 1080,
+     "y": 600,
+     "text": "Jhansi",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "s30",
+     "x": 1560,
+     "y": 440,
+     "width": 120,
+     "height": 120,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t31",
+     "x": 1560,
+     "y": 360,
+     "text": "1854",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t32",
+     "x": 1560,
+     "y": 600,
+     "text": "Nagpur",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t33",
+     "x": 120,
+     "y": 720,
+     "text": "Another list of lapse cases",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "s34",
+     "x": 120,
+     "y": 800,
+     "width": 360,
+     "height": 140,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "Satara 1848",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "s35",
+     "x": 520,
+     "y": 800,
+     "width": 360,
+     "height": 140,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "Baghat 1850",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "s36",
+     "x": 920,
+     "y": 800,
+     "width": 420,
+     "height": 140,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 4,
+     "label": {
+      "text": "Udaipur 1852",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t37",
+     "x": 960,
+     "y": 960,
+     "text": "Chhattisgarh",
+     "fontSize": 32,
+     "strokeColor": "#a5d8ff",
+     "step": 4
+    },
+    {
+     "type": "rectangle",
+     "id": "s38",
+     "x": 1380,
+     "y": 800,
+     "width": 440,
+     "height": 140,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 4,
+     "label": {
+      "text": "Jhansi 1853-54",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 LAPSED STATES",
+   "heading": "Jhansi shows the rule",
+   "say": [
+    "Jhansi shows how the rule worked.",
+    "Raja Gangadhar Rao died in 1853.",
+    "He had an adopted son named Damodar Rao.",
+    "Dalhousie refused to recognise him.",
+    "Later, after 1857, Canning withdrew the Doctrine of Lapse."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "i39",
+     "icon": "fluent-emoji-flat:castle",
+     "x": 130,
+     "y": 280,
+     "width": 240,
+     "height": 240,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t40",
+     "x": 160,
+     "y": 560,
+     "text": "Jhansi",
+     "fontSize": 56,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "raja",
+     "x": 520,
+     "y": 290,
+     "width": 560,
+     "height": 160,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Raja Gangadhar Rao",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t41",
+     "x": 1140,
+     "y": 345,
+     "text": "died 1853",
+     "fontSize": 48,
+     "strokeColor": "#ff8787",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "dam",
+     "x": 520,
+     "y": 620,
+     "width": 560,
+     "height": 160,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Damodar Rao",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a42",
+     "x": 800,
+     "y": 450,
+     "width": 0,
+     "height": 170,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       170
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "raja"
+     },
+     "end": {
+      "id": "dam"
+     },
+     "label": {
+      "text": "adopted",
+      "fontSize": 30
+     }
+    },
+    {
+     "type": "image",
+     "id": "i43",
+     "icon": "fluent-emoji-flat:boy",
+     "x": 260,
+     "y": 640,
+     "width": 170,
+     "height": 170,
+     "step": 2
+    },
+    {
+     "type": "diamond",
+     "id": "ref",
+     "x": 1300,
+     "y": 560,
+     "width": 520,
+     "height": 280,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "Refused",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a44",
+     "x": 1080,
+     "y": 700,
+     "width": 220,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       220,
+       0
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "dam"
+     },
+     "end": {
+      "id": "ref"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "s45",
+     "x": 420,
+     "y": 870,
+     "width": 1100,
+     "height": 130,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 4,
+     "label": {
+      "text": "After 1857: Canning withdraws doctrine",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i46",
+     "icon": "fluent-emoji-flat:scroll",
+     "x": 1600,
+     "y": 865,
+     "width": 140,
+     "height": 140,
+     "step": 4
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 FOUR GROUNDS",
+   "heading": "Conquest and lapse",
+   "say": [
+    "Lapse was only one of four grounds for annexation.",
+    "The first ground was conquest.",
+    "It brought Sindh in 1843 under Ellenborough, Punjab in 1849, and Lower Burma, or Pegu, in 1852.",
+    "The second ground was lapse, covering states from Satara to Nagpur, including Jhansi."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "root",
+     "x": 660,
+     "y": 270,
+     "width": 600,
+     "height": 160,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Four grounds",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "c",
+     "x": 120,
+     "y": 520,
+     "width": 640,
+     "height": 130,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "1. Conquest",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a47",
+     "x": 720,
+     "y": 400,
+     "width": 280,
+     "height": 120,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -280,
+       120
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "root"
+     },
+     "end": {
+      "id": "c"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i48",
+     "icon": "fluent-emoji-flat:crossed-swords",
+     "x": 130,
+     "y": 300,
+     "width": 170,
+     "height": 170,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t49",
+     "x": 140,
+     "y": 700,
+     "text": "Sindh 1843 (Ellenborough)",
+     "fontSize": 42,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t50",
+     "x": 140,
+     "y": 800,
+     "text": "Punjab 1849",
+     "fontSize": 42,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t51",
+     "x": 140,
+     "y": 900,
+     "text": "Lower Burma (Pegu) 1852",
+     "fontSize": 42,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "l",
+     "x": 1160,
+     "y": 520,
+     "width": 640,
+     "height": 130,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "2. Lapse",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a52",
+     "x": 1200,
+     "y": 400,
+     "width": 280,
+     "height": 120,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       280,
+       120
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "root"
+     },
+     "end": {
+      "id": "l"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i53",
+     "icon": "fluent-emoji-flat:crown",
+     "x": 1600,
+     "y": 300,
+     "width": 170,
+     "height": 170,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "t54",
+     "x": 1180,
+     "y": 700,
+     "text": "Satara to Nagpur",
+     "fontSize": 46,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "t55",
+     "x": 1180,
+     "y": 800,
+     "text": "including Jhansi",
+     "fontSize": 46,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 FOUR GROUNDS",
+   "heading": "Misgovernance and titles",
+   "say": [
+    "The third ground was misgovernance.",
+    "Under Bentinck it covered Mysore in 1831, and Coorg and Central Cachar in 1834.",
+    "Awadh in 1856 also fell under this ground.",
+    "The fourth ground was abolition of titles and pensions.",
+    "It covered Carnatic and Tanjore in 1855, and Nana Sahib's pension."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "s56",
+     "x": 100,
+     "y": 280,
+     "width": 780,
+     "height": 140,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "3. Misgovernance",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i57",
+     "icon": "fluent-emoji-flat:balance-scale",
+     "x": 420,
+     "y": 450,
+     "width": 150,
+     "height": 150,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t58",
+     "x": 120,
+     "y": 640,
+     "text": "Bentinck:",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t59",
+     "x": 120,
+     "y": 720,
+     "text": "Mysore 1831",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t60",
+     "x": 120,
+     "y": 800,
+     "text": "Coorg, Central Cachar 1834",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "s61",
+     "x": 120,
+     "y": 900,
+     "width": 500,
+     "height": 110,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Awadh 1856",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "l62",
+     "x": 960,
+     "y": 280,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       720
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "s63",
+     "x": 1040,
+     "y": 280,
+     "width": 780,
+     "height": 140,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "4. Titles and pensions",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i64",
+     "icon": "fluent-emoji-flat:military-medal",
+     "x": 1360,
+     "y": 450,
+     "width": 150,
+     "height": 150,
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "s65",
+     "x": 1100,
+     "y": 660,
+     "width": 660,
+     "height": 130,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 4,
+     "label": {
+      "text": "Carnatic, Tanjore 1855",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "s66",
+     "x": 1100,
+     "y": 850,
+     "width": 660,
+     "height": 130,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 4,
+     "label": {
+      "text": "Nana Sahib's pension",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 BEYOND LAPSE",
+   "heading": "Sikkim and Berar",
+   "say": [
+    "There were other annexations too.",
+    "In 1850, parts of Sikkim were annexed, including the Terai and the Darjeeling area.",
+    "The excuse was that the king of Sikkim had detained two English doctors.",
+    "In 1853, Berar was taken from the Nizam for arrears of the subsidy.",
+    "Remember, Berar was not a lapse case."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "l67",
+     "x": 960,
+     "y": 270,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       740
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t68",
+     "x": 330,
+     "y": 270,
+     "text": "Sikkim 1850",
+     "fontSize": 56,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t69",
+     "x": 1260,
+     "y": 270,
+     "text": "Berar 1853",
+     "fontSize": 56,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l70",
+     "x": 120,
+     "y": 600,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       200,
+       -220
+      ],
+      [
+       300,
+       -110
+      ],
+      [
+       440,
+       -240
+      ],
+      [
+       700,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "s71",
+     "x": 160,
+     "y": 640,
+     "width": 620,
+     "height": 120,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Terai, Darjeeling area",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i72",
+     "icon": "fluent-emoji-flat:stethoscope",
+     "x": 130,
+     "y": 820,
+     "width": 150,
+     "height": 150,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "s73",
+     "x": 330,
+     "y": 830,
+     "width": 560,
+     "height": 140,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "2 doctors detained",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "niz",
+     "x": 1050,
+     "y": 430,
+     "width": 300,
+     "height": 150,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "Nizam",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "co",
+     "x": 1540,
+     "y": 430,
+     "width": 300,
+     "height": 150,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "Company",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a74",
+     "x": 1350,
+     "y": 505,
+     "width": 190,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       190,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "niz"
+     },
+     "end": {
+      "id": "co"
+     },
+     "label": {
+      "text": "Berar",
+      "fontSize": 30
+     }
+    },
+    {
+     "type": "image",
+     "id": "i75",
+     "icon": "fluent-emoji-flat:money-bag",
+     "x": 1360,
+     "y": 610,
+     "width": 170,
+     "height": 170,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "t76",
+     "x": 1210,
+     "y": 810,
+     "text": "subsidy arrears",
+     "fontSize": 42,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "s77",
+     "x": 1180,
+     "y": 890,
+     "width": 540,
+     "height": 110,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 4,
+     "label": {
+      "text": "Not a lapse case",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 BEYOND LAPSE",
+   "heading": "Awadh, February 1856",
+   "say": [
+    "Awadh was annexed in February 1856.",
+    "The British relied on reports of misgovernment from their Residents, Sleeman and James Outram.",
+    "Outram had been Resident from 1854.",
+    "Nawab Wajid Ali Shah was deposed and exiled to Calcutta."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "aw",
+     "x": 700,
+     "y": 500,
+     "width": 520,
+     "height": 240,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Awadh 1856",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i78",
+     "icon": "fluent-emoji-flat:castle",
+     "x": 865,
+     "y": 270,
+     "width": 190,
+     "height": 190,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "sl",
+     "x": 100,
+     "y": 300,
+     "width": 480,
+     "height": 140,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Sleeman",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "ou",
+     "x": 100,
+     "y": 700,
+     "width": 480,
+     "height": 140,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "James Outram",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a79",
+     "x": 580,
+     "y": 390,
+     "width": 160,
+     "height": 150,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       160,
+       150
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "sl"
+     },
+     "end": {
+      "id": "aw"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a80",
+     "x": 580,
+     "y": 750,
+     "width": 160,
+     "height": 60,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       160,
+       -60
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "ou"
+     },
+     "end": {
+      "id": "aw"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t81",
+     "x": 100,
+     "y": 520,
+     "text": "reports of misrule",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t82",
+     "x": 130,
+     "y": 880,
+     "text": "Resident from 1854",
+     "fontSize": 40,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "i83",
+     "icon": "fluent-emoji-flat:person-with-crown",
+     "x": 1520,
+     "y": 290,
+     "width": 180,
+     "height": 180,
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "w",
+     "x": 1380,
+     "y": 500,
+     "width": 460,
+     "height": 150,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "Wajid Ali Shah",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "cal",
+     "x": 1380,
+     "y": 830,
+     "width": 460,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "Calcutta",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a84",
+     "x": 1610,
+     "y": 650,
+     "width": 0,
+     "height": 180,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       180
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "w"
+     },
+     "end": {
+      "id": "cal"
+     },
+     "label": {
+      "text": "exiled",
+      "fontSize": 30
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 BEYOND LAPSE",
+   "heading": "The road to 1857",
+   "say": [
+    "Awadh came before the Indigo Revolt of 1859 to 1860.",
+    "It also came before the Second Afghan War of 1878 to 1880, and the Ilbert Bill of 1883.",
+    "By 1856, British India ran from the Hindukush to Burma.",
+    "Lapse, the taking of Awadh and the lost titles all fed the Revolt of 1857."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "l85",
+     "x": 100,
+     "y": 400,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1720,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 6,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "s86",
+     "x": 110,
+     "y": 330,
+     "width": 330,
+     "height": 140,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Awadh 1856",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "s87",
+     "x": 540,
+     "y": 330,
+     "width": 370,
+     "height": 140,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Indigo 1859-60",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "s88",
+     "x": 1000,
+     "y": 330,
+     "width": 390,
+     "height": 140,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Afghan 1878-80",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "s89",
+     "x": 1480,
+     "y": 330,
+     "width": 340,
+     "height": 140,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Ilbert 1883",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i90",
+     "icon": "fluent-emoji-flat:mountain",
+     "x": 130,
+     "y": 520,
+     "width": 170,
+     "height": 170,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t91",
+     "x": 340,
+     "y": 585,
+     "text": "Hindukush",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "a92",
+     "x": 620,
+     "y": 610,
+     "width": 620,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       620,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t93",
+     "x": 780,
+     "y": 540,
+     "text": "British India 1856",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t94",
+     "x": 1280,
+     "y": 585,
+     "text": "Burma",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "x1",
+     "x": 120,
+     "y": 740,
+     "width": 400,
+     "height": 90,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "Lapse",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "x2",
+     "x": 120,
+     "y": 850,
+     "width": 400,
+     "height": 90,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "Awadh",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "x3",
+     "x": 120,
+     "y": 960,
+     "width": 400,
+     "height": 60,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "Lost titles",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "rv",
+     "x": 1100,
+     "y": 750,
+     "width": 600,
+     "height": 260,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "Revolt of 1857",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a95",
+     "x": 520,
+     "y": 785,
+     "width": 590,
+     "height": 60,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       590,
+       60
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "x1"
+     },
+     "end": {
+      "id": "rv"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a96",
+     "x": 520,
+     "y": 895,
+     "width": 575,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       575,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "x2"
+     },
+     "end": {
+      "id": "rv"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a97",
+     "x": 520,
+     "y": 990,
+     "width": 640,
+     "height": 40,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       640,
+       -40
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "x3"
+     },
+     "end": {
+      "id": "rv"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i98",
+     "icon": "fluent-emoji-flat:fire",
+     "x": 1710,
+     "y": 780,
+     "width": 130,
+     "height": 130,
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "REMEMBER LAPSE",
+   "subtitle": "Conquest, lapse, misrule, titles",
+   "say": [
+    "So remember the four grounds: conquest, lapse, misgovernance and lost titles.",
+    "Annexation widened British India, but it also fed the anger of 1857."
+   ]
+  }
+ ]
+}
