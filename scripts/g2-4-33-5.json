@@ -1,0 +1,1931 @@
+{
+ "id": "g2-4-33-5",
+ "topic": "Indian Climate – Monsoon Mechanism, Theories and Seasons",
+ "title": "Koeppen Climatic Regions of India",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Indian Geography",
+   "title": "KOEPPEN CLIMATE MAP",
+   "subtitle": "Climate codes and the regions of India",
+   "highlight": [],
+   "say": [
+    "A wet western coast, a hot desert and snowy highlands, all in one country.",
+    "Koeppen's short codes help us tell these climates of India apart."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 TROPICAL CODES",
+   "heading": "Three tropical codes",
+   "say": [
+    "Let us begin with three codes that start with the letter A.",
+    "The first is A m w, a monsoon climate with a short dry season.",
+    "The second is A s, a monsoon climate with a dry summer.",
+    "The third is A w, the tropical savanna climate."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "root",
+     "x": 810,
+     "y": 270,
+     "width": 300,
+     "height": 160,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "A codes",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "amw",
+     "x": 110,
+     "y": 600,
+     "width": 500,
+     "height": 190,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "A m w",
+      "fontSize": 60,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 830,
+     "y": 400,
+     "width": 430,
+     "height": 195,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -430,
+       195
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "root"
+     },
+     "end": {
+      "id": "amw"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t1",
+     "x": 140,
+     "y": 830,
+     "text": "Monsoon, short dry season",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "i1",
+     "icon": "fluent-emoji-flat:cloud-with-rain",
+     "x": 300,
+     "y": 890,
+     "width": 120,
+     "height": 120,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "as",
+     "x": 710,
+     "y": 600,
+     "width": 500,
+     "height": 190,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "A s",
+      "fontSize": 60,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 960,
+     "y": 435,
+     "width": 0,
+     "height": 160,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       160
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "root"
+     },
+     "end": {
+      "id": "as"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t2",
+     "x": 760,
+     "y": 830,
+     "text": "Monsoon, dry summer",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "i2",
+     "icon": "fluent-emoji-flat:sun",
+     "x": 900,
+     "y": 890,
+     "width": 120,
+     "height": 120,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "aw",
+     "x": 1310,
+     "y": 600,
+     "width": 500,
+     "height": 190,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "A w",
+      "fontSize": 60,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a3",
+     "x": 1090,
+     "y": 400,
+     "width": 430,
+     "height": 195,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       430,
+       195
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "root"
+     },
+     "end": {
+      "id": "aw"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t3",
+     "x": 1390,
+     "y": 830,
+     "text": "Tropical savanna",
+     "fontSize": 42,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    },
+    {
+     "type": "image",
+     "id": "i3",
+     "icon": "fluent-emoji-flat:deciduous-tree",
+     "x": 1500,
+     "y": 890,
+     "width": 120,
+     "height": 120,
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 TROPICAL CODES",
+   "heading": "Where the A climates lie",
+   "say": [
+    "A m w is found on the west coast, south of Goa and Mumbai.",
+    "A s belongs to the Coromandel coast of Tamil Nadu.",
+    "A w covers most of the peninsular plateau, south of the Tropic of Cancer.",
+    "Andhra Pradesh is included in this A w region."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "coastW",
+     "x": 560,
+     "y": 320,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       50,
+       120
+      ],
+      [
+       90,
+       260
+      ],
+      [
+       150,
+       400
+      ],
+      [
+       230,
+       540
+      ],
+      [
+       330,
+       680
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "coastE",
+     "x": 1360,
+     "y": 320,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -90,
+       100
+      ],
+      [
+       -170,
+       220
+      ],
+      [
+       -230,
+       330
+      ],
+      [
+       -260,
+       470
+      ],
+      [
+       -300,
+       560
+      ],
+      [
+       -370,
+       620
+      ],
+      [
+       -430,
+       680
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "west",
+     "x": 620,
+     "y": 480,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       30,
+       100
+      ],
+      [
+       90,
+       220
+      ],
+      [
+       170,
+       340
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 12,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "wl",
+     "x": 110,
+     "y": 520,
+     "text": "A m w coast",
+     "fontSize": 52,
+     "strokeColor": "#74c0fc",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "wl2",
+     "x": 110,
+     "y": 600,
+     "text": "South of Goa/Mumbai",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "westp",
+     "x": 470,
+     "y": 545,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       175,
+       35
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "r",
+     "icon": "fluent-emoji-flat:cloud-with-rain",
+     "x": 200,
+     "y": 690,
+     "width": 160,
+     "height": 160,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "east",
+     "x": 1130,
+     "y": 600,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -30,
+       110
+      ],
+      [
+       -40,
+       200
+      ],
+      [
+       -100,
+       260
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 12,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "el",
+     "x": 1360,
+     "y": 640,
+     "text": "A s coast",
+     "fontSize": 52,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "el2",
+     "x": 1360,
+     "y": 720,
+     "text": "Coromandel coast",
+     "fontSize": 38,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "el3",
+     "x": 1360,
+     "y": 775,
+     "text": "Tamil Nadu",
+     "fontSize": 38,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "eastp",
+     "x": 1340,
+     "y": 670,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -230,
+       20
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "trop",
+     "x": 300,
+     "y": 285,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1340,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "trl",
+     "x": 1400,
+     "y": 300,
+     "text": "Tropic of Cancer",
+     "fontSize": 36,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "pl",
+     "x": 700,
+     "y": 390,
+     "width": 420,
+     "height": 220,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "A w plateau",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "ap",
+     "x": 760,
+     "y": 660,
+     "width": 290,
+     "height": 90,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "Andhra Pradesh",
+      "fontSize": 30,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "apa",
+     "x": 910,
+     "y": 658,
+     "width": 0,
+     "height": 46,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -46
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "ap"
+     },
+     "end": {
+      "id": "pl"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 DRY CODES",
+   "heading": "The dry lands of the west",
+   "say": [
+    "Now move to the dry west of India.",
+    "The code B W h w means a hot desert.",
+    "It is found in the extreme west of Rajasthan.",
+    "The code B S h w means a semi-arid steppe.",
+    "This steppe is seen in north-western Gujarat.",
+    "It also appears in parts of western Rajasthan and Punjab."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "sun",
+     "icon": "fluent-emoji-flat:sun",
+     "x": 870,
+     "y": 260,
+     "width": 180,
+     "height": 180,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "ground",
+     "x": 100,
+     "y": 860,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       200,
+       -30
+      ],
+      [
+       420,
+       10
+      ],
+      [
+       640,
+       -25
+      ],
+      [
+       860,
+       0
+      ],
+      [
+       1080,
+       -20
+      ],
+      [
+       1300,
+       15
+      ],
+      [
+       1520,
+       -20
+      ],
+      [
+       1720,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "bw",
+     "x": 140,
+     "y": 330,
+     "width": 520,
+     "height": 140,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "B W h w",
+      "fontSize": 60,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "bwt",
+     "x": 270,
+     "y": 505,
+     "text": "Hot desert",
+     "fontSize": 48,
+     "strokeColor": "#ff8787",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "cam",
+     "icon": "fluent-emoji-flat:camel",
+     "x": 170,
+     "y": 620,
+     "width": 200,
+     "height": 200,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "cac",
+     "icon": "fluent-emoji-flat:cactus",
+     "x": 440,
+     "y": 620,
+     "width": 200,
+     "height": 200,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "bwa",
+     "x": 160,
+     "y": 900,
+     "text": "Extreme west Rajasthan",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "bs",
+     "x": 1260,
+     "y": 330,
+     "width": 520,
+     "height": 140,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "B S h w",
+      "fontSize": 60,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "bst",
+     "x": 1300,
+     "y": 505,
+     "text": "Semi-arid steppe",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "gj",
+     "x": 1190,
+     "y": 610,
+     "width": 620,
+     "height": 100,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 4,
+     "label": {
+      "text": "North-western Gujarat",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "g1",
+     "x": 1500,
+     "y": 575,
+     "width": 0,
+     "height": 30,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       30
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 4,
+     "end": {
+      "id": "gj"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "rj",
+     "x": 1190,
+     "y": 730,
+     "width": 290,
+     "height": 90,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 5,
+     "label": {
+      "text": "West Rajasthan",
+      "fontSize": 30,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "pb",
+     "x": 1520,
+     "y": 730,
+     "width": 290,
+     "height": 90,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 5,
+     "label": {
+      "text": "Punjab",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "also",
+     "x": 1310,
+     "y": 900,
+     "text": "Also in parts of these",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 5
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 NORTH AND EAST",
+   "heading": "C w g: monsoon with dry winter",
+   "say": [
+    "Next comes C w g, a monsoon climate with a dry winter.",
+    "Its main home is the Ganga plain.",
+    "It also covers east Rajasthan and north Madhya Pradesh.",
+    "Malwa and most of the north east belong here too."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "c",
+     "x": 750,
+     "y": 480,
+     "width": 420,
+     "height": 260,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "C w g",
+      "fontSize": 72,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "cs",
+     "x": 730,
+     "y": 780,
+     "text": "Monsoon, dry winter",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "gp",
+     "x": 710,
+     "y": 270,
+     "width": 500,
+     "height": 110,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Ganga plain",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "x1",
+     "x": 960,
+     "y": 470,
+     "width": 0,
+     "height": 85,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -85
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "c"
+     },
+     "end": {
+      "id": "gp"
+     }
+    },
+    {
+     "type": "line",
+     "id": "riv",
+     "x": 200,
+     "y": 950,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       200,
+       -30
+      ],
+      [
+       420,
+       20
+      ],
+      [
+       660,
+       -20
+      ],
+      [
+       900,
+       25
+      ],
+      [
+       1160,
+       -15
+      ],
+      [
+       1420,
+       20
+      ],
+      [
+       1600,
+       -10
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 6,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "er",
+     "x": 110,
+     "y": 420,
+     "width": 440,
+     "height": 110,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "East Rajasthan",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "mp",
+     "x": 110,
+     "y": 700,
+     "width": 440,
+     "height": 110,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "North Madhya Pradesh",
+      "fontSize": 30,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "x2",
+     "x": 750,
+     "y": 560,
+     "width": 195,
+     "height": 75,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -195,
+       -75
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "c"
+     },
+     "end": {
+      "id": "er"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "x3",
+     "x": 750,
+     "y": 660,
+     "width": 195,
+     "height": 85,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -195,
+       85
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "c"
+     },
+     "end": {
+      "id": "mp"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "ml",
+     "x": 1370,
+     "y": 420,
+     "width": 440,
+     "height": 110,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "Malwa",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "ne",
+     "x": 1370,
+     "y": 700,
+     "width": 440,
+     "height": 110,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "Most of north east",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "x4",
+     "x": 1170,
+     "y": 560,
+     "width": 195,
+     "height": 75,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       195,
+       -75
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "c"
+     },
+     "end": {
+      "id": "ml"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "x5",
+     "x": 1170,
+     "y": 660,
+     "width": 195,
+     "height": 85,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       195,
+       85
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "c"
+     },
+     "end": {
+      "id": "ne"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 NORTH AND EAST",
+   "heading": "D f c: cold and humid",
+   "say": [
+    "In the far north east, we meet the code D f c.",
+    "It means a cold, humid winter and a short summer.",
+    "It is found in Sikkim and Arunachal Pradesh.",
+    "Parts of Assam also come under it."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "d",
+     "x": 110,
+     "y": 280,
+     "width": 520,
+     "height": 170,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "D f c",
+      "fontSize": 80,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "snow",
+     "icon": "fluent-emoji-flat:snowflake",
+     "x": 760,
+     "y": 280,
+     "width": 170,
+     "height": 170,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "w1",
+     "x": 990,
+     "y": 300,
+     "text": "Cold, humid winter",
+     "fontSize": 52,
+     "strokeColor": "#74c0fc",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "su",
+     "icon": "fluent-emoji-flat:sun",
+     "x": 790,
+     "y": 480,
+     "width": 110,
+     "height": 110,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "w2",
+     "x": 990,
+     "y": 510,
+     "text": "Short summer",
+     "fontSize": 52,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "hills",
+     "x": 110,
+     "y": 900,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       220,
+       -240
+      ],
+      [
+       390,
+       -90
+      ],
+      [
+       620,
+       -300
+      ],
+      [
+       840,
+       -80
+      ],
+      [
+       1040,
+       -220
+      ],
+      [
+       1240,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "base",
+     "x": 110,
+     "y": 900,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1700,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "sk",
+     "x": 200,
+     "y": 930,
+     "width": 380,
+     "height": 85,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Sikkim",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "ar",
+     "x": 680,
+     "y": 930,
+     "width": 460,
+     "height": 85,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Arunachal Pradesh",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "as",
+     "x": 1260,
+     "y": 930,
+     "width": 460,
+     "height": 85,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "Parts of Assam",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "tr",
+     "icon": "fluent-emoji-flat:evergreen-tree",
+     "x": 1460,
+     "y": 690,
+     "width": 180,
+     "height": 180,
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 NORTH AND EAST",
+   "heading": "E and E T: polar and tundra",
+   "say": [
+    "The coldest codes are E and E T, for polar and tundra climates.",
+    "They are found in the highlands of Jammu and Kashmir and Ladakh.",
+    "The highlands of Himachal Pradesh and Uttarakhand share this climate."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "peak",
+     "x": 300,
+     "y": 900,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       300,
+       -430
+      ],
+      [
+       460,
+       -240
+      ],
+      [
+       660,
+       -560
+      ],
+      [
+       880,
+       -250
+      ],
+      [
+       1040,
+       -390
+      ],
+      [
+       1340,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "e",
+     "x": 100,
+     "y": 280,
+     "width": 440,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "E / E T",
+      "fontSize": 72,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "ep",
+     "x": 110,
+     "y": 460,
+     "text": "Polar / tundra",
+     "fontSize": 46,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "m",
+     "icon": "fluent-emoji-flat:snow-capped-mountain",
+     "x": 1560,
+     "y": 270,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "s1",
+     "icon": "fluent-emoji-flat:snowflake",
+     "x": 1150,
+     "y": 280,
+     "width": 120,
+     "height": 120,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "jk",
+     "x": 200,
+     "y": 930,
+     "width": 440,
+     "height": 85,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Jammu and Kashmir",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "la",
+     "x": 680,
+     "y": 930,
+     "width": 240,
+     "height": 85,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Ladakh",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "hl",
+     "x": 1580,
+     "y": 640,
+     "text": "Highlands",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "hp",
+     "x": 960,
+     "y": 930,
+     "width": 400,
+     "height": 85,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Himachal Pradesh",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "uk",
+     "x": 1400,
+     "y": 930,
+     "width": 360,
+     "height": 85,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Uttarakhand",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 QUICK REVISION",
+   "heading": "Read the codes by dry season",
+   "say": [
+    "Now compare the three monsoon codes we have met.",
+    "A s stands apart, because its summer is dry.",
+    "C w g has a dry winter.",
+    "A m w has only a short dry season."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "h1",
+     "x": 200,
+     "y": 285,
+     "text": "Code",
+     "fontSize": 48,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "h2",
+     "x": 640,
+     "y": 285,
+     "text": "Dry period",
+     "fontSize": 48,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "h3",
+     "x": 1250,
+     "y": 285,
+     "text": "Region",
+     "fontSize": 48,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "hr",
+     "x": 100,
+     "y": 370,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1720,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "c0",
+     "x": 120,
+     "y": 420,
+     "width": 320,
+     "height": 130,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "A s",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "p0",
+     "x": 590,
+     "y": 420,
+     "width": 500,
+     "height": 130,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Dry summer",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "g0",
+     "x": 1250,
+     "y": 460,
+     "text": "Coromandel coast",
+     "fontSize": 46,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "z0",
+     "x": 448,
+     "y": 485,
+     "width": 134,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       134,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "c0"
+     },
+     "end": {
+      "id": "p0"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "c1",
+     "x": 120,
+     "y": 620,
+     "width": 320,
+     "height": 130,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "C w g",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "p1",
+     "x": 590,
+     "y": 620,
+     "width": 500,
+     "height": 130,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Dry winter",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "g1",
+     "x": 1250,
+     "y": 660,
+     "text": "Ganga plain",
+     "fontSize": 46,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "z1",
+     "x": 448,
+     "y": 685,
+     "width": 134,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       134,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "c1"
+     },
+     "end": {
+      "id": "p1"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "c2",
+     "x": 120,
+     "y": 820,
+     "width": 320,
+     "height": 130,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "A m w",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "p2",
+     "x": 590,
+     "y": 820,
+     "width": 500,
+     "height": 130,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "Short dry season",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "g2",
+     "x": 1250,
+     "y": 860,
+     "text": "West coast",
+     "fontSize": 46,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "arrow",
+     "id": "z2",
+     "x": 448,
+     "y": 885,
+     "width": 134,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       134,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "c2"
+     },
+     "end": {
+      "id": "p2"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "MAP CODES",
+   "subtitle": "Code, climate type and region",
+   "say": [
+    "Each code is a small story about rain, heat or cold.",
+    "Picture the map of India and place every code in its region.",
+    "Then the letters will stay with you."
+   ]
+  }
+ ]
+}
