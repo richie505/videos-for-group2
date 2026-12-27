@@ -1,0 +1,1755 @@
+{
+ "id": "g2-4-19-6",
+ "topic": "Humidity, Evaporation, Condensation, Clouds and Forms of Precipitation",
+ "title": "Humidity and Dew Point",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Geography",
+   "title": "HUMIDITY AND DEW POINT",
+   "subtitle": "The hidden water in the air",
+   "highlight": [
+    "Andhra Pradesh"
+   ],
+   "say": [
+    "Why does a summer afternoon sometimes feel sticky and heavy?",
+    "The answer is the water hidden in the air around us."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 WATER IN THE AIR",
+   "heading": "What is humidity?",
+   "say": [
+    "Humidity means the water vapour present in the air.",
+    "It is the result of the presence of moisture in the air.",
+    "When summer heat is humid, we call the weather muggy."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "r1",
+     "x": 130,
+     "y": 300,
+     "width": 900,
+     "height": 640,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "t2",
+     "x": 520,
+     "y": 340,
+     "text": "AIR",
+     "fontSize": 56,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "i3",
+     "icon": "fluent-emoji-flat:droplet",
+     "x": 230,
+     "y": 470,
+     "width": 140,
+     "height": 140,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "i4",
+     "icon": "fluent-emoji-flat:droplet",
+     "x": 510,
+     "y": 590,
+     "width": 140,
+     "height": 140,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "i5",
+     "icon": "fluent-emoji-flat:droplet",
+     "x": 800,
+     "y": 460,
+     "width": 140,
+     "height": 140,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t6",
+     "x": 378,
+     "y": 790,
+     "text": "Water vapour",
+     "fontSize": 56,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t7",
+     "x": 352,
+     "y": 865,
+     "text": "Moisture in the air",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a8",
+     "x": 1070,
+     "y": 620,
+     "width": 170,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       170,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "i9",
+     "icon": "fluent-emoji-flat:sun",
+     "x": 1620,
+     "y": 290,
+     "width": 170,
+     "height": 170,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "i10",
+     "icon": "fluent-emoji-flat:hot-face",
+     "x": 1390,
+     "y": 500,
+     "width": 240,
+     "height": 240,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "r11",
+     "x": 1290,
+     "y": 790,
+     "width": 450,
+     "height": 130,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Muggy weather",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 WATER IN THE AIR",
+   "heading": "Two ways to measure it",
+   "say": [
+    "Absolute humidity is the mass of water vapour per unit volume of air.",
+    "It is measured in grams per cubic metre.",
+    "Specific humidity is the vapour per unit weight of air.",
+    "It is measured in grams per kilogram."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "t15",
+     "x": 205,
+     "y": 280,
+     "text": "Absolute humidity",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l12",
+     "x": 230,
+     "y": 480,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       330,
+       0
+      ],
+      [
+       330,
+       300
+      ],
+      [
+       0,
+       300
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l13",
+     "x": 230,
+     "y": 480,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       110,
+       -110
+      ],
+      [
+       440,
+       -110
+      ],
+      [
+       330,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l14",
+     "x": 670,
+     "y": 370,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       300
+      ],
+      [
+       -110,
+       410
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "i16",
+     "icon": "fluent-emoji-flat:droplet",
+     "x": 325,
+     "y": 560,
+     "width": 140,
+     "height": 140,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t17",
+     "x": 191,
+     "y": 820,
+     "text": "Vapour mass / air volume",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "r18",
+     "x": 290,
+     "y": 900,
+     "width": 320,
+     "height": 100,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "g/m³",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "l19",
+     "x": 960,
+     "y": 290,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       710
+      ]
+     ],
+     "strokeColor": "#a5d8ff",
+     "strokeWidth": 2,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t20",
+     "x": 1175,
+     "y": 280,
+     "text": "Specific humidity",
+     "fontSize": 48,
+     "strokeColor": "#8ce99a",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "i21",
+     "icon": "fluent-emoji-flat:balance-scale",
+     "x": 1280,
+     "y": 400,
+     "width": 260,
+     "height": 260,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t22",
+     "x": 1107,
+     "y": 720,
+     "text": "Vapour per unit weight of air",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "r23",
+     "x": 1260,
+     "y": 900,
+     "width": 320,
+     "height": 100,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "g/kg",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 WATER IN THE AIR",
+   "heading": "Specific humidity stays steady",
+   "say": [
+    "Imagine the same parcel of air spreading out into a bigger space.",
+    "Or imagine its temperature changing.",
+    "Its specific humidity remains unchanged by changes in volume or temperature."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "e24",
+     "x": 180,
+     "y": 460,
+     "width": 340,
+     "height": 340,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t25",
+     "x": 271,
+     "y": 605,
+     "text": "Parcel",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "arrow",
+     "id": "a26",
+     "x": 570,
+     "y": 630,
+     "width": 280,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       280,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "e27",
+     "x": 900,
+     "y": 330,
+     "width": 600,
+     "height": 600,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t28",
+     "x": 1055,
+     "y": 605,
+     "text": "Same parcel",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "i29",
+     "icon": "fluent-emoji-flat:thermometer",
+     "x": 1620,
+     "y": 480,
+     "width": 200,
+     "height": 200,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t30",
+     "x": 1603,
+     "y": 720,
+     "text": "Warmer or",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t31",
+     "x": 1635,
+     "y": 775,
+     "text": "cooler",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "r32",
+     "x": 120,
+     "y": 890,
+     "width": 660,
+     "height": 110,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Specific humidity",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r33",
+     "x": 1020,
+     "y": 950,
+     "width": 360,
+     "height": 70,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Unchanged",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 RELATIVE HUMIDITY",
+   "heading": "Relative humidity",
+   "say": [
+    "Relative humidity compares the actual vapour with the capacity of the air.",
+    "Capacity means how much vapour the air can hold at that temperature.",
+    "Divide the actual vapour by the capacity and multiply by one hundred.",
+    "So relative humidity is given as a percentage."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "l34",
+     "x": 180,
+     "y": 330,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       570
+      ],
+      [
+       380,
+       570
+      ],
+      [
+       380,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "r35",
+     "x": 195,
+     "y": 640,
+     "width": 350,
+     "height": 245,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "t36",
+     "x": 291,
+     "y": 735,
+     "text": "Actual",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t37",
+     "x": 610,
+     "y": 742,
+     "text": "Water vapour now",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l38",
+     "x": 590,
+     "y": 340,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       50,
+       0
+      ],
+      [
+       30,
+       0
+      ],
+      [
+       30,
+       300
+      ],
+      [
+       0,
+       300
+      ],
+      [
+       50,
+       300
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "l39",
+     "x": 640,
+     "y": 890,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       50,
+       0
+      ],
+      [
+       25,
+       0
+      ],
+      [
+       25,
+       -80
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t40",
+     "x": 650,
+     "y": 450,
+     "text": "Capacity at",
+     "fontSize": 36,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t41",
+     "x": 650,
+     "y": 505,
+     "text": "that temperature",
+     "fontSize": 36,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t42",
+     "x": 1233,
+     "y": 400,
+     "text": "Actual vapour",
+     "fontSize": 48,
+     "strokeColor": "#74c0fc",
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "l43",
+     "x": 1150,
+     "y": 500,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       540,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 5,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t44",
+     "x": 1305,
+     "y": 540,
+     "text": "Capacity",
+     "fontSize": 48,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t45",
+     "x": 1336,
+     "y": 660,
+     "text": "x 100",
+     "fontSize": 56,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "r46",
+     "x": 1200,
+     "y": 800,
+     "width": 440,
+     "height": 160,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "RH in %",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 RELATIVE HUMIDITY",
+   "heading": "Warm air holds more",
+   "say": [
+    "Warmer air can hold more water vapour.",
+    "Its capacity increases as the temperature rises.",
+    "Now warm the air without adding any vapour.",
+    "The relative humidity falls."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "t47",
+     "x": 265,
+     "y": 290,
+     "text": "Cool air",
+     "fontSize": 48,
+     "strokeColor": "#74c0fc",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l48",
+     "x": 240,
+     "y": 540,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       340
+      ],
+      [
+       280,
+       340
+      ],
+      [
+       280,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "r49",
+     "x": 255,
+     "y": 710,
+     "width": 250,
+     "height": 155,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "t50",
+     "x": 985,
+     "y": 290,
+     "text": "Warm air",
+     "fontSize": 48,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l51",
+     "x": 890,
+     "y": 390,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       490
+      ],
+      [
+       420,
+       490
+      ],
+      [
+       420,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "arrow",
+     "id": "a52",
+     "x": 590,
+     "y": 620,
+     "width": 230,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       230,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t53",
+     "x": 621,
+     "y": 550,
+     "text": "Heating",
+     "fontSize": 40,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t54",
+     "x": 992,
+     "y": 440,
+     "text": "More room",
+     "fontSize": 40,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "r55",
+     "x": 905,
+     "y": 710,
+     "width": 390,
+     "height": 155,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "t56",
+     "x": 489,
+     "y": 940,
+     "text": "Same vapour in both",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "i57",
+     "icon": "fluent-emoji-flat:thermometer",
+     "x": 1520,
+     "y": 330,
+     "width": 200,
+     "height": 200,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "r58",
+     "x": 1400,
+     "y": 620,
+     "width": 420,
+     "height": 200,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "RH falls",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 DEW POINT",
+   "heading": "Cooling to the dew point",
+   "say": [
+    "Now cool the air instead.",
+    "The dew point is the temperature at which air becomes saturated.",
+    "It is measured in degrees Celsius.",
+    "Once cooling goes below this point, condensation begins."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "i59",
+     "icon": "fluent-emoji-flat:thermometer",
+     "x": 160,
+     "y": 330,
+     "width": 260,
+     "height": 260,
+     "step": 0
+    },
+    {
+     "type": "arrow",
+     "id": "a60",
+     "x": 500,
+     "y": 330,
+     "width": 0,
+     "height": 600,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       600
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t61",
+     "x": 540,
+     "y": 330,
+     "text": "Cooling",
+     "fontSize": 44,
+     "strokeColor": "#74c0fc",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l62",
+     "x": 620,
+     "y": 640,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       560,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 5,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t63",
+     "x": 760,
+     "y": 560,
+     "text": "Dew point",
+     "fontSize": 52,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t64",
+     "x": 708,
+     "y": 675,
+     "text": "Air is saturated",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "r65",
+     "x": 1350,
+     "y": 590,
+     "width": 300,
+     "height": 110,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "°C",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t66",
+     "x": 610,
+     "y": 800,
+     "text": "Below it: condensation",
+     "fontSize": 44,
+     "strokeColor": "#8ce99a",
+     "step": 3
+    },
+    {
+     "type": "image",
+     "id": "i67",
+     "icon": "fluent-emoji-flat:droplet",
+     "x": 740,
+     "y": 870,
+     "width": 130,
+     "height": 130,
+     "step": 3
+    },
+    {
+     "type": "image",
+     "id": "i68",
+     "icon": "fluent-emoji-flat:droplet",
+     "x": 920,
+     "y": 870,
+     "width": 130,
+     "height": 130,
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 DEW POINT",
+   "heading": "Saturation and the deficit",
+   "say": [
+    "When the air temperature equals the dew point, the air is saturated.",
+    "Relative humidity is then one hundred percent.",
+    "Before that, there is still room for more vapour.",
+    "Capacity minus actual vapour is called the saturation deficit."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "e69",
+     "x": 150,
+     "y": 320,
+     "width": 380,
+     "height": 200,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "Air temp",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t70",
+     "x": 648,
+     "y": 385,
+     "text": "=",
+     "fontSize": 72,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "e71",
+     "x": 810,
+     "y": 320,
+     "width": 380,
+     "height": 200,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "Dew point",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a72",
+     "x": 1220,
+     "y": 420,
+     "width": 160,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       160,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "r73",
+     "x": 1400,
+     "y": 340,
+     "width": 400,
+     "height": 160,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "RH = 100%",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r74",
+     "x": 200,
+     "y": 640,
+     "width": 1100,
+     "height": 160,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r75",
+     "x": 215,
+     "y": 655,
+     "width": 650,
+     "height": 130,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Actual vapour",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t76",
+     "x": 977,
+     "y": 698,
+     "text": "Room left",
+     "fontSize": 40,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "l77",
+     "x": 200,
+     "y": 830,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       30
+      ],
+      [
+       1100,
+       30
+      ],
+      [
+       1100,
+       0
+      ]
+     ],
+     "strokeColor": "#a5d8ff",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t78",
+     "x": 644,
+     "y": 885,
+     "text": "Capacity",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "l79",
+     "x": 875,
+     "y": 620,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -25
+      ],
+      [
+       415,
+       -25
+      ],
+      [
+       415,
+       0
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "t80",
+     "x": 869,
+     "y": 535,
+     "text": "Saturation deficit",
+     "fontSize": 40,
+     "strokeColor": "#ff8787",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "t81",
+     "x": 1360,
+     "y": 670,
+     "text": "Capacity minus",
+     "fontSize": 40,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "t82",
+     "x": 1360,
+     "y": 730,
+     "text": "actual vapour",
+     "fontSize": 40,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 HUMIDITY AROUND US",
+   "heading": "Oceans and continents",
+   "say": [
+    "Relative humidity is higher over the oceans.",
+    "It is lower over the continents."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "r83",
+     "x": 130,
+     "y": 620,
+     "width": 780,
+     "height": 340,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "t84",
+     "x": 405,
+     "y": 740,
+     "text": "OCEAN",
+     "fontSize": 64,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "i85",
+     "icon": "fluent-emoji-flat:water-wave",
+     "x": 440,
+     "y": 830,
+     "width": 110,
+     "height": 110,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "i86",
+     "icon": "fluent-emoji-flat:droplet",
+     "x": 230,
+     "y": 320,
+     "width": 140,
+     "height": 140,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "i87",
+     "icon": "fluent-emoji-flat:droplet",
+     "x": 450,
+     "y": 420,
+     "width": 140,
+     "height": 140,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "i88",
+     "icon": "fluent-emoji-flat:droplet",
+     "x": 670,
+     "y": 320,
+     "width": 140,
+     "height": 140,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t89",
+     "x": 390,
+     "y": 255,
+     "text": "Higher RH",
+     "fontSize": 48,
+     "strokeColor": "#8ce99a",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "r90",
+     "x": 1010,
+     "y": 620,
+     "width": 780,
+     "height": 340,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "t91",
+     "x": 1193,
+     "y": 760,
+     "text": "CONTINENT",
+     "fontSize": 64,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "i92",
+     "icon": "fluent-emoji-flat:droplet",
+     "x": 1340,
+     "y": 400,
+     "width": 120,
+     "height": 120,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t93",
+     "x": 1285,
+     "y": 290,
+     "text": "Lower RH",
+     "fontSize": 48,
+     "strokeColor": "#ff8787",
+     "step": 1
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 HUMIDITY AROUND US",
+   "heading": "Andhra Pradesh in peak summer",
+   "say": [
+    "Andhra Pradesh shows this contrast clearly.",
+    "In peak summer, Coastal Andhra has seventy to ninety percent relative humidity.",
+    "Rayalaseema stays below thirty percent."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "i94",
+     "icon": "fluent-emoji-flat:sun",
+     "x": 130,
+     "y": 280,
+     "width": 180,
+     "height": 180,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t95",
+     "x": 672,
+     "y": 290,
+     "text": "Peak summer humidity",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l96",
+     "x": 350,
+     "y": 880,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1220,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "r97",
+     "x": 480,
+     "y": 470,
+     "width": 320,
+     "height": 400,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "t98",
+     "x": 546,
+     "y": 405,
+     "text": "70–90%",
+     "fontSize": 52,
+     "strokeColor": "#74c0fc",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t99",
+     "x": 455,
+     "y": 910,
+     "text": "Coastal Andhra",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "r100",
+     "x": 1120,
+     "y": 720,
+     "width": 320,
+     "height": 150,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "t101",
+     "x": 1140,
+     "y": 645,
+     "text": "Below 30%",
+     "fontSize": 52,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t102",
+     "x": 1135,
+     "y": 910,
+     "text": "Rayalaseema",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 HUMIDITY AROUND US",
+   "heading": "Humidity and rain",
+   "say": [
+    "Humidity also matters for rain.",
+    "The amount of rain depends mainly on the moisture in the atmosphere."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "i103",
+     "icon": "fluent-emoji-flat:droplet",
+     "x": 250,
+     "y": 540,
+     "width": 240,
+     "height": 240,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t104",
+     "x": 245,
+     "y": 820,
+     "text": "Humidity",
+     "fontSize": 52,
+     "strokeColor": "#74c0fc",
+     "step": 0
+    },
+    {
+     "type": "arrow",
+     "id": "a105",
+     "x": 590,
+     "y": 660,
+     "width": 280,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       280,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "i106",
+     "icon": "fluent-emoji-flat:cloud-with-rain",
+     "x": 920,
+     "y": 480,
+     "width": 260,
+     "height": 260,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t107",
+     "x": 865,
+     "y": 820,
+     "text": "Moisture above",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a108",
+     "x": 1240,
+     "y": 660,
+     "width": 180,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       180,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "r109",
+     "x": 1450,
+     "y": 570,
+     "width": 370,
+     "height": 180,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Rain amount",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "DEW POINT",
+   "subtitle": "Cool the air, reveal its water",
+   "say": [
+    "The air always carries a quiet story of water.",
+    "Warm it, and it can hold more.",
+    "Cool it to the dew point, and it is saturated."
+   ]
+  }
+ ]
+}
