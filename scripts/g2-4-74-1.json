@@ -1,0 +1,860 @@
+{
+ "id": "g2-4-74-1",
+ "topic": "Demographic Dividend, Ageing and Population Policy",
+ "title": "Ageing and the Elderly",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Population",
+   "title": "AGEING AND THE ELDERLY",
+   "subtitle": "A country that is slowly growing older",
+   "highlight": [],
+   "say": [
+    "Think of the elders in your own home and street.",
+    "India will have many more of them in the coming decades."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 MORE ELDERS",
+   "heading": "People aged 60 and above",
+   "say": [
+    "Let us count the elderly, meaning people aged sixty and above.",
+    "In 2011, they were eight point six percent of India's population.",
+    "By 2041, their share is expected to reach sixteen percent.",
+    "By 2050, it is expected to cross twenty percent.",
+    "That means more than one Indian in every five."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "om",
+     "icon": "fluent-emoji-flat:old-man",
+     "x": 130,
+     "y": 300,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "ow",
+     "icon": "fluent-emoji-flat:old-woman",
+     "x": 350,
+     "y": 300,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "def",
+     "x": 160,
+     "y": 540,
+     "text": "Elderly = 60+",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "base",
+     "x": 660,
+     "y": 930,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1140,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "b1",
+     "x": 720,
+     "y": 716,
+     "width": 240,
+     "height": 214,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "v1",
+     "x": 775,
+     "y": 640,
+     "text": "8.6%",
+     "fontSize": 60,
+     "strokeColor": "#74c0fc",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "y1",
+     "x": 780,
+     "y": 955,
+     "text": "2011",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "b2",
+     "x": 1090,
+     "y": 530,
+     "width": 240,
+     "height": 400,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "v2",
+     "x": 1150,
+     "y": 452,
+     "text": "16%",
+     "fontSize": 60,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "y2",
+     "x": 1145,
+     "y": 955,
+     "text": "2041",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "b3",
+     "x": 1460,
+     "y": 420,
+     "width": 240,
+     "height": 510,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "v3",
+     "x": 1475,
+     "y": 342,
+     "text": "20%+",
+     "fontSize": 60,
+     "strokeColor": "#ff8787",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "y3",
+     "x": 1520,
+     "y": 955,
+     "text": "2050",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "five",
+     "x": 110,
+     "y": 680,
+     "width": 450,
+     "height": 190,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 4,
+     "label": {
+      "text": "More than 1 in 5",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 MEDIAN AGE",
+   "heading": "The median age keeps climbing",
+   "say": [
+    "The next measure is the median age of the population.",
+    "In 2011, India's median age was twenty four years.",
+    "By 2036, it is expected to rise to thirty six years.",
+    "By 2051, it is expected to reach forty years."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "m",
+     "x": 700,
+     "y": 290,
+     "text": "Median age in India",
+     "fontSize": 52,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "road1",
+     "x": 160,
+     "y": 900,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       420,
+       -30
+      ],
+      [
+       820,
+       -150
+      ],
+      [
+       1200,
+       -190
+      ],
+      [
+       1600,
+       -270
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "road2",
+     "x": 160,
+     "y": 980,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       420,
+       -30
+      ],
+      [
+       820,
+       -150
+      ],
+      [
+       1200,
+       -190
+      ],
+      [
+       1600,
+       -270
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "p1",
+     "x": 250,
+     "y": 540,
+     "width": 270,
+     "height": 230,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "24",
+      "fontSize": 72,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "d1",
+     "x": 330,
+     "y": 970,
+     "text": "2011",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "p2",
+     "x": 830,
+     "y": 430,
+     "width": 270,
+     "height": 230,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "36",
+      "fontSize": 72,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "d2",
+     "x": 910,
+     "y": 870,
+     "text": "2036",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "p3",
+     "x": 1440,
+     "y": 330,
+     "width": 270,
+     "height": 230,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "40",
+      "fontSize": 72,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "d3",
+     "x": 1520,
+     "y": 800,
+     "text": "2051",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 520,
+     "y": 640,
+     "width": 310,
+     "height": 80,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       310,
+       -80
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "p1"
+     },
+     "end": {
+      "id": "p2"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1100,
+     "y": 530,
+     "width": 340,
+     "height": 70,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       340,
+       -70
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "p2"
+     },
+     "end": {
+      "id": "p3"
+     }
+    },
+    {
+     "type": "image",
+     "id": "hg",
+     "icon": "noto:hourglass-with-flowing-sand",
+     "x": 130,
+     "y": 280,
+     "width": 180,
+     "height": 180,
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 STATES AND CARE",
+   "heading": "Which state is ageing fastest?",
+   "say": [
+    "Ageing does not move at the same speed everywhere.",
+    "Among the states, Kerala is ageing the fastest.",
+    "So, for exam purposes, link fast ageing with Kerala."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "sp",
+     "x": 520,
+     "y": 300,
+     "text": "Different states, different speeds",
+     "fontSize": 48,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "track",
+     "x": 160,
+     "y": 880,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1600,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "s1",
+     "x": 230,
+     "y": 740,
+     "width": 300,
+     "height": 120,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "State",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "s2",
+     "x": 640,
+     "y": 740,
+     "width": 300,
+     "height": 120,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "State",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "k",
+     "x": 1240,
+     "y": 560,
+     "width": 460,
+     "height": 240,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "KERALA",
+      "fontSize": 72,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "palm",
+     "icon": "fluent-emoji-flat:palm-tree",
+     "x": 1620,
+     "y": 330,
+     "width": 180,
+     "height": 180,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "fast",
+     "x": 1280,
+     "y": 915,
+     "text": "Ageing fastest",
+     "fontSize": 52,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "sp1",
+     "x": 1050,
+     "y": 620,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       140,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "sp2",
+     "x": 1020,
+     "y": 680,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       170,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "sp3",
+     "x": 1050,
+     "y": 740,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       140,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "rem",
+     "x": 200,
+     "y": 430,
+     "width": 700,
+     "height": 150,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Fast ageing  =  Kerala",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 STATES AND CARE",
+   "heading": "Quality of Life for Elderly Index",
+   "say": [
+    "There is also a Quality of Life for Elderly Index.",
+    "It is from the Economic Advisory Council to the Prime Minister.",
+    "Bibek Debroy released it in August 2021.",
+    "Among the states classed as aged, Rajasthan ranked first."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "idx",
+     "x": 130,
+     "y": 300,
+     "width": 620,
+     "height": 210,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Elderly Quality Index",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "eac",
+     "x": 1100,
+     "y": 300,
+     "width": 680,
+     "height": 210,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "EAC to the PM",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 1100,
+     "y": 405,
+     "width": 350,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -350,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "eac"
+     },
+     "end": {
+      "id": "idx"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "rel",
+     "x": 130,
+     "y": 720,
+     "width": 620,
+     "height": 210,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "August 2021",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "bd",
+     "x": 190,
+     "y": 955,
+     "text": "Released by Bibek Debroy",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 440,
+     "y": 510,
+     "width": 0,
+     "height": 210,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       210
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "idx"
+     },
+     "end": {
+      "id": "rel"
+     }
+    },
+    {
+     "type": "image",
+     "id": "tr",
+     "icon": "fluent-emoji-flat:trophy",
+     "x": 1340,
+     "y": 545,
+     "width": 180,
+     "height": 180,
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "raj",
+     "x": 1100,
+     "y": 740,
+     "width": 680,
+     "height": 190,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "1st: Rajasthan",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "cat",
+     "x": 1220,
+     "y": 955,
+     "text": "among 'aged' States",
+     "fontSize": 40,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "GROWING OLDER",
+   "subtitle": "Plan today for tomorrow's elders",
+   "say": [
+    "So the elderly share is rising, and so is the median age.",
+    "Kerala is ageing fastest, and Rajasthan topped the index among aged states.",
+    "A young country today must prepare to care for its elders."
+   ]
+  }
+ ]
+}
