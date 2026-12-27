@@ -1,0 +1,1335 @@
+{
+ "id": "g2-1-85-3",
+ "topic": "English East India Company – Charter of 1600, Surat, Madras, Bombay, Calcutta; Farman of 1717",
+ "title": "Bengal and Calcutta – Hugli, Job Charnock, Fort William",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Indian History",
+   "title": "BENGAL AND CALCUTTA",
+   "subtitle": "Hugli, Job Charnock and Fort William",
+   "highlight": [
+    "West Bengal"
+   ],
+   "say": [
+    "The English once paid three thousand rupees a year to trade in Bengal.",
+    "From that start came Calcutta and Fort William."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 ENTRY INTO BENGAL",
+   "heading": "1651: trade opens in Bengal",
+   "say": [
+    "In sixteen fifty one, Shah Shuja was the subahdar of Bengal.",
+    "He let the English trade in Bengal for three thousand rupees a year.",
+    "In the same year, the first English factory in Bengal came up at Hugli.",
+    "Later, factories followed at Qasim Bazar, Patna and Rajmahal."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "crown",
+     "icon": "fluent-emoji-flat:crown",
+     "x": 250,
+     "y": 270,
+     "width": 150,
+     "height": 150,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "shuja",
+     "x": 100,
+     "y": 450,
+     "width": 450,
+     "height": 160,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Shah Shuja",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "sub",
+     "x": 160,
+     "y": 640,
+     "text": "Subahdar of Bengal",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "eng",
+     "x": 1340,
+     "y": 450,
+     "width": 450,
+     "height": 160,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "The English",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "ship",
+     "icon": "fluent-emoji-flat:sailboat",
+     "x": 1490,
+     "y": 270,
+     "width": 150,
+     "height": 150,
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "perm",
+     "x": 550,
+     "y": 495,
+     "width": 790,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       790,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "shuja"
+     },
+     "end": {
+      "id": "eng"
+     }
+    },
+    {
+     "type": "text",
+     "id": "p1",
+     "x": 790,
+     "y": 430,
+     "text": "leave to trade",
+     "fontSize": 40,
+     "strokeColor": "#8ce99a",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "pay",
+     "x": 1340,
+     "y": 570,
+     "width": -790,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -790,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "eng"
+     },
+     "end": {
+      "id": "shuja"
+     }
+    },
+    {
+     "type": "image",
+     "id": "coin",
+     "icon": "fluent-emoji-flat:money-bag",
+     "x": 620,
+     "y": 590,
+     "width": 120,
+     "height": 120,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "p2",
+     "x": 770,
+     "y": 625,
+     "text": "Rs 3,000 a year",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "hugli",
+     "x": 100,
+     "y": 770,
+     "width": 470,
+     "height": 200,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Hugli, 1651",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "fac",
+     "icon": "fluent-emoji-flat:factory",
+     "x": 600,
+     "y": 780,
+     "width": 160,
+     "height": 160,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "first",
+     "x": 130,
+     "y": 715,
+     "text": "First factory in Bengal",
+     "fontSize": 36,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "n1",
+     "x": 790,
+     "y": 870,
+     "width": 90,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       90,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "qb",
+     "x": 890,
+     "y": 800,
+     "width": 340,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Qasim Bazar",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "pat",
+     "x": 1260,
+     "y": 800,
+     "width": 250,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Patna",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "raj",
+     "x": 1540,
+     "y": 800,
+     "width": 300,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Rajmahal",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "later",
+     "x": 1230,
+     "y": 730,
+     "text": "Later factories",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 FOUNDING CALCUTTA",
+   "heading": "Job Charnock returns to Sutanuti",
+   "say": [
+    "Job Charnock was the chief of the Qasim Bazar factory.",
+    "In August sixteen ninety, he returned to a place called Sutanuti.",
+    "So Job Charnock is known as the founder of Calcutta."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "f1",
+     "icon": "fluent-emoji-flat:factory",
+     "x": 220,
+     "y": 300,
+     "width": 210,
+     "height": 210,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "qb",
+     "x": 100,
+     "y": 540,
+     "width": 450,
+     "height": 180,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Qasim Bazar",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "chief",
+     "x": 105,
+     "y": 760,
+     "text": "Job Charnock: chief here",
+     "fontSize": 38,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "river",
+     "x": 700,
+     "y": 930,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       170,
+       -30
+      ],
+      [
+       350,
+       10
+      ],
+      [
+       520,
+       -30
+      ],
+      [
+       720,
+       0
+      ],
+      [
+       900,
+       -20
+      ],
+      [
+       1130,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 6,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "boat",
+     "icon": "fluent-emoji-flat:sailboat",
+     "x": 850,
+     "y": 690,
+     "width": 180,
+     "height": 180,
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "go",
+     "x": 550,
+     "y": 630,
+     "width": 720,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       720,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "qb"
+     },
+     "end": {
+      "id": "sut"
+     }
+    },
+    {
+     "type": "text",
+     "id": "aug",
+     "x": 700,
+     "y": 560,
+     "text": "August 1690",
+     "fontSize": 56,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "sut",
+     "x": 1270,
+     "y": 520,
+     "width": 500,
+     "height": 220,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "label": {
+      "text": "Sutanuti",
+      "fontSize": 60,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "house",
+     "icon": "fluent-emoji-flat:hut",
+     "x": 1440,
+     "y": 300,
+     "width": 180,
+     "height": 180,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "founder",
+     "x": 620,
+     "y": 270,
+     "width": 640,
+     "height": 170,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Founder of Calcutta",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "fa",
+     "x": 1330,
+     "y": 540,
+     "width": -130,
+     "height": -135,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -130,
+       -135
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "sut"
+     },
+     "end": {
+      "id": "founder"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 FOUNDING CALCUTTA",
+   "heading": "Three villages and one fort",
+   "say": [
+    "In sixteen ninety eight, the English bought a zamindari.",
+    "It covered three villages: Sutanuti, Gobindapur and Kalikata.",
+    "In seventeen hundred, the fortified settlement here was named Fort William.",
+    "Sir Charles Eyre became its first president."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "y1",
+     "x": 110,
+     "y": 290,
+     "text": "1698: zamindari bought",
+     "fontSize": 50,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "scroll",
+     "icon": "fluent-emoji-flat:scroll",
+     "x": 170,
+     "y": 390,
+     "width": 150,
+     "height": 150,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "money",
+     "icon": "fluent-emoji-flat:money-bag",
+     "x": 390,
+     "y": 390,
+     "width": 150,
+     "height": 150,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "v1",
+     "x": 100,
+     "y": 590,
+     "width": 440,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Sutanuti",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "v2",
+     "x": 100,
+     "y": 740,
+     "width": 440,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Gobindapur",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "v3",
+     "x": 100,
+     "y": 890,
+     "width": 440,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Kalikata",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 540,
+     "y": 650,
+     "width": 330,
+     "height": 90,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       330,
+       90
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "v1"
+     },
+     "end": {
+      "id": "fort"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 540,
+     "y": 800,
+     "width": 330,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       330,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "v2"
+     },
+     "end": {
+      "id": "fort"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a3",
+     "x": 540,
+     "y": 950,
+     "width": 330,
+     "height": -90,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       330,
+       -90
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "v3"
+     },
+     "end": {
+      "id": "fort"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "fort",
+     "x": 880,
+     "y": 620,
+     "width": 520,
+     "height": 360,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Fort William",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "crenel",
+     "x": 880,
+     "y": 615,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -70
+      ],
+      [
+       100,
+       -70
+      ],
+      [
+       100,
+       0
+      ],
+      [
+       210,
+       0
+      ],
+      [
+       210,
+       -70
+      ],
+      [
+       310,
+       -70
+      ],
+      [
+       310,
+       0
+      ],
+      [
+       420,
+       0
+      ],
+      [
+       420,
+       -70
+      ],
+      [
+       520,
+       -70
+      ],
+      [
+       520,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "y2",
+     "x": 1010,
+     "y": 450,
+     "text": "1700",
+     "fontSize": 72,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "person",
+     "icon": "fluent-emoji-flat:crown",
+     "x": 1540,
+     "y": 510,
+     "width": 170,
+     "height": 170,
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "eyre",
+     "x": 1460,
+     "y": 710,
+     "width": 380,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Charles Eyre",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "pres",
+     "x": 1500,
+     "y": 880,
+     "text": "first president",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "map",
+   "chapter": "03 THE ENGLISH FORTS",
+   "heading": "Three English forts",
+   "view": "india",
+   "say": [
+    "Keep three English forts clearly in mind.",
+    "Fort William was in Calcutta.",
+    "Fort Saint David was at Cuddalore.",
+    "Fort Saint George was at Madras."
+   ],
+   "pins": [
+    {
+     "place": "Kolkata, Kolkata",
+     "label": "Fort William",
+     "sub": "WEST BENGAL",
+     "detail": "Calcutta",
+     "at": 1
+    },
+    {
+     "place": "Cuddalore, Cuddalore",
+     "label": "Fort St. David",
+     "sub": "TAMIL NADU",
+     "detail": "Cuddalore",
+     "at": 2
+    },
+    {
+     "place": "Chennai, Chennai",
+     "label": "Fort St. George",
+     "sub": "TAMIL NADU",
+     "detail": "Madras",
+     "at": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 THE ENGLISH FORTS",
+   "heading": "Fort St. David",
+   "say": [
+    "Fort Saint David stood at Devanampatnam, also called Tegnapatnam.",
+    "This place is near Cuddalore.",
+    "The English bought it in sixteen ninety."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "wall",
+     "x": 160,
+     "y": 560,
+     "width": 640,
+     "height": 330,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Fort St. David",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "t1",
+     "x": 100,
+     "y": 430,
+     "width": 150,
+     "height": 460,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "t2",
+     "x": 710,
+     "y": 430,
+     "width": 150,
+     "height": 460,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "line",
+     "id": "r1",
+     "x": 90,
+     "y": 425,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       85,
+       -110
+      ],
+      [
+       170,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "r2",
+     "x": 700,
+     "y": 425,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       85,
+       -110
+      ],
+      [
+       170,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "d1",
+     "x": 960,
+     "y": 330,
+     "text": "Devanampatnam",
+     "fontSize": 66,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "d2",
+     "x": 960,
+     "y": 430,
+     "text": "also: Tegnapatnam",
+     "fontSize": 48,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "cud",
+     "x": 1300,
+     "y": 620,
+     "width": 480,
+     "height": 200,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "label": {
+      "text": "Cuddalore",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "near",
+     "x": 860,
+     "y": 720,
+     "width": 440,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       440,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "t2"
+     },
+     "end": {
+      "id": "cud"
+     }
+    },
+    {
+     "type": "text",
+     "id": "nl",
+     "x": 1030,
+     "y": 650,
+     "text": "near",
+     "fontSize": 48,
+     "strokeColor": "#74c0fc",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "bag",
+     "icon": "fluent-emoji-flat:money-bag",
+     "x": 980,
+     "y": 820,
+     "width": 150,
+     "height": 150,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "b",
+     "x": 1180,
+     "y": 880,
+     "text": "Bought in 1690",
+     "fontSize": 64,
+     "strokeColor": "#8ce99a",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 BENGAL EXPORTS",
+   "heading": "What Bengal sent out",
+   "say": [
+    "Now look at Bengal around the middle of the eighteenth century.",
+    "The Company's staple exports from Bengal included cotton and silk.",
+    "It also exported saltpetre and opium."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "ben",
+     "x": 100,
+     "y": 540,
+     "width": 420,
+     "height": 220,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "Bengal",
+      "fontSize": 64,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "mid",
+     "x": 110,
+     "y": 800,
+     "text": "Mid-18th century",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "ship",
+     "icon": "fluent-emoji-flat:ship",
+     "x": 200,
+     "y": 310,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "i1",
+     "icon": "fluent-emoji-flat:thread",
+     "x": 940,
+     "y": 290,
+     "width": 220,
+     "height": 220,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "cot",
+     "x": 860,
+     "y": 540,
+     "width": 380,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Cotton",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i2",
+     "icon": "fluent-emoji-flat:butterfly",
+     "x": 1470,
+     "y": 290,
+     "width": 220,
+     "height": 220,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "silk",
+     "x": 1390,
+     "y": 540,
+     "width": 380,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Silk",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i3",
+     "icon": "fluent-emoji-flat:salt",
+     "x": 940,
+     "y": 710,
+     "width": 160,
+     "height": 160,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "salt",
+     "x": 860,
+     "y": 890,
+     "width": 380,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Saltpetre",
+      "fontSize": 50,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i4",
+     "icon": "fluent-emoji-flat:blossom",
+     "x": 1500,
+     "y": 710,
+     "width": 160,
+     "height": 160,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "op",
+     "x": 1390,
+     "y": 890,
+     "width": 380,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Opium",
+      "fontSize": 50,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e1",
+     "x": 525,
+     "y": 650,
+     "width": 320,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       320,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "st",
+     "x": 545,
+     "y": 590,
+     "text": "staple exports",
+     "fontSize": 40,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "CALCUTTA",
+   "subtitle": "Hugli, Charnock, Fort William",
+   "say": [
+    "Remember the order: Hugli, then Charnock at Sutanuti, then the three villages, then Fort William.",
+    "A permission to trade grew, step by step, into a fortified English settlement."
+   ]
+  }
+ ]
+}
