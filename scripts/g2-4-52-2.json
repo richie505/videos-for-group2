@@ -1,0 +1,2456 @@
+{
+ "id": "g2-4-52-2",
+ "topic": "India – Agriculture: Commercial Crops (cotton, Sugarcane, Oilseeds, Jute, Tea, Coffee, Rubber, Spices) and Their Regions",
+ "title": "Cash, Fibre, Food and Plantation Crops",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Indian Agriculture",
+   "title": "CASH, FIBRE AND FOOD",
+   "subtitle": "Crop groups and plantation crops",
+   "highlight": [],
+   "say": [
+    "Your cotton shirt, your morning tea and a rubber tyre all begin in a field.",
+    "Let us sort these crops into clear groups."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 CROP GROUPS",
+   "heading": "Four groups of crops",
+   "say": [
+    "We will study four groups of crops.",
+    "Cash crops are grown for sale.",
+    "Food crops include grains such as wheat and rice.",
+    "Fibre crops give us fibre.",
+    "Plantation crops include tea and coffee."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "hub",
+     "x": 750,
+     "y": 540,
+     "width": 420,
+     "height": 190,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "CROPS",
+      "fontSize": 60,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "cash",
+     "x": 150,
+     "y": 300,
+     "width": 500,
+     "height": 170,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Cash crops",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "food",
+     "x": 1270,
+     "y": 300,
+     "width": 500,
+     "height": 170,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Food crops",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "fib",
+     "x": 150,
+     "y": 800,
+     "width": 500,
+     "height": 170,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "Fibre crops",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "plan",
+     "x": 1270,
+     "y": 800,
+     "width": 500,
+     "height": 170,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 4,
+     "label": {
+      "text": "Plantation crops",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 790,
+     "y": 575,
+     "width": -130,
+     "height": -120,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -130,
+       -120
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "hub"
+     },
+     "end": {
+      "id": "cash"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1130,
+     "y": 575,
+     "width": 130,
+     "height": -120,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       130,
+       -120
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "hub"
+     },
+     "end": {
+      "id": "food"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a3",
+     "x": 790,
+     "y": 695,
+     "width": -130,
+     "height": 120,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -130,
+       120
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "hub"
+     },
+     "end": {
+      "id": "fib"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a4",
+     "x": 1130,
+     "y": 695,
+     "width": 130,
+     "height": 120,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       130,
+       120
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 4,
+     "start": {
+      "id": "hub"
+     },
+     "end": {
+      "id": "plan"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i1",
+     "icon": "fluent-emoji-flat:money-bag",
+     "x": 320,
+     "y": 545,
+     "width": 150,
+     "height": 150,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "i2",
+     "icon": "fluent-emoji-flat:sheaf-of-rice",
+     "x": 1450,
+     "y": 545,
+     "width": 150,
+     "height": 150,
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 CROP GROUPS",
+   "heading": "Cash crops: grown for sale",
+   "say": [
+    "Cash crops are those which farmers grow mainly to sell.",
+    "They include cotton, sugarcane, jute and tobacco.",
+    "Oilseeds are cash crops too, such as groundnut, also called peanut.",
+    "Soybean is also a commercial oilseed.",
+    "Tea, rubber and bananas also belong to this group."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "mkt",
+     "x": 760,
+     "y": 590,
+     "width": 400,
+     "height": 160,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "SOLD",
+      "fontSize": 60,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "m",
+     "icon": "fluent-emoji-flat:money-bag",
+     "x": 885,
+     "y": 390,
+     "width": 150,
+     "height": 150,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "c1",
+     "x": 100,
+     "y": 290,
+     "width": 400,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Cotton",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "c2",
+     "x": 100,
+     "y": 450,
+     "width": 400,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Sugarcane",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "c3",
+     "x": 100,
+     "y": 610,
+     "width": 400,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Jute",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "c4",
+     "x": 100,
+     "y": 770,
+     "width": 400,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Tobacco",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "x1",
+     "x": 510,
+     "y": 670,
+     "width": 230,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       230,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "end": {
+      "id": "mkt"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "o",
+     "x": 560,
+     "y": 880,
+     "width": 500,
+     "height": 120,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Groundnut (peanut)",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "ol",
+     "x": 590,
+     "y": 825,
+     "text": "Oilseeds",
+     "fontSize": 40,
+     "strokeColor": "#8ce99a",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "pn",
+     "icon": "fluent-emoji-flat:peanuts",
+     "x": 1085,
+     "y": 865,
+     "width": 140,
+     "height": 140,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "so",
+     "x": 1330,
+     "y": 880,
+     "width": 420,
+     "height": 120,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "Soybean",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "sl",
+     "x": 1370,
+     "y": 825,
+     "text": "Also an oilseed",
+     "fontSize": 36,
+     "strokeColor": "#8ce99a",
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "t1",
+     "x": 1420,
+     "y": 310,
+     "width": 400,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 4,
+     "label": {
+      "text": "Tea",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "t2",
+     "x": 1420,
+     "y": 480,
+     "width": 400,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 4,
+     "label": {
+      "text": "Rubber",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "t3",
+     "x": 1420,
+     "y": 650,
+     "width": 400,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 4,
+     "label": {
+      "text": "Bananas",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "x2",
+     "x": 1405,
+     "y": 650,
+     "width": -225,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -225,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 4,
+     "end": {
+      "id": "mkt"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 CROP GROUPS",
+   "heading": "Food crops and fibre crops",
+   "say": [
+    "Food crops include wheat, rice and maize.",
+    "Jowar and millets are food crops as well.",
+    "So are gram and peas.",
+    "Fibre crops include cotton, jute and sunhemp.",
+    "Flax and mesta are also fibre crops."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "fh",
+     "x": 300,
+     "y": 270,
+     "text": "FOOD CROPS",
+     "fontSize": 56,
+     "strokeColor": "#8ce99a",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "w",
+     "x": 100,
+     "y": 370,
+     "width": 240,
+     "height": 130,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Wheat",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r",
+     "x": 370,
+     "y": 370,
+     "width": 240,
+     "height": 130,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Rice",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "m",
+     "x": 640,
+     "y": 370,
+     "width": 240,
+     "height": 130,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Maize",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "j",
+     "x": 180,
+     "y": 540,
+     "width": 300,
+     "height": 130,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Jowar",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "mi",
+     "x": 510,
+     "y": 540,
+     "width": 300,
+     "height": 130,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Millets",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "g",
+     "x": 180,
+     "y": 710,
+     "width": 300,
+     "height": 130,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Gram",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "p",
+     "x": 510,
+     "y": 710,
+     "width": 300,
+     "height": 130,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Peas",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "r1",
+     "icon": "fluent-emoji-flat:sheaf-of-rice",
+     "x": 420,
+     "y": 860,
+     "width": 150,
+     "height": 150,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "div",
+     "x": 960,
+     "y": 280,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       730
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "bh",
+     "x": 1220,
+     "y": 270,
+     "text": "FIBRE CROPS",
+     "fontSize": 56,
+     "strokeColor": "#74c0fc",
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "co",
+     "x": 1180,
+     "y": 370,
+     "width": 500,
+     "height": 130,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "Cotton",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "ju",
+     "x": 1180,
+     "y": 530,
+     "width": 500,
+     "height": 130,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "Jute",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "su",
+     "x": 1180,
+     "y": 690,
+     "width": 500,
+     "height": 130,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "Sunhemp",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "fl",
+     "x": 1060,
+     "y": 860,
+     "width": 340,
+     "height": 120,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 4,
+     "label": {
+      "text": "Flax",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "me",
+     "x": 1460,
+     "y": 860,
+     "width": 340,
+     "height": 120,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 4,
+     "label": {
+      "text": "Mesta",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 PLANTATIONS",
+   "heading": "Plantation crops",
+   "say": [
+    "Plantation crops are tea, coffee, rubber and coconut.",
+    "They are high value crops.",
+    "They need a lot of labour.",
+    "They also need a lot of capital, that is, money."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "p1",
+     "x": 100,
+     "y": 290,
+     "width": 370,
+     "height": 150,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Tea",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "p2",
+     "x": 550,
+     "y": 290,
+     "width": 370,
+     "height": 150,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Coffee",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "p3",
+     "x": 1000,
+     "y": 290,
+     "width": 370,
+     "height": 150,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Rubber",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "p4",
+     "x": 1450,
+     "y": 290,
+     "width": 370,
+     "height": 150,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Coconut",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "br",
+     "x": 285,
+     "y": 470,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       60
+      ],
+      [
+       1350,
+       60
+      ],
+      [
+       1350,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "hv",
+     "x": 660,
+     "y": 590,
+     "width": 600,
+     "height": 160,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "HIGH VALUE",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "gem",
+     "icon": "fluent-emoji-flat:coconut",
+     "x": 1500,
+     "y": 590,
+     "width": 160,
+     "height": 160,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "lab",
+     "x": 200,
+     "y": 830,
+     "width": 620,
+     "height": 160,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Labour intensive",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "cap",
+     "x": 1100,
+     "y": 830,
+     "width": 620,
+     "height": 160,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "Capital intensive",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 750,
+     "y": 735,
+     "width": -130,
+     "height": 90,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -130,
+       90
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "hv"
+     },
+     "end": {
+      "id": "lab"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1170,
+     "y": 735,
+     "width": 130,
+     "height": 90,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       130,
+       90
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "hv"
+     },
+     "end": {
+      "id": "cap"
+     }
+    },
+    {
+     "type": "image",
+     "id": "h",
+     "icon": "fluent-emoji-flat:seedling",
+     "x": 885,
+     "y": 840,
+     "width": 150,
+     "height": 150,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "mb",
+     "icon": "fluent-emoji-flat:money-bag",
+     "x": 180,
+     "y": 590,
+     "width": 160,
+     "height": 160,
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 PLANTATIONS",
+   "heading": "Colonial plantations",
+   "say": [
+    "In colonial times, plantations grew tea, coffee, rubber and indigo.",
+    "These plantations were dominated by Europeans.",
+    "Their produce was meant mainly for export."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "est",
+     "x": 100,
+     "y": 330,
+     "width": 620,
+     "height": 560,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "eh",
+     "x": 250,
+     "y": 360,
+     "text": "PLANTATION",
+     "fontSize": 52,
+     "strokeColor": "#8ce99a",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e1",
+     "x": 200,
+     "y": 480,
+     "text": "Tea",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e2",
+     "x": 470,
+     "y": 480,
+     "text": "Coffee",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e3",
+     "x": 200,
+     "y": 610,
+     "text": "Rubber",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e4",
+     "x": 470,
+     "y": 610,
+     "text": "Indigo",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "hb",
+     "icon": "fluent-emoji-flat:herb",
+     "x": 330,
+     "y": 710,
+     "width": 160,
+     "height": 160,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "eu",
+     "x": 790,
+     "y": 330,
+     "width": 420,
+     "height": 160,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Europeans",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "d",
+     "x": 850,
+     "y": 500,
+     "width": -115,
+     "height": 110,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -115,
+       110
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "eu"
+     },
+     "end": {
+      "id": "est"
+     }
+    },
+    {
+     "type": "text",
+     "id": "dl",
+     "x": 850,
+     "y": 570,
+     "text": "dominated",
+     "fontSize": 40,
+     "strokeColor": "#ff8787",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "ex",
+     "x": 735,
+     "y": 760,
+     "width": 600,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       600,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "xl",
+     "x": 920,
+     "y": 690,
+     "text": "EXPORT",
+     "fontSize": 52,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "sh",
+     "icon": "fluent-emoji-flat:ship",
+     "x": 1420,
+     "y": 650,
+     "width": 240,
+     "height": 240,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "sea",
+     "x": 1280,
+     "y": 930,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       70,
+       -30
+      ],
+      [
+       140,
+       0
+      ],
+      [
+       210,
+       -30
+      ],
+      [
+       280,
+       0
+      ],
+      [
+       350,
+       -30
+      ],
+      [
+       420,
+       0
+      ],
+      [
+       500,
+       -30
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 PLANTATIONS",
+   "heading": "Tea and coffee",
+   "say": [
+    "Compare tea with tobacco, flax and wheat.",
+    "Among these four, tea earns the most foreign exchange.",
+    "Tea and coffee are also substitutes for each other.",
+    "So if the price of tea falls, coffee consumption decreases."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "fx",
+     "x": 160,
+     "y": 270,
+     "text": "Foreign exchange earned",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "base",
+     "x": 100,
+     "y": 880,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       860,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "n1",
+     "x": 150,
+     "y": 900,
+     "text": "Tea",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "n2",
+     "x": 340,
+     "y": 900,
+     "text": "Tobacco",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "n3",
+     "x": 580,
+     "y": 900,
+     "text": "Flax",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "n4",
+     "x": 780,
+     "y": 900,
+     "text": "Wheat",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "b1",
+     "x": 130,
+     "y": 420,
+     "width": 130,
+     "height": 460,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "top",
+     "x": 125,
+     "y": 355,
+     "text": "MOST",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "b2",
+     "x": 370,
+     "y": 720,
+     "width": 130,
+     "height": 160,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "b3",
+     "x": 590,
+     "y": 760,
+     "width": 130,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "b4",
+     "x": 800,
+     "y": 740,
+     "width": 130,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "div",
+     "x": 1030,
+     "y": 290,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       690
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "tea",
+     "icon": "fluent-emoji-flat:teacup-without-handle",
+     "x": 1150,
+     "y": 320,
+     "width": 160,
+     "height": 160,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "cof",
+     "icon": "fluent-emoji-flat:hot-beverage",
+     "x": 1590,
+     "y": 320,
+     "width": 160,
+     "height": 160,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "tl",
+     "x": 1185,
+     "y": 500,
+     "text": "Tea",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "cl",
+     "x": 1605,
+     "y": 500,
+     "text": "Coffee",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "sub",
+     "x": 1340,
+     "y": 385,
+     "text": "substitutes",
+     "fontSize": 32,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "pf",
+     "x": 1100,
+     "y": 640,
+     "width": 320,
+     "height": 150,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "Tea price falls",
+      "fontSize": 32,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "cd",
+     "x": 1540,
+     "y": 640,
+     "width": 300,
+     "height": 150,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "Coffee use falls",
+      "fontSize": 30,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "then",
+     "x": 1430,
+     "y": 715,
+     "width": 100,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       100,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "pf"
+     },
+     "end": {
+      "id": "cd"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 FIBRE AND LATEX",
+   "heading": "Where the fibre comes from",
+   "say": [
+    "Cotton fibre is made of seed hairs.",
+    "These hairs grow from the seed coat inside the cotton boll.",
+    "Jute fibre is different.",
+    "It comes from the stem of the plant, and is called a bast fibre."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "ch",
+     "x": 330,
+     "y": 270,
+     "text": "COTTON",
+     "fontSize": 56,
+     "strokeColor": "#74c0fc",
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "boll",
+     "x": 150,
+     "y": 370,
+     "width": 660,
+     "height": 520,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "seed",
+     "x": 390,
+     "y": 540,
+     "width": 180,
+     "height": 180,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Seed",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "h1",
+     "x": 480,
+     "y": 540,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -15,
+       -40
+      ],
+      [
+       10,
+       -80
+      ],
+      [
+       -5,
+       -110
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "h2",
+     "x": 555,
+     "y": 570,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       45,
+       -20
+      ],
+      [
+       60,
+       -60
+      ],
+      [
+       105,
+       -80
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "h3",
+     "x": 570,
+     "y": 640,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       50,
+       10
+      ],
+      [
+       90,
+       -10
+      ],
+      [
+       140,
+       5
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "h4",
+     "x": 545,
+     "y": 700,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       35,
+       30
+      ],
+      [
+       30,
+       70
+      ],
+      [
+       70,
+       100
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "h5",
+     "x": 415,
+     "y": 700,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -35,
+       30
+      ],
+      [
+       -30,
+       70
+      ],
+      [
+       -70,
+       100
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "h6",
+     "x": 390,
+     "y": 640,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -50,
+       10
+      ],
+      [
+       -90,
+       -10
+      ],
+      [
+       -140,
+       5
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "h7",
+     "x": 405,
+     "y": 570,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -45,
+       -20
+      ],
+      [
+       -60,
+       -60
+      ],
+      [
+       -105,
+       -80
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "sc",
+     "x": 300,
+     "y": 920,
+     "text": "Hairs from seed coat",
+     "fontSize": 40,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "p",
+     "x": 430,
+     "y": 910,
+     "width": 0,
+     "height": -190,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -190
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "div",
+     "x": 960,
+     "y": 280,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       730
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "jh",
+     "x": 1330,
+     "y": 270,
+     "text": "JUTE",
+     "fontSize": 56,
+     "strokeColor": "#8ce99a",
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "s1",
+     "x": 1200,
+     "y": 370,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       600
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 5,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "s2",
+     "x": 1330,
+     "y": 370,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       600
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 5,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "lf1",
+     "x": 1200,
+     "y": 520,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -80,
+       -30
+      ],
+      [
+       -130,
+       -90
+      ],
+      [
+       -60,
+       -80
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "lf2",
+     "x": 1200,
+     "y": 760,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -80,
+       -30
+      ],
+      [
+       -130,
+       -90
+      ],
+      [
+       -60,
+       -80
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "f1",
+     "x": 1350,
+     "y": 420,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       20,
+       130
+      ],
+      [
+       -5,
+       260
+      ],
+      [
+       20,
+       400
+      ],
+      [
+       0,
+       510
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "line",
+     "id": "f2",
+     "x": 1378,
+     "y": 420,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       20,
+       130
+      ],
+      [
+       -5,
+       260
+      ],
+      [
+       20,
+       400
+      ],
+      [
+       0,
+       510
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "sl",
+     "x": 1500,
+     "y": 480,
+     "text": "Stem",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "bl",
+     "x": 1500,
+     "y": 700,
+     "text": "Bast fibre",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    },
+    {
+     "type": "arrow",
+     "id": "q1",
+     "x": 1485,
+     "y": 505,
+     "width": -145,
+     "height": 20,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -145,
+       20
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "arrow",
+     "id": "q2",
+     "x": 1485,
+     "y": 725,
+     "width": -90,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -90,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 FIBRE AND LATEX",
+   "heading": "Natural rubber",
+   "say": [
+    "Natural rubber also comes from a plant.",
+    "The rubber tree has a milky sap called latex.",
+    "Natural rubber is made from this latex."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "trunk",
+     "x": 300,
+     "y": 450,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -20,
+       500
+      ],
+      [
+       140,
+       500
+      ],
+      [
+       120,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 5,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "crown",
+     "x": 150,
+     "y": 270,
+     "width": 420,
+     "height": 200,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Rubber tree",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "cut",
+     "x": 300,
+     "y": 600,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       118,
+       80
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 5,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "drip",
+     "x": 420,
+     "y": 685,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       30,
+       25
+      ],
+      [
+       35,
+       80
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "cup",
+     "x": 400,
+     "y": 780,
+     "width": 120,
+     "height": 90,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "lx",
+     "x": 580,
+     "y": 790,
+     "text": "Latex: milky sap",
+     "fontSize": 40,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "go",
+     "x": 980,
+     "y": 650,
+     "width": 240,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       240,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "rb",
+     "x": 1260,
+     "y": 540,
+     "width": 520,
+     "height": 220,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Natural rubber",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "fr",
+     "x": 985,
+     "y": 580,
+     "text": "made into",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "KNOW YOUR CROPS",
+   "subtitle": "Group them, then recall the facts",
+   "say": [
+    "Some crops, like cotton and jute, sit in two groups at once.",
+    "So think about why a crop is grown, and what it gives us."
+   ]
+  }
+ ]
+}
