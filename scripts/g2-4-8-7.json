@@ -1,0 +1,1817 @@
+{
+ "id": "g2-4-8-7",
+ "topic": "Earthquakes – Causes, Seismic Waves, Measurement, Distribution, Effects",
+ "title": "Seismic Monitoring, Early Warning and Management",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Geography",
+   "title": "WHEN THE GROUND SHAKES",
+   "subtitle": "Seismic monitoring, warning and management",
+   "highlight": [],
+   "say": [
+    "The ground can shake at any moment, so someone has to keep listening.",
+    "Let us see how India watches, warns and prepares for earthquakes."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 LISTENING",
+   "heading": "Who listens to the ground?",
+   "say": [
+    "India's first seismological observatory came up at Alipore, Calcutta, in 1898.",
+    "Today, the nodal agency for earthquake monitoring is the National Centre for Seismology.",
+    "It works under the Ministry of Earth Sciences.",
+    "The centre has about 160 observatories."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "ground",
+     "x": 100,
+     "y": 822,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       560,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "dome",
+     "x": 270,
+     "y": 370,
+     "width": 200,
+     "height": 200,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "ob",
+     "x": 160,
+     "y": 500,
+     "width": 420,
+     "height": 320,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Alipore",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "first",
+     "x": 200,
+     "y": 860,
+     "text": "First observatory",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "yr",
+     "x": 200,
+     "y": 920,
+     "text": "Calcutta, 1898",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "ncs",
+     "x": 900,
+     "y": 430,
+     "width": 760,
+     "height": 230,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "National Centre\nfor Seismology",
+      "fontSize": 54,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 600,
+     "y": 600,
+     "width": 280,
+     "height": -50,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       280,
+       -50
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "ob"
+     },
+     "end": {
+      "id": "ncs"
+     }
+    },
+    {
+     "type": "text",
+     "id": "moes",
+     "x": 960,
+     "y": 310,
+     "text": "Ministry of Earth Sciences",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "tie",
+     "x": 1280,
+     "y": 380,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       45
+      ]
+     ],
+     "strokeColor": "#a5d8ff",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "sat",
+     "icon": "fluent-emoji-flat:satellite-antenna",
+     "x": 900,
+     "y": 740,
+     "width": 180,
+     "height": 180,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "n160",
+     "x": 1140,
+     "y": 740,
+     "text": "About 160",
+     "fontSize": 72,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "obs",
+     "x": 1140,
+     "y": 850,
+     "text": "observatories",
+     "fontSize": 56,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 LISTENING",
+   "heading": "What can the centre detect?",
+   "say": [
+    "It detects earthquakes in India from magnitude 3.0 upwards.",
+    "For the rest of the world, it detects magnitude 6.0 and above.",
+    "So it catches much smaller shocks at home than abroad."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "base",
+     "x": 200,
+     "y": 900,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1520,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "in",
+     "x": 360,
+     "y": 660,
+     "width": 360,
+     "height": 240,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "M 3.0+",
+      "fontSize": 72,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "inl",
+     "x": 390,
+     "y": 930,
+     "text": "Quakes in India",
+     "fontSize": 44,
+     "strokeColor": "#8ce99a",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "m1",
+     "icon": "fluent-emoji-flat:globe-showing-asia-australia",
+     "x": 440,
+     "y": 430,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "gl",
+     "x": 1180,
+     "y": 420,
+     "width": 360,
+     "height": 480,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "M 6.0+",
+      "fontSize": 72,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "gll",
+     "x": 1220,
+     "y": 930,
+     "text": "Global quakes",
+     "fontSize": 44,
+     "strokeColor": "#ff8787",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "m2",
+     "icon": "fluent-emoji-flat:globe-with-meridians",
+     "x": 1260,
+     "y": 260,
+     "width": 140,
+     "height": 140,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "s1",
+     "x": 800,
+     "y": 560,
+     "text": "Smaller shocks",
+     "fontSize": 40,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "s2",
+     "x": 800,
+     "y": 620,
+     "text": "caught at home",
+     "fontSize": 40,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "a",
+     "x": 1060,
+     "y": 700,
+     "width": -300,
+     "height": 60,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -300,
+       60
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 EARLY WARNING",
+   "heading": "A warning on your phone",
+   "say": [
+    "On 4 August 2021 came the Uttarakhand Bhookamp Alert.",
+    "It was India's first earthquake early warning app.",
+    "It was made by IIT Roorkee."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "mt",
+     "x": 100,
+     "y": 900,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       220,
+       -330
+      ],
+      [
+       340,
+       -170
+      ],
+      [
+       500,
+       -430
+      ],
+      [
+       760,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "uk",
+     "x": 330,
+     "y": 930,
+     "text": "Uttarakhand",
+     "fontSize": 44,
+     "strokeColor": "#8ce99a",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "ph",
+     "x": 900,
+     "y": 290,
+     "width": 360,
+     "height": 660,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "image",
+     "id": "bell",
+     "icon": "fluent-emoji-flat:bell",
+     "x": 1000,
+     "y": 360,
+     "width": 160,
+     "height": 160,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "p1",
+     "x": 955,
+     "y": 570,
+     "text": "Uttarakhand",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "p2",
+     "x": 955,
+     "y": 635,
+     "text": "Bhookamp",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "p3",
+     "x": 1010,
+     "y": 700,
+     "text": "Alert",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "dt",
+     "x": 960,
+     "y": 840,
+     "text": "4 Aug 2021",
+     "fontSize": 40,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "fst",
+     "x": 1360,
+     "y": 360,
+     "width": 440,
+     "height": 220,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "India's first\nearly warning app",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 1350,
+     "y": 470,
+     "width": -80,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -80,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "iit",
+     "x": 1360,
+     "y": 700,
+     "width": 440,
+     "height": 160,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "IIT Roorkee",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1580,
+     "y": 690,
+     "width": 0,
+     "height": -100,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -100
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "iit"
+     },
+     "end": {
+      "id": "fst"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 WHO DOES WHAT",
+   "heading": "Planning for the risk",
+   "say": [
+    "The National Disaster Management Authority, or NDMA, plays a planning role.",
+    "It gives guidelines.",
+    "It also has the National Earthquake Risk Mitigation Project."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "nd",
+     "x": 660,
+     "y": 280,
+     "width": 600,
+     "height": 180,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "NDMA",
+      "fontSize": 72,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "full",
+     "x": 520,
+     "y": 490,
+     "text": "National Disaster Management Authority",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 780,
+     "y": 560,
+     "width": -280,
+     "height": 120,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -280,
+       120
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "bk",
+     "icon": "fluent-emoji-flat:books",
+     "x": 300,
+     "y": 700,
+     "width": 180,
+     "height": 180,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "gd",
+     "x": 160,
+     "y": 900,
+     "width": 500,
+     "height": 100,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Guidelines",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1140,
+     "y": 560,
+     "width": 280,
+     "height": 120,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       280,
+       120
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "sh",
+     "icon": "fluent-emoji-flat:shield",
+     "x": 1330,
+     "y": 690,
+     "width": 180,
+     "height": 180,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "pr",
+     "x": 940,
+     "y": 880,
+     "width": 860,
+     "height": 120,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Earthquake Risk Mitigation Project",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 WHO DOES WHAT",
+   "heading": "Building to stand firm",
+   "say": [
+    "Safe buildings begin with safe design.",
+    "The Bureau of Indian Standards code IS 1893 and the National Building Code give earthquake resistant design codes.",
+    "Using heavy materials in vulnerable areas is not a preparedness measure.",
+    "In fact, it adds to the risk."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "gr",
+     "x": 120,
+     "y": 960,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       820,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "bld",
+     "x": 300,
+     "y": 400,
+     "width": 440,
+     "height": 560,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "line",
+     "id": "roof",
+     "x": 270,
+     "y": 400,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       250,
+       -130
+      ],
+      [
+       500,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "br1",
+     "x": 300,
+     "y": 580,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       440,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "br2",
+     "x": 300,
+     "y": 760,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       440,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "x1",
+     "x": 300,
+     "y": 580,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       440,
+       180
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "x2",
+     "x": 740,
+     "y": 580,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -440,
+       180
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "safe",
+     "x": 330,
+     "y": 470,
+     "text": "Safe design",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "is",
+     "x": 1020,
+     "y": 290,
+     "width": 760,
+     "height": 150,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "BIS code IS 1893",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "nbc",
+     "x": 1020,
+     "y": 480,
+     "width": 760,
+     "height": 150,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "National Building Code",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "br",
+     "icon": "fluent-emoji-flat:brick",
+     "x": 1040,
+     "y": 700,
+     "width": 180,
+     "height": 180,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "hv",
+     "x": 1270,
+     "y": 720,
+     "text": "Heavy materials",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "np",
+     "x": 1270,
+     "y": 800,
+     "text": "Not preparedness",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "risk",
+     "x": 1180,
+     "y": 880,
+     "width": 500,
+     "height": 120,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Adds to risk",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 WHO DOES WHAT",
+   "heading": "After the shaking: rescue",
+   "say": [
+    "When rescue is needed, the National Disaster Response Force, or NDRF, does search and rescue.",
+    "This includes collapsed structure search and rescue, called CSSR."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "gr",
+     "x": 120,
+     "y": 940,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       900,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "rub",
+     "x": 200,
+     "y": 940,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       90,
+       -160
+      ],
+      [
+       190,
+       -90
+      ],
+      [
+       300,
+       -250
+      ],
+      [
+       390,
+       -110
+      ],
+      [
+       520,
+       -200
+      ],
+      [
+       640,
+       0
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 5,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "slab",
+     "x": 260,
+     "y": 720,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       340,
+       -200
+      ],
+      [
+       380,
+       -140
+      ],
+      [
+       40,
+       60
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "hm",
+     "icon": "fluent-emoji-flat:rescue-workers-helmet",
+     "x": 740,
+     "y": 700,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "nf",
+     "x": 1100,
+     "y": 300,
+     "width": 660,
+     "height": 200,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "NDRF",
+      "fontSize": 72,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "full",
+     "x": 1100,
+     "y": 530,
+     "text": "National Disaster Response Force",
+     "fontSize": 32,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "sr",
+     "x": 1100,
+     "y": 620,
+     "width": 660,
+     "height": 130,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Search and rescue",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "cs",
+     "x": 1100,
+     "y": 820,
+     "width": 660,
+     "height": 180,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Collapsed structure\nsearch and rescue",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a",
+     "x": 1430,
+     "y": 750,
+     "width": 0,
+     "height": 70,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       70
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "sr"
+     },
+     "end": {
+      "id": "cs"
+     }
+    },
+    {
+     "type": "text",
+     "id": "cssr",
+     "x": 400,
+     "y": 955,
+     "text": "CSSR",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 BE PREPARED",
+   "heading": "Which cities were covered?",
+   "say": [
+    "The Government of India and the UNDP had an Urban Earthquake Vulnerability Reduction Project.",
+    "A 2005 report on it mentions 38 cities.",
+    "These cities are in seismic zones three, four and five.",
+    "Each has a population of half a million or more."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "c1",
+     "icon": "fluent-emoji-flat:office-building",
+     "x": 130,
+     "y": 620,
+     "width": 230,
+     "height": 230,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "c2",
+     "icon": "fluent-emoji-flat:school",
+     "x": 390,
+     "y": 660,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "c3",
+     "icon": "fluent-emoji-flat:hospital",
+     "x": 620,
+     "y": 630,
+     "width": 220,
+     "height": 220,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "road",
+     "x": 100,
+     "y": 880,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       780,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "un",
+     "x": 140,
+     "y": 300,
+     "text": "Government of India and UNDP",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "pj",
+     "x": 140,
+     "y": 380,
+     "text": "Urban Earthquake",
+     "fontSize": 52,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "pj2",
+     "x": 140,
+     "y": 455,
+     "text": "Vulnerability Reduction Project",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "n38",
+     "x": 1060,
+     "y": 270,
+     "width": 420,
+     "height": 310,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "label": {
+      "text": "38\ncities",
+      "fontSize": 64,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "rp",
+     "x": 1500,
+     "y": 390,
+     "text": "2005 report",
+     "fontSize": 40,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "z3",
+     "x": 1000,
+     "y": 650,
+     "width": 230,
+     "height": 130,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Zone III",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "z4",
+     "x": 1270,
+     "y": 650,
+     "width": 230,
+     "height": 130,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Zone IV",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "z5",
+     "x": 1540,
+     "y": 650,
+     "width": 230,
+     "height": 130,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Zone V",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "pop",
+     "x": 1000,
+     "y": 850,
+     "width": 770,
+     "height": 140,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Population: 5 lakh and above",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 BE PREPARED",
+   "heading": "The safest indoor action",
+   "say": [
+    "If you are indoors during an earthquake, remember three steps.",
+    "First, drop down.",
+    "Next, take cover.",
+    "Then, hold on."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "in",
+     "x": 660,
+     "y": 280,
+     "text": "Indoors during a quake",
+     "fontSize": 48,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "d",
+     "x": 140,
+     "y": 400,
+     "width": 460,
+     "height": 160,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "DROP",
+      "fontSize": 64,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "p1h",
+     "x": 300,
+     "y": 700,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       100
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "h1",
+     "x": 260,
+     "y": 620,
+     "width": 80,
+     "height": 80,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "p1b",
+     "x": 300,
+     "y": 800,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       100,
+       60
+      ],
+      [
+       60,
+       150
+      ],
+      [
+       180,
+       150
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 5,
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "dn",
+     "x": 500,
+     "y": 640,
+     "width": 0,
+     "height": 240,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       240
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "c",
+     "x": 730,
+     "y": 400,
+     "width": 460,
+     "height": 160,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "COVER",
+      "fontSize": 64,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "tbl",
+     "x": 760,
+     "y": 700,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       400,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 8,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "l1",
+     "x": 790,
+     "y": 700,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       260
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 5,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "l2",
+     "x": 1130,
+     "y": 700,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       260
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 5,
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "h2",
+     "x": 900,
+     "y": 760,
+     "width": 80,
+     "height": 80,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "p2b",
+     "x": 940,
+     "y": 840,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       80,
+       40
+      ],
+      [
+       60,
+       120
+      ],
+      [
+       150,
+       120
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 5,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "ho",
+     "x": 1320,
+     "y": 400,
+     "width": 460,
+     "height": 160,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "HOLD ON",
+      "fontSize": 64,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "tbl3",
+     "x": 1350,
+     "y": 700,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       400,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 8,
+     "step": 3
+    },
+    {
+     "type": "line",
+     "id": "l3",
+     "x": 1720,
+     "y": 700,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       260
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 5,
+     "step": 3
+    },
+    {
+     "type": "line",
+     "id": "l4",
+     "x": 1380,
+     "y": 700,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       260
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 5,
+     "step": 3
+    },
+    {
+     "type": "ellipse",
+     "id": "h3",
+     "x": 1480,
+     "y": 760,
+     "width": 80,
+     "height": 80,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3
+    },
+    {
+     "type": "line",
+     "id": "p3b",
+     "x": 1520,
+     "y": 840,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       80,
+       40
+      ],
+      [
+       60,
+       120
+      ],
+      [
+       150,
+       120
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 5,
+     "step": 3
+    },
+    {
+     "type": "line",
+     "id": "arm",
+     "x": 1520,
+     "y": 860,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -140,
+       -40
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 5,
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "STAY PREPARED",
+   "subtitle": "Watch, warn, build safe and respond",
+   "say": [
+    "Observatories watch, an app can warn, and design codes help buildings stand.",
+    "Guidelines and rescue teams matter too.",
+    "And when the ground shakes, remember to drop, cover and hold on."
+   ]
+  }
+ ]
+}
