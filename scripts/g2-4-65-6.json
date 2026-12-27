@@ -1,0 +1,1384 @@
+{
+ "id": "g2-4-65-6",
+ "topic": "Patterns and Issues in Transport and Trade - Regional Imbalance, Connectivity, Logistics",
+ "title": "Logistics Cost, Policy and Indices",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Indian Economy",
+   "title": "LOGISTICS: POLICY AND INDEX",
+   "subtitle": "The 2022 policy, LEADS and the LPI",
+   "highlight": [],
+   "say": [
+    "How much does it cost to move goods, and who is doing it well?",
+    "Let us look at India's logistics policy and its state ranking."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 THE POLICY",
+   "heading": "Moving goods has a cost",
+   "say": [
+    "Picture a loaded truck carrying goods along a long road.",
+    "Every such journey adds to what we call logistics cost.",
+    "India set out its aims on this in the National Logistics Policy of 2022."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "roadtop",
+     "x": 100,
+     "y": 800,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1720,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "roadbot",
+     "x": 100,
+     "y": 980,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1720,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "dash0",
+     "x": 160,
+     "y": 890,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       110,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "dash1",
+     "x": 380,
+     "y": 890,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       110,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "dash2",
+     "x": 600,
+     "y": 890,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       110,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "dash3",
+     "x": 820,
+     "y": 890,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       110,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "dash4",
+     "x": 1040,
+     "y": 890,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       110,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "dash5",
+     "x": 1260,
+     "y": 890,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       110,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "dash6",
+     "x": 1480,
+     "y": 890,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       110,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "dash7",
+     "x": 1700,
+     "y": 890,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       110,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "truck",
+     "icon": "fluent-emoji-flat:delivery-truck",
+     "x": 200,
+     "y": 540,
+     "width": 260,
+     "height": 260,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "box",
+     "icon": "fluent-emoji-flat:package",
+     "x": 520,
+     "y": 620,
+     "width": 160,
+     "height": 160,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "cost",
+     "x": 760,
+     "y": 430,
+     "width": 460,
+     "height": 240,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "label": {
+      "text": "Logistics cost",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "money",
+     "icon": "fluent-emoji-flat:money-bag",
+     "x": 940,
+     "y": 270,
+     "width": 140,
+     "height": 140,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "policy",
+     "x": 1310,
+     "y": 330,
+     "width": 500,
+     "height": 300,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "National Logistics\nPolicy 2022",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "clip",
+     "icon": "fluent-emoji-flat:clipboard",
+     "x": 1480,
+     "y": 650,
+     "width": 130,
+     "height": 130,
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 THE POLICY",
+   "heading": "Two aims of the policy",
+   "say": [
+    "The policy of 2022 has two clear aims.",
+    "The first is to bring logistics cost down to a single digit.",
+    "The second is for India to be in the top twenty-five of the LPI.",
+    "The year set for reaching that rank is 2030."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "policy",
+     "x": 610,
+     "y": 270,
+     "width": 700,
+     "height": 150,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "National Logistics Policy 2022",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "aim1",
+     "x": 120,
+     "y": 570,
+     "width": 740,
+     "height": 230,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Single-digit\nlogistics cost",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 760,
+     "y": 420,
+     "width": 270,
+     "height": 150,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -270,
+       150
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "start": {
+      "id": "policy"
+     },
+     "end": {
+      "id": "aim1"
+     },
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "aim2",
+     "x": 1060,
+     "y": 570,
+     "width": 740,
+     "height": 230,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Top 25 in the LPI",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1160,
+     "y": 420,
+     "width": 270,
+     "height": 150,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       270,
+       150
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "start": {
+      "id": "policy"
+     },
+     "end": {
+      "id": "aim2"
+     },
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "down",
+     "icon": "fluent-emoji-flat:chart-decreasing",
+     "x": 410,
+     "y": 840,
+     "width": 160,
+     "height": 160,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "trophy",
+     "icon": "fluent-emoji-flat:trophy",
+     "x": 1180,
+     "y": 840,
+     "width": 160,
+     "height": 160,
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "year",
+     "x": 1430,
+     "y": 830,
+     "width": 300,
+     "height": 160,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "label": {
+      "text": "By 2030",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 WHAT IS LEADS",
+   "heading": "A scorecard for the States",
+   "say": [
+    "To track logistics closer to home, there is an index called LEADS.",
+    "LEADS stands for Logistics Ease Across Different States.",
+    "It ranks the Indian States and Union Territories."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "name",
+     "x": 820,
+     "y": 255,
+     "text": "LEADS",
+     "fontSize": 56,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "l0",
+     "x": 130,
+     "y": 330,
+     "width": 280,
+     "height": 260,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "L",
+      "fontSize": 72,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "w0",
+     "x": 161,
+     "y": 630,
+     "text": "Logistics",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "l1",
+     "x": 475,
+     "y": 330,
+     "width": 280,
+     "height": 260,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "E",
+      "fontSize": 72,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "w1",
+     "x": 566,
+     "y": 630,
+     "text": "Ease",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "l2",
+     "x": 820,
+     "y": 330,
+     "width": 280,
+     "height": 260,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "A",
+      "fontSize": 72,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "w2",
+     "x": 887,
+     "y": 630,
+     "text": "Across",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "l3",
+     "x": 1165,
+     "y": 330,
+     "width": 280,
+     "height": 260,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "D",
+      "fontSize": 72,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "w3",
+     "x": 1196,
+     "y": 630,
+     "text": "Different",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "l4",
+     "x": 1510,
+     "y": 330,
+     "width": 280,
+     "height": 260,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "S",
+      "fontSize": 72,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "w4",
+     "x": 1577,
+     "y": 630,
+     "text": "States",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "base",
+     "x": 130,
+     "y": 720,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1660,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "states",
+     "x": 610,
+     "y": 780,
+     "width": 700,
+     "height": 180,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "A ranking for Indian\nStates and UTs",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "lens",
+     "icon": "fluent-emoji-flat:magnifying-glass-tilted-left",
+     "x": 380,
+     "y": 780,
+     "width": 170,
+     "height": 170,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "bars",
+     "icon": "fluent-emoji-flat:bar-chart",
+     "x": 1370,
+     "y": 780,
+     "width": 170,
+     "height": 170,
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 WHAT IS LEADS",
+   "heading": "Who began it, and on what model",
+   "say": [
+    "LEADS is brought out by DPIIT.",
+    "It began in 2018.",
+    "It was modelled on the World Bank LPI."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "dpiit",
+     "x": 120,
+     "y": 470,
+     "width": 480,
+     "height": 240,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "DPIIT",
+      "fontSize": 60,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "bank",
+     "icon": "fluent-emoji-flat:classical-building",
+     "x": 260,
+     "y": 270,
+     "width": 180,
+     "height": 180,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "leads",
+     "x": 720,
+     "y": 470,
+     "width": 480,
+     "height": 240,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "LEADS",
+      "fontSize": 64,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 600,
+     "y": 590,
+     "width": 120,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       120,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "start": {
+      "id": "dpiit"
+     },
+     "end": {
+      "id": "leads"
+     },
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "time",
+     "x": 200,
+     "y": 900,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1520,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "dot",
+     "x": 900,
+     "y": 860,
+     "width": 120,
+     "height": 80,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "began",
+     "x": 850,
+     "y": 960,
+     "text": "Began 2018",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "wb",
+     "x": 1320,
+     "y": 470,
+     "width": 480,
+     "height": 240,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "World Bank LPI",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1320,
+     "y": 590,
+     "width": 120,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -120,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "start": {
+      "id": "wb"
+     },
+     "end": {
+      "id": "leads"
+     },
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "model",
+     "x": 1180,
+     "y": 395,
+     "text": "the model",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "globe",
+     "icon": "fluent-emoji-flat:globe-showing-asia-australia",
+     "x": 1470,
+     "y": 270,
+     "width": 180,
+     "height": 180,
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 LEADS AND LPI",
+   "heading": "Two kinds of data",
+   "say": [
+    "LEADS does not depend on only one kind of evidence.",
+    "It takes perception data, which is about how people see things.",
+    "It also takes objective data, and mixes the two."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "leads",
+     "x": 710,
+     "y": 720,
+     "width": 500,
+     "height": 220,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "LEADS ranking",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "scale",
+     "icon": "fluent-emoji-flat:balance-scale",
+     "x": 850,
+     "y": 280,
+     "width": 220,
+     "height": 220,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "perc",
+     "x": 110,
+     "y": 330,
+     "width": 560,
+     "height": 300,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "label": {
+      "text": "Perception data",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "talk",
+     "icon": "fluent-emoji-flat:speech-balloon",
+     "x": 300,
+     "y": 700,
+     "width": 180,
+     "height": 180,
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 590,
+     "y": 590,
+     "width": 170,
+     "height": 130,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       170,
+       130
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "start": {
+      "id": "perc"
+     },
+     "end": {
+      "id": "leads"
+     },
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "obj",
+     "x": 1250,
+     "y": 330,
+     "width": 560,
+     "height": 300,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "label": {
+      "text": "Objective data",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "ruler",
+     "icon": "fluent-emoji-flat:straight-ruler",
+     "x": 1440,
+     "y": 700,
+     "width": 180,
+     "height": 180,
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1330,
+     "y": 590,
+     "width": 170,
+     "height": 130,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -170,
+       130
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "start": {
+      "id": "obj"
+     },
+     "end": {
+      "id": "leads"
+     },
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "mix",
+     "x": 900,
+     "y": 620,
+     "text": "Mixed",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 LEADS AND LPI",
+   "heading": "Do not mix them up",
+   "say": [
+    "Here is the difference to remember. LEADS ranks Indian States and Union Territories.",
+    "The LPI ranks countries.",
+    "So LEADS compares States, while the LPI compares nations."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "leads",
+     "x": 150,
+     "y": 290,
+     "width": 700,
+     "height": 150,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "LEADS",
+      "fontSize": 60,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "lpi",
+     "x": 1070,
+     "y": 290,
+     "width": 700,
+     "height": 150,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "World Bank LPI",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "split",
+     "x": 960,
+     "y": 270,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       730
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "r1",
+     "x": 355,
+     "y": 490,
+     "text": "ranks within India",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "r2",
+     "x": 1300,
+     "y": 490,
+     "text": "ranks the world",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "s0",
+     "x": 200,
+     "y": 600,
+     "width": 160,
+     "height": 160,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "image",
+     "id": "f0",
+     "icon": "fluent-emoji-flat:round-pushpin",
+     "x": 220,
+     "y": 620,
+     "width": 120,
+     "height": 120,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "c0",
+     "x": 1120,
+     "y": 600,
+     "width": 160,
+     "height": 160,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "g0",
+     "icon": "fluent-emoji-flat:globe-showing-asia-australia",
+     "x": 1140,
+     "y": 620,
+     "width": 120,
+     "height": 120,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "s1",
+     "x": 420,
+     "y": 600,
+     "width": 160,
+     "height": 160,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "image",
+     "id": "f1",
+     "icon": "fluent-emoji-flat:round-pushpin",
+     "x": 440,
+     "y": 620,
+     "width": 120,
+     "height": 120,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "c1",
+     "x": 1340,
+     "y": 600,
+     "width": 160,
+     "height": 160,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "g1",
+     "icon": "fluent-emoji-flat:globe-showing-asia-australia",
+     "x": 1360,
+     "y": 620,
+     "width": 120,
+     "height": 120,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "s2",
+     "x": 640,
+     "y": 600,
+     "width": 160,
+     "height": 160,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "image",
+     "id": "f2",
+     "icon": "fluent-emoji-flat:round-pushpin",
+     "x": 660,
+     "y": 620,
+     "width": 120,
+     "height": 120,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "c2",
+     "x": 1560,
+     "y": 600,
+     "width": 160,
+     "height": 160,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "g2",
+     "icon": "fluent-emoji-flat:globe-showing-asia-australia",
+     "x": 1580,
+     "y": 620,
+     "width": 120,
+     "height": 120,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "st",
+     "x": 305,
+     "y": 820,
+     "text": "States and UTs",
+     "fontSize": 56,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "co",
+     "x": 1292,
+     "y": 820,
+     "text": "Countries",
+     "fontSize": 56,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "d1",
+     "x": 260,
+     "y": 930,
+     "text": "LEADS: compare States",
+     "fontSize": 40,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "d2",
+     "x": 1145,
+     "y": 930,
+     "text": "LPI: compare countries",
+     "fontSize": 40,
+     "strokeColor": "#8ce99a",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "MOVE BETTER",
+   "subtitle": "Policy 2022, LEADS and the LPI",
+   "say": [
+    "Remember the two aims, single-digit cost and a top twenty-five rank by 2030.",
+    "And remember who is ranked: LEADS looks at States, the LPI at countries."
+   ]
+  }
+ ]
+}
