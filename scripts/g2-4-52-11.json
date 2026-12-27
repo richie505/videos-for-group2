@@ -1,0 +1,817 @@
+{
+ "id": "g2-4-52-11",
+ "topic": "India – Agriculture: Commercial Crops (cotton, Sugarcane, Oilseeds, Jute, Tea, Coffee, Rubber, Spices) and Their Regions",
+ "title": "Horticulture Link",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Indian Agriculture",
+   "title": "THE HORTICULTURE LINK",
+   "subtitle": "Output, value, world rank and Andhra",
+   "highlight": [],
+   "say": [
+    "Picture a fruit and vegetable market, piled high in the morning.",
+    "Behind it is horticulture, a large and valuable part of Indian farming."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 OUTPUT AND VALUE",
+   "heading": "Output: horticulture is ahead",
+   "say": [
+    "First, compare how much the farms produce.",
+    "Then set that against the output of foodgrains.",
+    "But horticulture output now exceeds foodgrain output.",
+    "It has stayed ahead since the year 2012 to 13."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "ground",
+     "x": 160,
+     "y": 880,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1600,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "q",
+     "x": 700,
+     "y": 300,
+     "text": "Total output",
+     "fontSize": 56,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "food",
+     "x": 360,
+     "y": 620,
+     "width": 420,
+     "height": 260,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Foodgrains",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "rice",
+     "icon": "fluent-emoji-flat:sheaf-of-rice",
+     "x": 470,
+     "y": 410,
+     "width": 190,
+     "height": 190,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "hort",
+     "x": 1100,
+     "y": 470,
+     "width": 420,
+     "height": 410,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Horticulture",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "mango",
+     "icon": "fluent-emoji-flat:mango",
+     "x": 1110,
+     "y": 280,
+     "width": 170,
+     "height": 170,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "grape",
+     "icon": "fluent-emoji-flat:grapes",
+     "x": 1330,
+     "y": 280,
+     "width": 170,
+     "height": 170,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "more",
+     "x": 830,
+     "y": 500,
+     "text": "exceeds",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "up",
+     "x": 800,
+     "y": 650,
+     "width": 280,
+     "height": 60,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       280,
+       -60
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "start": {
+      "id": "food"
+     },
+     "end": {
+      "id": "hort"
+     },
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "since",
+     "x": 700,
+     "y": 920,
+     "width": 520,
+     "height": 90,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Since 2012-13",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 OUTPUT AND VALUE",
+   "heading": "Small area, big share of value",
+   "say": [
+    "Now look at how much land horticulture uses.",
+    "It covers under 14 per cent of the cropped area.",
+    "Yet it gives about 30.4 per cent of agricultural GDP.",
+    "So a small slice of land earns a large slice of farm value."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "a",
+     "x": 120,
+     "y": 330,
+     "text": "Cropped area",
+     "fontSize": 48,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "abar",
+     "x": 120,
+     "y": 400,
+     "width": 1680,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "image",
+     "id": "seed",
+     "icon": "fluent-emoji-flat:seedling",
+     "x": 1620,
+     "y": 265,
+     "width": 120,
+     "height": 120,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "aseg",
+     "x": 120,
+     "y": 400,
+     "width": 235,
+     "height": 150,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Under 14%",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "g",
+     "x": 1300,
+     "y": 640,
+     "text": "Agricultural GDP",
+     "fontSize": 48,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "gbar",
+     "x": 120,
+     "y": 710,
+     "width": 1680,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "gseg",
+     "x": 120,
+     "y": 710,
+     "width": 511,
+     "height": 150,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "About 30.4%",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "bag",
+     "icon": "fluent-emoji-flat:money-bag",
+     "x": 1130,
+     "y": 575,
+     "width": 120,
+     "height": 120,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "drop",
+     "x": 355,
+     "y": 550,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       276,
+       160
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 4,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "small",
+     "x": 560,
+     "y": 915,
+     "text": "Small land, large value",
+     "fontSize": 56,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 RANK AND LEADER",
+   "heading": "India in the world",
+   "say": [
+    "Next, step out to the world stage.",
+    "India ranks second in the world in fruits and vegetables.",
+    "Remember the word second, and do not mark it as first."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "globe",
+     "icon": "fluent-emoji-flat:globe-showing-asia-australia",
+     "x": 160,
+     "y": 300,
+     "width": 240,
+     "height": 240,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "floor",
+     "x": 420,
+     "y": 900,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1220,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "p1",
+     "x": 820,
+     "y": 500,
+     "width": 360,
+     "height": 400,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "1st",
+      "fontSize": 72,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "p3",
+     "x": 1180,
+     "y": 720,
+     "width": 360,
+     "height": 180,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "3rd",
+      "fontSize": 72,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "p2",
+     "x": 460,
+     "y": 640,
+     "width": 360,
+     "height": 260,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "2nd",
+      "fontSize": 72,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "flag",
+     "icon": "twemoji:flag-india",
+     "x": 540,
+     "y": 430,
+     "width": 200,
+     "height": 200,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "apple",
+     "icon": "fluent-emoji-flat:red-apple",
+     "x": 1300,
+     "y": 330,
+     "width": 180,
+     "height": 180,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "carrot",
+     "icon": "fluent-emoji-flat:carrot",
+     "x": 1520,
+     "y": 330,
+     "width": 180,
+     "height": 180,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "fv",
+     "x": 1270,
+     "y": 540,
+     "text": "Fruits and vegetables",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "tag",
+     "x": 640,
+     "y": 930,
+     "width": 720,
+     "height": 80,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "India is 2nd, not 1st",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "stat",
+   "chapter": "02 RANK AND LEADER",
+   "value": "15.6",
+   "unit": "per cent",
+   "label": "Andhra Pradesh: top fruit producer",
+   "note": "Largest fruit producer among the states",
+   "view": "india",
+   "highlight": [
+    "Andhra Pradesh"
+   ],
+   "say": [
+    "Finally, come home to the states of India.",
+    "Andhra Pradesh is the largest fruit producer, with 15.6 per cent."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 QUICK RECAP",
+   "heading": "Four facts to carry",
+   "say": [
+    "Let us put the four facts side by side.",
+    "Horticulture output has exceeded foodgrains since 2012 to 13.",
+    "It earns about 30.4 per cent of farm GDP on under 14 per cent of cropped land.",
+    "India is second in the world in fruits and vegetables.",
+    "And Andhra Pradesh leads in fruit, with 15.6 per cent."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "hub",
+     "x": 760,
+     "y": 535,
+     "width": 400,
+     "height": 200,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "Horticulture",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "f1",
+     "x": 120,
+     "y": 290,
+     "width": 520,
+     "height": 180,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Since 2012-13",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t1",
+     "x": 160,
+     "y": 500,
+     "text": "Beats foodgrain output",
+     "fontSize": 38,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 780,
+     "y": 570,
+     "width": 140,
+     "height": 130,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -140,
+       -130
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "start": {
+      "id": "hub"
+     },
+     "end": {
+      "id": "f1"
+     },
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "f2",
+     "x": 1280,
+     "y": 290,
+     "width": 520,
+     "height": 180,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "About 30.4% GDP",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t2",
+     "x": 1340,
+     "y": 500,
+     "text": "Under 14% of area",
+     "fontSize": 38,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1140,
+     "y": 570,
+     "width": 140,
+     "height": 130,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       140,
+       -130
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "start": {
+      "id": "hub"
+     },
+     "end": {
+      "id": "f2"
+     },
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "f3",
+     "x": 120,
+     "y": 780,
+     "width": 520,
+     "height": 180,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "India 2nd",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t3",
+     "x": 160,
+     "y": 720,
+     "text": "World rank",
+     "fontSize": 38,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    },
+    {
+     "type": "arrow",
+     "id": "a3",
+     "x": 780,
+     "y": 700,
+     "width": 140,
+     "height": 110,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -140,
+       110
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "start": {
+      "id": "hub"
+     },
+     "end": {
+      "id": "f3"
+     },
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "f4",
+     "x": 1280,
+     "y": 780,
+     "width": 520,
+     "height": 180,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "AP 15.6%",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t4",
+     "x": 1340,
+     "y": 720,
+     "text": "Largest in fruit",
+     "fontSize": 38,
+     "strokeColor": "#a5d8ff",
+     "step": 4
+    },
+    {
+     "type": "arrow",
+     "id": "a4",
+     "x": 1140,
+     "y": 700,
+     "width": 140,
+     "height": 110,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       140,
+       110
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "start": {
+      "id": "hub"
+     },
+     "end": {
+      "id": "f4"
+     },
+     "step": 4
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "REMEMBER",
+   "subtitle": "Less land, more value",
+   "say": [
+    "Horticulture shows that value does not depend on area alone.",
+    "The next time you see a fruit stall, recall these four facts.",
+    "Then ask yourself where Andhra stands."
+   ]
+  }
+ ]
+}
