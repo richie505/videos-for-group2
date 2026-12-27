@@ -1,0 +1,3287 @@
+{
+ "id": "g2-4-13-5",
+ "topic": "Major Landforms – Glacial, Arid/aeolian, Karst and Coastal Landforms",
+ "title": "Landform → Agent (Overview)",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Geography",
+   "title": "WHO SHAPED THE LAND?",
+   "subtitle": "Landforms and the agents behind them",
+   "highlight": [],
+   "say": [
+    "A river delta, a sand dune and a sea cliff look very different.",
+    "Each one tells us which natural agent was at work."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 WATER AND ICE",
+   "say": [
+    "Start with one simple question: who made this landform?",
+    "Running water, glaciers and wind are three of the agents.",
+    "Groundwater, waves with currents, and tectonic faulting are the other three.",
+    "In the exam, you must match each landform with its agent."
+   ],
+   "heading": "Six agents at work",
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "e1",
+     "x": 760,
+     "y": 520,
+     "width": 400,
+     "height": 220,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Landforms",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t14",
+     "x": 239,
+     "y": 610,
+     "text": "six agents",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "r2",
+     "x": 100,
+     "y": 290,
+     "width": 400,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Running water",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r3",
+     "x": 760,
+     "y": 270,
+     "width": 400,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Glaciers",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r4",
+     "x": 1420,
+     "y": 290,
+     "width": 400,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Wind",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a8",
+     "x": 800,
+     "y": 560,
+     "width": -300,
+     "height": -160,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -300,
+       -160
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "e1"
+     },
+     "end": {
+      "id": "r2"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a9",
+     "x": 960,
+     "y": 520,
+     "width": 0,
+     "height": -110,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -110
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "e1"
+     },
+     "end": {
+      "id": "r3"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a10",
+     "x": 1120,
+     "y": 560,
+     "width": 300,
+     "height": -160,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       300,
+       -160
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "e1"
+     },
+     "end": {
+      "id": "r4"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r5",
+     "x": 100,
+     "y": 840,
+     "width": 400,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Groundwater",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r6",
+     "x": 760,
+     "y": 860,
+     "width": 400,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Waves, currents",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r7",
+     "x": 1420,
+     "y": 840,
+     "width": 400,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Faulting",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a11",
+     "x": 800,
+     "y": 700,
+     "width": -300,
+     "height": 180,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -300,
+       180
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "e1"
+     },
+     "end": {
+      "id": "r5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a12",
+     "x": 960,
+     "y": 740,
+     "width": 0,
+     "height": 120,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       120
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "e1"
+     },
+     "end": {
+      "id": "r6"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a13",
+     "x": 1120,
+     "y": 700,
+     "width": 300,
+     "height": 180,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       300,
+       180
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "e1"
+     },
+     "end": {
+      "id": "r7"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t15",
+     "x": 1390,
+     "y": 610,
+     "text": "match the pair",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 WATER AND ICE",
+   "say": [
+    "First comes running water, the work of rivers.",
+    "It gives us the V-shaped valley, the gorge and the canyon.",
+    "It also gives the meander, a bend in the river's path.",
+    "The alluvial fan and the levee belong here too.",
+    "So does the peneplain.",
+    "And the best known example of all is the delta."
+   ],
+   "heading": "Running water",
+   "elements": [
+    {
+     "type": "text",
+     "id": "t16",
+     "x": 762,
+     "y": 255,
+     "text": "the work of rivers",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l17",
+     "x": 100,
+     "y": 330,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       230,
+       310
+      ],
+      [
+       280,
+       310
+      ],
+      [
+       500,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t18",
+     "x": 276,
+     "y": 670,
+     "text": "V-valley",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "l19",
+     "x": 640,
+     "y": 330,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       80,
+       30
+      ],
+      [
+       100,
+       310
+      ],
+      [
+       160,
+       310
+      ],
+      [
+       180,
+       30
+      ],
+      [
+       260,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t20",
+     "x": 720,
+     "y": 670,
+     "text": "gorge",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "l21",
+     "x": 960,
+     "y": 330,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       80,
+       0
+      ],
+      [
+       100,
+       100
+      ],
+      [
+       150,
+       120
+      ],
+      [
+       170,
+       310
+      ],
+      [
+       230,
+       310
+      ],
+      [
+       250,
+       120
+      ],
+      [
+       300,
+       100
+      ],
+      [
+       320,
+       0
+      ],
+      [
+       400,
+       0
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t22",
+     "x": 1100,
+     "y": 670,
+     "text": "canyon",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "l23",
+     "x": 1440,
+     "y": 330,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       180,
+       60
+      ],
+      [
+       40,
+       140
+      ],
+      [
+       200,
+       210
+      ],
+      [
+       60,
+       280
+      ],
+      [
+       160,
+       320
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 7,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t24",
+     "x": 1670,
+     "y": 470,
+     "text": "meander",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "l25",
+     "x": 260,
+     "y": 780,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -140,
+       160
+      ],
+      [
+       200,
+       160
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "line",
+     "id": "l26",
+     "x": 260,
+     "y": 780,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -60,
+       160
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "line",
+     "id": "l27",
+     "x": 260,
+     "y": 780,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       40,
+       160
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "line",
+     "id": "l28",
+     "x": 260,
+     "y": 780,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       130,
+       160
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "t29",
+     "x": 171,
+     "y": 960,
+     "text": "alluvial fan",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "line",
+     "id": "l30",
+     "x": 600,
+     "y": 880,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       80,
+       0
+      ],
+      [
+       140,
+       -60
+      ],
+      [
+       200,
+       40
+      ],
+      [
+       320,
+       40
+      ],
+      [
+       380,
+       -60
+      ],
+      [
+       440,
+       0
+      ],
+      [
+       520,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "line",
+     "id": "l31",
+     "x": 805,
+     "y": 900,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       110,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 6,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "t32",
+     "x": 810,
+     "y": 760,
+     "text": "levee",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "line",
+     "id": "l33",
+     "x": 1250,
+     "y": 900,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       90,
+       -20
+      ],
+      [
+       180,
+       -8
+      ],
+      [
+       270,
+       -26
+      ],
+      [
+       360,
+       -10
+      ],
+      [
+       510,
+       -18
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "t34",
+     "x": 1416,
+     "y": 940,
+     "text": "peneplain",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 4
+    },
+    {
+     "type": "line",
+     "id": "l35",
+     "x": 1350,
+     "y": 720,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       80,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 7,
+     "step": 5
+    },
+    {
+     "type": "line",
+     "id": "l36",
+     "x": 1430,
+     "y": 720,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       110,
+       -40
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 5
+    },
+    {
+     "type": "line",
+     "id": "l37",
+     "x": 1430,
+     "y": 720,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       120,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 5
+    },
+    {
+     "type": "line",
+     "id": "l38",
+     "x": 1430,
+     "y": 720,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       110,
+       45
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 5
+    },
+    {
+     "type": "text",
+     "id": "t39",
+     "x": 1600,
+     "y": 700,
+     "text": "delta",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 5
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 WATER AND ICE",
+   "say": [
+    "Next are glaciers, the moving bodies of ice.",
+    "A key glacial landform is the cirque.",
+    "The arête and the horn are also glacial.",
+    "So are the U-shaped valley and the hanging valley.",
+    "Moraine, till and esker are on the glacier list as well.",
+    "A fjord forms when a glacial landform is drowned."
+   ],
+   "heading": "Glaciers",
+   "elements": [
+    {
+     "type": "line",
+     "id": "l40",
+     "x": 100,
+     "y": 720,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       200,
+       -240
+      ],
+      [
+       280,
+       -180
+      ],
+      [
+       420,
+       -430
+      ],
+      [
+       540,
+       -200
+      ],
+      [
+       660,
+       -270
+      ],
+      [
+       880,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "i41",
+     "icon": "fluent-emoji-flat:snowflake",
+     "x": 130,
+     "y": 290,
+     "width": 130,
+     "height": 130,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l42",
+     "x": 395,
+     "y": 505,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       45,
+       75
+      ],
+      [
+       125,
+       80
+      ],
+      [
+       170,
+       15
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 5,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t43",
+     "x": 420,
+     "y": 620,
+     "text": "cirque",
+     "fontSize": 36,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t44",
+     "x": 680,
+     "y": 320,
+     "text": "horn",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "a45",
+     "x": 670,
+     "y": 335,
+     "width": -130,
+     "height": -35,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -130,
+       -35
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t46",
+     "x": 850,
+     "y": 430,
+     "text": "arête",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "a47",
+     "x": 835,
+     "y": 450,
+     "width": -95,
+     "height": 15,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -95,
+       15
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "l48",
+     "x": 1080,
+     "y": 330,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       60,
+       260
+      ],
+      [
+       140,
+       330
+      ],
+      [
+       280,
+       330
+      ],
+      [
+       360,
+       260
+      ],
+      [
+       420,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "t49",
+     "x": 1202,
+     "y": 570,
+     "text": "U-valley",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "line",
+     "id": "l50",
+     "x": 1472,
+     "y": 440,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       128,
+       0
+      ],
+      [
+       188,
+       -10
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "line",
+     "id": "l51",
+     "x": 1472,
+     "y": 440,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       8,
+       150
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 5,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "t52",
+     "x": 1618,
+     "y": 470,
+     "text": "hanging",
+     "fontSize": 32,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "t53",
+     "x": 1627,
+     "y": 515,
+     "text": "valley",
+     "fontSize": 32,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "ellipse",
+     "id": "e54",
+     "x": 130,
+     "y": 860,
+     "width": 60,
+     "height": 50,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 4
+    },
+    {
+     "type": "ellipse",
+     "id": "e55",
+     "x": 190,
+     "y": 835,
+     "width": 60,
+     "height": 50,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 4
+    },
+    {
+     "type": "ellipse",
+     "id": "e56",
+     "x": 255,
+     "y": 865,
+     "width": 60,
+     "height": 50,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "t57",
+     "x": 186,
+     "y": 940,
+     "text": "moraine",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 4
+    },
+    {
+     "type": "ellipse",
+     "id": "e58",
+     "x": 520,
+     "y": 870,
+     "width": 28,
+     "height": 24,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 4
+    },
+    {
+     "type": "ellipse",
+     "id": "e59",
+     "x": 570,
+     "y": 840,
+     "width": 28,
+     "height": 24,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 4
+    },
+    {
+     "type": "ellipse",
+     "id": "e60",
+     "x": 610,
+     "y": 885,
+     "width": 28,
+     "height": 24,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 4
+    },
+    {
+     "type": "ellipse",
+     "id": "e61",
+     "x": 660,
+     "y": 850,
+     "width": 28,
+     "height": 24,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "t62",
+     "x": 576,
+     "y": 940,
+     "text": "till",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 4
+    },
+    {
+     "type": "line",
+     "id": "l63",
+     "x": 850,
+     "y": 890,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       80,
+       -50
+      ],
+      [
+       160,
+       -10
+      ],
+      [
+       240,
+       -60
+      ],
+      [
+       320,
+       -20
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 8,
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "t64",
+     "x": 960,
+     "y": 940,
+     "text": "esker",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 4
+    },
+    {
+     "type": "line",
+     "id": "l65",
+     "x": 1340,
+     "y": 780,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       60,
+       160
+      ],
+      [
+       220,
+       160
+      ],
+      [
+       280,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 5
+    },
+    {
+     "type": "line",
+     "id": "l66",
+     "x": 1366,
+     "y": 850,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       228,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 6,
+     "step": 5
+    },
+    {
+     "type": "line",
+     "id": "l67",
+     "x": 1380,
+     "y": 885,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       200,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 5
+    },
+    {
+     "type": "text",
+     "id": "t68",
+     "x": 1425,
+     "y": 955,
+     "text": "fjord",
+     "fontSize": 40,
+     "strokeColor": "#ffd43b",
+     "step": 5
+    },
+    {
+     "type": "text",
+     "id": "t69",
+     "x": 1668,
+     "y": 850,
+     "text": "drowned",
+     "fontSize": 32,
+     "strokeColor": "#a5d8ff",
+     "step": 5
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 WIND AND KARST",
+   "say": [
+    "The third agent is wind.",
+    "Its best known work is the sand dune.",
+    "Yardangs and mushroom rocks are also carved by wind.",
+    "Loess is on the wind list too."
+   ],
+   "heading": "Wind",
+   "elements": [
+    {
+     "type": "image",
+     "id": "i70",
+     "icon": "fluent-emoji-flat:wind-face",
+     "x": 110,
+     "y": 280,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l71",
+     "x": 350,
+     "y": 320,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       150,
+       -20
+      ],
+      [
+       300,
+       0
+      ],
+      [
+       450,
+       -20
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l72",
+     "x": 350,
+     "y": 380,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       150,
+       -20
+      ],
+      [
+       300,
+       0
+      ],
+      [
+       450,
+       -20
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l73",
+     "x": 350,
+     "y": 440,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       150,
+       -20
+      ],
+      [
+       300,
+       0
+      ],
+      [
+       450,
+       -20
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l74",
+     "x": 100,
+     "y": 900,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       180,
+       -180
+      ],
+      [
+       260,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "l75",
+     "x": 330,
+     "y": 860,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       190,
+       -200
+      ],
+      [
+       310,
+       40
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "l76",
+     "x": 100,
+     "y": 910,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       620,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t77",
+     "x": 279,
+     "y": 950,
+     "text": "sand dunes",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "l78",
+     "x": 820,
+     "y": 900,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       20,
+       -120
+      ],
+      [
+       80,
+       -160
+      ],
+      [
+       260,
+       -140
+      ],
+      [
+       300,
+       -100
+      ],
+      [
+       140,
+       -70
+      ],
+      [
+       120,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "l79",
+     "x": 780,
+     "y": 910,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       370,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t80",
+     "x": 872,
+     "y": 950,
+     "text": "yardangs",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "l81",
+     "x": 1290,
+     "y": 910,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       20,
+       -190
+      ],
+      [
+       -70,
+       -210
+      ],
+      [
+       -50,
+       -310
+      ],
+      [
+       50,
+       -350
+      ],
+      [
+       150,
+       -310
+      ],
+      [
+       170,
+       -210
+      ],
+      [
+       80,
+       -190
+      ],
+      [
+       100,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t82",
+     "x": 1212,
+     "y": 950,
+     "text": "mushroom rock",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "l83",
+     "x": 1580,
+     "y": 760,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       80,
+       -12
+      ],
+      [
+       140,
+       4
+      ],
+      [
+       240,
+       -8
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 8,
+     "step": 3
+    },
+    {
+     "type": "line",
+     "id": "l84",
+     "x": 1580,
+     "y": 820,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       80,
+       -12
+      ],
+      [
+       140,
+       4
+      ],
+      [
+       240,
+       -8
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 8,
+     "step": 3
+    },
+    {
+     "type": "line",
+     "id": "l85",
+     "x": 1580,
+     "y": 880,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       80,
+       -12
+      ],
+      [
+       140,
+       4
+      ],
+      [
+       240,
+       -8
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 8,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "t86",
+     "x": 1640,
+     "y": 950,
+     "text": "loess",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "image",
+     "id": "i87",
+     "icon": "fluent-emoji-flat:desert",
+     "x": 1560,
+     "y": 280,
+     "width": 220,
+     "height": 220,
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 WIND AND KARST",
+   "say": [
+    "Water under the ground also shapes land, giving karst landforms.",
+    "On the surface, we find sinkholes and the doline.",
+    "Stalactites are another karst landform.",
+    "Stalagmites belong to the same family.",
+    "The blind valley completes the karst list."
+   ],
+   "heading": "Groundwater and karst",
+   "elements": [
+    {
+     "type": "image",
+     "id": "i89",
+     "icon": "fluent-emoji-flat:droplet",
+     "x": 120,
+     "y": 270,
+     "width": 120,
+     "height": 120,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l92",
+     "x": 300,
+     "y": 660,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       920,
+       -20
+      ],
+      [
+       1020,
+       100
+      ],
+      [
+       940,
+       300
+      ],
+      [
+       20,
+       320
+      ],
+      [
+       -80,
+       140
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t93",
+     "x": 879,
+     "y": 900,
+     "text": "underground cave",
+     "fontSize": 32,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l88",
+     "x": 100,
+     "y": 420,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       240,
+       0
+      ],
+      [
+       300,
+       140
+      ],
+      [
+       360,
+       0
+      ],
+      [
+       660,
+       0
+      ],
+      [
+       780,
+       80
+      ],
+      [
+       860,
+       0
+      ],
+      [
+       1120,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t90",
+     "x": 312,
+     "y": 320,
+     "text": "sinkhole",
+     "fontSize": 40,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t91",
+     "x": 814,
+     "y": 320,
+     "text": "doline",
+     "fontSize": 40,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "l94",
+     "x": 440,
+     "y": 664,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       35,
+       116
+      ],
+      [
+       70,
+       -2
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "l95",
+     "x": 580,
+     "y": 664,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       35,
+       116
+      ],
+      [
+       70,
+       -2
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "l96",
+     "x": 720,
+     "y": 664,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       35,
+       116
+      ],
+      [
+       70,
+       -2
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t97",
+     "x": 839,
+     "y": 720,
+     "text": "stalactites",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "l98",
+     "x": 440,
+     "y": 974,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       35,
+       -114
+      ],
+      [
+       70,
+       -2
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "line",
+     "id": "l99",
+     "x": 580,
+     "y": 974,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       35,
+       -114
+      ],
+      [
+       70,
+       -2
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "line",
+     "id": "l100",
+     "x": 720,
+     "y": 974,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       35,
+       -114
+      ],
+      [
+       70,
+       -2
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "t101",
+     "x": 889,
+     "y": 800,
+     "text": "stalagmites",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "line",
+     "id": "l102",
+     "x": 1340,
+     "y": 420,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       60,
+       0
+      ],
+      [
+       140,
+       60
+      ],
+      [
+       260,
+       80
+      ],
+      [
+       320,
+       80
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 4,
+     "step": 4
+    },
+    {
+     "type": "line",
+     "id": "l103",
+     "x": 1350,
+     "y": 400,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       80,
+       30
+      ],
+      [
+       150,
+       60
+      ],
+      [
+       250,
+       78
+      ],
+      [
+       300,
+       78
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 6,
+     "step": 4
+    },
+    {
+     "type": "line",
+     "id": "l104",
+     "x": 1660,
+     "y": 330,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       290
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 5,
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "t105",
+     "x": 1388,
+     "y": 660,
+     "text": "blind valley",
+     "fontSize": 40,
+     "strokeColor": "#ffd43b",
+     "step": 4
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 COASTS AND FAULTS",
+   "say": [
+    "At the coast, waves and currents do the work.",
+    "They give us cliffs.",
+    "They also form sea caves and arches.",
+    "Stacks are on the same list.",
+    "Bars and spits are made by waves and currents too."
+   ],
+   "heading": "Waves and currents",
+   "elements": [
+    {
+     "type": "line",
+     "id": "l108",
+     "x": 535,
+     "y": 900,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1245,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 5,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l109",
+     "x": 600,
+     "y": 955,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       60,
+       -25
+      ],
+      [
+       120,
+       0
+      ],
+      [
+       180,
+       -25
+      ],
+      [
+       240,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l110",
+     "x": 960,
+     "y": 955,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       60,
+       -25
+      ],
+      [
+       120,
+       0
+      ],
+      [
+       180,
+       -25
+      ],
+      [
+       240,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l111",
+     "x": 1320,
+     "y": 955,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       60,
+       -25
+      ],
+      [
+       120,
+       0
+      ],
+      [
+       180,
+       -25
+      ],
+      [
+       240,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "i122",
+     "icon": "fluent-emoji-flat:water-wave",
+     "x": 1330,
+     "y": 270,
+     "width": 150,
+     "height": 150,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l106",
+     "x": 100,
+     "y": 420,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       420,
+       0
+      ],
+      [
+       440,
+       100
+      ],
+      [
+       400,
+       180
+      ],
+      [
+       460,
+       480
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 5,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t107",
+     "x": 240,
+     "y": 330,
+     "text": "cliff",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "l112",
+     "x": 532,
+     "y": 890,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -32,
+       -90
+      ],
+      [
+       -92,
+       -100
+      ],
+      [
+       -122,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t113",
+     "x": 201,
+     "y": 810,
+     "text": "sea cave",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "l114",
+     "x": 660,
+     "y": 900,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       10,
+       -340
+      ],
+      [
+       270,
+       -360
+      ],
+      [
+       300,
+       0
+      ],
+      [
+       220,
+       0
+      ],
+      [
+       200,
+       -200
+      ],
+      [
+       100,
+       -210
+      ],
+      [
+       80,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t115",
+     "x": 766,
+     "y": 470,
+     "text": "arch",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "l116",
+     "x": 1090,
+     "y": 900,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       20,
+       -320
+      ],
+      [
+       80,
+       -340
+      ],
+      [
+       110,
+       0
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 4,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "t117",
+     "x": 1090,
+     "y": 480,
+     "text": "stack",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "line",
+     "id": "l118",
+     "x": 1320,
+     "y": 780,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       100,
+       -30
+      ],
+      [
+       220,
+       -35
+      ],
+      [
+       340,
+       -15
+      ],
+      [
+       440,
+       20
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 9,
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "t119",
+     "x": 1504,
+     "y": 670,
+     "text": "bar",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 4
+    },
+    {
+     "type": "line",
+     "id": "l120",
+     "x": 1780,
+     "y": 340,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -20,
+       180
+      ],
+      [
+       -140,
+       240
+      ],
+      [
+       -260,
+       230
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 9,
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "t121",
+     "x": 1492,
+     "y": 470,
+     "text": "spit",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 4
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 COASTS AND FAULTS",
+   "say": [
+    "The sixth agent works from within the earth, through tectonic faulting.",
+    "It produces rift valleys.",
+    "Death Valley and the Narmada are the examples to remember.",
+    "Horsts and grabens also come from faulting."
+   ],
+   "heading": "Tectonic faulting",
+   "elements": [
+    {
+     "type": "line",
+     "id": "l124",
+     "x": 420,
+     "y": 560,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       140,
+       380
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l125",
+     "x": 920,
+     "y": 560,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -140,
+       380
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "arrow",
+     "id": "a133",
+     "x": 940,
+     "y": 960,
+     "width": 130,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       130,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "arrow",
+     "id": "a134",
+     "x": 350,
+     "y": 960,
+     "width": -130,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -130,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l123",
+     "x": 120,
+     "y": 560,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       300,
+       0
+      ],
+      [
+       400,
+       260
+      ],
+      [
+       700,
+       260
+      ],
+      [
+       800,
+       0
+      ],
+      [
+       1100,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 5,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t126",
+     "x": 549,
+     "y": 720,
+     "text": "rift valley",
+     "fontSize": 40,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "r130",
+     "x": 120,
+     "y": 290,
+     "width": 440,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Death Valley",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r131",
+     "x": 700,
+     "y": 290,
+     "width": 440,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Narmada",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "l127",
+     "x": 1300,
+     "y": 820,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       100,
+       0
+      ],
+      [
+       140,
+       -320
+      ],
+      [
+       400,
+       -320
+      ],
+      [
+       440,
+       0
+      ],
+      [
+       520,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 5,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "t128",
+     "x": 1504,
+     "y": 420,
+     "text": "horst",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "t129",
+     "x": 598,
+     "y": 870,
+     "text": "graben",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "t132",
+     "x": 1464,
+     "y": 900,
+     "text": "raised block",
+     "fontSize": 32,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 RECAP",
+   "say": [
+    "Delta means running water, and cirque means glaciers.",
+    "Sand dunes point to wind, and sinkholes point to groundwater.",
+    "Cliffs show waves at work, while rift valleys show faulting."
+   ],
+   "heading": "One clue for each agent",
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "r135",
+     "x": 100,
+     "y": 300,
+     "width": 360,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Running water",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r136",
+     "x": 580,
+     "y": 300,
+     "width": 320,
+     "height": 140,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Delta",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a137",
+     "x": 460,
+     "y": 370,
+     "width": 120,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       120,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 0,
+     "start": {
+      "id": "r135"
+     },
+     "end": {
+      "id": "r136"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r138",
+     "x": 100,
+     "y": 540,
+     "width": 360,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Glaciers",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r139",
+     "x": 580,
+     "y": 540,
+     "width": 320,
+     "height": 140,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Cirque",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a140",
+     "x": 460,
+     "y": 610,
+     "width": 120,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       120,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 0,
+     "start": {
+      "id": "r138"
+     },
+     "end": {
+      "id": "r139"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r141",
+     "x": 100,
+     "y": 780,
+     "width": 360,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Wind",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r142",
+     "x": 580,
+     "y": 780,
+     "width": 320,
+     "height": 140,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Sand dunes",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a143",
+     "x": 460,
+     "y": 850,
+     "width": 120,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       120,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "r141"
+     },
+     "end": {
+      "id": "r142"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r144",
+     "x": 1010,
+     "y": 300,
+     "width": 360,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Groundwater",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r145",
+     "x": 1490,
+     "y": 300,
+     "width": 320,
+     "height": 140,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Sinkholes",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a146",
+     "x": 1370,
+     "y": 370,
+     "width": 120,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       120,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "r144"
+     },
+     "end": {
+      "id": "r145"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r147",
+     "x": 1010,
+     "y": 540,
+     "width": 360,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Waves, currents",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r148",
+     "x": 1490,
+     "y": 540,
+     "width": 320,
+     "height": 140,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Cliffs",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a149",
+     "x": 1370,
+     "y": 610,
+     "width": 120,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       120,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "r147"
+     },
+     "end": {
+      "id": "r148"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r150",
+     "x": 1010,
+     "y": 780,
+     "width": 360,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Faulting",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r151",
+     "x": 1490,
+     "y": 780,
+     "width": 320,
+     "height": 140,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Rift valley",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a152",
+     "x": 1370,
+     "y": 850,
+     "width": 120,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       120,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "r150"
+     },
+     "end": {
+      "id": "r151"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "READ THE LAND",
+   "subtitle": "Every landform has a maker",
+   "say": [
+    "Every landform carries the signature of its maker.",
+    "When you see a name, ask which agent shaped it.",
+    "That habit will help you match them with confidence."
+   ]
+  }
+ ]
+}
