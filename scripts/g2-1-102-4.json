@@ -1,0 +1,1133 @@
+{
+ "id": "g2-1-102-4",
+ "topic": "Anglo-maratha and Anglo-sikh Wars; Conquest of Sindh; Doctrine of Lapse and Annexations",
+ "title": "Conquest of Sindh (1843)",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Indian History",
+   "title": "CONQUEST OF SINDH",
+   "subtitle": "1843: Napier and the Talpur Amirs",
+   "highlight": [],
+   "say": [
+    "In eighteen forty-three, one British general took a whole province.",
+    "This is the story of the conquest of Sindh."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 THE PLAYERS",
+   "say": [
+    "The Governor-General at this time was Lord Ellenborough.",
+    "He held that office from eighteen forty-two to eighteen forty-four.",
+    "His general in this campaign was Sir Charles Napier.",
+    "On the other side stood the Talpur Amirs of Sindh."
+   ],
+   "heading": "Who was involved?",
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "gg",
+     "x": 120,
+     "y": 420,
+     "width": 500,
+     "height": 220,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Lord Ellenborough",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "crown",
+     "icon": "fluent-emoji-flat:crown",
+     "x": 280,
+     "y": 260,
+     "width": 140,
+     "height": 140,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "ggr",
+     "x": 225,
+     "y": 670,
+     "text": "Governor-General",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "yr",
+     "x": 170,
+     "y": 760,
+     "width": 400,
+     "height": 110,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "1842 to 1844",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "nap",
+     "x": 760,
+     "y": 420,
+     "width": 440,
+     "height": 220,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Charles Napier",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "shield",
+     "icon": "fluent-emoji-flat:shield",
+     "x": 910,
+     "y": 260,
+     "width": 140,
+     "height": 140,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "napr",
+     "x": 880,
+     "y": 670,
+     "text": "British general",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 620,
+     "y": 530,
+     "width": 140,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       140,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "start": {
+      "id": "gg"
+     },
+     "end": {
+      "id": "nap"
+     },
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "vs",
+     "x": 1300,
+     "y": 495,
+     "text": "VS",
+     "fontSize": 72,
+     "strokeColor": "#ff8787",
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "tal",
+     "x": 1460,
+     "y": 420,
+     "width": 360,
+     "height": 220,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Talpur Amirs",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "castle",
+     "icon": "fluent-emoji-flat:castle",
+     "x": 1570,
+     "y": 260,
+     "width": 140,
+     "height": 140,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "talr",
+     "x": 1575,
+     "y": 670,
+     "text": "of Sindh",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    },
+    {
+     "type": "line",
+     "id": "base",
+     "x": 120,
+     "y": 960,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       560,
+       -14
+      ],
+      [
+       1120,
+       10
+      ],
+      [
+       1700,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 4,
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 WHY SINDH",
+   "say": [
+    "Why did the British want Sindh?",
+    "First, they wanted to recover prestige lost in the First Afghan War.",
+    "Second, they wanted to counter Russia.",
+    "Third, they wanted to control the river Indus."
+   ],
+   "heading": "Three motives",
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "sindh",
+     "x": 760,
+     "y": 790,
+     "width": 400,
+     "height": 210,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "SINDH",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "q",
+     "x": 860,
+     "y": 720,
+     "text": "Why?",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "m1",
+     "x": 100,
+     "y": 330,
+     "width": 480,
+     "height": 190,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Recover prestige",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "m1b",
+     "x": 130,
+     "y": 550,
+     "text": "after First Afghan War",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "trophy",
+     "icon": "fluent-emoji-flat:trophy",
+     "x": 270,
+     "y": 650,
+     "width": 140,
+     "height": 140,
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 580,
+     "y": 500,
+     "width": 220,
+     "height": 320,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       220,
+       320
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "start": {
+      "id": "m1"
+     },
+     "end": {
+      "id": "sindh"
+     },
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "m2",
+     "x": 720,
+     "y": 260,
+     "width": 480,
+     "height": 190,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Counter Russia",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "bear",
+     "icon": "fluent-emoji-flat:bear",
+     "x": 890,
+     "y": 500,
+     "width": 140,
+     "height": 140,
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1215,
+     "y": 420,
+     "width": 90,
+     "height": 385,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -90,
+       385
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "start": {
+      "id": "m2"
+     },
+     "end": {
+      "id": "sindh"
+     },
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "m3",
+     "x": 1340,
+     "y": 330,
+     "width": 480,
+     "height": 190,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Control the Indus",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "river",
+     "x": 1360,
+     "y": 640,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       80,
+       -45
+      ],
+      [
+       160,
+       0
+      ],
+      [
+       240,
+       45
+      ],
+      [
+       320,
+       0
+      ],
+      [
+       400,
+       -45
+      ],
+      [
+       440,
+       -20
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 6,
+     "step": 3
+    },
+    {
+     "type": "line",
+     "id": "river2",
+     "x": 1360,
+     "y": 700,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       80,
+       -45
+      ],
+      [
+       160,
+       0
+      ],
+      [
+       240,
+       45
+      ],
+      [
+       320,
+       0
+      ],
+      [
+       400,
+       -45
+      ],
+      [
+       440,
+       -20
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 6,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "ind",
+     "x": 1500,
+     "y": 780,
+     "text": "Indus",
+     "fontSize": 48,
+     "strokeColor": "#74c0fc",
+     "step": 3
+    },
+    {
+     "type": "arrow",
+     "id": "a3",
+     "x": 1340,
+     "y": 500,
+     "width": 200,
+     "height": 330,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -200,
+       330
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "start": {
+      "id": "m3"
+     },
+     "end": {
+      "id": "sindh"
+     },
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 WHY SINDH",
+   "say": [
+    "Picture the First Afghan War as a great storm.",
+    "The conquest of Sindh came trailing just behind it.",
+    "So it is called the Tail of the Afghan Storm."
+   ],
+   "heading": "A nickname to remember",
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "storm",
+     "x": 140,
+     "y": 300,
+     "width": 620,
+     "height": 260,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "First Afghan War",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "r1",
+     "x": 220,
+     "y": 610,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       140,
+       30
+      ],
+      [
+       320,
+       20
+      ],
+      [
+       470,
+       -5
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "r2",
+     "x": 280,
+     "y": 680,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       120,
+       28
+      ],
+      [
+       270,
+       18
+      ],
+      [
+       360,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "r3",
+     "x": 350,
+     "y": 750,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       100,
+       25
+      ],
+      [
+       220,
+       5
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "tor",
+     "icon": "fluent-emoji-flat:tornado",
+     "x": 330,
+     "y": 790,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "sind",
+     "x": 1240,
+     "y": 370,
+     "width": 540,
+     "height": 220,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Conquest of Sindh",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "tail",
+     "x": 770,
+     "y": 440,
+     "width": 455,
+     "height": 30,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       455,
+       30
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "start": {
+      "id": "storm"
+     },
+     "end": {
+      "id": "sind"
+     },
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "after",
+     "x": 920,
+     "y": 360,
+     "text": "follows",
+     "fontSize": 40,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "nick",
+     "x": 660,
+     "y": 790,
+     "width": 1140,
+     "height": 180,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "\"Tail of the Afghan Storm\"",
+      "fontSize": 60,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "ex",
+     "x": 1360,
+     "y": 660,
+     "text": "the nickname",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 THE CONQUEST",
+   "say": [
+    "Napier fought the Talpur Amirs in eighteen forty-three.",
+    "He defeated them at Miani.",
+    "He also defeated them at Dabo.",
+    "These two names, Miani and Dabo, are worth remembering."
+   ],
+   "heading": "Two battles in 1843",
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "nap",
+     "x": 100,
+     "y": 540,
+     "width": 420,
+     "height": 200,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Napier",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "yr",
+     "x": 210,
+     "y": 780,
+     "text": "1843",
+     "fontSize": 60,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "diamond",
+     "id": "mi",
+     "x": 860,
+     "y": 270,
+     "width": 460,
+     "height": 300,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "label": {
+      "text": "Miani",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "sw1",
+     "icon": "fluent-emoji-flat:crossed-swords",
+     "x": 1420,
+     "y": 340,
+     "width": 160,
+     "height": 160,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "w1",
+     "x": 1620,
+     "y": 400,
+     "text": "Won",
+     "fontSize": 52,
+     "strokeColor": "#8ce99a",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 530,
+     "y": 590,
+     "width": 330,
+     "height": 160,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       330,
+       -160
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "start": {
+      "id": "nap"
+     },
+     "end": {
+      "id": "mi"
+     },
+     "step": 1
+    },
+    {
+     "type": "diamond",
+     "id": "da",
+     "x": 860,
+     "y": 680,
+     "width": 460,
+     "height": 300,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "label": {
+      "text": "Dabo",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "sw2",
+     "icon": "fluent-emoji-flat:crossed-swords",
+     "x": 1420,
+     "y": 750,
+     "width": 160,
+     "height": 160,
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 530,
+     "y": 690,
+     "width": 330,
+     "height": 135,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       330,
+       135
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "start": {
+      "id": "nap"
+     },
+     "end": {
+      "id": "da"
+     },
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "w2",
+     "x": 1620,
+     "y": 810,
+     "text": "Won",
+     "fontSize": 52,
+     "strokeColor": "#8ce99a",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "rem",
+     "x": 1430,
+     "y": 600,
+     "text": "Remember both",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 THE CONQUEST",
+   "say": [
+    "After these victories, Sindh was annexed in eighteen forty-three.",
+    "Annexed means it was made a part of British territory.",
+    "Napier, the general who conquered it, became its first governor."
+   ],
+   "heading": "Sindh is annexed",
+   "elements": [
+    {
+     "type": "line",
+     "id": "pole",
+     "x": 300,
+     "y": 280,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       700
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 6,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "flag",
+     "x": 305,
+     "y": 300,
+     "width": 600,
+     "height": 260,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "SINDH 1843",
+      "fontSize": 60,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "gnd",
+     "x": 140,
+     "y": 980,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       360,
+       -10
+      ],
+      [
+       760,
+       5
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "ann",
+     "x": 380,
+     "y": 620,
+     "text": "Annexed",
+     "fontSize": 64,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "brit",
+     "x": 1180,
+     "y": 300,
+     "width": 600,
+     "height": 200,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "British territory",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 915,
+     "y": 420,
+     "width": 255,
+     "height": 20,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       255,
+       -20
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "start": {
+      "id": "flag"
+     },
+     "end": {
+      "id": "brit"
+     },
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "gov",
+     "x": 1180,
+     "y": 700,
+     "width": 600,
+     "height": 210,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Charles Napier",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "crown",
+     "icon": "fluent-emoji-flat:crown",
+     "x": 1410,
+     "y": 540,
+     "width": 140,
+     "height": 140,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "fg",
+     "x": 1325,
+     "y": 940,
+     "text": "First governor",
+     "fontSize": 44,
+     "strokeColor": "#8ce99a",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "SINDH 1843",
+   "subtitle": "The Tail of the Afghan Storm",
+   "say": [
+    "So remember the chain: motives, two battles, then annexation.",
+    "A setback in one war shaped what happened next in Sindh.",
+    "That is why it is the Tail of the Afghan Storm."
+   ]
+  }
+ ]
+}
