@@ -1,0 +1,1196 @@
+{
+ "id": "g2-4-11-1",
+ "topic": "Weathering, Mass Wasting and Soil Formation; Denudation and the Cycle of Erosion",
+ "title": "Soil Texture, Water-holding and Soil Properties",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Geography",
+   "title": "SOIL AND WATER",
+   "subtitle": "Texture, water holding, soil types",
+   "highlight": [],
+   "say": [
+    "Pour water on sand, and it vanishes; pour it on clay, and it stays.",
+    "Why does soil behave so differently?"
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 TEXTURE",
+   "heading": "Three particle sizes",
+   "say": [
+    "Soil texture depends on the size of its particles.",
+    "By the USDA scale, sand measures 0.05 to 2 millimetres.",
+    "Silt is finer, from 0.002 to 0.05 millimetres.",
+    "Clay is the finest, less than 0.002 millimetres."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:magnifying-glass-tilted-left",
+     "x": 120,
+     "y": 270,
+     "width": 200,
+     "height": 200,
+     "step": 0,
+     "id": "e1"
+    },
+    {
+     "type": "text",
+     "x": 617,
+     "y": 300,
+     "text": "Particle diameter (USDA)",
+     "fontSize": 52,
+     "strokeColor": "#ffd43b",
+     "step": 0,
+     "id": "e2"
+    },
+    {
+     "type": "line",
+     "x": 160,
+     "y": 820,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1600,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 0,
+     "id": "e3"
+    },
+    {
+     "type": "ellipse",
+     "x": 240,
+     "y": 420,
+     "width": 380,
+     "height": 380,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "label": {
+      "text": "Sand",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e4"
+    },
+    {
+     "type": "text",
+     "x": 285,
+     "y": 860,
+     "text": "0.05 to 2 mm",
+     "fontSize": 44,
+     "strokeColor": "#ffa94d",
+     "step": 1,
+     "id": "e5"
+    },
+    {
+     "type": "ellipse",
+     "x": 820,
+     "y": 560,
+     "width": 240,
+     "height": 240,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "label": {
+      "text": "Silt",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e6"
+    },
+    {
+     "type": "text",
+     "x": 746,
+     "y": 860,
+     "text": "0.002 to 0.05 mm",
+     "fontSize": 44,
+     "strokeColor": "#8ce99a",
+     "step": 2,
+     "id": "e7"
+    },
+    {
+     "type": "ellipse",
+     "x": 1360,
+     "y": 680,
+     "width": 120,
+     "height": 120,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "id": "e8"
+    },
+    {
+     "type": "text",
+     "x": 1358,
+     "y": 590,
+     "text": "Clay",
+     "fontSize": 56,
+     "strokeColor": "#74c0fc",
+     "step": 3,
+     "id": "e9"
+    },
+    {
+     "type": "text",
+     "x": 1222,
+     "y": 860,
+     "text": "less than 0.002 mm",
+     "fontSize": 44,
+     "strokeColor": "#74c0fc",
+     "step": 3,
+     "id": "e10"
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 WATER",
+   "heading": "Smaller particle, more water",
+   "say": [
+    "Water-holding capacity runs from clay, to silt, to sand.",
+    "The smaller the particle, the more water the soil holds.",
+    "Sand drains the fastest.",
+    "Clay holds the maximum water.",
+    "Yet its pores are tiny, not large, though its total porosity is high."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "x": 160,
+     "y": 340,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       460
+      ],
+      [
+       270,
+       460
+      ],
+      [
+       270,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 0,
+     "id": "e1"
+    },
+    {
+     "type": "rectangle",
+     "x": 168,
+     "y": 465,
+     "width": 254,
+     "height": 330,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "id": "e2"
+    },
+    {
+     "type": "text",
+     "x": 242,
+     "y": 820,
+     "text": "Clay",
+     "fontSize": 48,
+     "strokeColor": "#74c0fc",
+     "step": 0,
+     "id": "e3"
+    },
+    {
+     "type": "line",
+     "x": 520,
+     "y": 340,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       460
+      ],
+      [
+       270,
+       460
+      ],
+      [
+       270,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 0,
+     "id": "e4"
+    },
+    {
+     "type": "rectangle",
+     "x": 528,
+     "y": 575,
+     "width": 254,
+     "height": 220,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "id": "e5"
+    },
+    {
+     "type": "text",
+     "x": 602,
+     "y": 820,
+     "text": "Silt",
+     "fontSize": 48,
+     "strokeColor": "#8ce99a",
+     "step": 0,
+     "id": "e6"
+    },
+    {
+     "type": "line",
+     "x": 880,
+     "y": 340,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       460
+      ],
+      [
+       270,
+       460
+      ],
+      [
+       270,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 0,
+     "id": "e7"
+    },
+    {
+     "type": "rectangle",
+     "x": 888,
+     "y": 705,
+     "width": 254,
+     "height": 90,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "id": "e8"
+    },
+    {
+     "type": "text",
+     "x": 962,
+     "y": 820,
+     "text": "Sand",
+     "fontSize": 48,
+     "strokeColor": "#ffa94d",
+     "step": 0,
+     "id": "e9"
+    },
+    {
+     "type": "text",
+     "x": 323,
+     "y": 270,
+     "text": "Clay  >  Silt  >  Sand",
+     "fontSize": 54,
+     "strokeColor": "#ffd43b",
+     "step": 1,
+     "id": "e10"
+    },
+    {
+     "type": "arrow",
+     "x": 1015,
+     "y": 880,
+     "width": 0,
+     "height": 120,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       120
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "id": "e11"
+    },
+    {
+     "type": "text",
+     "x": 621,
+     "y": 930,
+     "text": "drains fastest",
+     "fontSize": 44,
+     "strokeColor": "#ffa94d",
+     "step": 2,
+     "id": "e12"
+    },
+    {
+     "type": "text",
+     "x": 196,
+     "y": 400,
+     "text": "most water",
+     "fontSize": 36,
+     "strokeColor": "#ffd43b",
+     "step": 3,
+     "id": "e13"
+    },
+    {
+     "type": "rectangle",
+     "x": 1300,
+     "y": 320,
+     "width": 520,
+     "height": 480,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "id": "e14"
+    },
+    {
+     "type": "ellipse",
+     "x": 1388,
+     "y": 390,
+     "width": 62,
+     "height": 62,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "id": "e15"
+    },
+    {
+     "type": "ellipse",
+     "x": 1388,
+     "y": 505,
+     "width": 62,
+     "height": 62,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "id": "e16"
+    },
+    {
+     "type": "ellipse",
+     "x": 1388,
+     "y": 620,
+     "width": 62,
+     "height": 62,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "id": "e17"
+    },
+    {
+     "type": "ellipse",
+     "x": 1480,
+     "y": 390,
+     "width": 62,
+     "height": 62,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "id": "e18"
+    },
+    {
+     "type": "ellipse",
+     "x": 1480,
+     "y": 505,
+     "width": 62,
+     "height": 62,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "id": "e19"
+    },
+    {
+     "type": "ellipse",
+     "x": 1480,
+     "y": 620,
+     "width": 62,
+     "height": 62,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "id": "e20"
+    },
+    {
+     "type": "ellipse",
+     "x": 1572,
+     "y": 390,
+     "width": 62,
+     "height": 62,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "id": "e21"
+    },
+    {
+     "type": "ellipse",
+     "x": 1572,
+     "y": 505,
+     "width": 62,
+     "height": 62,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "id": "e22"
+    },
+    {
+     "type": "ellipse",
+     "x": 1572,
+     "y": 620,
+     "width": 62,
+     "height": 62,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "id": "e23"
+    },
+    {
+     "type": "ellipse",
+     "x": 1664,
+     "y": 390,
+     "width": 62,
+     "height": 62,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "id": "e24"
+    },
+    {
+     "type": "ellipse",
+     "x": 1664,
+     "y": 505,
+     "width": 62,
+     "height": 62,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "id": "e25"
+    },
+    {
+     "type": "ellipse",
+     "x": 1664,
+     "y": 620,
+     "width": 62,
+     "height": 62,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "id": "e26"
+    },
+    {
+     "type": "text",
+     "x": 1428,
+     "y": 830,
+     "text": "tiny pores",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 4,
+     "id": "e27"
+    },
+    {
+     "type": "text",
+     "x": 1351,
+     "y": 900,
+     "text": "high total porosity",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 4,
+     "id": "e28"
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 LOAM",
+   "heading": "Loam: the farmer's soil",
+   "say": [
+    "Loam has all three particle types in roughly balanced amounts.",
+    "When sand, silt and clay are equal, we call it loamy soil.",
+    "A typical loam is about 40 per cent sand, 42 per cent silt and 18 per cent clay.",
+    "Loam is the best soil for farming."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "x": 150,
+     "y": 340,
+     "width": 260,
+     "height": 260,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "Sand",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e1"
+    },
+    {
+     "type": "ellipse",
+     "x": 360,
+     "y": 340,
+     "width": 260,
+     "height": 260,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "Silt",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e2"
+    },
+    {
+     "type": "ellipse",
+     "x": 255,
+     "y": 540,
+     "width": 260,
+     "height": 260,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "Clay",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e3"
+    },
+    {
+     "type": "text",
+     "x": 131,
+     "y": 860,
+     "text": "equal mix = loamy soil",
+     "fontSize": 42,
+     "strokeColor": "#ffd43b",
+     "step": 1,
+     "id": "e4"
+    },
+    {
+     "type": "text",
+     "x": 1105,
+     "y": 290,
+     "text": "Typical loam",
+     "fontSize": 50,
+     "strokeColor": "#f1f3f5",
+     "step": 2,
+     "id": "e5"
+    },
+    {
+     "type": "rectangle",
+     "x": 720,
+     "y": 370,
+     "width": 440,
+     "height": 150,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "40% sand",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e6"
+    },
+    {
+     "type": "rectangle",
+     "x": 1160,
+     "y": 370,
+     "width": 462,
+     "height": 150,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "42% silt",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e7"
+    },
+    {
+     "type": "rectangle",
+     "x": 1622,
+     "y": 370,
+     "width": 198,
+     "height": 150,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "18% clay",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e8"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:man-farmer",
+     "x": 850,
+     "y": 620,
+     "width": 240,
+     "height": 240,
+     "step": 3,
+     "id": "e9"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:sheaf-of-rice",
+     "x": 1180,
+     "y": 620,
+     "width": 240,
+     "height": 240,
+     "step": 3,
+     "id": "e10"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:tractor",
+     "x": 1500,
+     "y": 620,
+     "width": 240,
+     "height": 240,
+     "step": 3,
+     "id": "e11"
+    },
+    {
+     "type": "text",
+     "x": 1054,
+     "y": 910,
+     "text": "best for farming",
+     "fontSize": 56,
+     "strokeColor": "#8ce99a",
+     "step": 3,
+     "id": "e12"
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 SOILS AT WORK",
+   "heading": "Rainforest and farm soils",
+   "say": [
+    "Rainforest soils are surprisingly poor.",
+    "Heavy rain leaches away nutrients, and dead matter decomposes rapidly.",
+    "In farm soil, more organic matter raises the water-holding capacity.",
+    "Soil also takes part in the sulphur cycle.",
+    "But long irrigation can cause salinisation."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:deciduous-tree",
+     "x": 110,
+     "y": 330,
+     "width": 200,
+     "height": 200,
+     "step": 0,
+     "id": "e1"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:palm-tree",
+     "x": 325,
+     "y": 330,
+     "width": 200,
+     "height": 200,
+     "step": 0,
+     "id": "e2"
+    },
+    {
+     "type": "text",
+     "x": 110,
+     "y": 560,
+     "text": "poor rainforest soil",
+     "fontSize": 40,
+     "strokeColor": "#ff8787",
+     "step": 0,
+     "id": "e3"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:cloud-with-rain",
+     "x": 190,
+     "y": 620,
+     "width": 180,
+     "height": 180,
+     "step": 1,
+     "id": "e4"
+    },
+    {
+     "type": "arrow",
+     "x": 280,
+     "y": 810,
+     "width": 0,
+     "height": 170,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       170
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 1,
+     "id": "e5"
+    },
+    {
+     "type": "text",
+     "x": 399,
+     "y": 860,
+     "text": "leaching",
+     "fontSize": 46,
+     "strokeColor": "#74c0fc",
+     "step": 1,
+     "id": "e6"
+    },
+    {
+     "type": "text",
+     "x": 296,
+     "y": 960,
+     "text": "fast decay",
+     "fontSize": 38,
+     "strokeColor": "#a5d8ff",
+     "step": 1,
+     "id": "e7"
+    },
+    {
+     "type": "line",
+     "x": 720,
+     "y": 270,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       730
+      ]
+     ],
+     "strokeColor": "#a5d8ff",
+     "strokeWidth": 3,
+     "step": 2,
+     "id": "e8"
+    },
+    {
+     "type": "rectangle",
+     "x": 800,
+     "y": 300,
+     "width": 480,
+     "height": 120,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "More organic matter",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e9"
+    },
+    {
+     "type": "arrow",
+     "x": 1290,
+     "y": 360,
+     "width": 110,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       110,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "id": "e10"
+    },
+    {
+     "type": "rectangle",
+     "x": 1410,
+     "y": 300,
+     "width": 420,
+     "height": 120,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "holds more water",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e11"
+    },
+    {
+     "type": "ellipse",
+     "x": 880,
+     "y": 520,
+     "width": 460,
+     "height": 200,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "label": {
+      "text": "Sulphur cycle",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e12"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:seedling",
+     "x": 1420,
+     "y": 540,
+     "width": 160,
+     "height": 160,
+     "step": 3,
+     "id": "e13"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:droplet",
+     "x": 820,
+     "y": 780,
+     "width": 160,
+     "height": 160,
+     "step": 4,
+     "id": "e14"
+    },
+    {
+     "type": "arrow",
+     "x": 1000,
+     "y": 860,
+     "width": 180,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       180,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 4,
+     "id": "e15"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:salt",
+     "x": 1200,
+     "y": 780,
+     "width": 160,
+     "height": 160,
+     "step": 4,
+     "id": "e16"
+    },
+    {
+     "type": "text",
+     "x": 1452,
+     "y": 830,
+     "text": "salinisation",
+     "fontSize": 48,
+     "strokeColor": "#ff8787",
+     "step": 4,
+     "id": "e17"
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 SOILS AT WORK",
+   "heading": "Which soil water helps plants?",
+   "say": [
+    "Capillary water is the soil water most useful to plants.",
+    "Hygroscopic and combined water are held too tightly.",
+    "Gravitational water simply drains away."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:potted-plant",
+     "x": 830,
+     "y": 270,
+     "width": 260,
+     "height": 260,
+     "step": 0,
+     "id": "e1"
+    },
+    {
+     "type": "rectangle",
+     "x": 660,
+     "y": 560,
+     "width": 600,
+     "height": 160,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Capillary water",
+      "fontSize": 54,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e2"
+    },
+    {
+     "type": "text",
+     "x": 764,
+     "y": 740,
+     "text": "plants can use it",
+     "fontSize": 42,
+     "strokeColor": "#8ce99a",
+     "step": 0,
+     "id": "e3"
+    },
+    {
+     "type": "ellipse",
+     "x": 100,
+     "y": 420,
+     "width": 440,
+     "height": 240,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "id": "e4"
+    },
+    {
+     "type": "text",
+     "x": 188,
+     "y": 500,
+     "text": "Hygroscopic\nand combined",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 1,
+     "id": "e5"
+    },
+    {
+     "type": "text",
+     "x": 135,
+     "y": 700,
+     "text": "held too tightly",
+     "fontSize": 42,
+     "strokeColor": "#ff8787",
+     "step": 1,
+     "id": "e6"
+    },
+    {
+     "type": "ellipse",
+     "x": 1380,
+     "y": 420,
+     "width": 440,
+     "height": 240,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "label": {
+      "text": "Gravitational",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e7"
+    },
+    {
+     "type": "arrow",
+     "x": 1600,
+     "y": 680,
+     "width": 0,
+     "height": 240,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       240
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 2,
+     "id": "e8"
+    },
+    {
+     "type": "text",
+     "x": 1473,
+     "y": 940,
+     "text": "drains away",
+     "fontSize": 42,
+     "strokeColor": "#ff8787",
+     "step": 2,
+     "id": "e9"
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "TEXTURE",
+   "subtitle": "Small particles hold more water",
+   "say": [
+    "Remember the order: clay holds most, sand drains first.",
+    "And loam, the balanced mix, serves the farmer best."
+   ]
+  }
+ ]
+}
