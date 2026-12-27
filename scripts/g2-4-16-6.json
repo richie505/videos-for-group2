@@ -1,0 +1,2863 @@
+{
+ "id": "g2-4-16-6",
+ "topic": "World – Major Rivers, Lakes, Seas, Straits, Canals and Islands",
+ "title": "Straits and Canals",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "World Geography",
+   "title": "STRAITS AND CANALS",
+   "subtitle": "Narrow waters that join great seas",
+   "highlight": [],
+   "say": [
+    "Straits and canals are narrow water links between larger seas.",
+    "Let us learn which waters each one connects."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 THE CANALS",
+   "heading": "One narrow gap matters",
+   "say": [
+    "About one-fifth of global oil trade passes through a single strait.",
+    "It is the Strait of Hormuz.",
+    "So first learn the canals, then the straits."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "oil",
+     "x": 140,
+     "y": 360,
+     "width": 440,
+     "height": 440,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "Oil trade",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i1",
+     "icon": "fluent-emoji-flat:oil-drum",
+     "x": 260,
+     "y": 810,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    },
+    {
+     "type": "diamond",
+     "id": "fifth",
+     "x": 760,
+     "y": 380,
+     "width": 400,
+     "height": 400,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "About 20%",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 580,
+     "y": 580,
+     "width": 180,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       180,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 0,
+     "start": {
+      "id": "oil"
+     },
+     "end": {
+      "id": "fifth"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "hz",
+     "x": 1360,
+     "y": 450,
+     "width": 440,
+     "height": 260,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Hormuz",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a3",
+     "x": 1160,
+     "y": 580,
+     "width": 200,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       200,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "fifth"
+     },
+     "end": {
+      "id": "hz"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i4",
+     "icon": "fluent-emoji-flat:ship",
+     "x": 1480,
+     "y": 730,
+     "width": 200,
+     "height": 200,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t5",
+     "x": 820,
+     "y": 860,
+     "text": "Canals first",
+     "fontSize": 48,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t6",
+     "x": 820,
+     "y": 940,
+     "text": "Straits next",
+     "fontSize": 48,
+     "strokeColor": "#74c0fc",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 THE CANALS",
+   "heading": "Panama Canal",
+   "say": [
+    "The Panama Canal links the Atlantic, on the Caribbean side, with the Pacific.",
+    "It works on a system of locks.",
+    "The three locks to remember are Gatun, Pedro Miguel and Miraflores.",
+    "Ships also cross Gatun Lake on the way."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "r7",
+     "x": 90,
+     "y": 300,
+     "width": 340,
+     "height": 420,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Atlantic",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t8",
+     "x": 129,
+     "y": 740,
+     "text": "Caribbean side",
+     "fontSize": 34,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "r9",
+     "x": 1490,
+     "y": 300,
+     "width": 340,
+     "height": 420,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Pacific",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "l10",
+     "x": 430,
+     "y": 640,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       190,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 5,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l11",
+     "x": 1340,
+     "y": 640,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       150,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 5,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l12",
+     "x": 620,
+     "y": 640,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -100
+      ],
+      [
+       480,
+       -100
+      ],
+      [
+       480,
+       -50
+      ],
+      [
+       600,
+       -50
+      ],
+      [
+       600,
+       0
+      ],
+      [
+       720,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 5,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "i13",
+     "icon": "fluent-emoji-flat:ship",
+     "x": 460,
+     "y": 430,
+     "width": 140,
+     "height": 140,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t14",
+     "x": 803,
+     "y": 300,
+     "text": "Lock system",
+     "fontSize": 52,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "r15",
+     "x": 520,
+     "y": 790,
+     "width": 260,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Gatun",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r16",
+     "x": 1000,
+     "y": 790,
+     "width": 340,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Pedro Miguel",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r17",
+     "x": 1400,
+     "y": 790,
+     "width": 320,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Miraflores",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a18",
+     "x": 650,
+     "y": 790,
+     "width": 28,
+     "height": 130,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -28,
+       -130
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "a19",
+     "x": 1140,
+     "y": 790,
+     "width": 20,
+     "height": 180,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -20,
+       -180
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "a20",
+     "x": 1470,
+     "y": 790,
+     "width": 200,
+     "height": 135,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -200,
+       -135
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "e21",
+     "x": 680,
+     "y": 385,
+     "width": 340,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3,
+     "label": {
+      "text": "Gatun Lake",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 THE CANALS",
+   "heading": "Suez Canal",
+   "say": [
+    "The Suez Canal joins the Mediterranean Sea and the Red Sea.",
+    "It is a sea-level canal, so it has no locks at all.",
+    "It opened in 1869.",
+    "It is about 193 kilometres long."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "r22",
+     "x": 90,
+     "y": 320,
+     "width": 420,
+     "height": 560,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Mediterranean",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r23",
+     "x": 1410,
+     "y": 320,
+     "width": 420,
+     "height": 560,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Red Sea",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "l24",
+     "x": 510,
+     "y": 560,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       900,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 5,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l25",
+     "x": 510,
+     "y": 640,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       900,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 5,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "i26",
+     "icon": "fluent-emoji-flat:ship",
+     "x": 860,
+     "y": 370,
+     "width": 170,
+     "height": 170,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t27",
+     "x": 841,
+     "y": 680,
+     "text": "Sea level",
+     "fontSize": 48,
+     "strokeColor": "#8ce99a",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t28",
+     "x": 854,
+     "y": 750,
+     "text": "No locks",
+     "fontSize": 48,
+     "strokeColor": "#8ce99a",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "r29",
+     "x": 700,
+     "y": 880,
+     "width": 520,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Opened 1869",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "l30",
+     "x": 510,
+     "y": 270,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -20
+      ],
+      [
+       900,
+       -20
+      ],
+      [
+       900,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "t31",
+     "x": 808,
+     "y": 275,
+     "text": "About 193 km",
+     "fontSize": 46,
+     "strokeColor": "#ffa94d",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 THE CANALS",
+   "heading": "Lakes along Suez",
+   "say": [
+    "Travel from Port Said in the north to Suez in the south.",
+    "First comes Lake Manzala.",
+    "Next comes Lake Timsah.",
+    "Then come the Great and Little Bitter Lakes."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "ps",
+     "x": 90,
+     "y": 520,
+     "width": 260,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Port Said",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "sz",
+     "x": 1600,
+     "y": 520,
+     "width": 230,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Suez",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t32",
+     "x": 165,
+     "y": 430,
+     "text": "North",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t33",
+     "x": 1660,
+     "y": 430,
+     "text": "South",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l34",
+     "x": 350,
+     "y": 590,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       120,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 6,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "i43",
+     "icon": "fluent-emoji-flat:ship",
+     "x": 160,
+     "y": 760,
+     "width": 180,
+     "height": 180,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "e35",
+     "x": 470,
+     "y": 470,
+     "width": 280,
+     "height": 240,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "label": {
+      "text": "Manzala",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "l36",
+     "x": 750,
+     "y": 590,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       100,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 6,
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "e37",
+     "x": 850,
+     "y": 470,
+     "width": 260,
+     "height": 240,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "label": {
+      "text": "Timsah",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "l38",
+     "x": 1110,
+     "y": 590,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       90,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 6,
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "e39",
+     "x": 1200,
+     "y": 450,
+     "width": 320,
+     "height": 280,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3,
+     "label": {
+      "text": "Bitter Lakes",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t40",
+     "x": 1202,
+     "y": 760,
+     "text": "Great and Little",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    },
+    {
+     "type": "line",
+     "id": "l41",
+     "x": 1520,
+     "y": 590,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       80,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 6,
+     "step": 3
+    },
+    {
+     "type": "arrow",
+     "id": "a42",
+     "x": 420,
+     "y": 860,
+     "width": 1080,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1080,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 THE CANALS",
+   "heading": "Kiel Canal",
+   "say": [
+    "The Kiel Canal connects the North Sea with the Baltic Sea.",
+    "It lies in Germany."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "e44",
+     "x": 100,
+     "y": 380,
+     "width": 520,
+     "height": 440,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "North Sea",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "e45",
+     "x": 1300,
+     "y": 380,
+     "width": 520,
+     "height": 440,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "Baltic Sea",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "l46",
+     "x": 620,
+     "y": 560,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       680,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 6,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l47",
+     "x": 620,
+     "y": 640,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       680,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 6,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t48",
+     "x": 817,
+     "y": 450,
+     "text": "Kiel Canal",
+     "fontSize": 52,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "i49",
+     "icon": "fluent-emoji-flat:ship",
+     "x": 870,
+     "y": 690,
+     "width": 180,
+     "height": 180,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "r50",
+     "x": 760,
+     "y": 900,
+     "width": 400,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Germany",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i51",
+     "icon": "fluent-emoji-flat:anchor",
+     "x": 1500,
+     "y": 850,
+     "width": 150,
+     "height": 150,
+     "step": 1
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 OIL AND TRADE",
+   "heading": "Strait of Hormuz",
+   "say": [
+    "The Strait of Hormuz joins the Persian Gulf and the Gulf of Oman.",
+    "It lies between Iran and Oman.",
+    "About one-fifth of global oil trade moves through it, according to the EIA."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "e52",
+     "x": 100,
+     "y": 450,
+     "width": 500,
+     "height": 380,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "Persian Gulf",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "e53",
+     "x": 1320,
+     "y": 450,
+     "width": 500,
+     "height": 380,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "Gulf of Oman",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a54",
+     "x": 620,
+     "y": 640,
+     "width": 680,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       680,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t57",
+     "x": 881,
+     "y": 540,
+     "text": "Hormuz",
+     "fontSize": 48,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "r55",
+     "x": 720,
+     "y": 290,
+     "width": 480,
+     "height": 200,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Iran",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r56",
+     "x": 720,
+     "y": 790,
+     "width": 480,
+     "height": 200,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Oman",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i58",
+     "icon": "fluent-emoji-flat:oil-drum",
+     "x": 870,
+     "y": 660,
+     "width": 120,
+     "height": 120,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t59",
+     "x": 100,
+     "y": 320,
+     "text": "About 20% of oil",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t60",
+     "x": 100,
+     "y": 390,
+     "text": "Source: EIA",
+     "fontSize": 34,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 OIL AND TRADE",
+   "heading": "Iran and the law of the sea",
+   "say": [
+    "Iran is outside UNCLOS, the United Nations sea convention.",
+    "Yet it is still bound by transit passage, as customary law."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "ir",
+     "x": 100,
+     "y": 450,
+     "width": 420,
+     "height": 240,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Iran",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "diamond",
+     "id": "un",
+     "x": 720,
+     "y": 370,
+     "width": 480,
+     "height": 400,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "UNCLOS",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t61",
+     "x": 510,
+     "y": 300,
+     "text": "Outside it",
+     "fontSize": 40,
+     "strokeColor": "#ff8787",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l62",
+     "x": 590,
+     "y": 500,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       60,
+       140
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 6,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l63",
+     "x": 650,
+     "y": 500,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -60,
+       140
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 6,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "tp",
+     "x": 1360,
+     "y": 450,
+     "width": 460,
+     "height": 240,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Transit passage",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "l64",
+     "x": 310,
+     "y": 690,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       190
+      ],
+      [
+       1280,
+       190
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 5,
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a65",
+     "x": 1590,
+     "y": 880,
+     "width": 0,
+     "height": 180,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -180
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "end": {
+      "id": "tp"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t66",
+     "x": 621,
+     "y": 910,
+     "text": "Still binds as customary law",
+     "fontSize": 44,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "i67",
+     "icon": "fluent-emoji-flat:ship",
+     "x": 1500,
+     "y": 260,
+     "width": 170,
+     "height": 170,
+     "step": 1
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 OIL AND TRADE",
+   "heading": "Strait of Malacca",
+   "say": [
+    "The Strait of Malacca links the Andaman Sea with the South China Sea.",
+    "It runs between peninsular Malaysia and Sumatra.",
+    "It is the world's busiest commercial strait."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "e68",
+     "x": 90,
+     "y": 300,
+     "width": 520,
+     "height": 300,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "Andaman Sea",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "e69",
+     "x": 1290,
+     "y": 720,
+     "width": 540,
+     "height": 290,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "South China Sea",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "l70",
+     "x": 620,
+     "y": 450,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       280,
+       110
+      ],
+      [
+       560,
+       270
+      ],
+      [
+       670,
+       380
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 7,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "r71",
+     "x": 1000,
+     "y": 330,
+     "width": 620,
+     "height": 200,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Peninsular Malaysia",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r72",
+     "x": 330,
+     "y": 740,
+     "width": 560,
+     "height": 200,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Sumatra",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i73",
+     "icon": "fluent-emoji-flat:ship",
+     "x": 790,
+     "y": 330,
+     "width": 150,
+     "height": 150,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "i74",
+     "icon": "fluent-emoji-flat:passenger-ship",
+     "x": 950,
+     "y": 800,
+     "width": 160,
+     "height": 160,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t75",
+     "x": 1323,
+     "y": 600,
+     "text": "Busiest strait",
+     "fontSize": 46,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 OIL AND TRADE",
+   "heading": "Who borders Malacca",
+   "say": [
+    "Its littoral, or bordering, states are Malaysia, Indonesia and Singapore.",
+    "Thailand sits at the northern mouth."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "m",
+     "x": 660,
+     "y": 540,
+     "width": 600,
+     "height": 160,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Malacca Strait",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "my",
+     "x": 120,
+     "y": 800,
+     "width": 440,
+     "height": 160,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Malaysia",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "id",
+     "x": 740,
+     "y": 860,
+     "width": 440,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Indonesia",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "sg",
+     "x": 1360,
+     "y": 800,
+     "width": 440,
+     "height": 160,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Singapore",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a76",
+     "x": 560,
+     "y": 800,
+     "width": 160,
+     "height": 100,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       160,
+       -100
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 0,
+     "start": {
+      "id": "my"
+     },
+     "end": {
+      "id": "m"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a77",
+     "x": 960,
+     "y": 860,
+     "width": 0,
+     "height": 160,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -160
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 0,
+     "start": {
+      "id": "id"
+     },
+     "end": {
+      "id": "m"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a78",
+     "x": 1360,
+     "y": 800,
+     "width": 160,
+     "height": 100,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -160,
+       -100
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 0,
+     "start": {
+      "id": "sg"
+     },
+     "end": {
+      "id": "m"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "th",
+     "x": 700,
+     "y": 270,
+     "width": 520,
+     "height": 160,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "label": {
+      "text": "Thailand",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a79",
+     "x": 960,
+     "y": 430,
+     "width": 0,
+     "height": 110,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       110
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "th"
+     },
+     "end": {
+      "id": "m"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t80",
+     "x": 1040,
+     "y": 465,
+     "text": "Northern mouth",
+     "fontSize": 34,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "i81",
+     "icon": "fluent-emoji-flat:compass",
+     "x": 1500,
+     "y": 300,
+     "width": 200,
+     "height": 200,
+     "step": 1
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 OIL AND TRADE",
+   "heading": "Bab-el-Mandeb",
+   "say": [
+    "Bab-el-Mandeb means the Gate of Tears.",
+    "It joins the Red Sea with the Gulf of Aden, between Yemen and Djibouti.",
+    "Through the Red Sea, it is the southern gateway to the Suez Canal."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "t82",
+     "x": 746,
+     "y": 290,
+     "text": "Gate of Tears",
+     "fontSize": 60,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l83",
+     "x": 810,
+     "y": 720,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -220
+      ],
+      [
+       70,
+       -300
+      ],
+      [
+       230,
+       -300
+      ],
+      [
+       300,
+       -220
+      ],
+      [
+       300,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 7,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "rs",
+     "x": 100,
+     "y": 420,
+     "width": 480,
+     "height": 300,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "label": {
+      "text": "Red Sea",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "ga",
+     "x": 1340,
+     "y": 420,
+     "width": 480,
+     "height": 300,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "label": {
+      "text": "Gulf of Aden",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a84",
+     "x": 580,
+     "y": 570,
+     "width": 760,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       760,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "rs"
+     },
+     "end": {
+      "id": "ga"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r85",
+     "x": 1180,
+     "y": 780,
+     "width": 400,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Yemen",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r86",
+     "x": 340,
+     "y": 780,
+     "width": 400,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Djibouti",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "su",
+     "x": 100,
+     "y": 270,
+     "width": 420,
+     "height": 100,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Suez Canal",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a87",
+     "x": 340,
+     "y": 420,
+     "width": 30,
+     "height": 50,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -30,
+       -50
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "rs"
+     },
+     "end": {
+      "id": "su"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i88",
+     "icon": "fluent-emoji-flat:ship",
+     "x": 880,
+     "y": 780,
+     "width": 160,
+     "height": 160,
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 GATEWAYS",
+   "heading": "Strait of Gibraltar",
+   "say": [
+    "The Strait of Gibraltar connects the Atlantic Ocean with the Mediterranean Sea.",
+    "Spain lies on one side and Morocco on the other."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "e89",
+     "x": 90,
+     "y": 450,
+     "width": 560,
+     "height": 380,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "Atlantic",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "e90",
+     "x": 1270,
+     "y": 450,
+     "width": 560,
+     "height": 380,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "Mediterranean",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a91",
+     "x": 670,
+     "y": 640,
+     "width": 580,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       580,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t92",
+     "x": 836,
+     "y": 560,
+     "text": "Gibraltar",
+     "fontSize": 50,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "i95",
+     "icon": "fluent-emoji-flat:ship",
+     "x": 880,
+     "y": 665,
+     "width": 100,
+     "height": 100,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "r93",
+     "x": 730,
+     "y": 290,
+     "width": 460,
+     "height": 200,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Spain",
+      "fontSize": 54,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r94",
+     "x": 730,
+     "y": 780,
+     "width": 460,
+     "height": 200,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Morocco",
+      "fontSize": 54,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i96",
+     "icon": "fluent-emoji-flat:anchor",
+     "x": 1500,
+     "y": 850,
+     "width": 150,
+     "height": 150,
+     "step": 1
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 GATEWAYS",
+   "heading": "The Turkish Straits",
+   "say": [
+    "Turkiye holds two linked straits.",
+    "The Bosphorus joins the Black Sea and the Sea of Marmara.",
+    "The Dardanelles joins the Marmara and the Aegean Sea."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "r97",
+     "x": 760,
+     "y": 890,
+     "width": 400,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Turkiye",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i98",
+     "icon": "fluent-emoji-flat:mosque",
+     "x": 1500,
+     "y": 800,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "bk",
+     "x": 90,
+     "y": 330,
+     "width": 420,
+     "height": 330,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "label": {
+      "text": "Black Sea",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "mm",
+     "x": 750,
+     "y": 420,
+     "width": 420,
+     "height": 330,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "label": {
+      "text": "Marmara",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a99",
+     "x": 510,
+     "y": 520,
+     "width": 240,
+     "height": 40,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       240,
+       40
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "bk"
+     },
+     "end": {
+      "id": "mm"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t100",
+     "x": 531,
+     "y": 420,
+     "text": "Bosphorus",
+     "fontSize": 40,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "ae",
+     "x": 1410,
+     "y": 330,
+     "width": 420,
+     "height": 330,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "label": {
+      "text": "Aegean Sea",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a101",
+     "x": 1170,
+     "y": 560,
+     "width": 240,
+     "height": 40,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       240,
+       -40
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "mm"
+     },
+     "end": {
+      "id": "ae"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t102",
+     "x": 1181,
+     "y": 420,
+     "text": "Dardanelles",
+     "fontSize": 36,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 GATEWAYS",
+   "heading": "Bering and Dover",
+   "say": [
+    "The Bering Strait links the Pacific with the Arctic, between Russia and the USA.",
+    "The Strait of Dover connects the English Channel and the North Sea.",
+    "The Channel Tunnel runs under it."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "t103",
+     "x": 388,
+     "y": 270,
+     "text": "Bering",
+     "fontSize": 56,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "r104",
+     "x": 100,
+     "y": 380,
+     "width": 240,
+     "height": 300,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Russia",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r105",
+     "x": 640,
+     "y": 380,
+     "width": 240,
+     "height": 300,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "USA",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "e106",
+     "x": 350,
+     "y": 380,
+     "width": 280,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "Arctic",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "e107",
+     "x": 350,
+     "y": 550,
+     "width": 280,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "Pacific",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "l108",
+     "x": 960,
+     "y": 260,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       750
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t109",
+     "x": 1343,
+     "y": 270,
+     "text": "Dover",
+     "fontSize": 56,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "ch",
+     "x": 1010,
+     "y": 400,
+     "width": 360,
+     "height": 220,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "label": {
+      "text": "Channel",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "ns",
+     "x": 1470,
+     "y": 400,
+     "width": 360,
+     "height": 220,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "label": {
+      "text": "North Sea",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a110",
+     "x": 1370,
+     "y": 510,
+     "width": 100,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       100,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "ch"
+     },
+     "end": {
+      "id": "ns"
+     }
+    },
+    {
+     "type": "line",
+     "id": "l111",
+     "x": 1060,
+     "y": 700,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       120,
+       140
+      ],
+      [
+       600,
+       140
+      ],
+      [
+       720,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 7,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "i112",
+     "icon": "fluent-emoji-flat:high-speed-train",
+     "x": 1360,
+     "y": 660,
+     "width": 140,
+     "height": 140,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t113",
+     "x": 1178,
+     "y": 890,
+     "text": "Channel Tunnel below",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 GATEWAYS",
+   "heading": "Quick recall",
+   "say": [
+    "Three canals: Panama, Suez and Kiel.",
+    "Hormuz carries oil, Malacca is busiest, and Bab-el-Mandeb leads towards Suez."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "t114",
+     "x": 394,
+     "y": 260,
+     "text": "Canals",
+     "fontSize": 52,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "r116",
+     "x": 90,
+     "y": 350,
+     "width": 780,
+     "height": 180,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "t117",
+     "x": 404,
+     "y": 380,
+     "text": "Panama",
+     "fontSize": 46,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t118",
+     "x": 282,
+     "y": 460,
+     "text": "Atlantic and Pacific",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "r119",
+     "x": 90,
+     "y": 570,
+     "width": 780,
+     "height": 180,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "t120",
+     "x": 429,
+     "y": 600,
+     "text": "Suez",
+     "fontSize": 46,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t121",
+     "x": 272,
+     "y": 680,
+     "text": "Red and Mediterranean",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "r122",
+     "x": 90,
+     "y": 790,
+     "width": 780,
+     "height": 180,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "t123",
+     "x": 429,
+     "y": 820,
+     "text": "Kiel",
+     "fontSize": 46,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t124",
+     "x": 282,
+     "y": 900,
+     "text": "North Sea and Baltic",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t115",
+     "x": 1243,
+     "y": 260,
+     "text": "Key straits",
+     "fontSize": 52,
+     "strokeColor": "#74c0fc",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "r125",
+     "x": 1010,
+     "y": 350,
+     "width": 780,
+     "height": 180,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "t126",
+     "x": 1324,
+     "y": 380,
+     "text": "Hormuz",
+     "fontSize": 46,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t127",
+     "x": 1370,
+     "y": 460,
+     "text": "Oil",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "r128",
+     "x": 1010,
+     "y": 570,
+     "width": 780,
+     "height": 180,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "t129",
+     "x": 1311,
+     "y": 600,
+     "text": "Malacca",
+     "fontSize": 46,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t130",
+     "x": 1331,
+     "y": 680,
+     "text": "Busiest",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "r131",
+     "x": 1010,
+     "y": 790,
+     "width": 780,
+     "height": 180,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "t132",
+     "x": 1236,
+     "y": 820,
+     "text": "Bab-el-Mandeb",
+     "fontSize": 46,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t133",
+     "x": 1291,
+     "y": 900,
+     "text": "Way to Suez",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "NARROW WATERS",
+   "subtitle": "Small passages, great links",
+   "say": [
+    "On a map, these passages look very small.",
+    "Yet each one joins two larger waters.",
+    "Picture each pair, and you will remember them."
+   ]
+  }
+ ]
+}
