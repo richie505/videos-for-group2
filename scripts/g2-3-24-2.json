@@ -1,0 +1,2007 @@
+{
+ "id": "g2-3-24-2",
+ "topic": "National Income Concepts – Gdp, Gnp, Ndp, Nnp, Factor Cost vs Market Price, Gva, Deflator",
+ "title": "Income Determination – Consumption, Saving, Investment, Multiplier",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Indian Economy",
+   "title": "INCOME DETERMINATION",
+   "subtitle": "Consumption, saving and the multiplier",
+   "highlight": [],
+   "say": [
+    "Suppose your income goes up tomorrow.",
+    "How much of the extra money will you spend, and how much will you save?"
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 CONSUMPTION",
+   "heading": "The consumption function",
+   "say": [
+    "The consumption function is written as C equals C bar plus c Y.",
+    "Here, capital C is total consumption spending.",
+    "C bar is autonomous consumption, which happens even at zero income.",
+    "That spending comes from past savings or from borrowing.",
+    "Small c is the marginal propensity to consume, and Y is income."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "eq",
+     "x": 580,
+     "y": 265,
+     "width": 760,
+     "height": 110,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "C = C̄ + cY",
+      "fontSize": 64,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "yax",
+     "x": 250,
+     "y": 930,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -490
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "arrow",
+     "id": "xax",
+     "x": 250,
+     "y": 930,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       940,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "xl",
+     "x": 1085,
+     "y": 955,
+     "text": "Income (Y)",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "yl",
+     "x": 280,
+     "y": 425,
+     "text": "Consumption (C)",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "cf",
+     "x": 250,
+     "y": 780,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       860,
+       -300
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "dot",
+     "x": 236,
+     "y": 766,
+     "width": 28,
+     "height": 28,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#ffd43b",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "cbar",
+     "x": 175,
+     "y": 760,
+     "text": "C̄",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "zero",
+     "x": 215,
+     "y": 955,
+     "text": "Zero income",
+     "fontSize": 32,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "bank",
+     "icon": "fluent-emoji-flat:bank",
+     "x": 1370,
+     "y": 440,
+     "width": 170,
+     "height": 170,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "ps",
+     "x": 1565,
+     "y": 500,
+     "text": "Past savings",
+     "fontSize": 36,
+     "strokeColor": "#8ce99a",
+     "step": 3
+    },
+    {
+     "type": "image",
+     "id": "cash",
+     "icon": "fluent-emoji-flat:money-with-wings",
+     "x": 1370,
+     "y": 630,
+     "width": 170,
+     "height": 170,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "br",
+     "x": 1565,
+     "y": 690,
+     "text": "Borrowing",
+     "fontSize": 36,
+     "strokeColor": "#8ce99a",
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "mpc",
+     "x": 1300,
+     "y": 850,
+     "width": 520,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "c = MPC,  Y = income",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "slope",
+     "x": 760,
+     "y": 660,
+     "text": "c sets the slope",
+     "fontSize": 40,
+     "strokeColor": "#ffa94d",
+     "step": 4
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 CONSUMPTION",
+   "heading": "Two shares of extra income",
+   "say": [
+    "The marginal propensity to consume, or M P C, is change in consumption divided by change in income.",
+    "It is the slope of the consumption function.",
+    "Saving is what remains, so S equals Y minus C.",
+    "The marginal propensity to save, or M P S, is change in saving divided by change in income.",
+    "M P C and M P S together always equal one."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "mpc",
+     "x": 100,
+     "y": 290,
+     "width": 760,
+     "height": 140,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "MPC = ΔC / ΔY",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "ax",
+     "x": 180,
+     "y": 640,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       560,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "sl",
+     "x": 180,
+     "y": 640,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       480,
+       -160
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "s1",
+     "x": 240,
+     "y": 665,
+     "text": "slope of C line = MPC",
+     "fontSize": 38,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "sav",
+     "x": 1060,
+     "y": 290,
+     "width": 760,
+     "height": 140,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "S = Y − C",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "bag",
+     "icon": "fluent-emoji-flat:money-bag",
+     "x": 1350,
+     "y": 460,
+     "width": 170,
+     "height": 170,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "mps",
+     "x": 1060,
+     "y": 660,
+     "width": 760,
+     "height": 130,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "MPS = ΔS / ΔY",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "barc",
+     "x": 100,
+     "y": 870,
+     "width": 1290,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "MPC : spent",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "bars",
+     "x": 1390,
+     "y": 870,
+     "width": 430,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "MPS : saved",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "one",
+     "x": 790,
+     "y": 780,
+     "text": "= 1",
+     "fontSize": 64,
+     "strokeColor": "#ffd43b",
+     "step": 4
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 CONSUMPTION",
+   "heading": "Autonomous and induced",
+   "say": [
+    "Autonomous spending is independent of income.",
+    "Autonomous consumption is one example, because it continues even with no income.",
+    "Induced consumption is different, as it changes when income changes.",
+    "Induced spending, such as induced investment, varies with the level of national income."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "h1",
+     "x": 250,
+     "y": 280,
+     "text": "Autonomous",
+     "fontSize": 60,
+     "strokeColor": "#74c0fc",
+     "step": 0
+    },
+    {
+     "type": "arrow",
+     "id": "y1",
+     "x": 160,
+     "y": 850,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -440
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "arrow",
+     "id": "x1",
+     "x": 160,
+     "y": 850,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       650,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "flat",
+     "x": 160,
+     "y": 620,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       600,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 5,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "f1",
+     "x": 260,
+     "y": 540,
+     "text": "same at any income",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "house",
+     "icon": "fluent-emoji-flat:house",
+     "x": 220,
+     "y": 660,
+     "width": 150,
+     "height": 150,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "h2",
+     "x": 400,
+     "y": 720,
+     "text": "C̄ even at zero",
+     "fontSize": 36,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "div",
+     "x": 960,
+     "y": 290,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       680
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 2,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "h3",
+     "x": 1250,
+     "y": 280,
+     "text": "Induced",
+     "fontSize": 60,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "y2",
+     "x": 1100,
+     "y": 850,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -440
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "x2",
+     "x": 1100,
+     "y": 850,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       650,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "rise",
+     "x": 1100,
+     "y": 800,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       580,
+       -320
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 5,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "f2",
+     "x": 1140,
+     "y": 430,
+     "text": "moves with income",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "fac",
+     "icon": "fluent-emoji-flat:factory",
+     "x": 1590,
+     "y": 650,
+     "width": 150,
+     "height": 150,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "h4",
+     "x": 1100,
+     "y": 890,
+     "text": "Induced spending and investment",
+     "fontSize": 36,
+     "strokeColor": "#8ce99a",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "xl1",
+     "x": 420,
+     "y": 890,
+     "text": "Income",
+     "fontSize": 34,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "xl2",
+     "x": 1100,
+     "y": 945,
+     "text": "varies with national income",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 MULTIPLIER",
+   "heading": "Demand and inventory",
+   "say": [
+    "Aggregate demand is the total demand for final goods and services.",
+    "Inventory is the stock of goods that are still unsold."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "cart",
+     "icon": "fluent-emoji-flat:shopping-cart",
+     "x": 340,
+     "y": 360,
+     "width": 260,
+     "height": 260,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "bags",
+     "icon": "fluent-emoji-flat:shopping-bags",
+     "x": 640,
+     "y": 420,
+     "width": 190,
+     "height": 190,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "ad",
+     "x": 150,
+     "y": 700,
+     "width": 780,
+     "height": 200,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Aggregate demand",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "ad2",
+     "x": 210,
+     "y": 935,
+     "text": "all final goods and services",
+     "fontSize": 38,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "roof",
+     "x": 1100,
+     "y": 460,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       340,
+       -170
+      ],
+      [
+       680,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "walls",
+     "x": 1140,
+     "y": 460,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       440
+      ],
+      [
+       600,
+       440
+      ],
+      [
+       600,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "p1",
+     "icon": "fluent-emoji-flat:package",
+     "x": 1200,
+     "y": 720,
+     "width": 160,
+     "height": 160,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "p2",
+     "icon": "fluent-emoji-flat:package",
+     "x": 1360,
+     "y": 720,
+     "width": 160,
+     "height": 160,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "p3",
+     "icon": "fluent-emoji-flat:package",
+     "x": 1520,
+     "y": 720,
+     "width": 160,
+     "height": 160,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "p4",
+     "icon": "fluent-emoji-flat:package",
+     "x": 1280,
+     "y": 550,
+     "width": 160,
+     "height": 160,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "p5",
+     "icon": "fluent-emoji-flat:package",
+     "x": 1440,
+     "y": 550,
+     "width": 160,
+     "height": 160,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "inv",
+     "x": 1210,
+     "y": 935,
+     "text": "Inventory: unsold",
+     "fontSize": 42,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 MULTIPLIER",
+   "heading": "The multiplier",
+   "say": [
+    "The multiplier, written as k, equals one divided by one minus M P C.",
+    "That is the same as one divided by M P S.",
+    "So if M P S is zero point two five, the multiplier is four.",
+    "And a low M P C gives a low multiplier."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "k1",
+     "x": 100,
+     "y": 300,
+     "width": 800,
+     "height": 160,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "k = 1 / (1 − MPC)",
+      "fontSize": 60,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "eq",
+     "x": 940,
+     "y": 345,
+     "text": "=",
+     "fontSize": 72,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "k2",
+     "x": 1040,
+     "y": 300,
+     "width": 780,
+     "height": 160,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "k = 1 / MPS",
+      "fontSize": 60,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "m",
+     "x": 140,
+     "y": 590,
+     "width": 520,
+     "height": 130,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "MPS = 0.25",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 690,
+     "y": 655,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       230,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "four",
+     "x": 950,
+     "y": 560,
+     "width": 260,
+     "height": 190,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "label": {
+      "text": "k = 4",
+      "fontSize": 64,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "chart",
+     "icon": "fluent-emoji-flat:chart-increasing",
+     "x": 1400,
+     "y": 560,
+     "width": 200,
+     "height": 200,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "low",
+     "x": 140,
+     "y": 850,
+     "width": 520,
+     "height": 130,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Low MPC",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 690,
+     "y": 915,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       230,
+       0
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "lowk",
+     "x": 950,
+     "y": 850,
+     "width": 620,
+     "height": 130,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Low multiplier",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 SAVING",
+   "heading": "Mobilising domestic savings",
+   "say": [
+    "How much saving can a country mobilise from within?",
+    "It depends on past behaviour and on the propensity to save.",
+    "It also depends on tax policy."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "bank",
+     "icon": "fluent-emoji-flat:bank",
+     "x": 840,
+     "y": 520,
+     "width": 240,
+     "height": 240,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "pool",
+     "x": 710,
+     "y": 800,
+     "width": 500,
+     "height": 150,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Domestic savings",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "past",
+     "x": 100,
+     "y": 330,
+     "width": 520,
+     "height": 140,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Past behaviour",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "prop",
+     "x": 700,
+     "y": 280,
+     "width": 520,
+     "height": 140,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Propensity to save",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 400,
+     "y": 490,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       360,
+       150
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 960,
+     "y": 440,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       60
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "tax",
+     "x": 1300,
+     "y": 330,
+     "width": 520,
+     "height": 140,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Tax policy",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a3",
+     "x": 1520,
+     "y": 490,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -360,
+       150
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "h",
+     "icon": "fluent-emoji-flat:houses",
+     "x": 280,
+     "y": 740,
+     "width": 210,
+     "height": 210,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "fc",
+     "icon": "fluent-emoji-flat:factory",
+     "x": 1430,
+     "y": 740,
+     "width": 210,
+     "height": 210,
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 SAVING",
+   "heading": "Net investment and equilibrium",
+   "say": [
+    "Net investment equals gross investment minus depreciation.",
+    "If gross investment only covers depreciation, net investment is zero.",
+    "Equilibrium is reached when planned saving equals planned investment.",
+    "Planned or intended values are called ex-ante values.",
+    "Actual or realised values are called ex-post values."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "g",
+     "x": 100,
+     "y": 290,
+     "width": 420,
+     "height": 120,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Gross",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "mi",
+     "x": 550,
+     "y": 315,
+     "text": "−",
+     "fontSize": 64,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "d",
+     "x": 640,
+     "y": 290,
+     "width": 480,
+     "height": 120,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Depreciation",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "eq",
+     "x": 1155,
+     "y": 315,
+     "text": "=",
+     "fontSize": 64,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "n",
+     "x": 1250,
+     "y": 290,
+     "width": 570,
+     "height": 120,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Net investment",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "z",
+     "x": 420,
+     "y": 460,
+     "text": "Gross = depreciation, so net = 0",
+     "fontSize": 46,
+     "strokeColor": "#ff8787",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "beam",
+     "x": 460,
+     "y": 640,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1000,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 5,
+     "step": 2
+    },
+    {
+     "type": "diamond",
+     "id": "piv",
+     "x": 915,
+     "y": 645,
+     "width": 90,
+     "height": 100,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "ps",
+     "x": 280,
+     "y": 560,
+     "width": 360,
+     "height": 70,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Planned saving",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "pi",
+     "x": 1280,
+     "y": 560,
+     "width": 360,
+     "height": 70,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Planned investment",
+      "fontSize": 32,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "ante",
+     "x": 180,
+     "y": 810,
+     "width": 700,
+     "height": 170,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Ex-ante : planned",
+      "fontSize": 50,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "post",
+     "x": 1040,
+     "y": 810,
+     "width": 700,
+     "height": 170,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Ex-post : actual",
+      "fontSize": 50,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 IS AND LM",
+   "heading": "Easy money moves the LM curve",
+   "say": [
+    "In the I S, L M model, the L M curve shows where L equals M.",
+    "An easy money policy shifts the L M curve right, or downwards.",
+    "As a result, the interest rate falls and income rises."
+   ],
+   "elements": [
+    {
+     "type": "arrow",
+     "id": "yax",
+     "x": 200,
+     "y": 930,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -640
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "arrow",
+     "id": "xax",
+     "x": 200,
+     "y": 930,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1000,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "yl",
+     "x": 230,
+     "y": 285,
+     "text": "Interest rate",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "xl",
+     "x": 1090,
+     "y": 955,
+     "text": "Income",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "lm",
+     "x": 320,
+     "y": 800,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       600,
+       -420
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 5,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "l1",
+     "x": 930,
+     "y": 340,
+     "text": "LM (L = M)",
+     "fontSize": 40,
+     "strokeColor": "#74c0fc",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "is",
+     "x": 330,
+     "y": 410,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       690,
+       430
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "isl",
+     "x": 1040,
+     "y": 830,
+     "text": "IS",
+     "fontSize": 40,
+     "strokeColor": "#e7f5ff",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "lm2",
+     "x": 520,
+     "y": 840,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       600,
+       -420
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 5,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "l2",
+     "x": 1130,
+     "y": 400,
+     "text": "new LM",
+     "fontSize": 40,
+     "strokeColor": "#8ce99a",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "sh",
+     "x": 800,
+     "y": 480,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       180,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "cash",
+     "icon": "fluent-emoji-flat:money-bag",
+     "x": 1450,
+     "y": 320,
+     "width": 200,
+     "height": 200,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "em",
+     "x": 1400,
+     "y": 540,
+     "text": "Easy money",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "r",
+     "x": 1330,
+     "y": 660,
+     "width": 480,
+     "height": 110,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Interest falls",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "y",
+     "x": 1330,
+     "y": 820,
+     "width": 480,
+     "height": 110,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Income rises",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 IS AND LM",
+   "heading": "What moves the IS curve",
+   "say": [
+    "The I S curve shows where I equals S.",
+    "It shifts right when autonomous spending rises at every interest rate.",
+    "One example is a technology that raises investment.",
+    "It shifts left with more saving, higher taxes, or lower government purchases."
+   ],
+   "elements": [
+    {
+     "type": "arrow",
+     "id": "yax",
+     "x": 200,
+     "y": 930,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -640
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "arrow",
+     "id": "xax",
+     "x": 200,
+     "y": 930,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1000,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "yl",
+     "x": 230,
+     "y": 285,
+     "text": "Interest rate",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "xl",
+     "x": 1090,
+     "y": 955,
+     "text": "Income",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "is",
+     "x": 420,
+     "y": 400,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       480,
+       440
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 5,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "isl",
+     "x": 910,
+     "y": 850,
+     "text": "IS (I = S)",
+     "fontSize": 38,
+     "strokeColor": "#e7f5ff",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "isr",
+     "x": 640,
+     "y": 400,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       480,
+       440
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 5,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "rl",
+     "x": 1130,
+     "y": 790,
+     "text": "right",
+     "fontSize": 40,
+     "strokeColor": "#8ce99a",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "s1",
+     "x": 700,
+     "y": 520,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       130,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "bulb",
+     "icon": "fluent-emoji-flat:light-bulb",
+     "x": 1340,
+     "y": 310,
+     "width": 170,
+     "height": 170,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "tech",
+     "x": 1530,
+     "y": 375,
+     "text": "Technology",
+     "fontSize": 40,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "more",
+     "x": 1340,
+     "y": 500,
+     "text": "Investment rises",
+     "fontSize": 40,
+     "strokeColor": "#8ce99a",
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "isle",
+     "x": 240,
+     "y": 460,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       440,
+       400
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 5,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "ll",
+     "x": 260,
+     "y": 400,
+     "text": "left",
+     "fontSize": 40,
+     "strokeColor": "#ff8787",
+     "step": 3
+    },
+    {
+     "type": "arrow",
+     "id": "s2",
+     "x": 540,
+     "y": 620,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -140,
+       0
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "a",
+     "x": 1340,
+     "y": 630,
+     "width": 480,
+     "height": 90,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "More saving",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b",
+     "x": 1340,
+     "y": 750,
+     "width": 480,
+     "height": 90,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Higher taxes",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "c",
+     "x": 1340,
+     "y": 870,
+     "width": 480,
+     "height": 90,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Lower govt purchases",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "SPEND OR SAVE",
+   "subtitle": "MPC plus MPS equals one",
+   "say": [
+    "Every extra rupee of income is either spent or saved.",
+    "The more we spend of it, the larger the multiplier.",
+    "So in any multiplier question, first find the M P S."
+   ]
+  }
+ ]
+}
