@@ -1,0 +1,930 @@
+{
+ "id": "g2-3-9-4",
+ "topic": "Demographic Transition Theory and India's Position; Demographic Dividend and Its Window",
+ "title": "Dependency Ratio and Harnessing the Dividend",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Indian Economy",
+   "title": "DEPENDENCY AND DIVIDEND",
+   "subtitle": "Who works, and who depends on them",
+   "highlight": [],
+   "say": [
+    "Picture a family where many people earn, and only a few depend on them.",
+    "India as a whole can gain in the same way. Let us see how."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 THE RATIO",
+   "heading": "Who depends on whom?",
+   "say": [
+    "Every population has some people who depend on others.",
+    "Children from zero to fourteen years are dependents.",
+    "People aged sixty five and above are dependents too.",
+    "Those from fifteen to sixty four form the working age."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "t0",
+     "x": 549,
+     "y": 890,
+     "text": "Dependents lean on the working age",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "i1",
+     "icon": "fluent-emoji-flat:child",
+     "x": 250,
+     "y": 290,
+     "width": 200,
+     "height": 200,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "young",
+     "x": 130,
+     "y": 540,
+     "width": 440,
+     "height": 220,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Ages 0 to 14",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t1",
+     "x": 162,
+     "y": 790,
+     "text": "Children: dependent",
+     "fontSize": 36,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "i3",
+     "icon": "fluent-emoji-flat:older-person",
+     "x": 1470,
+     "y": 290,
+     "width": 200,
+     "height": 200,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "old",
+     "x": 1350,
+     "y": 540,
+     "width": 440,
+     "height": 220,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "65 and above",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t2",
+     "x": 1392,
+     "y": 790,
+     "text": "Elderly: dependent",
+     "fontSize": 36,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "i2",
+     "icon": "fluent-emoji-flat:man-office-worker",
+     "x": 860,
+     "y": 290,
+     "width": 200,
+     "height": 200,
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "work",
+     "x": 700,
+     "y": 540,
+     "width": 520,
+     "height": 220,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Ages 15 to 64",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t3",
+     "x": 839,
+     "y": 790,
+     "text": "Working age",
+     "fontSize": 40,
+     "strokeColor": "#8ce99a",
+     "step": 3
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 700,
+     "y": 650,
+     "width": 130,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -130,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "work"
+     },
+     "end": {
+      "id": "young"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1220,
+     "y": 650,
+     "width": 130,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       130,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "work"
+     },
+     "end": {
+      "id": "old"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 THE RATIO",
+   "heading": "A falling dependency ratio",
+   "say": [
+    "India's dependency ratio has been falling.",
+    "The share of people aged fifteen to fifty nine is relatively high.",
+    "The reason behind this is a fall in fertility.",
+    "In nineteen seventy five, the ratio was seventy nine percent.",
+    "By two thousand and eight, it came down to fifty eight percent.",
+    "By twenty twenty one, it was about forty eight percent."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "f3",
+     "x": 110,
+     "y": 330,
+     "width": 500,
+     "height": 150,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Ratio falls",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "f2",
+     "x": 110,
+     "y": 600,
+     "width": 500,
+     "height": 150,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Ages 15-59: high share",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "f1",
+     "x": 110,
+     "y": 850,
+     "width": 500,
+     "height": 140,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Fertility falls",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 360,
+     "y": 850,
+     "width": 0,
+     "height": 100,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -100
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "f1"
+     },
+     "end": {
+      "id": "f2"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 360,
+     "y": 600,
+     "width": 0,
+     "height": 120,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -120
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "f2"
+     },
+     "end": {
+      "id": "f3"
+     }
+    },
+    {
+     "type": "line",
+     "id": "base",
+     "x": 790,
+     "y": 900,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1040,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "b1",
+     "x": 860,
+     "y": 426,
+     "width": 220,
+     "height": 474,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "79%",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "y1",
+     "x": 926,
+     "y": 930,
+     "text": "1975",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "h",
+     "x": 1099,
+     "y": 290,
+     "text": "Dependency ratio",
+     "fontSize": 48,
+     "strokeColor": "#ffa94d",
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "b2",
+     "x": 1200,
+     "y": 552,
+     "width": 220,
+     "height": 348,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "58%",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "y2",
+     "x": 1266,
+     "y": 930,
+     "text": "2008",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 4
+    },
+    {
+     "type": "rectangle",
+     "id": "b3",
+     "x": 1540,
+     "y": 612,
+     "width": 220,
+     "height": 288,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 5,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "48%",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "y3",
+     "x": 1540,
+     "y": 930,
+     "text": "about 2021",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 5
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 THE DIVIDEND",
+   "heading": "What a lower ratio offers",
+   "say": [
+    "A lower dependency ratio means fewer dependents for each working person.",
+    "This creates a potential demographic dividend for the country.",
+    "Notice the word potential. The gain still has to be harnessed."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "low",
+     "x": 110,
+     "y": 470,
+     "width": 520,
+     "height": 300,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "Lower dependency",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i2",
+     "icon": "fluent-emoji-flat:seedling",
+     "x": 290,
+     "y": 290,
+     "width": 150,
+     "height": 150,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "o",
+     "x": 722,
+     "y": 280,
+     "text": "A window for India",
+     "fontSize": 48,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "diamond",
+     "id": "div",
+     "x": 1020,
+     "y": 370,
+     "width": 700,
+     "height": 500,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "label": {
+      "text": "Demographic dividend",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 640,
+     "y": 620,
+     "width": 370,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       370,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "low"
+     },
+     "end": {
+      "id": "div"
+     }
+    },
+    {
+     "type": "text",
+     "id": "p",
+     "x": 770,
+     "y": 540,
+     "text": "opens",
+     "fontSize": 40,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "i1",
+     "icon": "fluent-emoji-flat:wrapped-gift",
+     "x": 1680,
+     "y": 290,
+     "width": 150,
+     "height": 150,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "n",
+     "x": 577,
+     "y": 920,
+     "text": "Potential only, not automatic",
+     "fontSize": 48,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 THE DIVIDEND",
+   "heading": "Women at work",
+   "say": [
+    "Harnessing the dividend also depends on women joining the workforce.",
+    "Female labour force participation was twenty three point three percent in 2017 to 18.",
+    "It rose to forty one point seven percent in 2023 to 24.",
+    "If this participation is cut, the demographic dividend would weaken."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "h",
+     "x": 197,
+     "y": 270,
+     "text": "Female labour force participation",
+     "fontSize": 40,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "s",
+     "x": 448,
+     "y": 335,
+     "text": "Source: PLFS",
+     "fontSize": 34,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "i1",
+     "icon": "fluent-emoji-flat:woman-office-worker",
+     "x": 1330,
+     "y": 280,
+     "width": 210,
+     "height": 210,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "base",
+     "x": 130,
+     "y": 900,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       880,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "w1",
+     "x": 220,
+     "y": 667,
+     "width": 260,
+     "height": 233,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "23.3%",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "y1",
+     "x": 273,
+     "y": 930,
+     "text": "2017-18",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "w2",
+     "x": 660,
+     "y": 483,
+     "width": 260,
+     "height": 417,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "41.7%",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "y2",
+     "x": 713,
+     "y": 930,
+     "text": "2023-24",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "cut",
+     "x": 1180,
+     "y": 560,
+     "width": 520,
+     "height": 140,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "A cut in this rate",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "weak",
+     "x": 1180,
+     "y": 830,
+     "width": 520,
+     "height": 140,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Weaker dividend",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 1440,
+     "y": 700,
+     "width": 0,
+     "height": 130,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       130
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "cut"
+     },
+     "end": {
+      "id": "weak"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 TWO INDIAS",
+   "heading": "Two demographic Indias",
+   "say": [
+    "The Economic Survey of 2016 to 17 spoke of two demographic Indias.",
+    "Peninsular States are soon to start ageing.",
+    "Hinterland States, however, stay young."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "h",
+     "x": 631,
+     "y": 270,
+     "text": "Economic Survey 2016-17",
+     "fontSize": 52,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "pen",
+     "x": 130,
+     "y": 390,
+     "width": 760,
+     "height": 600,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "p1",
+     "x": 267,
+     "y": 430,
+     "text": "Peninsular States",
+     "fontSize": 52,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "i1",
+     "icon": "fluent-emoji-flat:old-woman",
+     "x": 390,
+     "y": 540,
+     "width": 240,
+     "height": 240,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "p2",
+     "x": 268,
+     "y": 850,
+     "text": "Soon to start ageing",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "hin",
+     "x": 1030,
+     "y": 390,
+     "width": 760,
+     "height": 600,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "q1",
+     "x": 1167,
+     "y": 430,
+     "text": "Hinterland States",
+     "fontSize": 52,
+     "strokeColor": "#8ce99a",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "i2",
+     "icon": "fluent-emoji-flat:child",
+     "x": 1290,
+     "y": 540,
+     "width": 240,
+     "height": 240,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "q2",
+     "x": 1289,
+     "y": 850,
+     "text": "Stay young",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "USE THE WINDOW",
+   "subtitle": "A dividend must be harnessed",
+   "say": [
+    "A falling dependency ratio gives India a chance, not a guarantee.",
+    "Think of the women, and of the two Indias, when you revise this page."
+   ]
+  }
+ ]
+}

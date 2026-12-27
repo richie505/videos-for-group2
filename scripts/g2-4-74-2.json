@@ -1,0 +1,888 @@
+{
+ "id": "g2-4-74-2",
+ "topic": "Demographic Dividend, Ageing and Population Policy",
+ "title": "Fertility – TFR in India and the States",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Indian Society",
+   "title": "FERTILITY IN INDIA",
+   "subtitle": "Total Fertility Rate and the States",
+   "highlight": [],
+   "say": [
+    "How many children is a woman in India expected to have?",
+    "One small number answers that, and it sits close to two."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 MEASURING FERTILITY",
+   "heading": "What is TFR?",
+   "say": [
+    "The short name T F R stands for Total Fertility Rate.",
+    "It is the number of children a woman is expected to have.",
+    "The count covers her ages from fifteen to forty-nine."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "w",
+     "icon": "fluent-emoji-flat:woman",
+     "x": 190,
+     "y": 360,
+     "width": 260,
+     "height": 260,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "tfr",
+     "x": 150,
+     "y": 680,
+     "width": 340,
+     "height": 170,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "TFR",
+      "fontSize": 72,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 520,
+     "y": 490,
+     "width": 380,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       380,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 1,
+     "end": {
+      "id": "kids"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "kids",
+     "x": 900,
+     "y": 330,
+     "width": 820,
+     "height": 320,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "image",
+     "id": "k1",
+     "icon": "fluent-emoji-flat:baby",
+     "x": 1030,
+     "y": 370,
+     "width": 180,
+     "height": 180,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "k2",
+     "icon": "fluent-emoji-flat:baby",
+     "x": 1360,
+     "y": 370,
+     "width": 180,
+     "height": 180,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "kt",
+     "x": 1035,
+     "y": 570,
+     "text": "Children per woman",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "tl",
+     "x": 640,
+     "y": 860,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1120,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 6,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "m1",
+     "x": 640,
+     "y": 830,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       60
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 6,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "m2",
+     "x": 1760,
+     "y": 830,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       60
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 6,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "n1",
+     "x": 610,
+     "y": 910,
+     "text": "15",
+     "fontSize": 60,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "n2",
+     "x": 1720,
+     "y": 910,
+     "text": "49",
+     "fontSize": 60,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "yrs",
+     "x": 1040,
+     "y": 780,
+     "text": "Age in years",
+     "fontSize": 46,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 MEASURING FERTILITY",
+   "heading": "Two numbers not to mix up",
+   "say": [
+    "The replacement level of fertility is two point one children.",
+    "Births per thousand people is a different measure.",
+    "That one is called the crude birth rate."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "l",
+     "x": 110,
+     "y": 290,
+     "width": 800,
+     "height": 700,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "lt",
+     "x": 320,
+     "y": 340,
+     "text": "Replacement level",
+     "fontSize": 44,
+     "strokeColor": "#8ce99a",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "p1",
+     "icon": "fluent-emoji-flat:baby",
+     "x": 300,
+     "y": 450,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "p2",
+     "icon": "fluent-emoji-flat:baby",
+     "x": 540,
+     "y": 450,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "v",
+     "x": 310,
+     "y": 720,
+     "width": 400,
+     "height": 190,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "2.1",
+      "fontSize": 72,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r",
+     "x": 1010,
+     "y": 290,
+     "width": 800,
+     "height": 700,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "rt",
+     "x": 1150,
+     "y": 340,
+     "text": "Births per 1,000 people",
+     "fontSize": 42,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "h",
+     "icon": "fluent-emoji-flat:houses",
+     "x": 1290,
+     "y": 450,
+     "width": 240,
+     "height": 240,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "c",
+     "x": 1130,
+     "y": 760,
+     "width": 560,
+     "height": 150,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Crude birth rate",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 INDIA'S NUMBERS",
+   "heading": "Family health surveys",
+   "say": [
+    "Now look at India's numbers from the National Family Health Survey.",
+    "The fourth round put India's T F R at two point two.",
+    "The fifth round put it at two point zero."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "cl",
+     "icon": "fluent-emoji-flat:clipboard",
+     "x": 1500,
+     "y": 290,
+     "width": 220,
+     "height": 220,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "src",
+     "x": 160,
+     "y": 330,
+     "text": "National Family Health Survey",
+     "fontSize": 46,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "base",
+     "x": 160,
+     "y": 900,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1600,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "b4",
+     "x": 380,
+     "y": 500,
+     "width": 340,
+     "height": 400,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "2.2",
+      "fontSize": 72,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t4",
+     "x": 440,
+     "y": 930,
+     "text": "NFHS-4",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "b5",
+     "x": 1080,
+     "y": 540,
+     "width": 340,
+     "height": 360,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "2.0",
+      "fontSize": 72,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t5",
+     "x": 1140,
+     "y": 930,
+     "text": "NFHS-5",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "dn",
+     "x": 750,
+     "y": 510,
+     "width": 300,
+     "height": 40,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       300,
+       40
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "b4"
+     },
+     "end": {
+      "id": "b5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 INDIA'S NUMBERS",
+   "heading": "SRS 2024",
+   "say": [
+    "Another source is the Sample Registration System, or S R S.",
+    "For 2024, it gives India a T F R of one point nine.",
+    "Rural India stands at two point one.",
+    "Urban India is much lower, at one point five."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "s",
+     "x": 130,
+     "y": 300,
+     "text": "Sample Registration System",
+     "fontSize": 46,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "ch",
+     "icon": "fluent-emoji-flat:bar-chart",
+     "x": 1480,
+     "y": 280,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "all",
+     "x": 710,
+     "y": 410,
+     "width": 500,
+     "height": 200,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "India 1.9",
+      "fontSize": 64,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "ar",
+     "x": 760,
+     "y": 610,
+     "width": 300,
+     "height": 130,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -300,
+       130
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "all"
+     },
+     "end": {
+      "id": "rur"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "au",
+     "x": 1160,
+     "y": 610,
+     "width": 300,
+     "height": 130,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       300,
+       130
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "all"
+     },
+     "end": {
+      "id": "urb"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "rur",
+     "x": 180,
+     "y": 740,
+     "width": 560,
+     "height": 230,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "image",
+     "id": "hr",
+     "icon": "fluent-emoji-flat:house-with-garden",
+     "x": 220,
+     "y": 775,
+     "width": 160,
+     "height": 160,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "rt",
+     "x": 430,
+     "y": 825,
+     "text": "Rural 2.1",
+     "fontSize": 52,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "urb",
+     "x": 1180,
+     "y": 740,
+     "width": 560,
+     "height": 230,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "image",
+     "id": "cu",
+     "icon": "fluent-emoji-flat:cityscape",
+     "x": 1220,
+     "y": 775,
+     "width": 160,
+     "height": 160,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "ut",
+     "x": 1430,
+     "y": 825,
+     "text": "Urban 1.5",
+     "fontSize": 52,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 THE STATES",
+   "heading": "At or below replacement",
+   "say": [
+    "Many States are now at or below the replacement level.",
+    "Tamil Nadu and Andhra Pradesh are among them.",
+    "So are Kerala and Maharashtra.",
+    "Most other large States are there too."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "lv",
+     "x": 100,
+     "y": 440,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1720,
+       0
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 5,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "lvt",
+     "x": 660,
+     "y": 330,
+     "text": "Replacement level 2.1",
+     "fontSize": 48,
+     "strokeColor": "#ff8787",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "tn",
+     "x": 110,
+     "y": 540,
+     "width": 390,
+     "height": 180,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Tamil Nadu",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "ap",
+     "x": 550,
+     "y": 540,
+     "width": 390,
+     "height": 180,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Andhra Pradesh",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "kl",
+     "x": 990,
+     "y": 540,
+     "width": 390,
+     "height": 180,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Kerala",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "mh",
+     "x": 1430,
+     "y": 540,
+     "width": 390,
+     "height": 180,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Maharashtra",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "d1",
+     "x": 960,
+     "y": 465,
+     "width": 0,
+     "height": 55,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       55
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "most",
+     "x": 420,
+     "y": 800,
+     "width": 1080,
+     "height": 170,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Most large States too",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "ok",
+     "icon": "fluent-emoji-flat:check-mark-button",
+     "x": 200,
+     "y": 810,
+     "width": 150,
+     "height": 150,
+     "step": 3
+    },
+    {
+     "type": "image",
+     "id": "in",
+     "icon": "fluent-emoji-flat:classical-building",
+     "x": 1590,
+     "y": 810,
+     "width": 150,
+     "height": 150,
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "REPLACEMENT LEVEL",
+   "subtitle": "Two point one children",
+   "say": [
+    "Keep two point one in mind as the replacement level.",
+    "Then compare it with India at one point nine in S R S 2024.",
+    "That one comparison helps you read the fertility picture."
+   ]
+  }
+ ]
+}
