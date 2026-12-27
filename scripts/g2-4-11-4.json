@@ -1,0 +1,2132 @@
+{
+ "id": "g2-4-11-4",
+ "topic": "Weathering, Mass Wasting and Soil Formation; Denudation and the Cycle of Erosion",
+ "title": "Denudation and the Cycle of Erosion",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Geography",
+   "title": "WEARING DOWN THE LAND",
+   "subtitle": "Denudation and the cycle of erosion",
+   "highlight": [],
+   "say": [
+    "Picture the deep, broken ravines of the Chambal valley.",
+    "Water carved them, and that is one small part of how land is worn down."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 DENUDATION",
+   "heading": "Four processes, one name",
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "den",
+     "x": 710,
+     "y": 480,
+     "width": 500,
+     "height": 240,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "DENUDATION",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "wea",
+     "x": 110,
+     "y": 290,
+     "width": 440,
+     "height": 160,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Weathering",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e1",
+     "x": 550,
+     "y": 420,
+     "width": 230,
+     "height": 110,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       230,
+       110
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "wea"
+     },
+     "end": {
+      "id": "den"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "mas",
+     "x": 1370,
+     "y": 290,
+     "width": 440,
+     "height": 160,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Mass wasting",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e2",
+     "x": 1370,
+     "y": 420,
+     "width": 230,
+     "height": 110,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -230,
+       110
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "mas"
+     },
+     "end": {
+      "id": "den"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "ero",
+     "x": 110,
+     "y": 780,
+     "width": 440,
+     "height": 160,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Erosion",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e3",
+     "x": 550,
+     "y": 810,
+     "width": 230,
+     "height": 135,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       230,
+       -135
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "ero"
+     },
+     "end": {
+      "id": "den"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "tra",
+     "x": 1370,
+     "y": 780,
+     "width": 440,
+     "height": 160,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Transportation",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e4",
+     "x": 1370,
+     "y": 810,
+     "width": 230,
+     "height": 135,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -230,
+       -135
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 4,
+     "start": {
+      "id": "tra"
+     },
+     "end": {
+      "id": "den"
+     }
+    },
+    {
+     "type": "image",
+     "id": "e5",
+     "icon": "fluent-emoji-flat:mountain",
+     "x": 880,
+     "y": 780,
+     "width": 160,
+     "height": 160,
+     "step": 4
+    }
+   ],
+   "say": [
+    "Denudation is the name for four processes working on the land.",
+    "The first is weathering.",
+    "The second is mass wasting.",
+    "The third is erosion.",
+    "The fourth is transportation."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 DENUDATION",
+   "heading": "The order of work",
+   "elements": [
+    {
+     "type": "line",
+     "id": "e6",
+     "x": 90,
+     "y": 450,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       380,
+       0
+      ],
+      [
+       380,
+       150
+      ],
+      [
+       800,
+       150
+      ],
+      [
+       800,
+       300
+      ],
+      [
+       1220,
+       300
+      ],
+      [
+       1220,
+       450
+      ],
+      [
+       1750,
+       450
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "e7",
+     "x": 120,
+     "y": 310,
+     "width": 320,
+     "height": 110,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "1. Weathering",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "e8",
+     "icon": "fluent-emoji-flat:rock",
+     "x": 200,
+     "y": 500,
+     "width": 170,
+     "height": 170,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e13",
+     "x": 120,
+     "y": 960,
+     "text": "High land",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "e9",
+     "x": 490,
+     "y": 440,
+     "width": 400,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "2. Mass wasting / erosion",
+      "fontSize": 28,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e10",
+     "x": 920,
+     "y": 590,
+     "width": 380,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "3. Transportation",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "e12",
+     "icon": "fluent-emoji-flat:water-wave",
+     "x": 1010,
+     "y": 780,
+     "width": 190,
+     "height": 190,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "e11",
+     "x": 1350,
+     "y": 740,
+     "width": 440,
+     "height": 130,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "4. Deposition",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e14",
+     "x": 1600,
+     "y": 960,
+     "text": "Low land",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    }
+   ],
+   "say": [
+    "The work follows an order, and weathering is the first stage.",
+    "Next come mass wasting and erosion.",
+    "Then the material is transported.",
+    "At last it is laid down, and this is called deposition."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 DENUDATION",
+   "heading": "The agents at work",
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "e15",
+     "x": 110,
+     "y": 270,
+     "width": 760,
+     "height": 480,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "image",
+     "id": "e16",
+     "icon": "fluent-emoji-flat:water-wave",
+     "x": 370,
+     "y": 330,
+     "width": 240,
+     "height": 240,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e17",
+     "x": 300,
+     "y": 600,
+     "text": "Running water",
+     "fontSize": 52,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e18",
+     "x": 300,
+     "y": 675,
+     "text": "most powerful agent",
+     "fontSize": 36,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "e19",
+     "x": 960,
+     "y": 270,
+     "width": 400,
+     "height": 220,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "image",
+     "id": "e20",
+     "icon": "fluent-emoji-flat:wind-face",
+     "x": 1090,
+     "y": 290,
+     "width": 130,
+     "height": 130,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e21",
+     "x": 1110,
+     "y": 430,
+     "text": "Wind",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "e22",
+     "x": 1410,
+     "y": 270,
+     "width": 400,
+     "height": 220,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "image",
+     "id": "e23",
+     "icon": "fluent-emoji-flat:snow-capped-mountain",
+     "x": 1545,
+     "y": 290,
+     "width": 130,
+     "height": 130,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "e24",
+     "x": 1575,
+     "y": 430,
+     "text": "Ice",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "e25",
+     "x": 960,
+     "y": 530,
+     "width": 400,
+     "height": 220,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "image",
+     "id": "e26",
+     "icon": "fluent-emoji-flat:water-wave",
+     "x": 1095,
+     "y": 550,
+     "width": 130,
+     "height": 130,
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "e27",
+     "x": 1100,
+     "y": 690,
+     "text": "Waves",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 4
+    },
+    {
+     "type": "rectangle",
+     "id": "e28",
+     "x": 1410,
+     "y": 530,
+     "width": 400,
+     "height": 220,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 5,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "image",
+     "id": "e29",
+     "icon": "fluent-emoji-flat:rock",
+     "x": 1545,
+     "y": 550,
+     "width": 130,
+     "height": 130,
+     "step": 5
+    },
+    {
+     "type": "text",
+     "id": "e30",
+     "x": 1530,
+     "y": 690,
+     "text": "Gravity",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 5
+    },
+    {
+     "type": "line",
+     "id": "e31",
+     "x": 110,
+     "y": 880,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       300,
+       -30
+      ],
+      [
+       600,
+       20
+      ],
+      [
+       900,
+       -20
+      ],
+      [
+       1200,
+       30
+      ],
+      [
+       1700,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 5
+    },
+    {
+     "type": "text",
+     "id": "e32",
+     "x": 650,
+     "y": 940,
+     "text": "Five agents that wear and carry",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 5
+    }
+   ],
+   "say": [
+    "Several agents do this work.",
+    "Running water is the most powerful of them.",
+    "Wind is another agent.",
+    "Ice also wears the land.",
+    "So do waves.",
+    "Gravity completes the list of five."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 DENUDATION",
+   "heading": "Soil erosion: water and wind",
+   "elements": [
+    {
+     "type": "text",
+     "id": "e33",
+     "x": 150,
+     "y": 270,
+     "text": "Water",
+     "fontSize": 52,
+     "strokeColor": "#74c0fc",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "e34",
+     "x": 100,
+     "y": 400,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1150,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "e35",
+     "x": 100,
+     "y": 450,
+     "width": 340,
+     "height": 220,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "line",
+     "id": "e36",
+     "x": 130,
+     "y": 520,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       280,
+       10
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "e37",
+     "x": 130,
+     "y": 570,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       280,
+       10
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "e38",
+     "x": 130,
+     "y": 620,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       280,
+       10
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e39",
+     "x": 210,
+     "y": 700,
+     "text": "Sheet",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "e40",
+     "x": 505,
+     "y": 450,
+     "width": 340,
+     "height": 220,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "line",
+     "id": "e41",
+     "x": 560,
+     "y": 470,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       30,
+       80
+      ],
+      [
+       0,
+       180
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "e42",
+     "x": 670,
+     "y": 470,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -20,
+       90
+      ],
+      [
+       20,
+       180
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "e43",
+     "x": 780,
+     "y": 470,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       25,
+       100
+      ],
+      [
+       -10,
+       180
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e44",
+     "x": 640,
+     "y": 700,
+     "text": "Rill",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "e48",
+     "x": 445,
+     "y": 560,
+     "width": 55,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       55,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "e45",
+     "x": 910,
+     "y": 450,
+     "width": 340,
+     "height": 220,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "line",
+     "id": "e46",
+     "x": 940,
+     "y": 460,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       100,
+       60
+      ],
+      [
+       140,
+       190
+      ],
+      [
+       180,
+       60
+      ],
+      [
+       280,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 6,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "e47",
+     "x": 1025,
+     "y": 700,
+     "text": "Gully",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "arrow",
+     "id": "e49",
+     "x": 850,
+     "y": 560,
+     "width": 55,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       55,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "e50",
+     "x": 480,
+     "y": 830,
+     "text": "Chambal ravines",
+     "fontSize": 52,
+     "strokeColor": "#ffa94d",
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "e51",
+     "x": 510,
+     "y": 910,
+     "text": "= gully erosion",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 4
+    },
+    {
+     "type": "line",
+     "id": "e52",
+     "x": 1330,
+     "y": 270,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       730
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 5
+    },
+    {
+     "type": "text",
+     "id": "e53",
+     "x": 1500,
+     "y": 290,
+     "text": "Wind",
+     "fontSize": 52,
+     "strokeColor": "#ffd43b",
+     "step": 5
+    },
+    {
+     "type": "image",
+     "id": "e54",
+     "icon": "fluent-emoji-flat:wind-face",
+     "x": 1470,
+     "y": 420,
+     "width": 230,
+     "height": 230,
+     "step": 5
+    },
+    {
+     "type": "line",
+     "id": "e55",
+     "x": 1400,
+     "y": 790,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       100,
+       -70
+      ],
+      [
+       220,
+       0
+      ],
+      [
+       330,
+       -60
+      ],
+      [
+       420,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 4,
+     "step": 5
+    },
+    {
+     "type": "text",
+     "id": "e56",
+     "x": 1420,
+     "y": 840,
+     "text": "Arid lands, like",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 5
+    },
+    {
+     "type": "text",
+     "id": "e57",
+     "x": 1500,
+     "y": 910,
+     "text": "the Thar",
+     "fontSize": 52,
+     "strokeColor": "#ffa94d",
+     "step": 5
+    }
+   ],
+   "say": [
+    "Now see how water removes soil.",
+    "It may first strip a thin sheet from the surface.",
+    "Then it cuts small channels called rills.",
+    "These can deepen into gullies.",
+    "The Chambal ravines are an example of gully erosion.",
+    "In arid areas like the Thar desert, wind leads soil erosion."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 CYCLE OF EROSION",
+   "heading": "Davis and his idea",
+   "elements": [
+    {
+     "type": "image",
+     "id": "e58",
+     "icon": "fluent-emoji-flat:old-man",
+     "x": 150,
+     "y": 320,
+     "width": 260,
+     "height": 260,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e59",
+     "x": 110,
+     "y": 620,
+     "text": "W. M. Davis",
+     "fontSize": 56,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e60",
+     "x": 210,
+     "y": 710,
+     "text": "1899",
+     "fontSize": 60,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e61",
+     "x": 90,
+     "y": 900,
+     "text": "Father of American geomorphology",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "land",
+     "x": 800,
+     "y": 270,
+     "width": 620,
+     "height": 170,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "label": {
+      "text": "Landscape",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e65",
+     "x": 880,
+     "y": 880,
+     "text": "Geographical cycle of erosion",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "s1",
+     "x": 600,
+     "y": 640,
+     "width": 330,
+     "height": 160,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Structure",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "s2",
+     "x": 960,
+     "y": 640,
+     "width": 300,
+     "height": 160,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Process",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "s3",
+     "x": 1290,
+     "y": 640,
+     "width": 300,
+     "height": 160,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Stage",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e62",
+     "x": 765,
+     "y": 640,
+     "width": 190,
+     "height": 210,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       190,
+       -210
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 4,
+     "start": {
+      "id": "s1"
+     },
+     "end": {
+      "id": "land"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e63",
+     "x": 1110,
+     "y": 640,
+     "width": 0,
+     "height": 200,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -200
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 4,
+     "start": {
+      "id": "s2"
+     },
+     "end": {
+      "id": "land"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e64",
+     "x": 1440,
+     "y": 640,
+     "width": 180,
+     "height": 210,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -180,
+       -210
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 4,
+     "start": {
+      "id": "s3"
+     },
+     "end": {
+      "id": "land"
+     }
+    }
+   ],
+   "say": [
+    "The thinker to remember here is W M Davis.",
+    "In 1899, he put forward an important idea.",
+    "He is called the father of American geomorphology.",
+    "His idea is the geographical cycle of erosion, which explains a landscape.",
+    "A landscape is the result of structure, process and stage."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 CYCLE OF EROSION",
+   "heading": "Three stages of a landscape",
+   "elements": [
+    {
+     "type": "line",
+     "id": "e66",
+     "x": 80,
+     "y": 820,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1750,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "e67",
+     "x": 110,
+     "y": 720,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       100,
+       -300
+      ],
+      [
+       160,
+       -60
+      ],
+      [
+       250,
+       -330
+      ],
+      [
+       320,
+       -80
+      ],
+      [
+       410,
+       -280
+      ],
+      [
+       480,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 5,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e68",
+     "x": 270,
+     "y": 860,
+     "text": "Youth",
+     "fontSize": 56,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "e69",
+     "icon": "fluent-emoji-flat:baby",
+     "x": 280,
+     "y": 260,
+     "width": 130,
+     "height": 130,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "e70",
+     "x": 700,
+     "y": 740,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       100,
+       -190
+      ],
+      [
+       200,
+       -70
+      ],
+      [
+       300,
+       -200
+      ],
+      [
+       400,
+       -60
+      ],
+      [
+       500,
+       -130
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 5,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e71",
+     "x": 840,
+     "y": 860,
+     "text": "Maturity",
+     "fontSize": 56,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "e75",
+     "x": 520,
+     "y": 890,
+     "width": 240,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       240,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "e72",
+     "x": 1310,
+     "y": 780,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       120,
+       -40
+      ],
+      [
+       240,
+       -15
+      ],
+      [
+       360,
+       -50
+      ],
+      [
+       500,
+       -20
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 5,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "e73",
+     "x": 1460,
+     "y": 860,
+     "text": "Old age",
+     "fontSize": 56,
+     "strokeColor": "#8ce99a",
+     "step": 3
+    },
+    {
+     "type": "image",
+     "id": "e74",
+     "icon": "fluent-emoji-flat:old-man",
+     "x": 1490,
+     "y": 520,
+     "width": 130,
+     "height": 130,
+     "step": 3
+    },
+    {
+     "type": "arrow",
+     "id": "e76",
+     "x": 1130,
+     "y": 890,
+     "width": 260,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       260,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "e77",
+     "x": 600,
+     "y": 960,
+     "text": "The land passes through stages with time",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    }
+   ],
+   "say": [
+    "Davis saw land passing through stages, much like a living being.",
+    "The first stage is youth.",
+    "The second stage is maturity.",
+    "The third stage is old age."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 CYCLE OF EROSION",
+   "heading": "The end of the cycle",
+   "elements": [
+    {
+     "type": "line",
+     "id": "e78",
+     "x": 80,
+     "y": 720,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       350,
+       -20
+      ],
+      [
+       650,
+       10
+      ],
+      [
+       900,
+       0
+      ],
+      [
+       1020,
+       -210
+      ],
+      [
+       1100,
+       -250
+      ],
+      [
+       1180,
+       -200
+      ],
+      [
+       1300,
+       0
+      ],
+      [
+       1760,
+       -10
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 5,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e79",
+     "x": 300,
+     "y": 770,
+     "text": "Peneplain",
+     "fontSize": 56,
+     "strokeColor": "#8ce99a",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e80",
+     "x": 160,
+     "y": 860,
+     "text": "low, almost featureless plain",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e81",
+     "x": 160,
+     "y": 930,
+     "text": "worn by rivers almost to base level",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "e82",
+     "x": 80,
+     "y": 1000,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1760,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e83",
+     "x": 1040,
+     "y": 290,
+     "text": "Monadnock",
+     "fontSize": 56,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e84",
+     "x": 1010,
+     "y": 380,
+     "text": "resistant residual hill",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "e85",
+     "x": 1180,
+     "y": 435,
+     "width": 0,
+     "height": 30,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       30
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2
+    }
+   ],
+   "say": [
+    "The cycle ends in a near flat surface that Davis called a peneplain.",
+    "It is a low, almost featureless plain, worn by rivers almost to base level.",
+    "A hard hill that survives on this plain is called a monadnock."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 CYCLE OF EROSION",
+   "heading": "Fresh uplift",
+   "elements": [
+    {
+     "type": "text",
+     "id": "e86",
+     "x": 130,
+     "y": 300,
+     "text": "Old, flat peneplain",
+     "fontSize": 44,
+     "strokeColor": "#8ce99a",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "e87",
+     "x": 100,
+     "y": 480,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       250,
+       -10
+      ],
+      [
+       500,
+       10
+      ],
+      [
+       750,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 5,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e88",
+     "x": 1210,
+     "y": 300,
+     "text": "Uplift again",
+     "fontSize": 48,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "e90",
+     "x": 880,
+     "y": 470,
+     "width": 100,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       100,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "e91",
+     "x": 1150,
+     "y": 830,
+     "width": 0,
+     "height": 160,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -160
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "e92",
+     "x": 1410,
+     "y": 830,
+     "width": 0,
+     "height": 160,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -160
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "e93",
+     "x": 1670,
+     "y": 830,
+     "width": 0,
+     "height": 160,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -160
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e94",
+     "x": 1310,
+     "y": 860,
+     "text": "land rises",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "e89",
+     "x": 1010,
+     "y": 480,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       200,
+       -10
+      ],
+      [
+       270,
+       110
+      ],
+      [
+       340,
+       -5
+      ],
+      [
+       520,
+       0
+      ],
+      [
+       590,
+       130
+      ],
+      [
+       660,
+       0
+      ],
+      [
+       800,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 5,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "e95",
+     "icon": "fluent-emoji-flat:hourglass-not-done",
+     "x": 330,
+     "y": 600,
+     "width": 200,
+     "height": 200,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e96",
+     "x": 220,
+     "y": 860,
+     "text": "Rejuvenation",
+     "fontSize": 64,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e97",
+     "x": 180,
+     "y": 950,
+     "text": "the cycle gets fresh energy",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    }
+   ],
+   "say": [
+    "But the story need not stop there.",
+    "The land may be uplifted again.",
+    "This renewed uplift is called rejuvenation."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 INDIA",
+   "heading": "The idea on Indian ground",
+   "elements": [
+    {
+     "type": "line",
+     "id": "e98",
+     "x": 420,
+     "y": 330,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1080,
+       0
+      ],
+      [
+       880,
+       260
+      ],
+      [
+       760,
+       420
+      ],
+      [
+       560,
+       640
+      ],
+      [
+       420,
+       490
+      ],
+      [
+       260,
+       300
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 5,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "e99",
+     "x": 700,
+     "y": 400,
+     "width": 520,
+     "height": 120,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Peninsular plateau",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e105",
+     "x": 1560,
+     "y": 450,
+     "text": "India",
+     "fontSize": 56,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e100",
+     "x": 760,
+     "y": 580,
+     "text": "An old peneplain",
+     "fontSize": 44,
+     "strokeColor": "#8ce99a",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e101",
+     "x": 90,
+     "y": 740,
+     "text": "Rejuvenated",
+     "fontSize": 56,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e102",
+     "x": 150,
+     "y": 830,
+     "text": "in places",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "e103",
+     "x": 440,
+     "y": 750,
+     "width": 510,
+     "height": 60,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       510,
+       -60
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "e104",
+     "icon": "fluent-emoji-flat:mountain",
+     "x": 1500,
+     "y": 720,
+     "width": 220,
+     "height": 220,
+     "step": 2
+    }
+   ],
+   "say": [
+    "India offers a good example in the Peninsular plateau.",
+    "It is an old peneplain.",
+    "In places, it has been rejuvenated."
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "LAND AT WORK",
+   "subtitle": "Wear, carry, deposit, and rise again",
+   "say": [
+    "Land is weathered, moved, carried and finally deposited.",
+    "Davis read this long story as youth, maturity and old age.",
+    "And fresh uplift can set it going once more."
+   ]
+  }
+ ]
+}
