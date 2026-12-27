@@ -1,0 +1,1963 @@
+{
+ "id": "g2-1-111-4",
+ "topic": "Economic Impact of Colonial Rule – Drain of Wealth, Deindustrialisation, Commercialisation of Agriculture",
+ "title": "Commercialisation of Agriculture; Opium and Peasant Laws",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Indian Economy",
+   "title": "CROPS FOR CASH",
+   "subtitle": "Commercial farming, opium and peasant laws",
+   "highlight": [],
+   "say": [
+    "A farmer in colonial India grows more for the market, yet has less food.",
+    "How did this happen, and which laws tried to protect him?"
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 THE SHIFT",
+   "heading": "From food crops to cash crops",
+   "say": [
+    "Commercialisation of Indian agriculture was a main economic result of British rule.",
+    "It belongs to the nineteenth century, and its driving force was cash revenue.",
+    "Cash crops took the place of food crops.",
+    "So food security became weaker.",
+    "And this opened the way to famines."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "e1",
+     "icon": "fluent-emoji-flat:farmer",
+     "x": 130,
+     "y": 300,
+     "width": 190,
+     "height": 190,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e2",
+     "x": 380,
+     "y": 330,
+     "text": "Commercialisation of agriculture",
+     "fontSize": 54,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e3",
+     "x": 380,
+     "y": 420,
+     "text": "A main result of British rule",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "e4",
+     "icon": "fluent-emoji-flat:money-bag",
+     "x": 1590,
+     "y": 290,
+     "width": 180,
+     "height": 180,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e5",
+     "x": 1235,
+     "y": 500,
+     "text": "19th century: cash revenue",
+     "fontSize": 34,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "food",
+     "x": 110,
+     "y": 640,
+     "width": 400,
+     "height": 170,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Food crops",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "cash",
+     "x": 720,
+     "y": 640,
+     "width": 400,
+     "height": 170,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Cash crops",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e6",
+     "x": 520,
+     "y": 725,
+     "width": 190,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       190,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "food"
+     },
+     "end": {
+      "id": "cash"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "less",
+     "x": 1360,
+     "y": 560,
+     "width": 440,
+     "height": 140,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Less food security",
+      "fontSize": 32,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e7",
+     "x": 1130,
+     "y": 700,
+     "width": 220,
+     "height": 70,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       220,
+       -70
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "cash"
+     },
+     "end": {
+      "id": "less"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "fam",
+     "x": 1360,
+     "y": 830,
+     "width": 440,
+     "height": 140,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Famines",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e8",
+     "x": 1580,
+     "y": 710,
+     "width": 0,
+     "height": 110,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       110
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 4,
+     "start": {
+      "id": "less"
+     },
+     "end": {
+      "id": "fam"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 THE SHIFT",
+   "heading": "Who gained from the harvest?",
+   "say": [
+    "Poorer peasants were exploited by merchants and middlemen.",
+    "Soon after harvest, the peasant had to sell at any price.",
+    "The buyer was the grain merchant, who was also the moneylender.",
+    "Commercialisation also raised the demand for cash crops.",
+    "When prices fell, commercial farmers went bankrupt."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "e9",
+     "icon": "fluent-emoji-flat:farmer",
+     "x": 200,
+     "y": 300,
+     "width": 190,
+     "height": 190,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e10",
+     "x": 127,
+     "y": 520,
+     "text": "Poorer peasant",
+     "fontSize": 40,
+     "strokeColor": "#8ce99a",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "e11",
+     "icon": "fluent-emoji-flat:sheaf-of-rice",
+     "x": 680,
+     "y": 330,
+     "width": 170,
+     "height": 170,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e12",
+     "x": 581,
+     "y": 530,
+     "text": "Sold at any price",
+     "fontSize": 36,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "e13",
+     "x": 450,
+     "y": 400,
+     "width": 200,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       200,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "e14",
+     "x": 1170,
+     "y": 300,
+     "width": 600,
+     "height": 230,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Grain merchant and\nmoneylender",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e15",
+     "x": 890,
+     "y": 415,
+     "width": 250,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       250,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "dem",
+     "x": 240,
+     "y": 700,
+     "width": 520,
+     "height": 200,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Demand for cash\ncrops rises",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e16",
+     "x": 835,
+     "y": 720,
+     "text": "Prices fall",
+     "fontSize": 38,
+     "strokeColor": "#ff8787",
+     "step": 4
+    },
+    {
+     "type": "rectangle",
+     "id": "bank",
+     "x": 1180,
+     "y": 700,
+     "width": 540,
+     "height": 200,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Commercial farmers\ngo bankrupt",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e17",
+     "x": 780,
+     "y": 800,
+     "width": 380,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       380,
+       0
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 4,
+     "start": {
+      "id": "dem"
+     },
+     "end": {
+      "id": "bank"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 THE SHIFT",
+   "heading": "Boom, slump and riots",
+   "say": [
+    "For Ganjam and the Deccan, remember one chain of events.",
+    "The American Civil War brought a cotton boom.",
+    "Then came the slump of 1866.",
+    "Debt and famine followed, and so did the Deccan riots.",
+    "In the late nineteenth century, cotton yarn and wheat were exported."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "e18",
+     "x": 100,
+     "y": 280,
+     "text": "Ganjam and the Deccan",
+     "fontSize": 54,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "e19",
+     "x": 110,
+     "y": 700,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       240,
+       -40
+      ],
+      [
+       520,
+       -280
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 6,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e20",
+     "x": 136,
+     "y": 720,
+     "text": "American Civil War\ncotton boom",
+     "fontSize": 36,
+     "strokeColor": "#8ce99a",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "e21",
+     "x": 630,
+     "y": 420,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       140,
+       80
+      ],
+      [
+       330,
+       290
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 6,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e22",
+     "x": 868,
+     "y": 430,
+     "text": "1866 slump",
+     "fontSize": 44,
+     "strokeColor": "#ff8787",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "e23",
+     "x": 1220,
+     "y": 330,
+     "width": 340,
+     "height": 110,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Debt",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e24",
+     "x": 1220,
+     "y": 480,
+     "width": 340,
+     "height": 110,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Famine",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e25",
+     "x": 1220,
+     "y": 630,
+     "width": 340,
+     "height": 110,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Deccan riots",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "e26",
+     "icon": "fluent-emoji-flat:fire",
+     "x": 1620,
+     "y": 470,
+     "width": 160,
+     "height": 160,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "e27",
+     "x": 110,
+     "y": 890,
+     "text": "Late 19th century exports:",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 4
+    },
+    {
+     "type": "image",
+     "id": "e28",
+     "icon": "fluent-emoji-flat:thread",
+     "x": 800,
+     "y": 850,
+     "width": 130,
+     "height": 130,
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "e29",
+     "x": 950,
+     "y": 895,
+     "text": "Cotton yarn",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 4
+    },
+    {
+     "type": "image",
+     "id": "e30",
+     "icon": "fluent-emoji-flat:sheaf-of-rice",
+     "x": 1310,
+     "y": 850,
+     "width": 130,
+     "height": 130,
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "e31",
+     "x": 1460,
+     "y": 895,
+     "text": "Wheat",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 4
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 CROPS AND REGIONS",
+   "heading": "Indigo and the Tinkathiya system",
+   "say": [
+    "Now let us see each cash crop and its region, starting with indigo.",
+    "Indigo was grown mainly in Bengal and Bihar.",
+    "Under Tinkathiya, three out of twenty parts of a holding went to indigo.",
+    "The Indigo Revolt broke out in 1859 and lasted into 1860."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "e32",
+     "x": 110,
+     "y": 280,
+     "text": "Indigo",
+     "fontSize": 72,
+     "strokeColor": "#74c0fc",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "e33",
+     "icon": "fluent-emoji-flat:seedling",
+     "x": 440,
+     "y": 265,
+     "width": 140,
+     "height": 140,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "e34",
+     "x": 110,
+     "y": 460,
+     "width": 300,
+     "height": 120,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Bengal",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e35",
+     "x": 110,
+     "y": 620,
+     "width": 300,
+     "height": 120,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Bihar",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e36",
+     "x": 930,
+     "y": 275,
+     "text": "Tinkathiya: 3 of 20 parts",
+     "fontSize": 40,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "e37",
+     "x": 860,
+     "y": 360,
+     "width": 140,
+     "height": 110,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e38",
+     "x": 1010,
+     "y": 360,
+     "width": 140,
+     "height": 110,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e39",
+     "x": 1160,
+     "y": 360,
+     "width": 140,
+     "height": 110,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e40",
+     "x": 1310,
+     "y": 360,
+     "width": 140,
+     "height": 110,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e41",
+     "x": 1460,
+     "y": 360,
+     "width": 140,
+     "height": 110,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e42",
+     "x": 860,
+     "y": 480,
+     "width": 140,
+     "height": 110,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e43",
+     "x": 1010,
+     "y": 480,
+     "width": 140,
+     "height": 110,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e44",
+     "x": 1160,
+     "y": 480,
+     "width": 140,
+     "height": 110,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e45",
+     "x": 1310,
+     "y": 480,
+     "width": 140,
+     "height": 110,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e46",
+     "x": 1460,
+     "y": 480,
+     "width": 140,
+     "height": 110,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e47",
+     "x": 860,
+     "y": 600,
+     "width": 140,
+     "height": 110,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e48",
+     "x": 1010,
+     "y": 600,
+     "width": 140,
+     "height": 110,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e49",
+     "x": 1160,
+     "y": 600,
+     "width": 140,
+     "height": 110,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e50",
+     "x": 1310,
+     "y": 600,
+     "width": 140,
+     "height": 110,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e51",
+     "x": 1460,
+     "y": 600,
+     "width": 140,
+     "height": 110,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e52",
+     "x": 860,
+     "y": 720,
+     "width": 140,
+     "height": 110,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e53",
+     "x": 1010,
+     "y": 720,
+     "width": 140,
+     "height": 110,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e54",
+     "x": 1160,
+     "y": 720,
+     "width": 140,
+     "height": 110,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e55",
+     "x": 1310,
+     "y": 720,
+     "width": 140,
+     "height": 110,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e56",
+     "x": 1460,
+     "y": 720,
+     "width": 140,
+     "height": 110,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e57",
+     "x": 110,
+     "y": 880,
+     "width": 1690,
+     "height": 120,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Indigo Revolt, 1859 to 1860",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 CROPS AND REGIONS",
+   "heading": "Other cash crops and their regions",
+   "say": [
+    "Cotton came from the Deccan, Gujarat and Berar.",
+    "Jute was a crop of Bengal.",
+    "Opium was grown mainly in Bihar, and also in Bengal and Malwa.",
+    "Tea was grown in Assam."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "e58",
+     "x": 110,
+     "y": 300,
+     "width": 780,
+     "height": 320,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "image",
+     "id": "e59",
+     "icon": "fluent-emoji-flat:thread",
+     "x": 160,
+     "y": 340,
+     "width": 150,
+     "height": 150,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e60",
+     "x": 360,
+     "y": 385,
+     "text": "Cotton",
+     "fontSize": 60,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e61",
+     "x": 160,
+     "y": 530,
+     "text": "Deccan, Gujarat, Berar",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "e62",
+     "x": 1010,
+     "y": 300,
+     "width": 780,
+     "height": 320,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "image",
+     "id": "e63",
+     "icon": "fluent-emoji-flat:herb",
+     "x": 1060,
+     "y": 340,
+     "width": 150,
+     "height": 150,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e64",
+     "x": 1260,
+     "y": 385,
+     "text": "Jute",
+     "fontSize": 60,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e65",
+     "x": 1060,
+     "y": 530,
+     "text": "Bengal",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "e66",
+     "x": 110,
+     "y": 680,
+     "width": 780,
+     "height": 320,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "image",
+     "id": "e67",
+     "icon": "fluent-emoji-flat:warning",
+     "x": 160,
+     "y": 720,
+     "width": 150,
+     "height": 150,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e68",
+     "x": 360,
+     "y": 765,
+     "text": "Opium",
+     "fontSize": 60,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e69",
+     "x": 160,
+     "y": 910,
+     "text": "Mainly Bihar; Bengal, Malwa",
+     "fontSize": 38,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "e70",
+     "x": 1010,
+     "y": 680,
+     "width": 780,
+     "height": 320,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "image",
+     "id": "e71",
+     "icon": "fluent-emoji-flat:teacup-without-handle",
+     "x": 1060,
+     "y": 720,
+     "width": 150,
+     "height": 150,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "e72",
+     "x": 1260,
+     "y": 765,
+     "text": "Tea",
+     "fontSize": 60,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "e73",
+     "x": 1060,
+     "y": 910,
+     "text": "Assam",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 OPIUM TRIANGLE",
+   "heading": "The triangular trade",
+   "say": [
+    "A triangular trade linked India, China and England, and it rested on opium.",
+    "Indian opium went to China.",
+    "Chinese tea and silver went to Britain.",
+    "British goods then came to India.",
+    "Britain and China fought the Opium Wars, from 1839 to 1842.",
+    "They fought again from 1856 to 1860."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "in",
+     "x": 760,
+     "y": 260,
+     "width": 400,
+     "height": 160,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "India",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "cn",
+     "x": 1360,
+     "y": 740,
+     "width": 420,
+     "height": 170,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "China",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "en",
+     "x": 140,
+     "y": 740,
+     "width": 420,
+     "height": 170,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "England",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e74",
+     "x": 775,
+     "y": 590,
+     "text": "Rests on opium",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "arrow",
+     "id": "e75",
+     "x": 1130,
+     "y": 400,
+     "width": 330,
+     "height": 340,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       330,
+       340
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "in"
+     },
+     "end": {
+      "id": "cn"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e76",
+     "x": 1413,
+     "y": 500,
+     "text": "Indian opium",
+     "fontSize": 38,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "e77",
+     "x": 1360,
+     "y": 825,
+     "width": 800,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -800,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "cn"
+     },
+     "end": {
+      "id": "en"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e78",
+     "x": 709,
+     "y": 760,
+     "text": "Chinese tea and silver",
+     "fontSize": 38,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "e79",
+     "x": 450,
+     "y": 740,
+     "width": 340,
+     "height": 340,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       340,
+       -340
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "en"
+     },
+     "end": {
+      "id": "in"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e80",
+     "x": 222,
+     "y": 500,
+     "text": "British goods",
+     "fontSize": 38,
+     "strokeColor": "#74c0fc",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "e81",
+     "x": 700,
+     "y": 890,
+     "text": "Opium Wars:",
+     "fontSize": 36,
+     "strokeColor": "#ff8787",
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "e82",
+     "x": 990,
+     "y": 890,
+     "text": "1839 to 1842",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "e83",
+     "x": 990,
+     "y": 960,
+     "text": "1856 to 1860",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 5
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 LAWS AND COSTS",
+   "heading": "Two laws to protect peasants",
+   "say": [
+    "The Deccan riots of 1875 were followed by a relief law.",
+    "This was the Deccan Agriculturists' Relief Act of 1879.",
+    "It protected peasants against moneylenders.",
+    "In Punjab came the Punjab Land Alienation Act of 1900.",
+    "It guarded against land passing to non-agriculturists, such as moneylenders."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "e84",
+     "icon": "fluent-emoji-flat:fire",
+     "x": 150,
+     "y": 290,
+     "width": 150,
+     "height": 150,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e85",
+     "x": 352,
+     "y": 340,
+     "text": "Deccan riots, 1875",
+     "fontSize": 44,
+     "strokeColor": "#ff8787",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "e86",
+     "x": 110,
+     "y": 520,
+     "width": 800,
+     "height": 200,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Deccan Agriculturists'\nRelief Act, 1879",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e87",
+     "x": 500,
+     "y": 420,
+     "width": 0,
+     "height": 80,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       80
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "e88",
+     "x": 110,
+     "y": 800,
+     "width": 800,
+     "height": 160,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Shield against moneylenders",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e89",
+     "x": 500,
+     "y": 730,
+     "width": 0,
+     "height": 60,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       60
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "e90",
+     "icon": "fluent-emoji-flat:balance-scale",
+     "x": 1350,
+     "y": 285,
+     "width": 170,
+     "height": 170,
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "e91",
+     "x": 1010,
+     "y": 520,
+     "width": 800,
+     "height": 200,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Punjab Land Alienation\nAct, 1900",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e92",
+     "x": 1010,
+     "y": 800,
+     "width": 800,
+     "height": 160,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Land stays with farmers,\nnot moneylenders",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e93",
+     "x": 1410,
+     "y": 730,
+     "width": 0,
+     "height": 60,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       60
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 4
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 LAWS AND COSTS",
+   "heading": "The cost to land and people",
+   "say": [
+    "British rule also damaged the environment.",
+    "Plantations grew one crop alone: tea, coffee, teak or sal.",
+    "Natural forests were cleared.",
+    "For people, it meant moneylender exploitation of poor peasants.",
+    "It also meant food scarcity and bankruptcy when prices fell."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "e94",
+     "x": 110,
+     "y": 280,
+     "text": "Environmental damage",
+     "fontSize": 54,
+     "strokeColor": "#ff8787",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e95",
+     "x": 110,
+     "y": 390,
+     "text": "Monocrop plantations",
+     "fontSize": 38,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "e96",
+     "icon": "fluent-emoji-flat:evergreen-tree",
+     "x": 110,
+     "y": 460,
+     "width": 150,
+     "height": 150,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "e97",
+     "icon": "fluent-emoji-flat:evergreen-tree",
+     "x": 300,
+     "y": 460,
+     "width": 150,
+     "height": 150,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "e98",
+     "icon": "fluent-emoji-flat:evergreen-tree",
+     "x": 490,
+     "y": 460,
+     "width": 150,
+     "height": 150,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "e99",
+     "icon": "fluent-emoji-flat:evergreen-tree",
+     "x": 680,
+     "y": 460,
+     "width": 150,
+     "height": 150,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e100",
+     "x": 153,
+     "y": 630,
+     "text": "Tea",
+     "fontSize": 36,
+     "strokeColor": "#8ce99a",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e101",
+     "x": 310,
+     "y": 630,
+     "text": "Coffee",
+     "fontSize": 36,
+     "strokeColor": "#8ce99a",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e102",
+     "x": 522,
+     "y": 630,
+     "text": "Teak",
+     "fontSize": 36,
+     "strokeColor": "#8ce99a",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e103",
+     "x": 723,
+     "y": 630,
+     "text": "Sal",
+     "fontSize": 36,
+     "strokeColor": "#8ce99a",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "e104",
+     "icon": "fluent-emoji-flat:axe",
+     "x": 300,
+     "y": 740,
+     "width": 160,
+     "height": 160,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e105",
+     "x": 500,
+     "y": 800,
+     "text": "Natural forests cleared",
+     "fontSize": 40,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "e106",
+     "x": 1130,
+     "y": 290,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       690
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "e107",
+     "x": 1170,
+     "y": 320,
+     "width": 640,
+     "height": 180,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Moneylender\nexploitation",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e108",
+     "x": 1170,
+     "y": 560,
+     "width": 640,
+     "height": 160,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Food scarcity",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e109",
+     "x": 1170,
+     "y": 790,
+     "width": 640,
+     "height": 180,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Bankruptcy when\nprices fall",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "CASH CROPS",
+   "subtitle": "More market, less security",
+   "say": [
+    "Commercial farming brought cash crops, but often not safety for the grower.",
+    "Remember the crops, the opium triangle and the two peasant laws.",
+    "Then ask yourself who really gained from the harvest."
+   ]
+  }
+ ]
+}
