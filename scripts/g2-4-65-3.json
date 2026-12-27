@@ -1,0 +1,1614 @@
+{
+ "id": "g2-4-65-3",
+ "topic": "Patterns and Issues in Transport and Trade - Regional Imbalance, Connectivity, Logistics",
+ "title": "Regional Imbalance – Road and Rail Density in India",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Transport and Trade",
+   "title": "ROAD AND RAIL DENSITY",
+   "subtitle": "Regional imbalance in India",
+   "highlight": [
+    "Punjab",
+    "Haryana"
+   ],
+   "say": [
+    "Some parts of India are thick with railway lines, while others have very few.",
+    "This gap is our subject, regional imbalance in road and rail density."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 ROAD DENSITY",
+   "heading": "What road density means",
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "b1",
+     "x": 120,
+     "y": 300,
+     "width": 760,
+     "height": 640,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t2",
+     "x": 330,
+     "y": 955,
+     "text": "One piece of land",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l3",
+     "x": 120,
+     "y": 480,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       220,
+       40
+      ],
+      [
+       460,
+       -20
+      ],
+      [
+       760,
+       30
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 8,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "l4",
+     "x": 400,
+     "y": 300,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -40,
+       250
+      ],
+      [
+       60,
+       450
+      ],
+      [
+       20,
+       640
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 8,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "l5",
+     "x": 120,
+     "y": 770,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       300,
+       -30
+      ],
+      [
+       520,
+       40
+      ],
+      [
+       760,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 8,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t6",
+     "x": 1000,
+     "y": 330,
+     "text": "Road density",
+     "fontSize": 72,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "i7",
+     "icon": "fluent-emoji-flat:motorway",
+     "x": 1600,
+     "y": 290,
+     "width": 180,
+     "height": 180,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "b8",
+     "x": 1000,
+     "y": 500,
+     "width": 760,
+     "height": 140,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Length of road",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t9",
+     "x": 1330,
+     "y": 665,
+     "text": "compared with",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "b10",
+     "x": 1000,
+     "y": 740,
+     "width": 760,
+     "height": 140,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "Area of the land",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ],
+   "say": [
+    "First, picture one piece of land with roads running across it.",
+    "To compare places, we use a measure called road density.",
+    "It looks at the length of road.",
+    "And it sets that length against the area of the land."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 ROAD DENSITY",
+   "heading": "Road length per unit of area",
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "b11",
+     "x": 140,
+     "y": 330,
+     "width": 460,
+     "height": 460,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l12",
+     "x": 140,
+     "y": 500,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       200,
+       50
+      ],
+      [
+       460,
+       -30
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 8,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l13",
+     "x": 330,
+     "y": 330,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       40,
+       220
+      ],
+      [
+       -30,
+       460
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 8,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t14",
+     "x": 200,
+     "y": 830,
+     "text": "100 square km",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t15",
+     "x": 690,
+     "y": 520,
+     "text": "or",
+     "fontSize": 72,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "b16",
+     "x": 860,
+     "y": 330,
+     "width": 620,
+     "height": 620,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "l17",
+     "x": 860,
+     "y": 520,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       260,
+       60
+      ],
+      [
+       620,
+       -40
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 8,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "l18",
+     "x": 860,
+     "y": 780,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       300,
+       -40
+      ],
+      [
+       620,
+       30
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 8,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "l19",
+     "x": 1120,
+     "y": 330,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       60,
+       300
+      ],
+      [
+       -40,
+       620
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 8,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t20",
+     "x": 960,
+     "y": 965,
+     "text": "1,000 square km",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "i21",
+     "icon": "fluent-emoji-flat:straight-ruler",
+     "x": 1580,
+     "y": 330,
+     "width": 200,
+     "height": 200,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "t22",
+     "x": 1530,
+     "y": 580,
+     "text": "Same base",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "t23",
+     "x": 1530,
+     "y": 650,
+     "text": "fair compare",
+     "fontSize": 44,
+     "strokeColor": "#8ce99a",
+     "step": 3
+    }
+   ],
+   "say": [
+    "Road density is the length of road for every hundred square kilometres of area.",
+    "It can also be counted differently.",
+    "That is, for every thousand square kilometres of area.",
+    "So places of different sizes can be compared on the same base."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 RAIL DENSITY",
+   "heading": "Where rail is densest",
+   "elements": [
+    {
+     "type": "text",
+     "id": "t24",
+     "x": 120,
+     "y": 280,
+     "text": "Highest rail density",
+     "fontSize": 60,
+     "strokeColor": "#8ce99a",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "i25",
+     "icon": "fluent-emoji-flat:locomotive",
+     "x": 1580,
+     "y": 270,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l26",
+     "x": 120,
+     "y": 940,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1640,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l27",
+     "x": 120,
+     "y": 980,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1640,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l28",
+     "x": 140,
+     "y": 932,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       56
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 2,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l29",
+     "x": 220,
+     "y": 932,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       56
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 2,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l30",
+     "x": 300,
+     "y": 932,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       56
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 2,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l31",
+     "x": 380,
+     "y": 932,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       56
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 2,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l32",
+     "x": 460,
+     "y": 932,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       56
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 2,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l33",
+     "x": 540,
+     "y": 932,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       56
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 2,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l34",
+     "x": 620,
+     "y": 932,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       56
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 2,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l35",
+     "x": 700,
+     "y": 932,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       56
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 2,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l36",
+     "x": 780,
+     "y": 932,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       56
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 2,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l37",
+     "x": 860,
+     "y": 932,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       56
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 2,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l38",
+     "x": 940,
+     "y": 932,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       56
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 2,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l39",
+     "x": 1020,
+     "y": 932,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       56
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 2,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l40",
+     "x": 1100,
+     "y": 932,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       56
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 2,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l41",
+     "x": 1180,
+     "y": 932,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       56
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 2,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l42",
+     "x": 1260,
+     "y": 932,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       56
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 2,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l43",
+     "x": 1340,
+     "y": 932,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       56
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 2,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l44",
+     "x": 1420,
+     "y": 932,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       56
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 2,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l45",
+     "x": 1500,
+     "y": 932,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       56
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 2,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l46",
+     "x": 1580,
+     "y": 932,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       56
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 2,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l47",
+     "x": 1660,
+     "y": 932,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       56
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 2,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l48",
+     "x": 1740,
+     "y": 932,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       56
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 2,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "b49",
+     "x": 120,
+     "y": 460,
+     "width": 480,
+     "height": 300,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Punjab",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b50",
+     "x": 720,
+     "y": 460,
+     "width": 480,
+     "height": 300,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Haryana",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b51",
+     "x": 1320,
+     "y": 460,
+     "width": 480,
+     "height": 300,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "Ganga plains",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i52",
+     "icon": "fluent-emoji-flat:sheaf-of-rice",
+     "x": 1480,
+     "y": 780,
+     "width": 130,
+     "height": 130,
+     "step": 3
+    }
+   ],
+   "say": [
+    "Now turn to rail, and begin with the places where density is highest.",
+    "The first name to remember is Punjab.",
+    "The second is Haryana.",
+    "The third is the region of the Ganga plains."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 RAIL DENSITY",
+   "heading": "Where rail is thinnest",
+   "elements": [
+    {
+     "type": "text",
+     "id": "t53",
+     "x": 120,
+     "y": 280,
+     "text": "Lowest rail density",
+     "fontSize": 60,
+     "strokeColor": "#ff8787",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "b56",
+     "x": 120,
+     "y": 430,
+     "width": 500,
+     "height": 470,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t57",
+     "x": 230,
+     "y": 460,
+     "text": "North-East",
+     "fontSize": 52,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "i58",
+     "icon": "fluent-emoji-flat:mountain-railway",
+     "x": 270,
+     "y": 610,
+     "width": 200,
+     "height": 200,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "b59",
+     "x": 710,
+     "y": 430,
+     "width": 500,
+     "height": 470,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t60",
+     "x": 850,
+     "y": 460,
+     "text": "Himalaya",
+     "fontSize": 52,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "i61",
+     "icon": "fluent-emoji-flat:snow-capped-mountain",
+     "x": 860,
+     "y": 610,
+     "width": 200,
+     "height": 200,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "b62",
+     "x": 1300,
+     "y": 430,
+     "width": 500,
+     "height": 470,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "t63",
+     "x": 1480,
+     "y": 460,
+     "text": "Thar",
+     "fontSize": 52,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "image",
+     "id": "i64",
+     "icon": "fluent-emoji-flat:camel",
+     "x": 1450,
+     "y": 590,
+     "width": 200,
+     "height": 200,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "t65",
+     "x": 1350,
+     "y": 820,
+     "text": "Rajasthan desert",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "line",
+     "id": "l66",
+     "x": 120,
+     "y": 950,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1680,
+       0
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l67",
+     "x": 120,
+     "y": 990,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1680,
+       0
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l68",
+     "x": 140,
+     "y": 942,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       56
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 2,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l69",
+     "x": 380,
+     "y": 942,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       56
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 2,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l70",
+     "x": 620,
+     "y": 942,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       56
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 2,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l71",
+     "x": 860,
+     "y": 942,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       56
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 2,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l72",
+     "x": 1100,
+     "y": 942,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       56
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 2,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l73",
+     "x": 1340,
+     "y": 942,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       56
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 2,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l74",
+     "x": 1580,
+     "y": 942,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       56
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 2,
+     "step": 0
+    }
+   ],
+   "say": [
+    "At the other end are the places with the lowest rail density.",
+    "One is the North-East.",
+    "Another is the Himalaya.",
+    "The third is the Thar, the desert region of Rajasthan."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 RAIL DENSITY",
+   "heading": "The imbalance side by side",
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "b75",
+     "x": 120,
+     "y": 290,
+     "width": 800,
+     "height": 110,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "HIGH",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b76",
+     "x": 1000,
+     "y": 290,
+     "width": 800,
+     "height": 110,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "LOW",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "l77",
+     "x": 120,
+     "y": 460,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       800,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 5,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "l78",
+     "x": 120,
+     "y": 560,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       800,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 5,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "l79",
+     "x": 120,
+     "y": 660,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       800,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 5,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "l80",
+     "x": 120,
+     "y": 750,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       800,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 5,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "l81",
+     "x": 200,
+     "y": 430,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       340
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 5,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "l82",
+     "x": 360,
+     "y": 430,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       340
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 5,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "l83",
+     "x": 520,
+     "y": 430,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       340
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 5,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "l84",
+     "x": 680,
+     "y": 430,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       340
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 5,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "l85",
+     "x": 840,
+     "y": 430,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       340
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 5,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t86",
+     "x": 200,
+     "y": 800,
+     "text": "Punjab and Haryana",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t87",
+     "x": 200,
+     "y": 880,
+     "text": "Ganga plains",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "l88",
+     "x": 1000,
+     "y": 610,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       800,
+       0
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 5,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "l89",
+     "x": 1400,
+     "y": 430,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       340
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 5,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t90",
+     "x": 1040,
+     "y": 800,
+     "text": "North-East, Himalaya",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t91",
+     "x": 1040,
+     "y": 880,
+     "text": "Thar desert",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    }
+   ],
+   "say": [
+    "Put the two groups side by side.",
+    "Punjab, Haryana and the Ganga plains are on the high side.",
+    "The North-East, the Himalaya and the Thar are on the low side."
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "MIND THE GAP",
+   "subtitle": "Density shows who is well connected",
+   "say": [
+    "Remember that road density is road length measured against area.",
+    "For rail, keep the high group and the low group clearly apart.",
+    "When you see India's map, ask which regions are still thinly served."
+   ]
+  }
+ ]
+}
