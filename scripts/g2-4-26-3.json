@@ -1,0 +1,1727 @@
+{
+ "id": "g2-4-26-3",
+ "topic": "Ocean Movements – Waves, Tides and Ocean Currents of the World",
+ "title": "Effects of Currents – Fishing Grounds, Climate and Upwelling",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Geography",
+   "title": "WHAT CURRENTS DO",
+   "subtitle": "Fish, fog, mild ports and deserts",
+   "highlight": [],
+   "say": [
+    "One ocean current keeps northern ports free of ice, while another lies beside a desert.",
+    "Let us see how currents shape fishing, climate and life on the coasts."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 FISHING GROUNDS",
+   "heading": "Where warm meets cold",
+   "say": [
+    "The best fishing grounds form where warm and cold ocean currents meet.",
+    "Here the two waters mix.",
+    "This mixing brings up nutrients and plankton, the food that draws fish.",
+    "Such grounds lie mainly between forty and sixty degrees latitude."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "warm",
+     "x": 100,
+     "y": 330,
+     "width": 480,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Warm current",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "cold",
+     "x": 100,
+     "y": 720,
+     "width": 480,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Cold current",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "mix",
+     "x": 760,
+     "y": 470,
+     "width": 400,
+     "height": 260,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "label": {
+      "text": "Mixing",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 590,
+     "y": 425,
+     "width": 200,
+     "height": 100,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       200,
+       100
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 5,
+     "step": 1,
+     "start": {
+      "id": "warm"
+     },
+     "end": {
+      "id": "mix"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 590,
+     "y": 775,
+     "width": 200,
+     "height": 100,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       200,
+       -100
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 5,
+     "step": 1,
+     "start": {
+      "id": "cold"
+     },
+     "end": {
+      "id": "mix"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "food",
+     "x": 1330,
+     "y": 330,
+     "width": 490,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Nutrients + plankton",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a3",
+     "x": 1140,
+     "y": 530,
+     "width": 180,
+     "height": 95,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       180,
+       -95
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 5,
+     "step": 2,
+     "start": {
+      "id": "mix"
+     },
+     "end": {
+      "id": "food"
+     }
+    },
+    {
+     "type": "image",
+     "id": "f1",
+     "icon": "fluent-emoji-flat:fish",
+     "x": 1340,
+     "y": 540,
+     "width": 200,
+     "height": 200,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "f2",
+     "icon": "fluent-emoji-flat:tropical-fish",
+     "x": 1590,
+     "y": 590,
+     "width": 200,
+     "height": 200,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "l60",
+     "x": 760,
+     "y": 860,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1060,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 4,
+     "step": 3
+    },
+    {
+     "type": "line",
+     "id": "l40",
+     "x": 760,
+     "y": 970,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1060,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 4,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "t60",
+     "x": 640,
+     "y": 838,
+     "text": "60°",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "t40",
+     "x": 640,
+     "y": 948,
+     "text": "40°",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "tz",
+     "x": 1070,
+     "y": 892,
+     "text": "Main fishing belt",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 FISHING GROUNDS",
+   "heading": "Grand Banks",
+   "say": [
+    "The most famous example is the Grand Banks, south east of Newfoundland.",
+    "It lies off the east coast of North America.",
+    "Here the cold Labrador current meets the warm Gulf Stream.",
+    "The result is a rich fishing ground, often covered in dense fog.",
+    "Remember, this meeting happens at the Grand Banks, not near Vancouver Island."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "coast",
+     "x": 130,
+     "y": 270,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       150,
+       90
+      ],
+      [
+       120,
+       200
+      ],
+      [
+       300,
+       290
+      ],
+      [
+       240,
+       380
+      ],
+      [
+       380,
+       450
+      ],
+      [
+       280,
+       540
+      ],
+      [
+       240,
+       640
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "nf",
+     "x": 470,
+     "y": 480,
+     "width": 200,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "nft",
+     "x": 440,
+     "y": 420,
+     "text": "Newfoundland",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "gb",
+     "x": 760,
+     "y": 620,
+     "width": 380,
+     "height": 200,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "Grand Banks",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "na",
+     "x": 90,
+     "y": 955,
+     "text": "East coast of North America",
+     "fontSize": 36,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "lab",
+     "x": 1000,
+     "y": 270,
+     "width": 420,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Labrador (cold)",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "gulf",
+     "x": 620,
+     "y": 900,
+     "width": 420,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Gulf Stream (warm)",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 1150,
+     "y": 400,
+     "width": 130,
+     "height": 220,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -130,
+       220
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 5,
+     "step": 2,
+     "start": {
+      "id": "lab"
+     },
+     "end": {
+      "id": "gb"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 850,
+     "y": 890,
+     "width": 70,
+     "height": 65,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       70,
+       -65
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 5,
+     "step": 2,
+     "start": {
+      "id": "gulf"
+     },
+     "end": {
+      "id": "gb"
+     }
+    },
+    {
+     "type": "image",
+     "id": "f1",
+     "icon": "fluent-emoji-flat:fish",
+     "x": 1230,
+     "y": 620,
+     "width": 180,
+     "height": 180,
+     "step": 3
+    },
+    {
+     "type": "image",
+     "id": "fog",
+     "icon": "fluent-emoji-flat:fog",
+     "x": 1450,
+     "y": 470,
+     "width": 240,
+     "height": 240,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "fogt",
+     "x": 1470,
+     "y": 725,
+     "text": "Dense fog",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "fg",
+     "x": 1180,
+     "y": 820,
+     "text": "Rich fishing ground",
+     "fontSize": 42,
+     "strokeColor": "#8ce99a",
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "van",
+     "x": 1250,
+     "y": 890,
+     "width": 560,
+     "height": 110,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Not near Vancouver Island",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 FISHING GROUNDS",
+   "heading": "Off Japan",
+   "say": [
+    "A second great ground lies off Japan.",
+    "There the Kuroshio current meets the Oyashio current.",
+    "Their meeting makes these waters a rich fishing ground."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "j1",
+     "x": 330,
+     "y": 860,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       60,
+       -90
+      ],
+      [
+       200,
+       -120
+      ],
+      [
+       280,
+       -220
+      ],
+      [
+       300,
+       -330
+      ],
+      [
+       380,
+       -390
+      ],
+      [
+       420,
+       -330
+      ],
+      [
+       370,
+       -240
+      ],
+      [
+       360,
+       -130
+      ],
+      [
+       260,
+       -60
+      ],
+      [
+       120,
+       -30
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "j2",
+     "x": 640,
+     "y": 440,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       20,
+       -90
+      ],
+      [
+       130,
+       -130
+      ],
+      [
+       170,
+       -60
+      ],
+      [
+       80,
+       -20
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "jp",
+     "x": 330,
+     "y": 900,
+     "text": "Japan",
+     "fontSize": 56,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "ku",
+     "x": 920,
+     "y": 860,
+     "width": 460,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Kuroshio",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "oy",
+     "x": 1340,
+     "y": 290,
+     "width": 460,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Oyashio",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "meet",
+     "x": 950,
+     "y": 500,
+     "width": 420,
+     "height": 230,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "label": {
+      "text": "They meet",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 1150,
+     "y": 850,
+     "width": 0,
+     "height": 110,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -110
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 5,
+     "step": 1,
+     "start": {
+      "id": "ku"
+     },
+     "end": {
+      "id": "meet"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1470,
+     "y": 420,
+     "width": 160,
+     "height": 120,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -160,
+       120
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 5,
+     "step": 1,
+     "start": {
+      "id": "oy"
+     },
+     "end": {
+      "id": "meet"
+     }
+    },
+    {
+     "type": "image",
+     "id": "f1",
+     "icon": "fluent-emoji-flat:fish",
+     "x": 1440,
+     "y": 600,
+     "width": 200,
+     "height": 200,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "f2",
+     "icon": "fluent-emoji-flat:fishing-pole",
+     "x": 1640,
+     "y": 650,
+     "width": 190,
+     "height": 190,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "fg",
+     "x": 1440,
+     "y": 900,
+     "text": "Fishing ground",
+     "fontSize": 44,
+     "strokeColor": "#8ce99a",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 MILD COASTS",
+   "heading": "North Atlantic Drift",
+   "say": [
+    "Now look at north west Europe.",
+    "The North Atlantic Drift flows towards Norway and Murmansk.",
+    "It keeps their ports free of ice.",
+    "It also gives these coasts mild winters.",
+    "Where its warm air meets polar air, Western Europe gets rain."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "coast",
+     "x": 1150,
+     "y": 270,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -60,
+       90
+      ],
+      [
+       -20,
+       170
+      ],
+      [
+       -130,
+       260
+      ],
+      [
+       -90,
+       350
+      ],
+      [
+       -220,
+       420
+      ],
+      [
+       -160,
+       520
+      ],
+      [
+       -300,
+       600
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "eu",
+     "x": 820,
+     "y": 300,
+     "text": "NW Europe",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "drift",
+     "x": 100,
+     "y": 800,
+     "width": 520,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "North Atlantic Drift",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "nor",
+     "x": 1200,
+     "y": 480,
+     "width": 280,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "label": {
+      "text": "Norway",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "mur",
+     "x": 1500,
+     "y": 300,
+     "width": 310,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "label": {
+      "text": "Murmansk",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 490,
+     "y": 790,
+     "width": 690,
+     "height": 250,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       690,
+       -250
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 5,
+     "step": 1,
+     "start": {
+      "id": "drift"
+     },
+     "end": {
+      "id": "nor"
+     }
+    },
+    {
+     "type": "image",
+     "id": "ship",
+     "icon": "fluent-emoji-flat:ship",
+     "x": 1540,
+     "y": 470,
+     "width": 200,
+     "height": 200,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "ice",
+     "x": 1480,
+     "y": 690,
+     "text": "Ice-free ports",
+     "fontSize": 44,
+     "strokeColor": "#8ce99a",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "sun",
+     "icon": "fluent-emoji-flat:sun-behind-cloud",
+     "x": 160,
+     "y": 290,
+     "width": 170,
+     "height": 170,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "mild",
+     "x": 130,
+     "y": 480,
+     "text": "Mild winters",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "warm",
+     "x": 900,
+     "y": 880,
+     "width": 300,
+     "height": 100,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Warm air",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "polar",
+     "x": 1540,
+     "y": 880,
+     "width": 300,
+     "height": 100,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Polar air",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "rain",
+     "icon": "fluent-emoji-flat:cloud-with-rain",
+     "x": 1300,
+     "y": 730,
+     "width": 170,
+     "height": 170,
+     "step": 4
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1210,
+     "y": 930,
+     "width": 110,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       110,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 5,
+     "step": 4,
+     "start": {
+      "id": "warm"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a3",
+     "x": 1530,
+     "y": 930,
+     "width": 110,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -110,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 5,
+     "step": 4,
+     "start": {
+      "id": "polar"
+     }
+    },
+    {
+     "type": "text",
+     "id": "rt",
+     "x": 1345,
+     "y": 912,
+     "text": "Rain",
+     "fontSize": 34,
+     "strokeColor": "#a5d8ff",
+     "step": 4
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 COLD CURRENTS",
+   "heading": "Peru and Chile: Humboldt",
+   "say": [
+    "Off Peru and Chile flows the cold Humboldt current.",
+    "Here cold water wells up from below.",
+    "This upwelling supports rich fisheries.",
+    "On the land beside it lies the Atacama desert."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "sea",
+     "x": 100,
+     "y": 420,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       200,
+       -25
+      ],
+      [
+       400,
+       20
+      ],
+      [
+       600,
+       -20
+      ],
+      [
+       800,
+       15
+      ],
+      [
+       1000,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "land",
+     "x": 1100,
+     "y": 420,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       90,
+       150
+      ],
+      [
+       60,
+       320
+      ],
+      [
+       180,
+       470
+      ],
+      [
+       150,
+       580
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "hum",
+     "x": 180,
+     "y": 290,
+     "width": 520,
+     "height": 90,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Humboldt (cold)",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "peru",
+     "x": 1300,
+     "y": 290,
+     "text": "Peru and Chile",
+     "fontSize": 52,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "deep",
+     "x": 300,
+     "y": 860,
+     "width": 560,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Cold deep water",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "u1",
+     "x": 420,
+     "y": 840,
+     "width": 0,
+     "height": 280,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -280
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 5,
+     "step": 1,
+     "start": {
+      "id": "deep"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "u2",
+     "x": 740,
+     "y": 840,
+     "width": 0,
+     "height": 280,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -280
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 5,
+     "step": 1,
+     "start": {
+      "id": "deep"
+     }
+    },
+    {
+     "type": "text",
+     "id": "up",
+     "x": 500,
+     "y": 650,
+     "text": "Upwelling",
+     "fontSize": 46,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "f1",
+     "icon": "fluent-emoji-flat:fish",
+     "x": 110,
+     "y": 570,
+     "width": 160,
+     "height": 160,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "f2",
+     "icon": "fluent-emoji-flat:tropical-fish",
+     "x": 870,
+     "y": 560,
+     "width": 170,
+     "height": 170,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "fish",
+     "x": 870,
+     "y": 760,
+     "text": "Fisheries",
+     "fontSize": 46,
+     "strokeColor": "#8ce99a",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "d",
+     "icon": "fluent-emoji-flat:desert",
+     "x": 1400,
+     "y": 500,
+     "width": 260,
+     "height": 260,
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "ata",
+     "x": 1320,
+     "y": 820,
+     "width": 450,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Atacama desert",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 COLD CURRENTS",
+   "heading": "Namibia: Benguela",
+   "say": [
+    "Across the ocean, the Benguela current flows along Namibia.",
+    "Here we find the Namib desert.",
+    "The Kalahari desert is linked with this cold current too."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "coast",
+     "x": 760,
+     "y": 270,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       40,
+       150
+      ],
+      [
+       -10,
+       300
+      ],
+      [
+       60,
+       470
+      ],
+      [
+       120,
+       600
+      ],
+      [
+       240,
+       720
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "ben",
+     "x": 130,
+     "y": 520,
+     "width": 480,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Benguela current",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "flow",
+     "x": 370,
+     "y": 940,
+     "width": 0,
+     "height": 270,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -270
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 5,
+     "step": 0,
+     "end": {
+      "id": "ben"
+     }
+    },
+    {
+     "type": "text",
+     "id": "nam",
+     "x": 1000,
+     "y": 290,
+     "text": "Namibia",
+     "fontSize": 60,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "c1",
+     "icon": "fluent-emoji-flat:cactus",
+     "x": 960,
+     "y": 480,
+     "width": 190,
+     "height": 190,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "namib",
+     "x": 920,
+     "y": 720,
+     "width": 380,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Namib",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "c2",
+     "icon": "fluent-emoji-flat:desert",
+     "x": 1480,
+     "y": 400,
+     "width": 240,
+     "height": 240,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "kal",
+     "x": 1390,
+     "y": 720,
+     "width": 400,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Kalahari",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 COLD CURRENTS",
+   "heading": "The big picture",
+   "say": [
+    "So cold currents on west coasts help form dry, arid climates.",
+    "Warm currents, on the other hand, warm the coasts beside them.",
+    "By moving warmth and cold around, currents keep Earth's heat balance."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "cold",
+     "x": 110,
+     "y": 290,
+     "width": 700,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Cold currents, west coasts",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "d",
+     "icon": "fluent-emoji-flat:desert",
+     "x": 210,
+     "y": 480,
+     "width": 220,
+     "height": 220,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "arid",
+     "x": 480,
+     "y": 560,
+     "text": "Arid climate",
+     "fontSize": 50,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "warm",
+     "x": 1110,
+     "y": 290,
+     "width": 700,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Warm currents",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "s",
+     "icon": "fluent-emoji-flat:sun",
+     "x": 1210,
+     "y": 480,
+     "width": 220,
+     "height": 220,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "wc",
+     "x": 1480,
+     "y": 560,
+     "text": "Warmer coasts",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "earth",
+     "x": 710,
+     "y": 760,
+     "width": 500,
+     "height": 240,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "label": {
+      "text": "Heat balance",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "g",
+     "icon": "fluent-emoji-flat:globe-showing-europe-africa",
+     "x": 870,
+     "y": 500,
+     "width": 180,
+     "height": 180,
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 460,
+     "y": 730,
+     "width": 240,
+     "height": 130,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       240,
+       130
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 5,
+     "step": 2,
+     "end": {
+      "id": "earth"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1460,
+     "y": 730,
+     "width": 240,
+     "height": 130,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -240,
+       130
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 5,
+     "step": 2,
+     "end": {
+      "id": "earth"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "CURRENTS",
+   "subtitle": "Fish, fog, rain and deserts",
+   "say": [
+    "A current may look like just moving water.",
+    "Yet it can fill a fishing net, open a frozen port or leave a coast dry.",
+    "When you study a coast, ask which current flows beside it."
+   ]
+  }
+ ]
+}
