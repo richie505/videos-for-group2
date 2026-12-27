@@ -1,0 +1,1022 @@
+{
+ "id": "g2-2-105-3",
+ "topic": "Tribunals – Articles 323A and 323B; Administrative and Specialised Tribunals; Tribunal Reforms",
+ "title": "National Green Tribunal (NGT)",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Indian Polity",
+   "title": "NATIONAL GREEN TRIBUNAL",
+   "subtitle": "A tribunal for environmental disputes",
+   "highlight": [],
+   "say": [
+    "Some disputes are about a forest, not a house or a shop.",
+    "Today we meet the National Green Tribunal."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 THE LAW",
+   "heading": "A damaged forest: who hears?",
+   "say": [
+    "Imagine that a forest near a village has been damaged.",
+    "The people there want their complaint to be heard.",
+    "One body made for such matters is the National Green Tribunal, or N G T."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "t1",
+     "icon": "fluent-emoji-flat:deciduous-tree",
+     "x": 130,
+     "y": 330,
+     "width": 240,
+     "height": 240,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "t2",
+     "icon": "fluent-emoji-flat:evergreen-tree",
+     "x": 370,
+     "y": 300,
+     "width": 260,
+     "height": 260,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "t3",
+     "icon": "fluent-emoji-flat:deciduous-tree",
+     "x": 645,
+     "y": 340,
+     "width": 230,
+     "height": 230,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "gr",
+     "x": 100,
+     "y": 600,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       300,
+       -10
+      ],
+      [
+       560,
+       8
+      ],
+      [
+       780,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "fl",
+     "x": 330,
+     "y": 640,
+     "text": "Damaged forest",
+     "fontSize": 48,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "ppl",
+     "x": 160,
+     "y": 800,
+     "width": 560,
+     "height": 180,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "label": {
+      "text": "Village people",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 730,
+     "y": 885,
+     "width": 330,
+     "height": 110,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       330,
+       -110
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 2,
+     "start": {
+      "id": "ppl"
+     },
+     "end": {
+      "id": "ngt"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "ngt",
+     "x": 1100,
+     "y": 620,
+     "width": 660,
+     "height": 300,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Green Tribunal (NGT)",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "sc",
+     "icon": "fluent-emoji-flat:balance-scale",
+     "x": 1320,
+     "y": 320,
+     "width": 230,
+     "height": 230,
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 THE LAW",
+   "heading": "Born from an Act",
+   "say": [
+    "The tribunal rests on the National Green Tribunal Act of 2010.",
+    "It was established on the eighteenth of October, 2010.",
+    "It is a statutory body, which means it is created by a law."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "s",
+     "icon": "fluent-emoji-flat:scroll",
+     "x": 150,
+     "y": 300,
+     "width": 240,
+     "height": 240,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "act",
+     "x": 100,
+     "y": 580,
+     "width": 520,
+     "height": 230,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "NGT Act, 2010",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 640,
+     "y": 695,
+     "width": 250,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       250,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 1,
+     "start": {
+      "id": "act"
+     },
+     "end": {
+      "id": "date"
+     }
+    },
+    {
+     "type": "image",
+     "id": "cal",
+     "icon": "fluent-emoji-flat:calendar",
+     "x": 1030,
+     "y": 300,
+     "width": 240,
+     "height": 240,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "date",
+     "x": 910,
+     "y": 580,
+     "width": 440,
+     "height": 230,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "18 October 2010",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1370,
+     "y": 695,
+     "width": 100,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       100,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 4,
+     "step": 2,
+     "start": {
+      "id": "date"
+     },
+     "end": {
+      "id": "st"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "st",
+     "x": 1490,
+     "y": 560,
+     "width": 340,
+     "height": 270,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "label": {
+      "text": "Statutory",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "n",
+     "x": 560,
+     "y": 910,
+     "text": "Statutory body = created by a law",
+     "fontSize": 48,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 ITS SUBJECT",
+   "heading": "What does it hear?",
+   "say": [
+    "Its subject is environmental disputes.",
+    "These include disputes about forests.",
+    "They include disputes about natural resources.",
+    "They also include the question of compensation."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "top",
+     "x": 620,
+     "y": 270,
+     "width": 680,
+     "height": 130,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Environmental disputes",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a0",
+     "x": 960,
+     "y": 400,
+     "width": 600,
+     "height": 150,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -600,
+       150
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "c0",
+     "x": 100,
+     "y": 570,
+     "width": 520,
+     "height": 420,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "image",
+     "id": "i0",
+     "icon": "fluent-emoji-flat:deciduous-tree",
+     "x": 240,
+     "y": 610,
+     "width": 240,
+     "height": 240,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "l0",
+     "x": 275,
+     "y": 900,
+     "text": "Forests",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 960,
+     "y": 400,
+     "width": 0,
+     "height": 150,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       150
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "c1",
+     "x": 700,
+     "y": 570,
+     "width": 520,
+     "height": 420,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "image",
+     "id": "i1",
+     "icon": "fluent-emoji-flat:droplet",
+     "x": 840,
+     "y": 610,
+     "width": 240,
+     "height": 240,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "l1",
+     "x": 754,
+     "y": 900,
+     "text": "Natural resources",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 960,
+     "y": 400,
+     "width": 600,
+     "height": 150,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       600,
+       150
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "c2",
+     "x": 1300,
+     "y": 570,
+     "width": 520,
+     "height": 420,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "image",
+     "id": "i2",
+     "icon": "fluent-emoji-flat:money-bag",
+     "x": 1440,
+     "y": 610,
+     "width": 240,
+     "height": 240,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "l2",
+     "x": 1414,
+     "y": 900,
+     "text": "Compensation",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 CONSTITUTION LINK",
+   "heading": "The link with Article 21",
+   "say": [
+    "The tribunal also has a link with the Constitution.",
+    "Article 21 has been read to include a right to a healthy environment.",
+    "The National Green Tribunal gives effect to that right."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "cb",
+     "icon": "fluent-emoji-flat:classical-building",
+     "x": 150,
+     "y": 310,
+     "width": 240,
+     "height": 240,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "con",
+     "x": 100,
+     "y": 590,
+     "width": 440,
+     "height": 200,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Constitution",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 560,
+     "y": 690,
+     "width": 140,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       140,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 1,
+     "start": {
+      "id": "con"
+     },
+     "end": {
+      "id": "art"
+     }
+    },
+    {
+     "type": "diamond",
+     "id": "art",
+     "x": 720,
+     "y": 480,
+     "width": 560,
+     "height": 420,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "label": {
+      "text": "Article 21",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "h",
+     "x": 700,
+     "y": 940,
+     "text": "Right to a healthy environment",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1300,
+     "y": 690,
+     "width": 120,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       120,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 4,
+     "step": 2,
+     "start": {
+      "id": "art"
+     },
+     "end": {
+      "id": "ngt"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "ngt",
+     "x": 1440,
+     "y": 590,
+     "width": 390,
+     "height": 200,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "NGT",
+      "fontSize": 64,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "tr",
+     "icon": "fluent-emoji-flat:herb",
+     "x": 1515,
+     "y": 310,
+     "width": 240,
+     "height": 240,
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 APPEAL",
+   "heading": "Where does an appeal go?",
+   "say": [
+    "Suppose a party is not satisfied with the tribunal's decision.",
+    "The appeal goes directly to the Supreme Court.",
+    "It must be filed within ninety days.",
+    "This rule is found in Section 22 of the Act."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "ngt",
+     "x": 100,
+     "y": 560,
+     "width": 500,
+     "height": 240,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "NGT decision",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "p",
+     "icon": "fluent-emoji-flat:balance-scale",
+     "x": 230,
+     "y": 290,
+     "width": 230,
+     "height": 230,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "sc",
+     "x": 1300,
+     "y": 560,
+     "width": 520,
+     "height": 240,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Supreme Court",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "cb",
+     "icon": "fluent-emoji-flat:classical-building",
+     "x": 1440,
+     "y": 290,
+     "width": 240,
+     "height": 240,
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 620,
+     "y": 680,
+     "width": 660,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       660,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 1,
+     "start": {
+      "id": "ngt"
+     },
+     "end": {
+      "id": "sc"
+     }
+    },
+    {
+     "type": "text",
+     "id": "d",
+     "x": 850,
+     "y": 600,
+     "text": "Direct appeal",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "cal",
+     "icon": "fluent-emoji-flat:calendar",
+     "x": 870,
+     "y": 300,
+     "width": 180,
+     "height": 180,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "nd",
+     "x": 810,
+     "y": 730,
+     "text": "Within 90 days",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "s22",
+     "x": 660,
+     "y": 860,
+     "width": 600,
+     "height": 140,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Section 22, NGT Act",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 APPEAL",
+   "heading": "The tribunal on one road",
+   "say": [
+    "Let us walk through it once more.",
+    "The Act of 2010 set up the tribunal in October that year.",
+    "It hears environmental disputes and supports the right under Article 21.",
+    "Appeals go straight to the Supreme Court within ninety days."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "road",
+     "x": 100,
+     "y": 640,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1720,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 6,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "m1",
+     "x": 210,
+     "y": 610,
+     "width": 60,
+     "height": 60,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t1",
+     "x": 130,
+     "y": 480,
+     "text": "NGT Act, 2010",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t1b",
+     "x": 110,
+     "y": 730,
+     "text": "18 October 2010",
+     "fontSize": 42,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "m2",
+     "x": 930,
+     "y": 610,
+     "width": 60,
+     "height": 60,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "i2",
+     "icon": "fluent-emoji-flat:deciduous-tree",
+     "x": 860,
+     "y": 300,
+     "width": 200,
+     "height": 200,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t2",
+     "x": 720,
+     "y": 730,
+     "text": "Environmental disputes",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t2b",
+     "x": 850,
+     "y": 810,
+     "text": "Article 21",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "m3",
+     "x": 1630,
+     "y": 610,
+     "width": 60,
+     "height": 60,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3
+    },
+    {
+     "type": "image",
+     "id": "i3",
+     "icon": "fluent-emoji-flat:classical-building",
+     "x": 1560,
+     "y": 300,
+     "width": 200,
+     "height": 200,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "t3",
+     "x": 1500,
+     "y": 730,
+     "text": "Supreme Court",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "t3b",
+     "x": 1540,
+     "y": 810,
+     "text": "90 days",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "GREEN JUSTICE",
+   "subtitle": "NGT: Act of 2010, Article 21, appeal",
+   "say": [
+    "A healthy environment is something every village, town and city depends on.",
+    "The National Green Tribunal is one place where that concern is heard.",
+    "Remember the Act, the subject, the right and the appeal."
+   ]
+  }
+ ]
+}
