@@ -1,0 +1,2874 @@
+{
+ "id": "g2-4-37-5",
+ "topic": "Peninsular Drainage – East-flowing and West-flowing Rivers, River Basins, Watershed",
+ "title": "Sources of Peninsular Rivers – Amarkantak, Western and Eastern Ghats",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Indian Geography",
+   "title": "WHERE RIVERS BEGIN",
+   "subtitle": "Sources of the Peninsular rivers",
+   "highlight": [],
+   "say": [
+    "One plateau sends a river north and another river west.",
+    "Let us find where the great Peninsular rivers are born."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 AMARKANTAK",
+   "heading": "Amarkantak: two great rivers",
+   "say": [
+    "Our first stop is the Amarkantak plateau.",
+    "It lies in the Maikal range, in Anuppur district of Madhya Pradesh.",
+    "The Son rises here and flows north.",
+    "It joins the Ganga, and so reaches the Bay of Bengal.",
+    "The Narmada also rises here, but flows west to the Arabian Sea."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "l1",
+     "x": 640,
+     "y": 800,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       180,
+       -240
+      ],
+      [
+       460,
+       -240
+      ],
+      [
+       640,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 5,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t2",
+     "x": 835,
+     "y": 640,
+     "text": "Amarkantak",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t3",
+     "x": 894,
+     "y": 710,
+     "text": "plateau",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t4",
+     "x": 823,
+     "y": 850,
+     "text": "Maikal range",
+     "fontSize": 44,
+     "strokeColor": "#8ce99a",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t5",
+     "x": 745,
+     "y": 920,
+     "text": "Anuppur, Madhya Pradesh",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "r6",
+     "x": 830,
+     "y": 270,
+     "width": 260,
+     "height": 100,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Son",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a7",
+     "x": 960,
+     "y": 550,
+     "width": 0,
+     "height": -170,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -170
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 2,
+     "end": {
+      "id": "r6"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t8",
+     "x": 1000,
+     "y": 440,
+     "text": "flows north",
+     "fontSize": 34,
+     "strokeColor": "#74c0fc",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "r9",
+     "x": 1420,
+     "y": 270,
+     "width": 380,
+     "height": 100,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Ganga",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a10",
+     "x": 1095,
+     "y": 320,
+     "width": 315,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       315,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 3,
+     "start": {
+      "id": "r6"
+     },
+     "end": {
+      "id": "r9"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "e11",
+     "x": 1400,
+     "y": 540,
+     "width": 420,
+     "height": 160,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "label": {
+      "text": "Bay of Bengal",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a12",
+     "x": 1610,
+     "y": 375,
+     "width": 0,
+     "height": 160,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       160
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 3,
+     "start": {
+      "id": "r9"
+     },
+     "end": {
+      "id": "e11"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r13",
+     "x": 330,
+     "y": 630,
+     "width": 240,
+     "height": 100,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Narmada",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a14",
+     "x": 690,
+     "y": 715,
+     "width": -110,
+     "height": -30,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -110,
+       -30
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 4,
+     "end": {
+      "id": "r13"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t15",
+     "x": 330,
+     "y": 760,
+     "text": "flows west",
+     "fontSize": 34,
+     "strokeColor": "#ffa94d",
+     "step": 4
+    },
+    {
+     "type": "ellipse",
+     "id": "e16",
+     "x": 90,
+     "y": 330,
+     "width": 420,
+     "height": 160,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "label": {
+      "text": "Arabian Sea",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a17",
+     "x": 420,
+     "y": 625,
+     "width": -100,
+     "height": -125,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -100,
+       -125
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 4,
+     "start": {
+      "id": "r13"
+     },
+     "end": {
+      "id": "e16"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i18",
+     "icon": "fluent-emoji-flat:mountain",
+     "x": 560,
+     "y": 320,
+     "width": 180,
+     "height": 180,
+     "step": 0
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 AMARKANTAK",
+   "heading": "Streams flowing outward",
+   "say": [
+    "Amarkantak is also a fine example of radial drainage.",
+    "In radial drainage, streams flow outward from a central height.",
+    "Here, the examples are the Narmada, the Son and the Mahanadi.",
+    "The Johilla also rises on this plateau.",
+    "So does a small Mahanadi, and both of these are tributaries of the Son."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "e19",
+     "x": 760,
+     "y": 540,
+     "width": 400,
+     "height": 180,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "Amarkantak",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t20",
+     "x": 100,
+     "y": 270,
+     "text": "Radial drainage",
+     "fontSize": 60,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t21",
+     "x": 100,
+     "y": 360,
+     "text": "outward from a central height",
+     "fontSize": 34,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "r22",
+     "x": 180,
+     "y": 575,
+     "width": 280,
+     "height": 110,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Narmada",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a23",
+     "x": 750,
+     "y": 630,
+     "width": -275,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -275,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 2,
+     "start": {
+      "id": "e19"
+     },
+     "end": {
+      "id": "r22"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r24",
+     "x": 820,
+     "y": 270,
+     "width": 280,
+     "height": 110,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Son",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a25",
+     "x": 960,
+     "y": 530,
+     "width": 0,
+     "height": -135,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -135
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 2,
+     "start": {
+      "id": "e19"
+     },
+     "end": {
+      "id": "r24"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r26",
+     "x": 1440,
+     "y": 575,
+     "width": 320,
+     "height": 110,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Mahanadi",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a27",
+     "x": 1170,
+     "y": 630,
+     "width": 255,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       255,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 4,
+     "step": 2,
+     "start": {
+      "id": "e19"
+     },
+     "end": {
+      "id": "r26"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r28",
+     "x": 330,
+     "y": 850,
+     "width": 300,
+     "height": 110,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Johilla",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a29",
+     "x": 830,
+     "y": 725,
+     "width": -220,
+     "height": 115,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -220,
+       115
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 3,
+     "start": {
+      "id": "e19"
+     },
+     "end": {
+      "id": "r28"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r30",
+     "x": 1230,
+     "y": 850,
+     "width": 440,
+     "height": 110,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "small Mahanadi",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a31",
+     "x": 1090,
+     "y": 725,
+     "width": 220,
+     "height": 115,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       220,
+       115
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 4,
+     "step": 4,
+     "start": {
+      "id": "e19"
+     },
+     "end": {
+      "id": "r30"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t32",
+     "x": 804,
+     "y": 890,
+     "text": "Son tributaries",
+     "fontSize": 40,
+     "strokeColor": "#ffd43b",
+     "step": 4
+    },
+    {
+     "type": "image",
+     "id": "i33",
+     "icon": "fluent-emoji-flat:droplet",
+     "x": 1560,
+     "y": 300,
+     "width": 170,
+     "height": 170,
+     "step": 1
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 WESTERN GHATS",
+   "heading": "The water tower of the Peninsula",
+   "say": [
+    "Now we move to the Western Ghats.",
+    "They are called the Water Tower of Peninsular India.",
+    "They are the source of the Godavari.",
+    "They are also the source of the Krishna.",
+    "And they give birth to the Kaveri."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "r34",
+     "x": 700,
+     "y": 300,
+     "width": 520,
+     "height": 240,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Western Ghats",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "l35",
+     "x": 780,
+     "y": 545,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       95
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 6,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l36",
+     "x": 960,
+     "y": 545,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       95
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 6,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l37",
+     "x": 1140,
+     "y": 545,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       95
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 6,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l38",
+     "x": 780,
+     "y": 545,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       180,
+       95
+      ],
+      [
+       360,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t39",
+     "x": 100,
+     "y": 320,
+     "text": "Water Tower of",
+     "fontSize": 52,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t40",
+     "x": 100,
+     "y": 395,
+     "text": "Peninsular India",
+     "fontSize": 52,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "r41",
+     "x": 230,
+     "y": 830,
+     "width": 400,
+     "height": 130,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Godavari",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a42",
+     "x": 710,
+     "y": 520,
+     "width": -280,
+     "height": 295,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -280,
+       295
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 2,
+     "end": {
+      "id": "r41"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r43",
+     "x": 760,
+     "y": 830,
+     "width": 400,
+     "height": 130,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Krishna",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a44",
+     "x": 960,
+     "y": 660,
+     "width": 0,
+     "height": 155,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       155
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 3,
+     "end": {
+      "id": "r43"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r45",
+     "x": 1290,
+     "y": 830,
+     "width": 400,
+     "height": 130,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Kaveri",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a46",
+     "x": 1210,
+     "y": 520,
+     "width": 280,
+     "height": 295,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       280,
+       295
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 4,
+     "end": {
+      "id": "r45"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i47",
+     "icon": "fluent-emoji-flat:mountain",
+     "x": 1420,
+     "y": 290,
+     "width": 220,
+     "height": 220,
+     "step": 0
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 WESTERN GHATS",
+   "heading": "Sources in Maharashtra",
+   "say": [
+    "In Nashik district lies Trimbakeshwar, or Brahmagiri.",
+    "This is where the Godavari rises.",
+    "The Vaitarna also rises in the Trimbak hills.",
+    "But it flows west, and lies north of Mumbai.",
+    "Also in the Maharashtra Ghats is Mahabaleshwar.",
+    "Here the Krishna rises, and so does the Koyna."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "t48",
+     "x": 312,
+     "y": 265,
+     "text": "Nashik, Maharashtra",
+     "fontSize": 38,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l49",
+     "x": 240.0,
+     "y": 560,
+     "points": [
+      [
+       0.0,
+       0
+      ],
+      [
+       156.0,
+       -161.0
+      ],
+      [
+       216.66666666666669,
+       -126.5
+      ],
+      [
+       312.0,
+       -230
+      ],
+      [
+       520.0,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t50",
+     "x": 243,
+     "y": 590,
+     "text": "Trimbakeshwar / Brahmagiri",
+     "fontSize": 38,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "r51",
+     "x": 330,
+     "y": 720,
+     "width": 340,
+     "height": 120,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Godavari",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a52",
+     "x": 500,
+     "y": 645,
+     "width": 0,
+     "height": 65,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       65
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 1,
+     "end": {
+      "id": "r51"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t53",
+     "x": 90,
+     "y": 900,
+     "text": "Vaitarna: Trimbak hills too",
+     "fontSize": 38,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t54",
+     "x": 90,
+     "y": 960,
+     "text": "flows west, north of Mumbai",
+     "fontSize": 38,
+     "strokeColor": "#ffa94d",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "t55",
+     "x": 1163,
+     "y": 265,
+     "text": "Western Ghats, Maharashtra",
+     "fontSize": 38,
+     "strokeColor": "#a5d8ff",
+     "step": 4
+    },
+    {
+     "type": "line",
+     "id": "l56",
+     "x": 1160.0,
+     "y": 560,
+     "points": [
+      [
+       0.0,
+       0
+      ],
+      [
+       156.0,
+       -161.0
+      ],
+      [
+       216.66666666666674,
+       -126.5
+      ],
+      [
+       312.0,
+       -230
+      ],
+      [
+       520.0,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 4,
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "t57",
+     "x": 1271,
+     "y": 590,
+     "text": "Mahabaleshwar",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 4
+    },
+    {
+     "type": "rectangle",
+     "id": "r58",
+     "x": 1120,
+     "y": 720,
+     "width": 280,
+     "height": 120,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 5,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Krishna",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r59",
+     "x": 1480,
+     "y": 720,
+     "width": 260,
+     "height": 120,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 5,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Koyna",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a60",
+     "x": 1370,
+     "y": 660,
+     "width": -100,
+     "height": 50,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -100,
+       50
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 5,
+     "end": {
+      "id": "r58"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a61",
+     "x": 1470,
+     "y": 660,
+     "width": 120,
+     "height": 50,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       120,
+       50
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 4,
+     "step": 5,
+     "end": {
+      "id": "r59"
+     }
+    },
+    {
+     "type": "line",
+     "id": "l62",
+     "x": 960,
+     "y": 280,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       720
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 2,
+     "step": 4
+    },
+    {
+     "type": "image",
+     "id": "i63",
+     "icon": "fluent-emoji-flat:droplet",
+     "x": 720,
+     "y": 330,
+     "width": 130,
+     "height": 130,
+     "step": 1
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 WESTERN GHATS",
+   "heading": "Sources in Karnataka",
+   "say": [
+    "In Kodagu district of Karnataka is Brahmagiri, or Talakaveri.",
+    "This is the source of the Kaveri.",
+    "In the Western Ghats we also find Varaha Parvata.",
+    "Two rivers rise there, the Tunga and the Bhadra.",
+    "Together they form the Tungabhadra."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "l64",
+     "x": 180.0,
+     "y": 560,
+     "points": [
+      [
+       0.0,
+       0
+      ],
+      [
+       156.0,
+       -168.0
+      ],
+      [
+       216.66666666666669,
+       -132.0
+      ],
+      [
+       312.0,
+       -240
+      ],
+      [
+       520.0,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t65",
+     "x": 201,
+     "y": 590,
+     "text": "Brahmagiri / Talakaveri",
+     "fontSize": 40,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t66",
+     "x": 281,
+     "y": 650,
+     "text": "Kodagu, Karnataka",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "r67",
+     "x": 270,
+     "y": 820,
+     "width": 340,
+     "height": 130,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Kaveri",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a68",
+     "x": 440,
+     "y": 710,
+     "width": 0,
+     "height": 100,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       100
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 1,
+     "end": {
+      "id": "r67"
+     }
+    },
+    {
+     "type": "line",
+     "id": "l69",
+     "x": 900,
+     "y": 280,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       720
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 2,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "l70",
+     "x": 1130.0,
+     "y": 540,
+     "points": [
+      [
+       0.0,
+       0
+      ],
+      [
+       156.0,
+       -154.0
+      ],
+      [
+       216.66666666666674,
+       -121.0
+      ],
+      [
+       312.0,
+       -220
+      ],
+      [
+       520.0,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t71",
+     "x": 1230,
+     "y": 570,
+     "text": "Varaha Parvata",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t72",
+     "x": 1275,
+     "y": 630,
+     "text": "Western Ghats",
+     "fontSize": 34,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "r73",
+     "x": 1030,
+     "y": 720,
+     "width": 260,
+     "height": 100,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Tunga",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r74",
+     "x": 1500,
+     "y": 720,
+     "width": 260,
+     "height": 100,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Bhadra",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a75",
+     "x": 1290,
+     "y": 675,
+     "width": -110,
+     "height": 35,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -110,
+       35
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 4,
+     "step": 3,
+     "end": {
+      "id": "r73"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a76",
+     "x": 1500,
+     "y": 675,
+     "width": 110,
+     "height": 35,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       110,
+       35
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 4,
+     "step": 3,
+     "end": {
+      "id": "r74"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r77",
+     "x": 1180,
+     "y": 900,
+     "width": 430,
+     "height": 100,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Tungabhadra",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a78",
+     "x": 1180,
+     "y": 825,
+     "width": 120,
+     "height": 65,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       120,
+       65
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 4,
+     "start": {
+      "id": "r73"
+     },
+     "end": {
+      "id": "r77"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a79",
+     "x": 1610,
+     "y": 825,
+     "width": -110,
+     "height": 65,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -110,
+       65
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 4,
+     "start": {
+      "id": "r74"
+     },
+     "end": {
+      "id": "r77"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i80",
+     "icon": "fluent-emoji-flat:droplet",
+     "x": 700,
+     "y": 340,
+     "width": 140,
+     "height": 140,
+     "step": 1
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 CENTRAL HILLS",
+   "heading": "Four sources in central India",
+   "say": [
+    "In Chhattisgarh, the Mahanadi rises at Sihawa, in Dhamtari district.",
+    "This area was earlier part of Raipur district.",
+    "The Tapi rises at Multai, in Betul, in the Satpura of Madhya Pradesh.",
+    "The Mahi rises at Minda, in the Vindhyas, in Dhar district.",
+    "And the Tawa rises in the Mahadeo hills of the Satpura, in Chhindwara."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "l81",
+     "x": 120.0,
+     "y": 500,
+     "points": [
+      [
+       0.0,
+       0
+      ],
+      [
+       108.0,
+       -140.0
+      ],
+      [
+       150.0,
+       -110.0
+      ],
+      [
+       216.0,
+       -200
+      ],
+      [
+       360.0,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t82",
+     "x": 231,
+     "y": 530,
+     "text": "Sihawa",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t83",
+     "x": 150,
+     "y": 600,
+     "text": "Dhamtari district",
+     "fontSize": 34,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t84",
+     "x": 194,
+     "y": 650,
+     "text": "Chhattisgarh",
+     "fontSize": 34,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "r85",
+     "x": 140,
+     "y": 850,
+     "width": 320,
+     "height": 120,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Mahanadi",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a86",
+     "x": 300,
+     "y": 750,
+     "width": 0,
+     "height": 90,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       90
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 0,
+     "end": {
+      "id": "r85"
+     }
+    },
+    {
+     "type": "line",
+     "id": "l87",
+     "x": 560.0,
+     "y": 500,
+     "points": [
+      [
+       0.0,
+       0
+      ],
+      [
+       108.0,
+       -140.0
+      ],
+      [
+       150.0,
+       -110.0
+      ],
+      [
+       216.0,
+       -200
+      ],
+      [
+       360.0,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t88",
+     "x": 671,
+     "y": 530,
+     "text": "Multai",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t89",
+     "x": 616,
+     "y": 600,
+     "text": "Betul, Satpura",
+     "fontSize": 34,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t90",
+     "x": 616,
+     "y": 650,
+     "text": "Madhya Pradesh",
+     "fontSize": 34,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "r91",
+     "x": 580,
+     "y": 850,
+     "width": 320,
+     "height": 120,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Tapi",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a92",
+     "x": 740,
+     "y": 710,
+     "width": 0,
+     "height": 130,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       130
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 2,
+     "end": {
+      "id": "r91"
+     }
+    },
+    {
+     "type": "line",
+     "id": "l93",
+     "x": 1000.0,
+     "y": 500,
+     "points": [
+      [
+       0.0,
+       0
+      ],
+      [
+       108.0,
+       -140.0
+      ],
+      [
+       150.0,
+       -110.0
+      ],
+      [
+       216.0,
+       -200
+      ],
+      [
+       360.0,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 4,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "t94",
+     "x": 1123,
+     "y": 530,
+     "text": "Minda",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "t95",
+     "x": 1056,
+     "y": 600,
+     "text": "Vindhyas, Dhar",
+     "fontSize": 34,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "t96",
+     "x": 1056,
+     "y": 650,
+     "text": "Madhya Pradesh",
+     "fontSize": 34,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "r97",
+     "x": 1020,
+     "y": 850,
+     "width": 320,
+     "height": 120,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Mahi",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a98",
+     "x": 1180,
+     "y": 710,
+     "width": 0,
+     "height": 130,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       130
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 3,
+     "end": {
+      "id": "r97"
+     }
+    },
+    {
+     "type": "line",
+     "id": "l99",
+     "x": 1440.0,
+     "y": 500,
+     "points": [
+      [
+       0.0,
+       0
+      ],
+      [
+       108.0,
+       -140.0
+      ],
+      [
+       150.0,
+       -110.0
+      ],
+      [
+       216.0,
+       -200
+      ],
+      [
+       360.0,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 4,
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "t100",
+     "x": 1471,
+     "y": 530,
+     "text": "Mahadeo hills",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "t101",
+     "x": 1558,
+     "y": 600,
+     "text": "Satpura",
+     "fontSize": 34,
+     "strokeColor": "#a5d8ff",
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "t102",
+     "x": 1532,
+     "y": 650,
+     "text": "Chhindwara",
+     "fontSize": 34,
+     "strokeColor": "#a5d8ff",
+     "step": 4
+    },
+    {
+     "type": "rectangle",
+     "id": "r103",
+     "x": 1460,
+     "y": 850,
+     "width": 320,
+     "height": 120,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Tawa",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a104",
+     "x": 1620,
+     "y": 710,
+     "width": 0,
+     "height": 130,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       130
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 4,
+     "end": {
+      "id": "r103"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t105",
+     "x": 184,
+     "y": 700,
+     "text": "earlier Raipur",
+     "fontSize": 32,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "i106",
+     "icon": "fluent-emoji-flat:compass",
+     "x": 900,
+     "y": 255,
+     "width": 130,
+     "height": 130,
+     "step": 0
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 SOUTH AND EAST",
+   "heading": "Three rivers from Nandi hills",
+   "say": [
+    "Move south to the Nandi hills, also called Nandidurg.",
+    "They are in Chikkaballapur district of Karnataka.",
+    "Three rivers rise here, the Pennar, the Palar and the Ponnaiyar."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "l107",
+     "x": 610.0,
+     "y": 600,
+     "points": [
+      [
+       0.0,
+       0
+      ],
+      [
+       210.0,
+       -210.0
+      ],
+      [
+       291.66666666666663,
+       -165.0
+      ],
+      [
+       420.0,
+       -300
+      ],
+      [
+       700.0,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t108",
+     "x": 673,
+     "y": 620,
+     "text": "Nandi hills / Nandidurg",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t109",
+     "x": 713,
+     "y": 690,
+     "text": "Chikkaballapur, Karnataka",
+     "fontSize": 38,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "r110",
+     "x": 220,
+     "y": 850,
+     "width": 380,
+     "height": 130,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Pennar",
+      "fontSize": 50,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a111",
+     "x": 700,
+     "y": 745,
+     "width": -230,
+     "height": 95,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -230,
+       95
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 2,
+     "end": {
+      "id": "r110"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r112",
+     "x": 770,
+     "y": 850,
+     "width": 380,
+     "height": 130,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Palar",
+      "fontSize": 50,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a113",
+     "x": 960,
+     "y": 750,
+     "width": 0,
+     "height": 90,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       90
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 2,
+     "end": {
+      "id": "r112"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r114",
+     "x": 1320,
+     "y": 850,
+     "width": 380,
+     "height": 130,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Ponnaiyar",
+      "fontSize": 50,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a115",
+     "x": 1220,
+     "y": 745,
+     "width": 230,
+     "height": 95,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       230,
+       95
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 2,
+     "end": {
+      "id": "r114"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i116",
+     "icon": "fluent-emoji-flat:sunrise-over-mountains",
+     "x": 1500,
+     "y": 300,
+     "width": 220,
+     "height": 220,
+     "step": 0
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 SOUTH AND EAST",
+   "heading": "Rivers of the Eastern Ghats",
+   "say": [
+    "The Eastern Ghats are also a source of rivers.",
+    "Two of them are the Vamsadhara and the Nagavali.",
+    "The others are the Machkund, the Sileru and the Sabari."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "l117",
+     "x": 120,
+     "y": 520,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       210,
+       -170
+      ],
+      [
+       350,
+       -90
+      ],
+      [
+       580,
+       -230
+      ],
+      [
+       780,
+       -80
+      ],
+      [
+       980,
+       -190
+      ],
+      [
+       1200,
+       -60
+      ],
+      [
+       1430,
+       -200
+      ],
+      [
+       1680,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 5,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t118",
+     "x": 771,
+     "y": 440,
+     "text": "Eastern Ghats",
+     "fontSize": 56,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l119",
+     "x": 260,
+     "y": 535,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -35,
+       85
+      ],
+      [
+       35,
+       175
+      ],
+      [
+       0,
+       265
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 6,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "r120",
+     "x": 105,
+     "y": 815,
+     "width": 310,
+     "height": 120,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Vamsadhara",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "l121",
+     "x": 610,
+     "y": 535,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -35,
+       85
+      ],
+      [
+       35,
+       175
+      ],
+      [
+       0,
+       265
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 6,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "r122",
+     "x": 455,
+     "y": 815,
+     "width": 310,
+     "height": 120,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Nagavali",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "l123",
+     "x": 960,
+     "y": 535,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -35,
+       85
+      ],
+      [
+       35,
+       175
+      ],
+      [
+       0,
+       265
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 6,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "r124",
+     "x": 805,
+     "y": 815,
+     "width": 310,
+     "height": 120,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Machkund",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "l125",
+     "x": 1310,
+     "y": 535,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -35,
+       85
+      ],
+      [
+       35,
+       175
+      ],
+      [
+       0,
+       265
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 6,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "r126",
+     "x": 1155,
+     "y": 815,
+     "width": 310,
+     "height": 120,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Sileru",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "l127",
+     "x": 1660,
+     "y": 535,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -35,
+       85
+      ],
+      [
+       35,
+       175
+      ],
+      [
+       0,
+       265
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 6,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "r128",
+     "x": 1505,
+     "y": 815,
+     "width": 310,
+     "height": 120,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Sabari",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i129",
+     "icon": "fluent-emoji-flat:water-wave",
+     "x": 120,
+     "y": 270,
+     "width": 150,
+     "height": 150,
+     "step": 0
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 SOUTH AND EAST",
+   "heading": "One note from the far north",
+   "say": [
+    "One more spring to remember lies far to the north, at Verinag.",
+    "The Jhelum rises from it, in Anantnag, Jammu and Kashmir."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "l130",
+     "x": 160.0,
+     "y": 720,
+     "points": [
+      [
+       0.0,
+       0
+      ],
+      [
+       216.0,
+       -280.0
+      ],
+      [
+       300.0,
+       -220.0
+      ],
+      [
+       432.0,
+       -400
+      ],
+      [
+       720.0,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "e131",
+     "x": 330,
+     "y": 790,
+     "width": 380,
+     "height": 150,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "Verinag spring",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r132",
+     "x": 1280,
+     "y": 800,
+     "width": 360,
+     "height": 130,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Jhelum",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a133",
+     "x": 720,
+     "y": 865,
+     "width": 545,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       545,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 1,
+     "start": {
+      "id": "e131"
+     },
+     "end": {
+      "id": "r132"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t134",
+     "x": 1224,
+     "y": 400,
+     "text": "Anantnag",
+     "fontSize": 56,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t135",
+     "x": 1146,
+     "y": 490,
+     "text": "Jammu and Kashmir",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "i136",
+     "icon": "fluent-emoji-flat:snow-capped-mountain",
+     "x": 760,
+     "y": 270,
+     "width": 160,
+     "height": 160,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t137",
+     "x": 812,
+     "y": 790,
+     "text": "rises from a spring",
+     "fontSize": 36,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "l138",
+     "x": 200,
+     "y": 960,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       60,
+       -20
+      ],
+      [
+       120,
+       0
+      ],
+      [
+       180,
+       -20
+      ],
+      [
+       240,
+       0
+      ],
+      [
+       300,
+       -20
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 0
+    }
+   ]
+  },
+  {
+   "kind": "map",
+   "chapter": "04 SOUTH AND EAST",
+   "heading": "Recap on the map",
+   "view": "india",
+   "say": [
+    "Let us recall the key sources on the map, starting with Amarkantak.",
+    "Trimbakeshwar gives us the Godavari, and Mahabaleshwar the Krishna.",
+    "Talakaveri gives the Kaveri, and Sihawa the Mahanadi."
+   ],
+   "pins": [
+    {
+     "place": "Amarkantak, Anuppur",
+     "label": "Amarkantak",
+     "sub": "Madhya Pradesh",
+     "detail": "Narmada and Son",
+     "at": 0
+    },
+    {
+     "place": "Trimbak, Nashik",
+     "label": "Trimbakeshwar",
+     "sub": "Maharashtra",
+     "detail": "Godavari",
+     "at": 1
+    },
+    {
+     "place": "Mahabaleshwar, Satara",
+     "label": "Mahabaleshwar",
+     "sub": "Maharashtra",
+     "detail": "Krishna and Koyna",
+     "at": 1
+    },
+    {
+     "place": "Talakaveri, Kodagu",
+     "label": "Talakaveri",
+     "sub": "Karnataka",
+     "detail": "Kaveri",
+     "at": 2
+    },
+    {
+     "place": "Sihawa, Dhamtari",
+     "label": "Sihawa",
+     "sub": "Chhattisgarh",
+     "detail": "Mahanadi",
+     "at": 2
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "THE SOURCES",
+   "subtitle": "Every river has a starting point",
+   "say": [
+    "Picture each river with its own hill, plateau or spring.",
+    "When you remember the place, the river will follow."
+   ]
+  }
+ ]
+}
