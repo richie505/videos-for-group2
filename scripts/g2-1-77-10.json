@@ -1,0 +1,1307 @@
+{
+ "id": "g2-1-77-10",
+ "topic": "Sufism - Doctrines, Khanqah, Sama; Silsilas - Chishti, Suhrawardi, Qadiri, Naqshbandi",
+ "title": "Dargahs, Urs and Royal Visitors",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Indian History",
+   "title": "SUFI DARGAHS",
+   "subtitle": "Dargahs, Urs and royal visitors",
+   "highlight": [],
+   "say": [
+    "A famous emperor often walked to the dargah of a Sufi saint.",
+    "Which saint was it, and where do the great dargahs stand?"
+   ]
+  },
+  {
+   "kind": "map",
+   "chapter": "01 ON THE MAP",
+   "heading": "Where the dargahs stand",
+   "view": "india",
+   "say": [
+    "Moinuddin Chishti has his dargah at Ajmer.",
+    "Delhi holds the dargahs of two saints on our list.",
+    "Baba Farid's dargah is at Ajodhan, also called Pakpattan.",
+    "Salim Chishti's dargah is at Fatehpur Sikri.",
+    "In the Deccan, Gulbarga has the dargah of Gesudaraz.",
+    "Burhanuddin Gharib's dargah is at Daulatabad, at Khuldabad."
+   ],
+   "pins": [
+    {
+     "place": "Ajmer, Ajmer",
+     "label": "Ajmer",
+     "sub": "RAJASTHAN",
+     "detail": "Moinuddin Chishti",
+     "at": 0
+    },
+    {
+     "place": "Delhi, New Delhi",
+     "label": "Delhi",
+     "sub": "DELHI",
+     "detail": "Bakhtiyar Kaki and Nizamuddin Auliya",
+     "at": 1
+    },
+    {
+     "place": "Pakpattan, Pakpattan",
+     "label": "Pakpattan",
+     "sub": "PUNJAB, PAKISTAN",
+     "detail": "Baba Farid; also called Ajodhan",
+     "at": 2
+    },
+    {
+     "place": "Fatehpur Sikri, Agra",
+     "label": "Fatehpur Sikri",
+     "sub": "UTTAR PRADESH",
+     "detail": "Salim Chishti",
+     "at": 3
+    },
+    {
+     "place": "Gulbarga, Kalaburagi",
+     "label": "Gulbarga",
+     "sub": "KARNATAKA",
+     "detail": "Gesudaraz, Mohammad Hussaini",
+     "at": 4
+    },
+    {
+     "place": "Khuldabad, Aurangabad",
+     "label": "Khuldabad",
+     "sub": "MAHARASHTRA",
+     "detail": "Burhanuddin Gharib; Daulatabad",
+     "at": 5
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 NORTHERN DARGAHS",
+   "heading": "Ajmer and the Urs",
+   "say": [
+    "Start with Moinuddin Chishti, whose dargah is at Ajmer.",
+    "Every year his Urs is observed there.",
+    "It falls from the first to the sixth of Rajab.",
+    "So its date moves with the Islamic month."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "i1",
+     "icon": "fluent-emoji-flat:mosque",
+     "x": 180,
+     "y": 330,
+     "width": 260,
+     "height": 260,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "mc",
+     "x": 100,
+     "y": 640,
+     "width": 620,
+     "height": 150,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Moinuddin Chishti",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t2",
+     "x": 212,
+     "y": 830,
+     "text": "Dargah at Ajmer",
+     "fontSize": 48,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "urs",
+     "x": 880,
+     "y": 300,
+     "width": 380,
+     "height": 150,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Annual Urs",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a3",
+     "x": 720,
+     "y": 640,
+     "width": 160,
+     "height": 220,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       160,
+       -220
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "mc"
+     },
+     "end": {
+      "id": "urs"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i4",
+     "icon": "fluent-emoji-flat:spiral-calendar",
+     "x": 1450,
+     "y": 270,
+     "width": 210,
+     "height": 210,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t5",
+     "x": 1140,
+     "y": 540,
+     "text": "Month of Rajab",
+     "fontSize": 52,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "b6",
+     "x": 880,
+     "y": 640,
+     "width": 130,
+     "height": 130,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "1",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b7",
+     "x": 1035,
+     "y": 640,
+     "width": 130,
+     "height": 130,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "2",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b8",
+     "x": 1190,
+     "y": 640,
+     "width": 130,
+     "height": 130,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "3",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b9",
+     "x": 1345,
+     "y": 640,
+     "width": 130,
+     "height": 130,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "4",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b10",
+     "x": 1500,
+     "y": 640,
+     "width": 130,
+     "height": 130,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "5",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b11",
+     "x": 1655,
+     "y": 640,
+     "width": 130,
+     "height": 130,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "6",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i12",
+     "icon": "fluent-emoji-flat:crescent-moon",
+     "x": 900,
+     "y": 830,
+     "width": 150,
+     "height": 150,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "t13",
+     "x": 1210,
+     "y": 860,
+     "text": "Date moves with the",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "t14",
+     "x": 1283,
+     "y": 925,
+     "text": "Islamic month",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 NORTHERN DARGAHS",
+   "heading": "Mehrauli and the Qutub Minar",
+   "say": [
+    "Next is Qutbuddin Bakhtiyar Kaki.",
+    "His dargah is at Mehrauli, in Delhi.",
+    "The Qutub Minar is linked to him.",
+    "Iltutmish dedicated the Qutub Minar to this saint."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "kk",
+     "x": 100,
+     "y": 330,
+     "width": 640,
+     "height": 150,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Qutbuddin Bakhtiyar Kaki",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "mh",
+     "x": 160,
+     "y": 720,
+     "width": 520,
+     "height": 150,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Mehrauli, Delhi",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a15",
+     "x": 420,
+     "y": 480,
+     "width": 0,
+     "height": 240,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       240
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "kk"
+     },
+     "end": {
+      "id": "mh"
+     }
+    },
+    {
+     "type": "line",
+     "id": "l16",
+     "x": 1240,
+     "y": 960,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       60,
+       -630
+      ],
+      [
+       140,
+       -630
+      ],
+      [
+       200,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "l17",
+     "x": 1283,
+     "y": 510,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       114,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "l18",
+     "x": 1266,
+     "y": 690,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       148,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "l19",
+     "x": 1252,
+     "y": 840,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       176,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "l20",
+     "x": 1310,
+     "y": 330,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       30,
+       -65
+      ],
+      [
+       60,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t21",
+     "x": 1515,
+     "y": 560,
+     "text": "Qutub Minar",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "i22",
+     "icon": "fluent-emoji-flat:crown",
+     "x": 930,
+     "y": 300,
+     "width": 200,
+     "height": 200,
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "il",
+     "x": 800,
+     "y": 580,
+     "width": 300,
+     "height": 130,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Iltutmish",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t23",
+     "x": 825,
+     "y": 750,
+     "text": "dedicated it",
+     "fontSize": 38,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "t24",
+     "x": 825,
+     "y": 800,
+     "text": "to the saint",
+     "fontSize": 38,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    },
+    {
+     "type": "arrow",
+     "id": "a25",
+     "x": 940,
+     "y": 580,
+     "width": 180,
+     "height": 130,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -180,
+       -130
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3,
+     "end": {
+      "id": "kk"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 NORTHERN DARGAHS",
+   "heading": "Nizamuddin and Baba Farid",
+   "say": [
+    "Nizamuddin Auliya is another great name.",
+    "He was born at Badaun.",
+    "His dargah, however, is in Delhi.",
+    "Then comes Baba Farid.",
+    "His dargah is at Ajodhan, known as Pakpattan."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "b26",
+     "x": 140,
+     "y": 290,
+     "width": 700,
+     "height": 150,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Nizamuddin Auliya",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i27",
+     "icon": "fluent-emoji-flat:baby",
+     "x": 150,
+     "y": 560,
+     "width": 170,
+     "height": 170,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "bd",
+     "x": 100,
+     "y": 780,
+     "width": 300,
+     "height": 130,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Badaun",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t28",
+     "x": 151,
+     "y": 940,
+     "text": "birthplace",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "dl",
+     "x": 660,
+     "y": 780,
+     "width": 300,
+     "height": 130,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Delhi",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a29",
+     "x": 400,
+     "y": 845,
+     "width": 260,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       260,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "bd"
+     },
+     "end": {
+      "id": "dl"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t30",
+     "x": 751,
+     "y": 940,
+     "text": "dargah",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "i31",
+     "icon": "fluent-emoji-flat:mosque",
+     "x": 720,
+     "y": 520,
+     "width": 200,
+     "height": 200,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "l32",
+     "x": 1030,
+     "y": 280,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       710
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "bf",
+     "x": 1140,
+     "y": 290,
+     "width": 640,
+     "height": 150,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Baba Farid",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "aj",
+     "x": 1140,
+     "y": 680,
+     "width": 640,
+     "height": 170,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Ajodhan (Pakpattan)",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a33",
+     "x": 1460,
+     "y": 440,
+     "width": 0,
+     "height": 240,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       240
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 4,
+     "start": {
+      "id": "bf"
+     },
+     "end": {
+      "id": "aj"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t34",
+     "x": 1394,
+     "y": 900,
+     "text": "dargah",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 4
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 THE DECCAN",
+   "heading": "Two saints of the Deccan",
+   "say": [
+    "Now come south to the Deccan, to Gesudaraz.",
+    "He is also known as Mohammad Hussaini.",
+    "His dargah is at Gulbarga.",
+    "Burhanuddin Gharib is the other Deccan saint here.",
+    "His dargah is linked with Daulatabad.",
+    "The place is also given as Khuldabad."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "gs",
+     "x": 100,
+     "y": 290,
+     "width": 760,
+     "height": 140,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Gesudaraz",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t35",
+     "x": 265,
+     "y": 470,
+     "text": "Mohammad Hussaini",
+     "fontSize": 46,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "i36",
+     "icon": "fluent-emoji-flat:mosque",
+     "x": 360,
+     "y": 560,
+     "width": 240,
+     "height": 240,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "b37",
+     "x": 180,
+     "y": 840,
+     "width": 600,
+     "height": 140,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Gulbarga",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "l38",
+     "x": 960,
+     "y": 280,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       710
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "bg",
+     "x": 1060,
+     "y": 290,
+     "width": 760,
+     "height": 140,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Burhanuddin Gharib",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "dt",
+     "x": 1140,
+     "y": 620,
+     "width": 600,
+     "height": 140,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Daulatabad",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a39",
+     "x": 1440,
+     "y": 430,
+     "width": 0,
+     "height": 190,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       190
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 4,
+     "start": {
+      "id": "bg"
+     },
+     "end": {
+      "id": "dt"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "kh",
+     "x": 1140,
+     "y": 840,
+     "width": 600,
+     "height": 140,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 5,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Khuldabad",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a40",
+     "x": 1440,
+     "y": 760,
+     "width": 0,
+     "height": 80,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       80
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 5,
+     "start": {
+      "id": "dt"
+     },
+     "end": {
+      "id": "kh"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 THE ROYAL VISITOR",
+   "heading": "Akbar and the saints",
+   "say": [
+    "Emperor Akbar had a special bond with the saints.",
+    "He often walked to a famous dargah.",
+    "It was the dargah of Moinuddin Chishti at Ajmer.",
+    "Akbar also revered Salim Chishti, whose dargah is at Fatehpur Sikri."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "i41",
+     "icon": "fluent-emoji-flat:person-with-crown",
+     "x": 130,
+     "y": 350,
+     "width": 240,
+     "height": 240,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "ak",
+     "x": 100,
+     "y": 660,
+     "width": 300,
+     "height": 140,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Akbar",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "l42",
+     "x": 470,
+     "y": 740,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       170,
+       -70
+      ],
+      [
+       350,
+       20
+      ],
+      [
+       530,
+       -50
+      ],
+      [
+       640,
+       -10
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "i43",
+     "icon": "fluent-emoji-flat:footprints",
+     "x": 520,
+     "y": 500,
+     "width": 130,
+     "height": 130,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "i44",
+     "icon": "fluent-emoji-flat:footprints",
+     "x": 830,
+     "y": 540,
+     "width": 130,
+     "height": 130,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t45",
+     "x": 615,
+     "y": 830,
+     "text": "often walked",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "i46",
+     "icon": "fluent-emoji-flat:mosque",
+     "x": 1360,
+     "y": 270,
+     "width": 220,
+     "height": 220,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "b47",
+     "x": 1180,
+     "y": 560,
+     "width": 600,
+     "height": 150,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Moinuddin Chishti",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t48",
+     "x": 1315,
+     "y": 730,
+     "text": "dargah at Ajmer",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "b49",
+     "x": 300,
+     "y": 900,
+     "width": 800,
+     "height": 110,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Akbar revered Salim Chishti",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i50",
+     "icon": "fluent-emoji-flat:red-heart",
+     "x": 1130,
+     "y": 885,
+     "width": 130,
+     "height": 130,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "t51",
+     "x": 1344,
+     "y": 930,
+     "text": "at Fatehpur Sikri",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "REMEMBER",
+   "subtitle": "Saint, place and royal devotion",
+   "say": [
+    "Match each saint with his place, from Pakpattan down to Gulbarga.",
+    "And remember Akbar, the emperor who often walked to Ajmer."
+   ]
+  }
+ ]
+}
