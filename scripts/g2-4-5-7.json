@@ -1,0 +1,3024 @@
+{
+ "id": "g2-4-5-7",
+ "topic": "Interior of the Earth – Crust, Mantle, Core; Discontinuities and Seismic Evidence",
+ "title": "Sedimentary Rocks, Fossils and Geological Time",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Geography",
+   "title": "ROCKS THAT KEEP TIME",
+   "subtitle": "Sedimentary rocks, fossils and Earth ages",
+   "highlight": [],
+   "say": [
+    "The Red Fort in Delhi is built of red sandstone.",
+    "That stone began as loose grains, long before any emperor."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 HOW THEY FORM",
+   "heading": "From old rock to new rock",
+   "say": [
+    "Sedimentary rocks form at the Earth's surface through the hydrological system.",
+    "It starts with the weathering of rocks that already exist.",
+    "The loose sediments are then transported and deposited.",
+    "Next, they are compacted under the layers above.",
+    "Finally, they are lithified, which means turned into solid rock."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "e1",
+     "icon": "fluent-emoji-flat:droplet",
+     "x": 180,
+     "y": 290,
+     "width": 170,
+     "height": 170,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e2",
+     "x": 485,
+     "y": 330,
+     "text": "Water at work on the Earth's surface",
+     "fontSize": 48,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "e3",
+     "x": 110,
+     "y": 560,
+     "width": 300,
+     "height": 200,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "label": {
+      "text": "Old rock",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e4",
+     "x": 540,
+     "y": 580,
+     "width": 270,
+     "height": 160,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Transport",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e5",
+     "x": 930,
+     "y": 580,
+     "width": 270,
+     "height": 160,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Deposit",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e6",
+     "x": 1320,
+     "y": 580,
+     "width": 270,
+     "height": 160,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Compact",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e7",
+     "x": 1220,
+     "y": 850,
+     "width": 470,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Lithified rock",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e8",
+     "x": 420,
+     "y": 660,
+     "width": 108,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       108,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "e3"
+     },
+     "end": {
+      "id": "e4"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e9",
+     "x": 820,
+     "y": 660,
+     "width": 98,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       98,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "e4"
+     },
+     "end": {
+      "id": "e5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e10",
+     "x": 1210,
+     "y": 660,
+     "width": 98,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       98,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "e5"
+     },
+     "end": {
+      "id": "e6"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e11",
+     "x": 1455,
+     "y": 752,
+     "width": 0,
+     "height": 86,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       86
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 4,
+     "start": {
+      "id": "e6"
+     },
+     "end": {
+      "id": "e7"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e12",
+     "x": 150,
+     "y": 810,
+     "text": "Weathering",
+     "fontSize": 40,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "e13",
+     "icon": "fluent-emoji-flat:rock",
+     "x": 175,
+     "y": 870,
+     "width": 140,
+     "height": 140,
+     "step": 1
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 HOW THEY FORM",
+   "heading": "Layers hold life and fuel",
+   "say": [
+    "The rock builds up in layers, called strata.",
+    "So these are also called stratified rocks.",
+    "They contain fossils, and hold most of the fossils we find.",
+    "They also hold most of our coal, petroleum and natural gas."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "e14",
+     "x": 140,
+     "y": 420,
+     "width": 860,
+     "height": 170,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Layer 3",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e15",
+     "x": 140,
+     "y": 600,
+     "width": 860,
+     "height": 170,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Layer 2",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e16",
+     "x": 140,
+     "y": 780,
+     "width": 860,
+     "height": 170,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Layer 1",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e17",
+     "x": 464,
+     "y": 300,
+     "text": "Strata",
+     "fontSize": 64,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e18",
+     "x": 376,
+     "y": 960,
+     "text": "Stratified rocks",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "e19",
+     "icon": "fluent-emoji-flat:spiral-shell",
+     "x": 1140,
+     "y": 330,
+     "width": 200,
+     "height": 200,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "e20",
+     "icon": "fluent-emoji-flat:bone",
+     "x": 1420,
+     "y": 330,
+     "width": 200,
+     "height": 200,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e21",
+     "x": 1222,
+     "y": 550,
+     "text": "Most fossils",
+     "fontSize": 48,
+     "strokeColor": "#8ce99a",
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "e22",
+     "x": 1080,
+     "y": 650,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       700,
+       0
+      ]
+     ],
+     "strokeColor": "#a5d8ff",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "e23",
+     "x": 1080,
+     "y": 720,
+     "width": 210,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Coal",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e24",
+     "x": 1325,
+     "y": 720,
+     "width": 230,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Petroleum",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e25",
+     "x": 1590,
+     "y": 720,
+     "width": 200,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Gas",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "e26",
+     "icon": "fluent-emoji-flat:oil-drum",
+     "x": 1360,
+     "y": 870,
+     "width": 140,
+     "height": 140,
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "stat",
+   "chapter": "01 HOW THEY FORM",
+   "value": "75",
+   "unit": "per cent",
+   "label": "of the Earth's surface",
+   "note": "Covered by sedimentary rocks",
+   "view": "india",
+   "highlight": [],
+   "say": [
+    "Sedimentary rocks cover about seventy five per cent of the Earth's surface."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 HOW THEY FORM",
+   "heading": "Spot the difference",
+   "say": [
+    "Compare them with igneous rocks.",
+    "Sedimentary rocks have layers and can carry fossils.",
+    "Igneous rocks have no layers.",
+    "They also have no fossils."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "e27",
+     "x": 331,
+     "y": 280,
+     "text": "Sedimentary",
+     "fontSize": 56,
+     "strokeColor": "#8ce99a",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e28",
+     "x": 1312,
+     "y": 280,
+     "text": "Igneous",
+     "fontSize": 56,
+     "strokeColor": "#ff8787",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "e29",
+     "x": 180,
+     "y": 390,
+     "width": 640,
+     "height": 420,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "e30",
+     "x": 1140,
+     "y": 390,
+     "width": 560,
+     "height": 420,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "e31",
+     "x": 960,
+     "y": 270,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       730
+      ]
+     ],
+     "strokeColor": "#a5d8ff",
+     "strokeWidth": 2,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "e32",
+     "x": 200,
+     "y": 490,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       180,
+       -20
+      ],
+      [
+       380,
+       18
+      ],
+      [
+       600,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "e33",
+     "x": 200,
+     "y": 600,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       180,
+       -20
+      ],
+      [
+       380,
+       18
+      ],
+      [
+       600,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "e34",
+     "x": 200,
+     "y": 710,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       180,
+       -20
+      ],
+      [
+       380,
+       18
+      ],
+      [
+       600,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "e35",
+     "icon": "fluent-emoji-flat:spiral-shell",
+     "x": 250,
+     "y": 840,
+     "width": 150,
+     "height": 150,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e36",
+     "x": 402,
+     "y": 890,
+     "text": "Layers and fossils",
+     "fontSize": 40,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e37",
+     "x": 1301,
+     "y": 860,
+     "text": "No layers",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e38",
+     "x": 1288,
+     "y": 950,
+     "text": "No fossils",
+     "fontSize": 48,
+     "strokeColor": "#ff8787",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 FAMILIAR ROCKS",
+   "heading": "Sandstone: born under water",
+   "say": [
+    "Sandstone is a sedimentary rock that forms under water.",
+    "Sand settles on the bed and slowly hardens.",
+    "The Red Fort is built of red sandstone.",
+    "The Agra Fort is built of the same red stone."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "e39",
+     "x": 120,
+     "y": 330,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       100,
+       -30
+      ],
+      [
+       200,
+       0
+      ],
+      [
+       300,
+       -30
+      ],
+      [
+       400,
+       0
+      ],
+      [
+       500,
+       -30
+      ],
+      [
+       600,
+       0
+      ],
+      [
+       700,
+       -30
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "e40",
+     "x": 120,
+     "y": 390,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       100,
+       -30
+      ],
+      [
+       200,
+       0
+      ],
+      [
+       300,
+       -30
+      ],
+      [
+       400,
+       0
+      ],
+      [
+       500,
+       -30
+      ],
+      [
+       600,
+       0
+      ],
+      [
+       700,
+       -30
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e41",
+     "x": 337,
+     "y": 440,
+     "text": "Under water",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "e42",
+     "x": 120,
+     "y": 620,
+     "width": 700,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Settling sand",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e43",
+     "x": 120,
+     "y": 790,
+     "width": 700,
+     "height": 170,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Sandstone",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e44",
+     "x": 980,
+     "y": 540,
+     "width": 350,
+     "height": 300,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e45",
+     "x": 980,
+     "y": 490,
+     "width": 40,
+     "height": 50,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e46",
+     "x": 1058,
+     "y": 490,
+     "width": 40,
+     "height": 50,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e47",
+     "x": 1136,
+     "y": 490,
+     "width": 40,
+     "height": 50,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e48",
+     "x": 1214,
+     "y": 490,
+     "width": 40,
+     "height": 50,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e49",
+     "x": 1292,
+     "y": 490,
+     "width": 40,
+     "height": 50,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "line",
+     "id": "e50",
+     "x": 1105,
+     "y": 840,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -100
+      ],
+      [
+       50,
+       -140
+      ],
+      [
+       100,
+       -100
+      ],
+      [
+       100,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e51",
+     "x": 1058,
+     "y": 890,
+     "text": "Red Fort",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "e52",
+     "x": 1430,
+     "y": 540,
+     "width": 350,
+     "height": 300,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e53",
+     "x": 1430,
+     "y": 490,
+     "width": 40,
+     "height": 50,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e54",
+     "x": 1508,
+     "y": 490,
+     "width": 40,
+     "height": 50,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e55",
+     "x": 1586,
+     "y": 490,
+     "width": 40,
+     "height": 50,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e56",
+     "x": 1664,
+     "y": 490,
+     "width": 40,
+     "height": 50,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e57",
+     "x": 1742,
+     "y": 490,
+     "width": 40,
+     "height": 50,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "line",
+     "id": "e58",
+     "x": 1555,
+     "y": 840,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -100
+      ],
+      [
+       50,
+       -140
+      ],
+      [
+       100,
+       -100
+      ],
+      [
+       100,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 4,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "e59",
+     "x": 1496,
+     "y": 890,
+     "text": "Agra Fort",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 FAMILIAR ROCKS",
+   "heading": "Himalaya and limestone",
+   "say": [
+    "The Himalayan rocks are mainly sedimentary.",
+    "They are folded sediments of the old Tethys sea.",
+    "Limestone is another familiar sedimentary rock.",
+    "It occurs in white as well as black."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "e60",
+     "x": 100,
+     "y": 760,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       190,
+       -330
+      ],
+      [
+       300,
+       -200
+      ],
+      [
+       470,
+       -440
+      ],
+      [
+       640,
+       -190
+      ],
+      [
+       760,
+       -300
+      ],
+      [
+       940,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e61",
+     "x": 316,
+     "y": 790,
+     "text": "Himalaya: sedimentary",
+     "fontSize": 44,
+     "strokeColor": "#8ce99a",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "e62",
+     "x": 230,
+     "y": 640,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       90,
+       -50
+      ],
+      [
+       190,
+       20
+      ],
+      [
+       300,
+       -70
+      ],
+      [
+       420,
+       30
+      ],
+      [
+       540,
+       -40
+      ],
+      [
+       660,
+       20
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "e63",
+     "x": 230,
+     "y": 700,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       90,
+       -50
+      ],
+      [
+       190,
+       20
+      ],
+      [
+       300,
+       -70
+      ],
+      [
+       420,
+       30
+      ],
+      [
+       540,
+       -40
+      ],
+      [
+       660,
+       20
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e64",
+     "x": 292,
+     "y": 900,
+     "text": "Folded Tethys sediments",
+     "fontSize": 44,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "e65",
+     "x": 1100,
+     "y": 270,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       720
+      ]
+     ],
+     "strokeColor": "#a5d8ff",
+     "strokeWidth": 2,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e66",
+     "x": 1342,
+     "y": 330,
+     "text": "Limestone",
+     "fontSize": 60,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "e67",
+     "x": 1190,
+     "y": 480,
+     "width": 270,
+     "height": 270,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#e7f5ff",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e68",
+     "x": 1530,
+     "y": 480,
+     "width": 270,
+     "height": 270,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#101418",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "e69",
+     "x": 1259,
+     "y": 790,
+     "text": "White",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "e70",
+     "x": 1599,
+     "y": 790,
+     "text": "Black",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 TYPES AND PORES",
+   "heading": "Two ways to make them",
+   "say": [
+    "Sedimentary rocks can form mechanically or chemically.",
+    "Mechanical, or clastic, rocks are made of broken pieces.",
+    "Examples are sandstone, conglomerate, shale and loess.",
+    "Chemically formed rocks include rock salt, gypsum and halite.",
+    "Chert and limestone also belong to the chemical group."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "e71",
+     "x": 660,
+     "y": 270,
+     "width": 600,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Sedimentary rocks",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e72",
+     "x": 220,
+     "y": 500,
+     "width": 560,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Mechanical",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e73",
+     "x": 1140,
+     "y": 500,
+     "width": 560,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Chemical",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e74",
+     "x": 720,
+     "y": 408,
+     "width": 200,
+     "height": 84,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -200,
+       84
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 0,
+     "start": {
+      "id": "e71"
+     },
+     "end": {
+      "id": "e72"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e75",
+     "x": 1200,
+     "y": 408,
+     "width": 200,
+     "height": 84,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       200,
+       84
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 0,
+     "start": {
+      "id": "e71"
+     },
+     "end": {
+      "id": "e73"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e76",
+     "x": 258,
+     "y": 660,
+     "text": "Clastic: broken pieces",
+     "fontSize": 40,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "e77",
+     "x": 120,
+     "y": 740,
+     "width": 360,
+     "height": 100,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Sandstone",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e78",
+     "x": 520,
+     "y": 740,
+     "width": 360,
+     "height": 100,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Conglomerate",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e79",
+     "x": 120,
+     "y": 870,
+     "width": 360,
+     "height": 100,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Shale",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e80",
+     "x": 520,
+     "y": 870,
+     "width": 360,
+     "height": 100,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Loess",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e81",
+     "x": 1010,
+     "y": 740,
+     "width": 250,
+     "height": 100,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Rock salt",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e82",
+     "x": 1285,
+     "y": 740,
+     "width": 250,
+     "height": 100,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Gypsum",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e83",
+     "x": 1560,
+     "y": 740,
+     "width": 250,
+     "height": 100,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Halite",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e84",
+     "x": 1150,
+     "y": 870,
+     "width": 250,
+     "height": 100,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Chert",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e85",
+     "x": 1450,
+     "y": 870,
+     "width": 250,
+     "height": 100,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Limestone",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "e86",
+     "icon": "fluent-emoji-flat:salt",
+     "x": 1680,
+     "y": 290,
+     "width": 140,
+     "height": 140,
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 TYPES AND PORES",
+   "heading": "Porous and permeable",
+   "say": [
+    "A porous rock has pores, and a permeable one lets water pass.",
+    "Chalk and sandstone are both porous and permeable.",
+    "Chalk is very permeable, so it forms aquifers.",
+    "Clay is porous but impermeable.",
+    "Its pores are very fine and poorly connected.",
+    "Granite is neither porous nor permeable."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "e87",
+     "x": 454,
+     "y": 270,
+     "text": "Pores hold water. Permeable rock lets it flow.",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "e88",
+     "x": 110,
+     "y": 400,
+     "width": 500,
+     "height": 380,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "e89",
+     "x": 158,
+     "y": 810,
+     "text": "Chalk, sandstone",
+     "fontSize": 46,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "e90",
+     "x": 710,
+     "y": 400,
+     "width": 500,
+     "height": 380,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "e91",
+     "x": 909,
+     "y": 810,
+     "text": "Clay",
+     "fontSize": 46,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "e92",
+     "x": 1310,
+     "y": 400,
+     "width": 500,
+     "height": 380,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 5,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "e93",
+     "x": 1471,
+     "y": 810,
+     "text": "Granite",
+     "fontSize": 46,
+     "strokeColor": "#ffd43b",
+     "step": 5
+    },
+    {
+     "type": "ellipse",
+     "id": "e94",
+     "x": 150,
+     "y": 450,
+     "width": 80,
+     "height": 80,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "e95",
+     "x": 150,
+     "y": 660,
+     "width": 80,
+     "height": 80,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "e96",
+     "x": 380,
+     "y": 450,
+     "width": 80,
+     "height": 80,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "e97",
+     "x": 380,
+     "y": 660,
+     "width": 80,
+     "height": 80,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "e98",
+     "x": 210,
+     "y": 470,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       290,
+       100
+      ],
+      [
+       80,
+       220
+      ],
+      [
+       310,
+       260
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e99",
+     "x": 228,
+     "y": 890,
+     "text": "Water passes",
+     "fontSize": 40,
+     "strokeColor": "#8ce99a",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e100",
+     "x": 173,
+     "y": 955,
+     "text": "Aquifers in chalk",
+     "fontSize": 40,
+     "strokeColor": "#74c0fc",
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "e101",
+     "x": 790,
+     "y": 450,
+     "width": 26,
+     "height": 26,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3
+    },
+    {
+     "type": "ellipse",
+     "id": "e102",
+     "x": 790,
+     "y": 570,
+     "width": 26,
+     "height": 26,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3
+    },
+    {
+     "type": "ellipse",
+     "id": "e103",
+     "x": 790,
+     "y": 690,
+     "width": 26,
+     "height": 26,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3
+    },
+    {
+     "type": "ellipse",
+     "id": "e104",
+     "x": 940,
+     "y": 450,
+     "width": 26,
+     "height": 26,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3
+    },
+    {
+     "type": "ellipse",
+     "id": "e105",
+     "x": 940,
+     "y": 570,
+     "width": 26,
+     "height": 26,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3
+    },
+    {
+     "type": "ellipse",
+     "id": "e106",
+     "x": 940,
+     "y": 690,
+     "width": 26,
+     "height": 26,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3
+    },
+    {
+     "type": "ellipse",
+     "id": "e107",
+     "x": 1090,
+     "y": 450,
+     "width": 26,
+     "height": 26,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3
+    },
+    {
+     "type": "ellipse",
+     "id": "e108",
+     "x": 1090,
+     "y": 570,
+     "width": 26,
+     "height": 26,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3
+    },
+    {
+     "type": "ellipse",
+     "id": "e109",
+     "x": 1090,
+     "y": 690,
+     "width": 26,
+     "height": 26,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "e110",
+     "x": 751,
+     "y": 890,
+     "text": "Porous, impermeable",
+     "fontSize": 40,
+     "strokeColor": "#ffa94d",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "e111",
+     "x": 751,
+     "y": 955,
+     "text": "Tiny, poorly linked",
+     "fontSize": 40,
+     "strokeColor": "#ffa94d",
+     "step": 4
+    },
+    {
+     "type": "line",
+     "id": "e112",
+     "x": 1360,
+     "y": 460,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       70,
+       -20
+      ],
+      [
+       90,
+       50
+      ],
+      [
+       20,
+       80
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 5
+    },
+    {
+     "type": "line",
+     "id": "e113",
+     "x": 1520,
+     "y": 540,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       70,
+       -20
+      ],
+      [
+       90,
+       50
+      ],
+      [
+       20,
+       80
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 5
+    },
+    {
+     "type": "line",
+     "id": "e114",
+     "x": 1660,
+     "y": 450,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       70,
+       -20
+      ],
+      [
+       90,
+       50
+      ],
+      [
+       20,
+       80
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 5
+    },
+    {
+     "type": "line",
+     "id": "e115",
+     "x": 1520,
+     "y": 660,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       70,
+       -20
+      ],
+      [
+       90,
+       50
+      ],
+      [
+       20,
+       80
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 5
+    },
+    {
+     "type": "text",
+     "id": "e116",
+     "x": 1427,
+     "y": 890,
+     "text": "Neither one",
+     "fontSize": 44,
+     "strokeColor": "#ff8787",
+     "step": 5
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 FOSSILS AND TIME",
+   "heading": "What is a fossil?",
+   "say": [
+    "Fossils are preserved remains, impressions or traces of ancient organisms.",
+    "Palaeontology is the study of ancient life.",
+    "It works through the fossils of plants and animals."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "e117",
+     "x": 502,
+     "y": 280,
+     "text": "Fossil: a record of ancient life",
+     "fontSize": 52,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "e118",
+     "x": 150,
+     "y": 400,
+     "width": 480,
+     "height": 310,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "image",
+     "id": "e119",
+     "icon": "fluent-emoji-flat:bone",
+     "x": 290,
+     "y": 420,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e120",
+     "x": 309,
+     "y": 640,
+     "text": "Remains",
+     "fontSize": 42,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "e121",
+     "x": 720,
+     "y": 400,
+     "width": 480,
+     "height": 310,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "image",
+     "id": "e122",
+     "icon": "fluent-emoji-flat:fallen-leaf",
+     "x": 860,
+     "y": 420,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e123",
+     "x": 833,
+     "y": 640,
+     "text": "Impressions",
+     "fontSize": 42,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "e124",
+     "x": 1290,
+     "y": 400,
+     "width": 480,
+     "height": 310,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "image",
+     "id": "e125",
+     "icon": "fluent-emoji-flat:spiral-shell",
+     "x": 1430,
+     "y": 420,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e126",
+     "x": 1461,
+     "y": 640,
+     "text": "Traces",
+     "fontSize": 42,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "e127",
+     "x": 660,
+     "y": 780,
+     "width": 600,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Palaeontology",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e128",
+     "x": 203,
+     "y": 940,
+     "text": "Plant fossils",
+     "fontSize": 44,
+     "strokeColor": "#8ce99a",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e129",
+     "x": 1391,
+     "y": 940,
+     "text": "Animal fossils",
+     "fontSize": 44,
+     "strokeColor": "#8ce99a",
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "e130",
+     "x": 620,
+     "y": 950,
+     "width": 160,
+     "height": 42,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       160,
+       -42
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 2,
+     "end": {
+      "id": "e127"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e131",
+     "x": 1310,
+     "y": 950,
+     "width": 160,
+     "height": 42,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -160,
+       -42
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 2,
+     "end": {
+      "id": "e127"
+     }
+    },
+    {
+     "type": "image",
+     "id": "e132",
+     "icon": "fluent-emoji-flat:microscope",
+     "x": 885,
+     "y": 910,
+     "width": 110,
+     "height": 110,
+     "step": 1
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 FOSSILS AND TIME",
+   "heading": "Measuring deep time",
+   "say": [
+    "How old is the Earth?",
+    "Its age is found by uranium, or radiometric, dating.",
+    "Carbon dating works only for young organic remains.",
+    "The first geological time scale came from Giovanni Arduino.",
+    "He gave it in the year seventeen sixty."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "e133",
+     "x": 130,
+     "y": 290,
+     "width": 360,
+     "height": 360,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "Earth's age?",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e134",
+     "x": 690,
+     "y": 300,
+     "width": 1080,
+     "height": 170,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Uranium dating: age of the Earth",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e135",
+     "x": 690,
+     "y": 510,
+     "width": 1080,
+     "height": 170,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Carbon dating: young organic remains",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e136",
+     "x": 505,
+     "y": 430,
+     "width": 170,
+     "height": 30,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       170,
+       -30
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "e137",
+     "x": 130,
+     "y": 740,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1660,
+       0
+      ]
+     ],
+     "strokeColor": "#a5d8ff",
+     "strokeWidth": 2,
+     "step": 3
+    },
+    {
+     "type": "image",
+     "id": "e138",
+     "icon": "fluent-emoji-flat:hourglass-not-done",
+     "x": 200,
+     "y": 790,
+     "width": 180,
+     "height": 180,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "e139",
+     "x": 644,
+     "y": 800,
+     "text": "First geological time scale",
+     "fontSize": 48,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "e140",
+     "x": 754,
+     "y": 890,
+     "text": "Giovanni Arduino",
+     "fontSize": 56,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "e141",
+     "x": 1551,
+     "y": 860,
+     "text": "1760",
+     "fontSize": 72,
+     "strokeColor": "#ffa94d",
+     "step": 4
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 FOSSILS AND TIME",
+   "heading": "The road through time",
+   "say": [
+    "The oldest era is the Precambrian.",
+    "It runs from about four point six billion years ago to five hundred forty one million.",
+    "Then comes the Paleozoic, about five hundred fifty to two hundred fifty million years ago.",
+    "The Mesozoic runs from two hundred fifty to sixty six million years ago.",
+    "The Cenozoic runs from sixty six million years ago to today."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "e142",
+     "x": 90,
+     "y": 520,
+     "width": 590,
+     "height": 190,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Precambrian",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e143",
+     "x": 690,
+     "y": 520,
+     "width": 370,
+     "height": 190,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Paleozoic",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e144",
+     "x": 1070,
+     "y": 520,
+     "width": 370,
+     "height": 190,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Mesozoic",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e145",
+     "x": 1450,
+     "y": 520,
+     "width": 380,
+     "height": 190,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Cenozoic",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e146",
+     "x": 253,
+     "y": 420,
+     "text": "Oldest era",
+     "fontSize": 48,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e147",
+     "x": 216,
+     "y": 750,
+     "text": "4.6 billion to",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e148",
+     "x": 252,
+     "y": 820,
+     "text": "541 million",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e149",
+     "x": 754,
+     "y": 750,
+     "text": "550 to 250",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e150",
+     "x": 732,
+     "y": 820,
+     "text": "million years",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e151",
+     "x": 1146,
+     "y": 750,
+     "text": "250 to 66",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "e152",
+     "x": 1112,
+     "y": 820,
+     "text": "million years",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "e153",
+     "x": 1519,
+     "y": 750,
+     "text": "66 million",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "e154",
+     "x": 1530,
+     "y": 820,
+     "text": "to present",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "e155",
+     "x": 903,
+     "y": 900,
+     "text": "Phanerozoic eras: the last three",
+     "fontSize": 40,
+     "strokeColor": "#ffd43b",
+     "step": 4
+    },
+    {
+     "type": "line",
+     "id": "e156",
+     "x": 90,
+     "y": 330,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1740,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 2,
+     "step": 0
+    },
+    {
+     "type": "arrow",
+     "id": "e157",
+     "x": 100,
+     "y": 970,
+     "width": 1720,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1720,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 0
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 FOSSILS AND TIME",
+   "heading": "The age of dinosaurs",
+   "say": [
+    "Dinosaurs belong to the Mesozoic era.",
+    "Its three periods are the Triassic, the Jurassic and the Cretaceous.",
+    "The dinosaurs died out about sixty six million years ago."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "e158",
+     "x": 749,
+     "y": 280,
+     "text": "Mesozoic era",
+     "fontSize": 64,
+     "strokeColor": "#8ce99a",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "e159",
+     "icon": "fluent-emoji-flat:sauropod",
+     "x": 330,
+     "y": 390,
+     "width": 260,
+     "height": 260,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "e160",
+     "icon": "fluent-emoji-flat:t-rex",
+     "x": 1330,
+     "y": 390,
+     "width": 260,
+     "height": 260,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "e161",
+     "x": 140,
+     "y": 690,
+     "width": 520,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Triassic",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e162",
+     "x": 700,
+     "y": 690,
+     "width": 520,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Jurassic",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e163",
+     "x": 1260,
+     "y": 690,
+     "width": 520,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Cretaceous",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "e164",
+     "x": 1800,
+     "y": 650,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       220
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 6,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e165",
+     "x": 416,
+     "y": 900,
+     "text": "Dinosaurs died out about 66 million years ago",
+     "fontSize": 44,
+     "strokeColor": "#ff8787",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "READ THE LAYERS",
+   "subtitle": "Rock, fossil and time",
+   "say": [
+    "Grains settle, harden and keep a record of life.",
+    "When you see a layered rock, think of water, fossils and deep time.",
+    "Every layer is a page from the Earth's past."
+   ]
+  }
+ ]
+}

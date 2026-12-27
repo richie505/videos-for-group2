@@ -1,0 +1,1433 @@
+{
+ "id": "g2-4-1-9",
+ "topic": "Earth – Shape, Size, Geoid; Latitudes and Longitudes, the Graticule",
+ "title": "International Date Line",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Geography",
+   "title": "INTERNATIONAL DATE LINE",
+   "subtitle": "Where the date changes in the Pacific",
+   "highlight": [],
+   "say": [
+    "Cross one line in the Pacific Ocean, and your calendar date changes.",
+    "This is the International Date Line."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 THE LINE",
+   "heading": "An imaginary line",
+   "say": [
+    "The International Date Line is an imaginary line.",
+    "It runs from pole to pole, from the North Pole to the South Pole.",
+    "It lies roughly along the one hundred and eighty degree meridian.",
+    "It passes through the middle of the Pacific Ocean."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "globe",
+     "x": 610,
+     "y": 335,
+     "width": 700,
+     "height": 620,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "im",
+     "x": 161,
+     "y": 520,
+     "text": "Imaginary",
+     "fontSize": 56,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "im2",
+     "x": 238,
+     "y": 600,
+     "text": "line",
+     "fontSize": 56,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "np",
+     "x": 839,
+     "y": 265,
+     "text": "North Pole",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "sp",
+     "x": 839,
+     "y": 962,
+     "text": "South Pole",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "idl",
+     "x": 960,
+     "y": 335,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       620
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 6,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "deg",
+     "x": 1511,
+     "y": 540,
+     "text": "180°",
+     "fontSize": 72,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "deg2",
+     "x": 1447,
+     "y": 645,
+     "text": "roughly along",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "adeg",
+     "x": 1430,
+     "y": 580,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -455,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 2,
+     "width": 455,
+     "height": 0
+    },
+    {
+     "type": "text",
+     "id": "pac",
+     "x": 693,
+     "y": 610,
+     "text": "Pacific",
+     "fontSize": 48,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "oc",
+     "x": 719,
+     "y": 680,
+     "text": "Ocean",
+     "fontSize": 48,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    },
+    {
+     "type": "image",
+     "id": "wave",
+     "icon": "fluent-emoji-flat:water-wave",
+     "x": 1055,
+     "y": 700,
+     "width": 150,
+     "height": 150,
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 THE LINE",
+   "heading": "Twelve hours from Greenwich",
+   "say": [
+    "Greenwich marks the zero degree meridian.",
+    "The Date Line is the one hundred and eighty degree meridian.",
+    "So it is twelve hours from Greenwich in time.",
+    "In minutes, that is seven hundred and twenty."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "gw",
+     "x": 140,
+     "y": 390,
+     "width": 420,
+     "height": 420,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "g1",
+     "x": 231,
+     "y": 540,
+     "text": "Greenwich",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "g2",
+     "x": 317,
+     "y": 630,
+     "text": "0°",
+     "fontSize": 60,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "dl",
+     "x": 1360,
+     "y": 390,
+     "width": 420,
+     "height": 420,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "d1",
+     "x": 1451,
+     "y": 540,
+     "text": "Date Line",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "d2",
+     "x": 1504,
+     "y": 630,
+     "text": "180°",
+     "fontSize": 60,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "gap",
+     "x": 575,
+     "y": 600,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       770,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 4,
+     "step": 2,
+     "width": 770,
+     "height": 0,
+     "start": {
+      "id": "gw"
+     },
+     "end": {
+      "id": "dl"
+     }
+    },
+    {
+     "type": "text",
+     "id": "h12",
+     "x": 802,
+     "y": 470,
+     "text": "12 hours",
+     "fontSize": 72,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "clk",
+     "icon": "fluent-emoji-flat:alarm-clock",
+     "x": 870,
+     "y": 280,
+     "width": 180,
+     "height": 180,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "min",
+     "x": 720,
+     "y": 760,
+     "width": 480,
+     "height": 140,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "720 minutes",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "hg",
+     "icon": "fluent-emoji-flat:hourglass-not-done",
+     "x": 895,
+     "y": 625,
+     "width": 130,
+     "height": 130,
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 THE ZIGZAG",
+   "heading": "Near the Bering Strait",
+   "say": [
+    "Now look at the far north of the line.",
+    "The nearest strait here is the Bering Strait.",
+    "On one side is the Chukchi Peninsula of Russia.",
+    "On the other side is the Seward Peninsula of Alaska."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "top",
+     "x": 80,
+     "y": 300,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       620,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 2,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "top2",
+     "x": 1220,
+     "y": 300,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       620,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 2,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "idl",
+     "x": 960,
+     "y": 270,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       250
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 6,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "idl2",
+     "x": 960,
+     "y": 760,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       250
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 6,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "far",
+     "x": 291,
+     "y": 320,
+     "text": "Far north",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "dlt",
+     "x": 1221,
+     "y": 320,
+     "text": "Date Line",
+     "fontSize": 44,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "bs",
+     "x": 861,
+     "y": 570,
+     "text": "Bering",
+     "fontSize": 60,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "bs2",
+     "x": 861,
+     "y": 660,
+     "text": "Strait",
+     "fontSize": 60,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "ru",
+     "x": 80,
+     "y": 410,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       480,
+       20
+      ],
+      [
+       580,
+       110
+      ],
+      [
+       730,
+       200
+      ],
+      [
+       610,
+       290
+      ],
+      [
+       640,
+       410
+      ],
+      [
+       440,
+       530
+      ],
+      [
+       0,
+       550
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "r1",
+     "x": 146,
+     "y": 590,
+     "text": "Chukchi Peninsula",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "r2",
+     "x": 271,
+     "y": 700,
+     "text": "RUSSIA",
+     "fontSize": 60,
+     "strokeColor": "#8ce99a",
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "al",
+     "x": 1840,
+     "y": 410,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -460,
+       30
+      ],
+      [
+       -570,
+       130
+      ],
+      [
+       -730,
+       220
+      ],
+      [
+       -600,
+       300
+      ],
+      [
+       -620,
+       430
+      ],
+      [
+       -420,
+       540
+      ],
+      [
+       0,
+       550
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 4,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "a1",
+     "x": 1339,
+     "y": 590,
+     "text": "Seward Peninsula",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "a2",
+     "x": 1451,
+     "y": 700,
+     "text": "ALASKA",
+     "fontSize": 60,
+     "strokeColor": "#ff8787",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 THE ZIGZAG",
+   "heading": "Why the line zigzags",
+   "say": [
+    "The Date Line is not perfectly straight.",
+    "It zigzags wherever land is in the way.",
+    "In the north, it bends around Chukotka and the Aleutians.",
+    "Further south, it bends around Kiribati.",
+    "It also bends around Fiji, Tonga and Samoa."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "ns",
+     "x": 1372,
+     "y": 290,
+     "text": "Not straight",
+     "fontSize": 48,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "z1",
+     "x": 960,
+     "y": 300,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       40
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 6,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "isle",
+     "icon": "fluent-emoji-flat:desert-island",
+     "x": 260,
+     "y": 300,
+     "width": 170,
+     "height": 170,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "zz",
+     "x": 1300,
+     "y": 400,
+     "text": "Zigzags around land",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "z2",
+     "x": 960,
+     "y": 340,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       140,
+       60
+      ],
+      [
+       140,
+       100
+      ],
+      [
+       0,
+       140
+      ],
+      [
+       -140,
+       180
+      ],
+      [
+       -140,
+       220
+      ],
+      [
+       0,
+       260
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 6,
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "chu",
+     "x": 620,
+     "y": 330,
+     "width": 330,
+     "height": 100,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "label": {
+      "text": "Chukotka",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "ale",
+     "x": 970,
+     "y": 480,
+     "width": 330,
+     "height": 100,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "label": {
+      "text": "Aleutians",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "z3",
+     "x": 960,
+     "y": 600,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       160,
+       60
+      ],
+      [
+       160,
+       100
+      ],
+      [
+       0,
+       140
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 6,
+     "step": 3
+    },
+    {
+     "type": "ellipse",
+     "id": "kir",
+     "x": 660,
+     "y": 630,
+     "width": 330,
+     "height": 100,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "label": {
+      "text": "Kiribati",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "z4",
+     "x": 960,
+     "y": 740,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       160,
+       60
+      ],
+      [
+       160,
+       220
+      ],
+      [
+       0,
+       270
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 6,
+     "step": 4
+    },
+    {
+     "type": "ellipse",
+     "id": "fij",
+     "x": 250,
+     "y": 830,
+     "width": 270,
+     "height": 100,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "label": {
+      "text": "Fiji",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "ton",
+     "x": 560,
+     "y": 830,
+     "width": 270,
+     "height": 100,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "label": {
+      "text": "Tonga",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "sam",
+     "x": 870,
+     "y": 830,
+     "width": 230,
+     "height": 100,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "label": {
+      "text": "Samoa",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 CROSSING IT",
+   "heading": "Going east: Asia to America",
+   "say": [
+    "Crossing this line changes the date.",
+    "Suppose you travel eastward, from Asia to America.",
+    "As you cross, you subtract a day.",
+    "That means you gain a day."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "idl",
+     "x": 960,
+     "y": 270,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       250
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 6,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "idl2",
+     "x": 960,
+     "y": 760,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       250
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 6,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "cd",
+     "x": 1242,
+     "y": 290,
+     "text": "Date changes",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "asia",
+     "x": 120,
+     "y": 500,
+     "width": 400,
+     "height": 260,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "ASIA",
+      "fontSize": 72,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "amer",
+     "x": 1400,
+     "y": 500,
+     "width": 400,
+     "height": 260,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "AMERICA",
+      "fontSize": 64,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "east",
+     "x": 540,
+     "y": 630,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       840,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 6,
+     "step": 1,
+     "width": 840,
+     "height": 0,
+     "start": {
+      "id": "asia"
+     },
+     "end": {
+      "id": "amer"
+     }
+    },
+    {
+     "type": "image",
+     "id": "plane",
+     "icon": "fluent-emoji-flat:airplane",
+     "x": 650,
+     "y": 420,
+     "width": 160,
+     "height": 160,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "ew",
+     "x": 837,
+     "y": 550,
+     "text": "EASTWARD",
+     "fontSize": 56,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "sub",
+     "x": 580,
+     "y": 800,
+     "width": 340,
+     "height": 150,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Subtract a day",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "gain",
+     "x": 1000,
+     "y": 800,
+     "width": 340,
+     "height": 150,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Gain a day",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "cal",
+     "icon": "fluent-emoji-flat:calendar",
+     "x": 1500,
+     "y": 810,
+     "width": 160,
+     "height": 160,
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 CROSSING IT",
+   "heading": "Going west: America to Asia",
+   "say": [
+    "Now travel westward, from America to Asia.",
+    "This time, you add a day.",
+    "That means you lose a day."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "idl",
+     "x": 960,
+     "y": 270,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       250
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 6,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "idl2",
+     "x": 960,
+     "y": 760,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       250
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 6,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "asia",
+     "x": 120,
+     "y": 500,
+     "width": 400,
+     "height": 260,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "ASIA",
+      "fontSize": 72,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "amer",
+     "x": 1400,
+     "y": 500,
+     "width": 400,
+     "height": 260,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "AMERICA",
+      "fontSize": 64,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "west",
+     "x": 1380,
+     "y": 630,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -840,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 6,
+     "step": 0,
+     "width": 840,
+     "height": 0,
+     "start": {
+      "id": "amer"
+     },
+     "end": {
+      "id": "asia"
+     }
+    },
+    {
+     "type": "image",
+     "id": "plane",
+     "icon": "fluent-emoji-flat:airplane",
+     "x": 1110,
+     "y": 420,
+     "width": 160,
+     "height": 160,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "ww",
+     "x": 837,
+     "y": 550,
+     "text": "WESTWARD",
+     "fontSize": 56,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "add",
+     "x": 580,
+     "y": 800,
+     "width": 340,
+     "height": 150,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Add a day",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "lose",
+     "x": 1000,
+     "y": 800,
+     "width": 340,
+     "height": 150,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Lose a day",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "cal",
+     "icon": "fluent-emoji-flat:calendar",
+     "x": 260,
+     "y": 810,
+     "width": 160,
+     "height": 160,
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 CROSSING IT",
+   "heading": "The two rules side by side",
+   "say": [
+    "Keep the two rules side by side.",
+    "Eastward, from Asia to America, subtract a day and gain it.",
+    "Westward, from America to Asia, add a day and lose it."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "mid",
+     "x": 960,
+     "y": 280,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       720
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 6,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "globe",
+     "icon": "fluent-emoji-flat:globe-showing-asia-australia",
+     "x": 180,
+     "y": 280,
+     "width": 170,
+     "height": 170,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "globe2",
+     "icon": "fluent-emoji-flat:globe-showing-americas",
+     "x": 1570,
+     "y": 280,
+     "width": 170,
+     "height": 170,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e",
+     "x": 342,
+     "y": 470,
+     "text": "EASTWARD",
+     "fontSize": 72,
+     "strokeColor": "#8ce99a",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e2",
+     "x": 236,
+     "y": 590,
+     "text": "from Asia to America",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "eb",
+     "x": 180,
+     "y": 710,
+     "width": 640,
+     "height": 220,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Subtract a day",
+      "fontSize": 60,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "eg",
+     "x": 315,
+     "y": 945,
+     "text": "You gain a day",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "w",
+     "x": 1262,
+     "y": 470,
+     "text": "WESTWARD",
+     "fontSize": 72,
+     "strokeColor": "#ff8787",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "w2",
+     "x": 1156,
+     "y": 590,
+     "text": "from America to Asia",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "wb",
+     "x": 1100,
+     "y": 710,
+     "width": 640,
+     "height": 220,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Add a day",
+      "fontSize": 60,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "wl",
+     "x": 1235,
+     "y": 945,
+     "text": "You lose a day",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "DATE LINE",
+   "subtitle": "East subtracts, west adds",
+   "say": [
+    "One imaginary line near one hundred and eighty degrees changes the date.",
+    "Remember, eastward you gain a day, and westward you lose one."
+   ]
+  }
+ ]
+}
