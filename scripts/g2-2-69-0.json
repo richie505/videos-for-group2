@@ -1,0 +1,1396 @@
+{
+ "id": "g2-2-69-0",
+ "topic": "Cultural and Educational Rights – Articles 29-30; the Right to Property and the 44TH Amendment",
+ "title": "Right to Property Deleted – the 44th Amendment",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Indian Polity",
+   "title": "THE LOST RIGHT",
+   "subtitle": "Property and the 44th Amendment",
+   "highlight": [],
+   "say": [
+    "Today, we study a right that was removed from the list of Fundamental Rights.",
+    "It is the right to property."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 WHAT WAS DELETED",
+   "say": [
+    "Think of a family that owns a house and some farm land.",
+    "Once, their right to property was a Fundamental Right.",
+    "The forty fourth Constitutional Amendment Act of nineteen seventy eight deleted it from that list."
+   ],
+   "heading": "A right moved off the list",
+   "elements": [
+    {
+     "type": "image",
+     "id": "house",
+     "icon": "fluent-emoji-flat:house-with-garden",
+     "x": 130,
+     "y": 420,
+     "width": 260,
+     "height": 260,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "sheaf",
+     "icon": "fluent-emoji-flat:sheaf-of-rice",
+     "x": 420,
+     "y": 480,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "ground",
+     "x": 100,
+     "y": 700,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       560,
+       6
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "fam",
+     "x": 210,
+     "y": 740,
+     "text": "Home and land",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "list",
+     "x": 1050,
+     "y": 300,
+     "width": 720,
+     "height": 640,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "lh",
+     "x": 1190,
+     "y": 340,
+     "text": "Fundamental Rights",
+     "fontSize": 52,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "prop",
+     "x": 1150,
+     "y": 480,
+     "width": 520,
+     "height": 130,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Right to Property",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "l1",
+     "x": 1150,
+     "y": 700,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       520,
+       0
+      ]
+     ],
+     "strokeColor": "#a5d8ff",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "l2",
+     "x": 1150,
+     "y": 780,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       520,
+       0
+      ]
+     ],
+     "strokeColor": "#a5d8ff",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "l3",
+     "x": 1150,
+     "y": 860,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       520,
+       0
+      ]
+     ],
+     "strokeColor": "#a5d8ff",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "x1",
+     "icon": "fluent-emoji-flat:cross-mark",
+     "x": 1680,
+     "y": 490,
+     "width": 80,
+     "height": 80,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "del",
+     "x": 1345,
+     "y": 625,
+     "text": "Deleted",
+     "fontSize": 44,
+     "strokeColor": "#ff8787",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "act",
+     "x": 650,
+     "y": 830,
+     "width": 360,
+     "height": 170,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "44th Act, 1978",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 900,
+     "y": 825,
+     "width": 235,
+     "height": 240,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       235,
+       -240
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "act"
+     },
+     "end": {
+      "id": "prop"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 WHAT WAS DELETED",
+   "say": [
+    "Two Articles were omitted from Part Three of the Constitution.",
+    "Article nineteen, one, f, gave the right to acquire, hold and dispose of property.",
+    "Article thirty one dealt with compulsory acquisition of property."
+   ],
+   "heading": "Two Articles taken out of Part III",
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "part",
+     "x": 110,
+     "y": 280,
+     "width": 1700,
+     "height": 720,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "ph",
+     "x": 760,
+     "y": 310,
+     "text": "PART III",
+     "fontSize": 60,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "div",
+     "x": 960,
+     "y": 420,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       540
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "a19",
+     "x": 230,
+     "y": 420,
+     "width": 600,
+     "height": 140,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Art. 19(1)(f)",
+      "fontSize": 54,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t1",
+     "x": 290,
+     "y": 610,
+     "text": "Acquire",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "k",
+     "icon": "fluent-emoji-flat:house",
+     "x": 600,
+     "y": 590,
+     "width": 120,
+     "height": 120,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t2",
+     "x": 290,
+     "y": 730,
+     "text": "Hold",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "lk",
+     "icon": "fluent-emoji-flat:locked",
+     "x": 600,
+     "y": 720,
+     "width": 120,
+     "height": 120,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t3",
+     "x": 290,
+     "y": 850,
+     "text": "Dispose of",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "hs",
+     "icon": "fluent-emoji-flat:handshake",
+     "x": 620,
+     "y": 840,
+     "width": 120,
+     "height": 120,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "a31",
+     "x": 1090,
+     "y": 420,
+     "width": 600,
+     "height": 140,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Art. 31",
+      "fontSize": 54,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "bld",
+     "icon": "fluent-emoji-flat:building-construction",
+     "x": 1260,
+     "y": 610,
+     "width": 240,
+     "height": 240,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t4",
+     "x": 1140,
+     "y": 890,
+     "text": "Compulsory acquisition",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 WHERE IT WENT",
+   "say": [
+    "The amendment also added a new Article, numbered three hundred A.",
+    "This Article is placed in Part Twelve, in Chapter Four.",
+    "So property moved out of the Part that holds Fundamental Rights."
+   ],
+   "heading": "A new home: Article 300A",
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "new",
+     "x": 1180,
+     "y": 420,
+     "width": 520,
+     "height": 200,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Art. 300A",
+      "fontSize": 64,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "nl",
+     "x": 1340,
+     "y": 340,
+     "text": "NEW",
+     "fontSize": 52,
+     "strokeColor": "#8ce99a",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "roof",
+     "x": 1100,
+     "y": 800,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       340,
+       0
+      ],
+      [
+       680,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "p12",
+     "x": 1100,
+     "y": 700,
+     "width": 680,
+     "height": 260,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "p12t",
+     "x": 1310,
+     "y": 750,
+     "text": "PART XII",
+     "fontSize": 60,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "ch4",
+     "x": 1315,
+     "y": 860,
+     "text": "Chapter IV",
+     "fontSize": 52,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1440,
+     "y": 625,
+     "width": 0,
+     "height": 70,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       70
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "new"
+     },
+     "end": {
+      "id": "p12"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "p3",
+     "x": 140,
+     "y": 420,
+     "width": 560,
+     "height": 400,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "p3t",
+     "x": 315,
+     "y": 470,
+     "text": "PART III",
+     "fontSize": 56,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "p3s",
+     "x": 215,
+     "y": 570,
+     "text": "Fundamental Rights",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "sc",
+     "icon": "fluent-emoji-flat:scroll",
+     "x": 330,
+     "y": 650,
+     "width": 150,
+     "height": 150,
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "a3",
+     "x": 710,
+     "y": 520,
+     "width": 460,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       460,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "p3"
+     },
+     "end": {
+      "id": "new"
+     }
+    },
+    {
+     "type": "text",
+     "id": "mv",
+     "x": 800,
+     "y": 440,
+     "text": "Property moves",
+     "fontSize": 36,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 WHY IT CHANGED",
+   "say": [
+    "The change came under the Janata Party government of Morarji Desai.",
+    "That government was in office from nineteen seventy seven to seventy nine."
+   ],
+   "heading": "Who made the change?",
+   "elements": [
+    {
+     "type": "image",
+     "id": "bld2",
+     "icon": "fluent-emoji-flat:classical-building",
+     "x": 180,
+     "y": 330,
+     "width": 260,
+     "height": 260,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "gov",
+     "x": 620,
+     "y": 330,
+     "width": 1040,
+     "height": 240,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Janata Party government",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "md",
+     "x": 900,
+     "y": 610,
+     "text": "Morarji Desai",
+     "fontSize": 64,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "road",
+     "x": 160,
+     "y": 860,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1600,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 6,
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "y1",
+     "x": 430,
+     "y": 820,
+     "width": 80,
+     "height": 80,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "y2",
+     "x": 1400,
+     "y": 820,
+     "width": 80,
+     "height": 80,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "span",
+     "x": 470,
+     "y": 790,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -40
+      ],
+      [
+       970,
+       -40
+      ],
+      [
+       970,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t77",
+     "x": 410,
+     "y": 930,
+     "text": "1977",
+     "fontSize": 56,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t79",
+     "x": 1380,
+     "y": 930,
+     "text": "1979",
+     "fontSize": 56,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "in",
+     "x": 850,
+     "y": 900,
+     "text": "In office",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 WHY IT CHANGED",
+   "say": [
+    "Property rights were the most litigated of all Fundamental Rights.",
+    "These court cases kept blocking land reform.",
+    "They also blocked the acquisition of property for public use."
+   ],
+   "heading": "Why was it removed?",
+   "elements": [
+    {
+     "type": "image",
+     "id": "sca",
+     "icon": "fluent-emoji-flat:balance-scale",
+     "x": 180,
+     "y": 380,
+     "width": 260,
+     "height": 260,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "court",
+     "x": 110,
+     "y": 700,
+     "width": 420,
+     "height": 180,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Most litigated",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "files",
+     "icon": "fluent-emoji-flat:page-facing-up",
+     "x": 300,
+     "y": 900,
+     "width": 110,
+     "height": 110,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "wall",
+     "x": 760,
+     "y": 300,
+     "width": 200,
+     "height": 700,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "line",
+     "id": "b1",
+     "x": 760,
+     "y": 440,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       200,
+       0
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "b2",
+     "x": 760,
+     "y": 580,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       200,
+       0
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "b3",
+     "x": 760,
+     "y": 720,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       200,
+       0
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "b4",
+     "x": 760,
+     "y": 860,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       200,
+       0
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a4",
+     "x": 540,
+     "y": 790,
+     "width": 210,
+     "height": 270,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       210,
+       -270
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "court"
+     },
+     "end": {
+      "id": "wall"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "land",
+     "x": 1220,
+     "y": 320,
+     "width": 560,
+     "height": 220,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Land reform",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "trac",
+     "icon": "fluent-emoji-flat:tractor",
+     "x": 1020,
+     "y": 350,
+     "width": 150,
+     "height": 150,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "pub",
+     "x": 1220,
+     "y": 720,
+     "width": 560,
+     "height": 220,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Public use",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "sch",
+     "icon": "fluent-emoji-flat:school",
+     "x": 1020,
+     "y": 750,
+     "width": 150,
+     "height": 150,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "bl",
+     "x": 1220,
+     "y": 600,
+     "text": "Both were blocked",
+     "fontSize": 48,
+     "strokeColor": "#ff8787",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 WHY IT CHANGED",
+   "say": [
+    "Originally, there were seven Fundamental Rights.",
+    "After the deletion, there are six.",
+    "Property is the only Fundamental Right that has ever been deleted."
+   ],
+   "heading": "The result",
+   "elements": [
+    {
+     "type": "text",
+     "id": "o",
+     "x": 330,
+     "y": 290,
+     "text": "Originally",
+     "fontSize": 52,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "n",
+     "x": 1400,
+     "y": 290,
+     "text": "Now",
+     "fontSize": 52,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "s0",
+     "x": 150,
+     "y": 400,
+     "width": 230,
+     "height": 100,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "s1",
+     "x": 430,
+     "y": 400,
+     "width": 230,
+     "height": 100,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "s2",
+     "x": 150,
+     "y": 530,
+     "width": 230,
+     "height": 100,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "s3",
+     "x": 430,
+     "y": 530,
+     "width": 230,
+     "height": 100,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "s4",
+     "x": 150,
+     "y": 660,
+     "width": 230,
+     "height": 100,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "s5",
+     "x": 430,
+     "y": 660,
+     "width": 230,
+     "height": 100,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "s6",
+     "x": 150,
+     "y": 790,
+     "width": 510,
+     "height": 100,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Property",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "sev",
+     "x": 850,
+     "y": 460,
+     "text": "7",
+     "fontSize": 180,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "six",
+     "x": 1030,
+     "y": 460,
+     "text": "6",
+     "fontSize": 180,
+     "strokeColor": "#8ce99a",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "ar",
+     "x": 960,
+     "y": 570,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       50,
+       0
+      ],
+      [
+       30,
+       -18
+      ],
+      [
+       50,
+       0
+      ],
+      [
+       30,
+       18
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 6,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "n0",
+     "x": 1210,
+     "y": 400,
+     "width": 230,
+     "height": 100,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "n1",
+     "x": 1490,
+     "y": 400,
+     "width": 230,
+     "height": 100,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "n2",
+     "x": 1210,
+     "y": 530,
+     "width": 230,
+     "height": 100,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "n3",
+     "x": 1490,
+     "y": 530,
+     "width": 230,
+     "height": 100,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "n4",
+     "x": 1210,
+     "y": 660,
+     "width": 230,
+     "height": 100,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "n5",
+     "x": 1490,
+     "y": 660,
+     "width": 230,
+     "height": 100,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "only",
+     "x": 520,
+     "y": 915,
+     "width": 900,
+     "height": 100,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Property: the only FR deleted",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "SEVEN TO SIX",
+   "subtitle": "Art. 300A, the 44th Amendment",
+   "say": [
+    "Remember the journey of one right, from Part Three to Article three hundred A.",
+    "The forty fourth Amendment made that change, and six Fundamental Rights remain."
+   ]
+  }
+ ]
+}
