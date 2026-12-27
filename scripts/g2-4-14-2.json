@@ -1,0 +1,1637 @@
+{
+ "id": "g2-4-14-2",
+ "topic": "Oceans – Relief of the Ocean Floor, Continental Shelf, Ridges, Trenches",
+ "title": "Measuring Depth and Ocean Zones",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Geography",
+   "title": "MEASURING THE OCEANS",
+   "subtitle": "Ocean depth, SONAR and ocean zones",
+   "highlight": [],
+   "say": [
+    "A ship floats over deep, dark water, and nobody can see the bottom.",
+    "So how do we measure how deep the ocean is?"
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 MEASURING DEPTH",
+   "heading": "What is bathymetry?",
+   "say": [
+    "The study of this is called bathymetry.",
+    "Bathymetry means measuring ocean depth and mapping the sea floor.",
+    "It is narrower than oceanography."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "sea",
+     "x": 100,
+     "y": 400,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       150,
+       -20
+      ],
+      [
+       300,
+       0
+      ],
+      [
+       450,
+       -20
+      ],
+      [
+       600,
+       0
+      ],
+      [
+       750,
+       -20
+      ],
+      [
+       900,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "ship",
+     "icon": "fluent-emoji-flat:ship",
+     "x": 470,
+     "y": 260,
+     "width": 120,
+     "height": 120,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "floor",
+     "x": 100,
+     "y": 760,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       130,
+       40
+      ],
+      [
+       260,
+       -40
+      ],
+      [
+       380,
+       120
+      ],
+      [
+       500,
+       160
+      ],
+      [
+       620,
+       20
+      ],
+      [
+       760,
+       70
+      ],
+      [
+       900,
+       -30
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "bname",
+     "x": 370,
+     "y": 460,
+     "text": "Bathymetry",
+     "fontSize": 60,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "arrow",
+     "id": "d1",
+     "x": 250,
+     "y": 420,
+     "width": 0,
+     "height": 290,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       290
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "dl",
+     "x": 280,
+     "y": 580,
+     "text": "measure depth",
+     "fontSize": 36,
+     "strokeColor": "#8ce99a",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "ml",
+     "x": 330,
+     "y": 960,
+     "text": "map the sea floor",
+     "fontSize": 40,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "ocean",
+     "x": 1090,
+     "y": 300,
+     "width": 740,
+     "height": 680,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "on",
+     "x": 1300,
+     "y": 370,
+     "text": "Oceanography",
+     "fontSize": 48,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "bath",
+     "x": 1230,
+     "y": 540,
+     "width": 460,
+     "height": 300,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Bathymetry",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 MEASURING DEPTH",
+   "heading": "Units of measurement",
+   "say": [
+    "A fathom is a unit of depth.",
+    "One fathom equals six feet, which is about one point eight three metres.",
+    "A nautical mile is exactly one thousand eight hundred and fifty two metres.",
+    "This is its international definition."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "ft",
+     "x": 300,
+     "y": 270,
+     "text": "Fathom",
+     "fontSize": 64,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "surf",
+     "x": 100,
+     "y": 400,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       200,
+       -15
+      ],
+      [
+       400,
+       0
+      ],
+      [
+       600,
+       -15
+      ],
+      [
+       760,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "rope",
+     "x": 250,
+     "y": 400,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       485
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "anc",
+     "icon": "fluent-emoji-flat:anchor",
+     "x": 190,
+     "y": 890,
+     "width": 120,
+     "height": 120,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "tick0",
+     "x": 230,
+     "y": 400,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       40,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "tick1",
+     "x": 230,
+     "y": 475,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       40,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "tick2",
+     "x": 230,
+     "y": 550,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       40,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "tick3",
+     "x": 230,
+     "y": 625,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       40,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "tick4",
+     "x": 230,
+     "y": 700,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       40,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "tick5",
+     "x": 230,
+     "y": 775,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       40,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "tick6",
+     "x": 230,
+     "y": 850,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       40,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "six",
+     "x": 330,
+     "y": 620,
+     "text": "1 fathom = 6 feet",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "m",
+     "x": 330,
+     "y": 700,
+     "text": "about 1.83 m",
+     "fontSize": 40,
+     "strokeColor": "#8ce99a",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "div",
+     "x": 960,
+     "y": 270,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       730
+      ]
+     ],
+     "strokeColor": "#a5d8ff",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "nm",
+     "x": 1190,
+     "y": 270,
+     "text": "Nautical mile",
+     "fontSize": 64,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "sh",
+     "icon": "fluent-emoji-flat:passenger-ship",
+     "x": 1300,
+     "y": 400,
+     "width": 200,
+     "height": 200,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "road",
+     "x": 1050,
+     "y": 660,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       720,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 6,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "e1",
+     "x": 1050,
+     "y": 630,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       60
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "e2",
+     "x": 1770,
+     "y": 630,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       60
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "v",
+     "x": 1210,
+     "y": 710,
+     "text": "1,852 m exactly",
+     "fontSize": 52,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "intl",
+     "x": 1130,
+     "y": 850,
+     "width": 560,
+     "height": 110,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "International definition",
+      "fontSize": 30,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 MEASURING DEPTH",
+   "heading": "Isobath: a line of equal depth",
+   "say": [
+    "On a sea map, you may see curving lines.",
+    "An isobath is a line that joins points of equal depth.",
+    "So every point on one isobath lies at the same depth."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "r1",
+     "x": 140,
+     "y": 290,
+     "width": 1100,
+     "height": 700,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "r2",
+     "x": 300,
+     "y": 390,
+     "width": 780,
+     "height": 500,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "r3",
+     "x": 470,
+     "y": 500,
+     "width": 440,
+     "height": 280,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "deep",
+     "x": 630,
+     "y": 620,
+     "text": "deeper",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "iso",
+     "x": 1420,
+     "y": 360,
+     "text": "Isobath",
+     "fontSize": 64,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 1400,
+     "y": 400,
+     "width": -370,
+     "height": 115,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -370,
+       115
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "eq",
+     "x": 1340,
+     "y": 450,
+     "text": "joins equal depths",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "p1",
+     "x": 675,
+     "y": 376,
+     "width": 28,
+     "height": 28,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "p2",
+     "x": 286,
+     "y": 626,
+     "width": 28,
+     "height": 28,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "p3",
+     "x": 675,
+     "y": 876,
+     "width": 28,
+     "height": 28,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "same",
+     "x": 1330,
+     "y": 720,
+     "width": 450,
+     "height": 130,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Same depth",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 SONAR",
+   "heading": "Echo sounding",
+   "say": [
+    "Today, depth is found by echo sounding, also called SONAR.",
+    "SONAR stands for Sound Navigation and Ranging.",
+    "A ship sends ultrasonic pulses down into the water.",
+    "The waves hit the sea floor and reflect back as an echo.",
+    "Depth equals the speed of sound multiplied by half the echo time."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "sea",
+     "x": 100,
+     "y": 430,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       200,
+       -20
+      ],
+      [
+       400,
+       0
+      ],
+      [
+       600,
+       -20
+      ],
+      [
+       800,
+       0
+      ],
+      [
+       960,
+       -10
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "ship",
+     "icon": "fluent-emoji-flat:ship",
+     "x": 470,
+     "y": 270,
+     "width": 140,
+     "height": 140,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "floor",
+     "x": 100,
+     "y": 930,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       200,
+       -30
+      ],
+      [
+       420,
+       20
+      ],
+      [
+       640,
+       -20
+      ],
+      [
+       960,
+       10
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 5,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "sn",
+     "x": 1140,
+     "y": 290,
+     "text": "SONAR",
+     "fontSize": 72,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "full",
+     "x": 1140,
+     "y": 400,
+     "text": "Sound Navigation and Ranging",
+     "fontSize": 38,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "down",
+     "x": 440,
+     "y": 450,
+     "width": 0,
+     "height": 440,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       440
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "dn",
+     "x": 170,
+     "y": 640,
+     "text": "pulse down",
+     "fontSize": 40,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "up",
+     "x": 640,
+     "y": 890,
+     "width": 0,
+     "height": -440,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -440
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "upl",
+     "x": 670,
+     "y": 640,
+     "text": "echo back",
+     "fontSize": 40,
+     "strokeColor": "#8ce99a",
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "f",
+     "x": 1120,
+     "y": 580,
+     "width": 700,
+     "height": 160,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 4,
+     "label": {
+      "text": "Depth = speed × half time",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "ht",
+     "x": 1310,
+     "y": 790,
+     "text": "half the echo time",
+     "fontSize": 32,
+     "strokeColor": "#f1f3f5",
+     "step": 4
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 SONAR",
+   "heading": "Uses of SONAR",
+   "say": [
+    "SONAR has several uses.",
+    "Fishing boats use it to locate fish.",
+    "It is also used to detect submarines.",
+    "It measures depth and helps to map the sea bed."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "hub",
+     "x": 760,
+     "y": 520,
+     "width": 400,
+     "height": 220,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "SONAR",
+      "fontSize": 60,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "fish",
+     "x": 140,
+     "y": 290,
+     "width": 520,
+     "height": 160,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Find fish",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "fi",
+     "icon": "fluent-emoji-flat:fish",
+     "x": 320,
+     "y": 480,
+     "width": 150,
+     "height": 150,
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 810,
+     "y": 550,
+     "width": -150,
+     "height": -140,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -150,
+       -140
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "hub"
+     },
+     "end": {
+      "id": "fish"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "sub",
+     "x": 1260,
+     "y": 290,
+     "width": 520,
+     "height": 160,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Detect submarines",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1110,
+     "y": 550,
+     "width": 150,
+     "height": -140,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       150,
+       -140
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "hub"
+     },
+     "end": {
+      "id": "sub"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "dep",
+     "x": 140,
+     "y": 830,
+     "width": 520,
+     "height": 160,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "Measure depth",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "ru",
+     "icon": "fluent-emoji-flat:straight-ruler",
+     "x": 320,
+     "y": 650,
+     "width": 150,
+     "height": 150,
+     "step": 3
+    },
+    {
+     "type": "arrow",
+     "id": "a3",
+     "x": 810,
+     "y": 710,
+     "width": -150,
+     "height": 140,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -150,
+       140
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "hub"
+     },
+     "end": {
+      "id": "dep"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "mapb",
+     "x": 1260,
+     "y": 830,
+     "width": 520,
+     "height": 160,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "Map the sea bed",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "wm",
+     "icon": "fluent-emoji-flat:world-map",
+     "x": 1440,
+     "y": 650,
+     "width": 150,
+     "height": 150,
+     "step": 3
+    },
+    {
+     "type": "arrow",
+     "id": "a4",
+     "x": 1110,
+     "y": 710,
+     "width": 150,
+     "height": 140,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       150,
+       140
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "hub"
+     },
+     "end": {
+      "id": "mapb"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 OCEAN ZONES",
+   "heading": "Neritic and pelagic zones",
+   "say": [
+    "Now let us move out from the coast.",
+    "The water over the continental shelf is the neritic zone.",
+    "Beyond the shelf lies the open ocean, called the pelagic zone."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "sea",
+     "x": 100,
+     "y": 420,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       300,
+       -20
+      ],
+      [
+       600,
+       0
+      ],
+      [
+       900,
+       -20
+      ],
+      [
+       1200,
+       0
+      ],
+      [
+       1500,
+       -20
+      ],
+      [
+       1720,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "land",
+     "x": 100,
+     "y": 330,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       140,
+       20
+      ],
+      [
+       220,
+       90
+      ],
+      [
+       300,
+       180
+      ],
+      [
+       700,
+       240
+      ],
+      [
+       820,
+       270
+      ],
+      [
+       960,
+       520
+      ],
+      [
+       1100,
+       620
+      ],
+      [
+       1720,
+       640
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 6,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "coast",
+     "x": 110,
+     "y": 270,
+     "text": "Coast",
+     "fontSize": 40,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "edge",
+     "x": 920,
+     "y": 300,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       200
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "ner",
+     "x": 480,
+     "y": 300,
+     "text": "Neritic zone",
+     "fontSize": 52,
+     "strokeColor": "#8ce99a",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "shelf",
+     "x": 340,
+     "y": 660,
+     "text": "Continental shelf",
+     "fontSize": 44,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "sa",
+     "x": 520,
+     "y": 645,
+     "width": 0,
+     "height": -90,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -90
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "pel",
+     "x": 1220,
+     "y": 300,
+     "text": "Pelagic zone",
+     "fontSize": 52,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "open",
+     "x": 1240,
+     "y": 600,
+     "text": "open ocean",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "wh",
+     "icon": "fluent-emoji-flat:whale",
+     "x": 1500,
+     "y": 720,
+     "width": 180,
+     "height": 180,
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 SEA FLOOR CURVE",
+   "heading": "The hypsometric curve",
+   "say": [
+    "Finally, there is the hypsometric curve.",
+    "It shows the share of the Earth's surface at each height and depth.",
+    "In this way, it depicts the topography of the ocean bottom."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "yax",
+     "x": 300,
+     "y": 290,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       640
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "xax",
+     "x": 300,
+     "y": 930,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1000,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "curve",
+     "x": 300,
+     "y": 310,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       70,
+       150
+      ],
+      [
+       200,
+       220
+      ],
+      [
+       380,
+       250
+      ],
+      [
+       470,
+       370
+      ],
+      [
+       800,
+       420
+      ],
+      [
+       1000,
+       590
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 6,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "yl",
+     "x": 90,
+     "y": 280,
+     "text": "height",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "yd",
+     "x": 100,
+     "y": 880,
+     "text": "depth",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "sl",
+     "x": 300,
+     "y": 540,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1000,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "slt",
+     "x": 1120,
+     "y": 490,
+     "text": "sea level",
+     "fontSize": 36,
+     "strokeColor": "#74c0fc",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "xl",
+     "x": 570,
+     "y": 960,
+     "text": "share of Earth's surface",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "bot",
+     "x": 1380,
+     "y": 620,
+     "width": 440,
+     "height": 170,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Ocean floor shape",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "ba",
+     "x": 1370,
+     "y": 710,
+     "width": -170,
+     "height": 60,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -170,
+       60
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "SOUND DEPTHS",
+   "subtitle": "An echo reveals the hidden sea floor",
+   "say": [
+    "Bathymetry maps what our eyes cannot see.",
+    "Remember the units, the isobath and the echo formula.",
+    "Then place the neritic zone near the shore, and the pelagic zone beyond."
+   ]
+  }
+ ]
+}
