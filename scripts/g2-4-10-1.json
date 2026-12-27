@@ -1,0 +1,1441 @@
+{
+ "id": "g2-4-10-1",
+ "topic": "Volcanoes – Types, Materials, Landforms, Global Distribution",
+ "title": "Volcanoes in India",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Indian Geography",
+   "title": "VOLCANOES IN INDIA",
+   "subtitle": "Islands, mud vents and ancient lava",
+   "highlight": [],
+   "say": [
+    "Out in the Andaman Sea, an island still throws out fire.",
+    "Let us meet India's volcanoes, both living and long silent."
+   ]
+  },
+  {
+   "kind": "map",
+   "chapter": "01 VOLCANIC ISLANDS",
+   "heading": "Where are they?",
+   "view": "india",
+   "say": [
+    "India's two volcanic islands are Barren Island and Narcondam.",
+    "Barren Island is in the Andaman Sea, east of the Andaman Islands.",
+    "It is counted as part of the Bay of Bengal.",
+    "Narcondam lies about 150 kilometres north-east of Barren Island.",
+    "Baratang, in Middle Andaman, is known for its mud volcanoes."
+   ],
+   "pins": [
+    {
+     "place": "Barren Island, Andaman and Nicobar",
+     "label": "Barren Island",
+     "sub": "ANDAMAN AND NICOBAR",
+     "detail": "East of the Andaman Islands",
+     "at": 0
+    },
+    {
+     "place": "Narcondam Island, Andaman and Nicobar",
+     "label": "Narcondam",
+     "sub": "ANDAMAN AND NICOBAR",
+     "detail": "About 150 km north-east of Barren",
+     "at": 3
+    },
+    {
+     "place": "Baratang Island, Middle Andaman",
+     "label": "Baratang",
+     "sub": "ANDAMAN AND NICOBAR",
+     "detail": "Mud volcanoes, Middle Andaman",
+     "at": 4
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 VOLCANIC ISLANDS",
+   "heading": "Barren Island: the active one",
+   "say": [
+    "Barren Island is India's only active volcano.",
+    "After about 200 years of quiet, it became active again from 1991.",
+    "Later eruptions came in 2017, in 2022, and in September to October 2025.",
+    "It is the famous eruption site in Indian territory, and its eruptions are magmatic."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "sea",
+     "x": 100,
+     "y": 700,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       140,
+       -20
+      ],
+      [
+       280,
+       0
+      ],
+      [
+       420,
+       -20
+      ],
+      [
+       540,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "cone",
+     "x": 180,
+     "y": 690,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       180,
+       -270
+      ],
+      [
+       240,
+       -240
+      ],
+      [
+       300,
+       -270
+      ],
+      [
+       480,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 5,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "volc",
+     "icon": "fluent-emoji-flat:volcano",
+     "x": 330,
+     "y": 265,
+     "width": 170,
+     "height": 170,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "act",
+     "x": 800,
+     "y": 300,
+     "width": 900,
+     "height": 150,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "India's only active volcano",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "road",
+     "x": 140,
+     "y": 880,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1640,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 5,
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "y1",
+     "x": 200,
+     "y": 845,
+     "width": 70,
+     "height": 70,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "y1t",
+     "x": 175,
+     "y": 940,
+     "text": "1991",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "y1n",
+     "x": 140,
+     "y": 780,
+     "text": "Active again after about 200 years",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "y2",
+     "x": 660,
+     "y": 845,
+     "width": 70,
+     "height": 70,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "y2t",
+     "x": 635,
+     "y": 940,
+     "text": "2017",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "y3",
+     "x": 1100,
+     "y": 845,
+     "width": 70,
+     "height": 70,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "y3t",
+     "x": 1075,
+     "y": 940,
+     "text": "2022",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "y4",
+     "x": 1540,
+     "y": 845,
+     "width": 70,
+     "height": 70,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "y4t",
+     "x": 1430,
+     "y": 940,
+     "text": "Sep-Oct 2025",
+     "fontSize": 44,
+     "strokeColor": "#ff8787",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "fire",
+     "icon": "fluent-emoji-flat:fire",
+     "x": 800,
+     "y": 600,
+     "width": 140,
+     "height": 140,
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "mag",
+     "x": 980,
+     "y": 610,
+     "width": 720,
+     "height": 120,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Magmatic eruption",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 VOLCANIC ISLANDS",
+   "heading": "Narcondam: the quiet one",
+   "say": [
+    "Narcondam is the second volcanic island.",
+    "It is dormant, with no recorded eruption.",
+    "It is also known for a special bird, the Narcondam Hornbill.",
+    "So remember, Barren is active, while Narcondam is dormant."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "sea",
+     "x": 100,
+     "y": 720,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       150,
+       -20
+      ],
+      [
+       300,
+       0
+      ],
+      [
+       450,
+       -20
+      ],
+      [
+       600,
+       0
+      ],
+      [
+       760,
+       -20
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "isle",
+     "x": 200,
+     "y": 710,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       270,
+       -310
+      ],
+      [
+       340,
+       -270
+      ],
+      [
+       400,
+       -310
+      ],
+      [
+       600,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 5,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "nm",
+     "x": 370,
+     "y": 760,
+     "text": "Narcondam",
+     "fontSize": 52,
+     "strokeColor": "#8ce99a",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "zz",
+     "icon": "fluent-emoji-flat:zzz",
+     "x": 660,
+     "y": 290,
+     "width": 150,
+     "height": 150,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "dor",
+     "x": 960,
+     "y": 290,
+     "width": 760,
+     "height": 130,
+     "strokeColor": "#a5d8ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Dormant",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "rec",
+     "x": 1090,
+     "y": 450,
+     "text": "No recorded eruption",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "bird",
+     "icon": "fluent-emoji-flat:bird",
+     "x": 1000,
+     "y": 540,
+     "width": 200,
+     "height": 200,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "horn",
+     "x": 1240,
+     "y": 620,
+     "text": "Narcondam Hornbill",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "ba",
+     "x": 300,
+     "y": 860,
+     "width": 560,
+     "height": 120,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Barren: active",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "nd",
+     "x": 1060,
+     "y": 860,
+     "width": 560,
+     "height": 120,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Narcondam: dormant",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 MUD VOLCANOES",
+   "heading": "Baratang mud volcano",
+   "say": [
+    "Baratang has mud volcanoes and also limestone caves.",
+    "A mud volcano does not erupt lava.",
+    "Instead, it throws out mud, water and gases.",
+    "The gases include methane, carbon dioxide and nitrogen.",
+    "Tectonic pressure on the Andaman Arc subduction zone drives it.",
+    "Activity was seen at Baratang on 2 October 2025."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "ground",
+     "x": 100,
+     "y": 700,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       320,
+       0
+      ],
+      [
+       520,
+       -180
+      ],
+      [
+       600,
+       -160
+      ],
+      [
+       680,
+       -180
+      ],
+      [
+       880,
+       0
+      ],
+      [
+       1100,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 5,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "cav",
+     "x": 120,
+     "y": 730,
+     "text": "Limestone caves too",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "bt",
+     "x": 150,
+     "y": 300,
+     "text": "Baratang",
+     "fontSize": 60,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "nolava",
+     "x": 150,
+     "y": 430,
+     "width": 320,
+     "height": 100,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "No lava",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "x",
+     "icon": "fluent-emoji-flat:cross-mark",
+     "x": 250,
+     "y": 550,
+     "width": 120,
+     "height": 120,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "vent",
+     "x": 680,
+     "y": 545,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -10,
+       235
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "vent2",
+     "x": 720,
+     "y": 545,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       10,
+       235
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "drop",
+     "icon": "fluent-emoji-flat:droplet",
+     "x": 640,
+     "y": 330,
+     "width": 130,
+     "height": 130,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "mw",
+     "x": 810,
+     "y": 400,
+     "text": "Mud and water",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "g1",
+     "x": 1280,
+     "y": 270,
+     "width": 460,
+     "height": 130,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "label": {
+      "text": "Methane",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "g2",
+     "x": 1280,
+     "y": 430,
+     "width": 460,
+     "height": 130,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "label": {
+      "text": "Carbon dioxide",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "g3",
+     "x": 1280,
+     "y": 590,
+     "width": 460,
+     "height": 130,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "label": {
+      "text": "Nitrogen",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "sub",
+     "x": 320,
+     "y": 800,
+     "width": 820,
+     "height": 110,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Andaman Arc subduction zone",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "up",
+     "x": 700,
+     "y": 795,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -70
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 6,
+     "step": 4
+    },
+    {
+     "type": "line",
+     "id": "uph",
+     "x": 678,
+     "y": 750,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       22,
+       -30
+      ],
+      [
+       44,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 6,
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "pr",
+     "x": 420,
+     "y": 940,
+     "text": "Tectonic pressure pushes up",
+     "fontSize": 40,
+     "strokeColor": "#ffd43b",
+     "step": 4
+    },
+    {
+     "type": "image",
+     "id": "cal",
+     "icon": "fluent-emoji-flat:calendar",
+     "x": 1290,
+     "y": 780,
+     "width": 150,
+     "height": 150,
+     "step": 5
+    },
+    {
+     "type": "text",
+     "id": "dt",
+     "x": 1470,
+     "y": 835,
+     "text": "2 Oct 2025",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 5
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 OLD LAVA LANDS",
+   "heading": "Old lava on the mainland",
+   "say": [
+    "On the mainland, Dhinodhar in Kutch, Gujarat, is an extinct volcanic hill.",
+    "The Deccan Traps cover a plateau in Maharashtra.",
+    "They formed from fissure flood basalt, lava flooding out through long cracks.",
+    "This happened at the end of the Cretaceous, about 65 million years ago.",
+    "The source was the Reunion hotspot."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "hill",
+     "x": 110,
+     "y": 640,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       190,
+       -240
+      ],
+      [
+       250,
+       -220
+      ],
+      [
+       310,
+       -240
+      ],
+      [
+       500,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 5,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "dh",
+     "x": 250,
+     "y": 670,
+     "text": "Dhinodhar",
+     "fontSize": 48,
+     "strokeColor": "#8ce99a",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "dk",
+     "x": 200,
+     "y": 740,
+     "text": "Kutch, Gujarat: extinct",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "pl",
+     "x": 800,
+     "y": 520,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       80,
+       -70
+      ],
+      [
+       880,
+       -70
+      ],
+      [
+       960,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 5,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "l1",
+     "x": 800,
+     "y": 530,
+     "width": 960,
+     "height": 70,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "l2",
+     "x": 800,
+     "y": 610,
+     "width": 960,
+     "height": 70,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "mh",
+     "x": 920,
+     "y": 330,
+     "text": "Deccan Traps, Maharashtra",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "crack",
+     "x": 1000,
+     "y": 800,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       20,
+       -100
+      ],
+      [
+       0,
+       -280
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 6,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "crack2",
+     "x": 1540,
+     "y": 800,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -20,
+       -100
+      ],
+      [
+       0,
+       -280
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 6,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "fb",
+     "x": 1100,
+     "y": 710,
+     "text": "Fissure flood basalt",
+     "fontSize": 42,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "age",
+     "x": 780,
+     "y": 880,
+     "width": 560,
+     "height": 110,
+     "strokeColor": "#a5d8ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "About 65 million years ago",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "cr",
+     "x": 890,
+     "y": 815,
+     "text": "End of Cretaceous",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    },
+    {
+     "type": "ellipse",
+     "id": "hot",
+     "x": 1390,
+     "y": 850,
+     "width": 440,
+     "height": 150,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "label": {
+      "text": "Reunion hotspot",
+      "fontSize": 32,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 OLD LAVA LANDS",
+   "heading": "Deccan Traps in Andhra Pradesh",
+   "say": [
+    "The Deccan Traps also appear in Andhra Pradesh.",
+    "Look for them in Prakasam, Palnadu and Guntur districts.",
+    "There are also the Rajahmundry traps, along the Godavari."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "ap",
+     "x": 560,
+     "y": 290,
+     "width": 800,
+     "height": 150,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Traps in Andhra Pradesh",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "rk",
+     "icon": "fluent-emoji-flat:rock",
+     "x": 300,
+     "y": 285,
+     "width": 170,
+     "height": 170,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "rk2",
+     "icon": "fluent-emoji-flat:rock",
+     "x": 1450,
+     "y": 285,
+     "width": 170,
+     "height": 170,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "p1",
+     "x": 120,
+     "y": 570,
+     "width": 340,
+     "height": 150,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Prakasam",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "p2",
+     "x": 500,
+     "y": 570,
+     "width": 340,
+     "height": 150,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Palnadu",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "p3",
+     "x": 880,
+     "y": 570,
+     "width": 340,
+     "height": 150,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Guntur",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "rj",
+     "x": 1340,
+     "y": 570,
+     "width": 420,
+     "height": 150,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Rajahmundry",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "riv",
+     "x": 1100,
+     "y": 940,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       160,
+       -70
+      ],
+      [
+       320,
+       -40
+      ],
+      [
+       480,
+       -120
+      ],
+      [
+       700,
+       -90
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 10,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "god",
+     "x": 1360,
+     "y": 950,
+     "text": "River Godavari",
+     "fontSize": 44,
+     "strokeColor": "#74c0fc",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 OLD LAVA LANDS",
+   "heading": "Past and present",
+   "say": [
+    "Remember, the Himalaya and the Peninsula have no volcanoes today.",
+    "So Dhinodhar and the Deccan Traps tell us about the past.",
+    "For an active volcano today, look out to sea, at Barren Island."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "mt",
+     "icon": "fluent-emoji-flat:snow-capped-mountain",
+     "x": 220,
+     "y": 300,
+     "width": 240,
+     "height": 240,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "hm",
+     "x": 260,
+     "y": 560,
+     "text": "Himalaya",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "pen",
+     "x": 650,
+     "y": 330,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       400,
+       0
+      ],
+      [
+       280,
+       150
+      ],
+      [
+       200,
+       260
+      ],
+      [
+       120,
+       150
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 5,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "pn",
+     "x": 735,
+     "y": 610,
+     "text": "Peninsula",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "none",
+     "x": 260,
+     "y": 700,
+     "width": 700,
+     "height": 110,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "No volcanoes today",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "past",
+     "x": 200,
+     "y": 880,
+     "text": "Past: Dhinodhar and Deccan Traps",
+     "fontSize": 42,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "div",
+     "x": 1150,
+     "y": 290,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       690
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "vol",
+     "icon": "fluent-emoji-flat:volcano",
+     "x": 1380,
+     "y": 330,
+     "width": 250,
+     "height": 250,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "now",
+     "x": 1300,
+     "y": 640,
+     "text": "Active today",
+     "fontSize": 52,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "bi",
+     "x": 1270,
+     "y": 750,
+     "width": 500,
+     "height": 120,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Barren Island",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "LIVING FIRE",
+   "subtitle": "Barren active, Narcondam dormant",
+   "say": [
+    "India's volcanic story runs from ancient lava plateaus to restless islands.",
+    "Hold on to one line: Barren is active, Narcondam is dormant, and Baratang throws mud."
+   ]
+  }
+ ]
+}
