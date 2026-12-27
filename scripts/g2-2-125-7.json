@@ -1,0 +1,1248 @@
+{
+ "id": "g2-2-125-7",
+ "topic": "Lokpal and Lokayuktas Act 2013 – Structure, Jurisdiction, Working; Central Vigilance Commission",
+ "title": "Money Laundering, Benami Property and Offshore Leaks",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Indian Polity",
+   "title": "HIDDEN MONEY",
+   "subtitle": "Laundering, benami and offshore leaks",
+   "highlight": [],
+   "say": [
+    "Seven hundred and fourteen Indians were named in one leak of offshore records.",
+    "How is crime money disguised, and what did the courts and leaks reveal?"
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 LAUNDERING",
+   "heading": "Crime money made to look clean",
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "washer",
+     "x": 760,
+     "y": 330,
+     "width": 420,
+     "height": 500,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "line",
+     "id": "panel",
+     "x": 760,
+     "y": 440,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       420,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "knob1",
+     "x": 800,
+     "y": 362,
+     "width": 46,
+     "height": 46,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "knob2",
+     "x": 870,
+     "y": 362,
+     "width": 46,
+     "height": 46,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "drum",
+     "x": 820,
+     "y": 480,
+     "width": 300,
+     "height": 300,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 4,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "cash",
+     "icon": "fluent-emoji-flat:money-with-wings",
+     "x": 890,
+     "y": 550,
+     "width": 160,
+     "height": 160,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "wname",
+     "x": 830,
+     "y": 268,
+     "text": "LAUNDERING",
+     "fontSize": 44,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "clean",
+     "x": 1450,
+     "y": 460,
+     "width": 370,
+     "height": 230,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Looks\nlegitimate",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "out",
+     "x": 1195,
+     "y": 575,
+     "width": 240,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       240,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 4,
+     "step": 0,
+     "start": {
+      "id": "washer"
+     },
+     "end": {
+      "id": "clean"
+     }
+    },
+    {
+     "type": "image",
+     "id": "bank",
+     "icon": "fluent-emoji-flat:bank",
+     "x": 1545,
+     "y": 270,
+     "width": 170,
+     "height": 170,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "s1",
+     "x": 100,
+     "y": 290,
+     "width": 400,
+     "height": 140,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Drug trafficking",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "as1",
+     "x": 515,
+     "y": 360,
+     "width": 230,
+     "height": 90,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       230,
+       90
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "s1"
+     },
+     "end": {
+      "id": "washer"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "s2",
+     "x": 100,
+     "y": 500,
+     "width": 400,
+     "height": 140,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Smuggling",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "as2",
+     "x": 515,
+     "y": 570,
+     "width": 230,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       230,
+       0
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "s2"
+     },
+     "end": {
+      "id": "washer"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "s3",
+     "x": 100,
+     "y": 710,
+     "width": 400,
+     "height": 140,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Corruption",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "as3",
+     "x": 515,
+     "y": 780,
+     "width": 230,
+     "height": 90,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       230,
+       -90
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "s3"
+     },
+     "end": {
+      "id": "washer"
+     }
+    },
+    {
+     "type": "text",
+     "id": "proc",
+     "x": 130,
+     "y": 880,
+     "text": "Proceeds of crime",
+     "fontSize": 40,
+     "strokeColor": "#ff8787",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "brace",
+     "x": 110,
+     "y": 955,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       30
+      ],
+      [
+       1700,
+       30
+      ],
+      [
+       1700,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "rel",
+     "x": 690,
+     "y": 918,
+     "text": "Closely tied to drugs and crime",
+     "fontSize": 40,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    }
+   ],
+   "say": [
+    "Money laundering means making the proceeds of crime look legitimate.",
+    "Those proceeds can come from drug trafficking, smuggling or corruption.",
+    "So laundering is closely related to drugs and crime."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 BENAMI LAW",
+   "heading": "The Ganpati Dealcom ruling",
+   "elements": [
+    {
+     "type": "image",
+     "id": "court",
+     "icon": "fluent-emoji-flat:classical-building",
+     "x": 110,
+     "y": 270,
+     "width": 220,
+     "height": 220,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "sc",
+     "x": 370,
+     "y": 320,
+     "text": "Supreme Court",
+     "fontSize": 52,
+     "strokeColor": "#74c0fc",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "case",
+     "x": 370,
+     "y": 400,
+     "text": "Ganpati Dealcom case",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "date",
+     "x": 1180,
+     "y": 300,
+     "width": 560,
+     "height": 130,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "23 August 2022",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "doc",
+     "icon": "fluent-emoji-flat:page-facing-up",
+     "x": 140,
+     "y": 560,
+     "width": 220,
+     "height": 220,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "x1",
+     "x": 150,
+     "y": 570,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       200,
+       200
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 8,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "x2",
+     "x": 350,
+     "y": 570,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -200,
+       200
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 8,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "s32",
+     "x": 400,
+     "y": 590,
+     "text": "Section 3(2)",
+     "fontSize": 52,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "unc",
+     "x": 400,
+     "y": 675,
+     "text": "Unconstitutional",
+     "fontSize": 44,
+     "strokeColor": "#ff8787",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "pun",
+     "x": 110,
+     "y": 840,
+     "width": 640,
+     "height": 130,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "3-year punishment",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "split",
+     "x": 900,
+     "y": 500,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       470
+      ]
+     ],
+     "strokeColor": "#a5d8ff",
+     "strokeWidth": 3,
+     "step": 4
+    },
+    {
+     "type": "rectangle",
+     "id": "act",
+     "x": 980,
+     "y": 650,
+     "width": 300,
+     "height": 150,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "2016 Act",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "fwd",
+     "x": 1295,
+     "y": 725,
+     "width": 500,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       500,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 6,
+     "step": 4,
+     "start": {
+      "id": "act"
+     }
+    },
+    {
+     "type": "text",
+     "id": "pro",
+     "x": 1330,
+     "y": 640,
+     "text": "Prospective",
+     "fontSize": 48,
+     "strokeColor": "#8ce99a",
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "f",
+     "x": 1330,
+     "y": 765,
+     "text": "Applies going forward",
+     "fontSize": 38,
+     "strokeColor": "#f1f3f5",
+     "step": 5
+    },
+    {
+     "type": "text",
+     "id": "nb",
+     "x": 990,
+     "y": 840,
+     "text": "Not backward",
+     "fontSize": 38,
+     "strokeColor": "#ffa94d",
+     "step": 5
+    }
+   ],
+   "say": [
+    "On benami law, the Supreme Court decided a case called Ganpati Dealcom.",
+    "It gave this ruling on 23 August 2022.",
+    "The Court held Section three, sub-section two, unconstitutional.",
+    "This was the provision with a three-year punishment.",
+    "The Court also held that the 2016 Act was prospective.",
+    "Prospective means it works going forward, not backward."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 BENAMI LAW",
+   "heading": "Then the ruling was recalled",
+   "elements": [
+    {
+     "type": "line",
+     "id": "road",
+     "x": 110,
+     "y": 700,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       500,
+       -40
+      ],
+      [
+       1000,
+       40
+      ],
+      [
+       1700,
+       0
+      ]
+     ],
+     "strokeColor": "#a5d8ff",
+     "strokeWidth": 8,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "n1",
+     "x": 170,
+     "y": 664,
+     "width": 60,
+     "height": 60,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t1",
+     "x": 110,
+     "y": 760,
+     "text": "2022 ruling",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "page1",
+     "icon": "fluent-emoji-flat:page-facing-up",
+     "x": 130,
+     "y": 450,
+     "width": 160,
+     "height": 160,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "union",
+     "x": 490,
+     "y": 300,
+     "width": 460,
+     "height": 150,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Union government",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "ask",
+     "x": 720,
+     "y": 465,
+     "width": 0,
+     "height": 150,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       150
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "union"
+     }
+    },
+    {
+     "type": "text",
+     "id": "rp",
+     "x": 755,
+     "y": 515,
+     "text": "Review petition",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "n2",
+     "x": 1070,
+     "y": 680,
+     "width": 60,
+     "height": 60,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t2",
+     "x": 970,
+     "y": 780,
+     "text": "October 2024",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "al",
+     "x": 970,
+     "y": 850,
+     "text": "Review allowed",
+     "fontSize": 40,
+     "strokeColor": "#8ce99a",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "judge",
+     "icon": "fluent-emoji-flat:judge",
+     "x": 1010,
+     "y": 440,
+     "width": 180,
+     "height": 180,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "rec",
+     "x": 1330,
+     "y": 320,
+     "width": 480,
+     "height": 190,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "2022 judgment\nRECALLED",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "back",
+     "icon": "fluent-emoji-flat:counterclockwise-arrows-button",
+     "x": 1470,
+     "y": 780,
+     "width": 180,
+     "height": 180,
+     "step": 3
+    }
+   ],
+   "say": [
+    "But the 2022 ruling was not the end of the story.",
+    "The Union government filed a review petition in the Supreme Court.",
+    "In October 2024, the Court allowed that review petition.",
+    "With that, the 2022 judgment was recalled."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 OFFSHORE LEAKS",
+   "heading": "The Paradise Papers",
+   "elements": [
+    {
+     "type": "image",
+     "id": "isle",
+     "icon": "fluent-emoji-flat:desert-island",
+     "x": 110,
+     "y": 280,
+     "width": 230,
+     "height": 230,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "pp",
+     "x": 380,
+     "y": 350,
+     "text": "Paradise Papers",
+     "fontSize": 56,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "date",
+     "x": 1200,
+     "y": 310,
+     "width": 580,
+     "height": 130,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "5 November 2017",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "icij",
+     "x": 1380,
+     "y": 470,
+     "text": "via ICIJ",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "firm",
+     "x": 110,
+     "y": 620,
+     "width": 500,
+     "height": 250,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Appleby\noffshore law firm",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "off",
+     "icon": "fluent-emoji-flat:office-building",
+     "x": 270,
+     "y": 890,
+     "width": 120,
+     "height": 120,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "docs",
+     "icon": "fluent-emoji-flat:file-folder",
+     "x": 790,
+     "y": 650,
+     "width": 190,
+     "height": 190,
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "leak",
+     "x": 625,
+     "y": 745,
+     "width": 150,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       150,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 5,
+     "step": 2,
+     "start": {
+      "id": "firm"
+     }
+    },
+    {
+     "type": "text",
+     "id": "lr",
+     "x": 740,
+     "y": 860,
+     "text": "Leaked records",
+     "fontSize": 36,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "to",
+     "x": 1000,
+     "y": 745,
+     "width": 170,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       170,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 5,
+     "step": 3
+    },
+    {
+     "type": "ellipse",
+     "id": "num",
+     "x": 1190,
+     "y": 570,
+     "width": 600,
+     "height": 360,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 4,
+     "roughness": 1,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "n",
+     "x": 1383,
+     "y": 650,
+     "text": "714",
+     "fontSize": 120,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "ind",
+     "x": 1360,
+     "y": 810,
+     "text": "Indians named",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    }
+   ],
+   "say": [
+    "Next come offshore leaks, starting with the Paradise Papers.",
+    "They came out on 5 November 2017, through the I C I J.",
+    "The leaked records were mainly from an offshore law firm called Appleby.",
+    "In all, 714 Indians were named."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 OFFSHORE LEAKS",
+   "heading": "Two different leaks",
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "pan",
+     "x": 150,
+     "y": 320,
+     "width": 640,
+     "height": 220,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Panama Papers",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "par",
+     "x": 1130,
+     "y": 320,
+     "width": 640,
+     "height": 220,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Paradise Papers",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "ne",
+     "x": 900,
+     "y": 400,
+     "text": "is not",
+     "fontSize": 44,
+     "strokeColor": "#ff8787",
+     "step": 0
+    },
+    {
+     "type": "arrow",
+     "id": "time",
+     "x": 110,
+     "y": 760,
+     "width": 1700,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1700,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 8,
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "d1",
+     "x": 440,
+     "y": 730,
+     "width": 60,
+     "height": 60,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "s1",
+     "x": 470,
+     "y": 555,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       160
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "y1",
+     "x": 420,
+     "y": 820,
+     "text": "2016",
+     "fontSize": 56,
+     "strokeColor": "#74c0fc",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e1",
+     "x": 370,
+     "y": 910,
+     "text": "Earlier leak",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "d2",
+     "x": 1420,
+     "y": 730,
+     "width": 60,
+     "height": 60,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "s2",
+     "x": 1450,
+     "y": 555,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       160
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "y2",
+     "x": 1290,
+     "y": 820,
+     "text": "November 2017",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e2",
+     "x": 1350,
+     "y": 910,
+     "text": "Later leak",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "mag",
+     "icon": "fluent-emoji-flat:magnifying-glass-tilted-left",
+     "x": 880,
+     "y": 560,
+     "width": 150,
+     "height": 150,
+     "step": 2
+    }
+   ],
+   "say": [
+    "Do not confuse these with the Panama Papers.",
+    "The Panama Papers were the earlier leak, from 2016.",
+    "The Paradise Papers came afterwards, in November 2017."
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "MONEY TRAILS",
+   "subtitle": "Laundering, benami, leaks",
+   "say": [
+    "Laundering makes crime money look clean.",
+    "On benami law, remember the 2022 ruling and its recall in 2024.",
+    "On leaks, remember that Panama came first, and Paradise followed."
+   ]
+  }
+ ]
+}
