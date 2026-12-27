@@ -1,0 +1,3319 @@
+{
+ "id": "g2-4-5-1",
+ "topic": "Interior of the Earth – Crust, Mantle, Core; Discontinuities and Seismic Evidence",
+ "title": "Seismic Waves, Shadow Zone and the Seismograph",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Geography",
+   "title": "SEISMIC WAVES",
+   "subtitle": "Shadow zone and the seismograph",
+   "highlight": [],
+   "say": [
+    "No one can look straight into the centre of the Earth.",
+    "Yet earthquake waves tell us what lies deep inside."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 THREE WAVES",
+   "heading": "One earthquake, three waves",
+   "say": [
+    "When an earthquake strikes, it sends out waves.",
+    "These are P waves, S waves and surface waves, called L waves.",
+    "Remember them together as P, S, L.",
+    "P waves and S waves are called body waves."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "e1",
+     "icon": "fluent-emoji-flat:houses",
+     "x": 130,
+     "y": 380,
+     "width": 240,
+     "height": 240,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "e2",
+     "x": 190,
+     "y": 740,
+     "width": 120,
+     "height": 120,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "transparent",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "e3",
+     "x": 140,
+     "y": 690,
+     "width": 220,
+     "height": 220,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "transparent",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "e4",
+     "x": 90,
+     "y": 640,
+     "width": 320,
+     "height": 320,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "transparent",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "e5",
+     "x": 225,
+     "y": 775,
+     "width": 50,
+     "height": 50,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e6",
+     "x": 440,
+     "y": 900,
+     "text": "Earthquake",
+     "fontSize": 44,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "e7",
+     "x": 720,
+     "y": 300,
+     "width": 520,
+     "height": 150,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "P waves",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e8",
+     "x": 720,
+     "y": 520,
+     "width": 520,
+     "height": 150,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "S waves",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e9",
+     "x": 720,
+     "y": 800,
+     "width": 520,
+     "height": 150,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "L waves (surface)",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e10",
+     "x": 420,
+     "y": 720,
+     "width": 285,
+     "height": -330,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       285,
+       -330
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "e11",
+     "x": 430,
+     "y": 760,
+     "width": 275,
+     "height": -160,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       275,
+       -160
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "e12",
+     "x": 430,
+     "y": 820,
+     "width": 275,
+     "height": 50,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       275,
+       50
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e13",
+     "x": 410,
+     "y": 290,
+     "text": "P . S . L",
+     "fontSize": 64,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "e14",
+     "x": 1280,
+     "y": 310,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       50,
+       0
+      ],
+      [
+       50,
+       350
+      ],
+      [
+       0,
+       350
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 4,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "e15",
+     "x": 1380,
+     "y": 450,
+     "text": "Body waves",
+     "fontSize": 64,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 THREE WAVES",
+   "heading": "P waves: push and pull",
+   "say": [
+    "P means primary waves.",
+    "They are longitudinal, compressional waves that push and pull.",
+    "The material vibrates parallel to the direction the wave travels.",
+    "They are the fastest, so they arrive first."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "e1",
+     "x": 100,
+     "y": 270,
+     "width": 460,
+     "height": 130,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "P = Primary",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "e2",
+     "x": 130,
+     "y": 500,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       220
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 5,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "e3",
+     "x": 164,
+     "y": 500,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       220
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 5,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "e4",
+     "x": 198,
+     "y": 500,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       220
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 5,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "e5",
+     "x": 232,
+     "y": 500,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       220
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 5,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "e6",
+     "x": 332,
+     "y": 500,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       220
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 5,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "e7",
+     "x": 442,
+     "y": 500,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       220
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 5,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "e8",
+     "x": 476,
+     "y": 500,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       220
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 5,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "e9",
+     "x": 510,
+     "y": 500,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       220
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 5,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "e10",
+     "x": 544,
+     "y": 500,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       220
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 5,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "e11",
+     "x": 644,
+     "y": 500,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       220
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 5,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "e12",
+     "x": 754,
+     "y": 500,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       220
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 5,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "e13",
+     "x": 788,
+     "y": 500,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       220
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 5,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "e14",
+     "x": 822,
+     "y": 500,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       220
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 5,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "e15",
+     "x": 856,
+     "y": 500,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       220
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 5,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "e16",
+     "x": 956,
+     "y": 500,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       220
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 5,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "e17",
+     "x": 1066,
+     "y": 500,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       220
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 5,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "e18",
+     "x": 1100,
+     "y": 500,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       220
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 5,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "e19",
+     "x": 1134,
+     "y": 500,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       220
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 5,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e20",
+     "x": 230,
+     "y": 750,
+     "text": "squeeze",
+     "fontSize": 44,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e21",
+     "x": 520,
+     "y": 750,
+     "text": "stretch",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e22",
+     "x": 1000,
+     "y": 300,
+     "text": "Longitudinal, compressional",
+     "fontSize": 48,
+     "strokeColor": "#74c0fc",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "e23",
+     "x": 300,
+     "y": 880,
+     "width": 1300,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1300,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e24",
+     "x": 720,
+     "y": 910,
+     "text": "wave travels",
+     "fontSize": 48,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "e25",
+     "x": 700,
+     "y": 460,
+     "width": 400,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       400,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 2,
+     "startArrowhead": "arrow"
+    },
+    {
+     "type": "text",
+     "id": "e26",
+     "x": 1150,
+     "y": 437,
+     "text": "vibration: parallel",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e27",
+     "x": 1300,
+     "y": 780,
+     "text": "fastest: first",
+     "fontSize": 52,
+     "strokeColor": "#8ce99a",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 THREE WAVES",
+   "heading": "S waves: side to side",
+   "say": [
+    "S means secondary waves.",
+    "They are transverse waves, also called shear waves.",
+    "Here the material vibrates perpendicular to the direction of travel.",
+    "They are slower than P waves."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "e1",
+     "x": 100,
+     "y": 270,
+     "width": 500,
+     "height": 130,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "S = Secondary",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "e2",
+     "x": 150,
+     "y": 620,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       25,
+       -39
+      ],
+      [
+       50,
+       -74
+      ],
+      [
+       75,
+       -102
+      ],
+      [
+       100,
+       -122
+      ],
+      [
+       125,
+       -130
+      ],
+      [
+       150,
+       -126
+      ],
+      [
+       175,
+       -111
+      ],
+      [
+       200,
+       -86
+      ],
+      [
+       225,
+       -53
+      ],
+      [
+       250,
+       -16
+      ],
+      [
+       275,
+       23
+      ],
+      [
+       300,
+       60
+      ],
+      [
+       325,
+       92
+      ],
+      [
+       350,
+       115
+      ],
+      [
+       375,
+       128
+      ],
+      [
+       400,
+       129
+      ],
+      [
+       425,
+       119
+      ],
+      [
+       450,
+       97
+      ],
+      [
+       475,
+       67
+      ],
+      [
+       500,
+       31
+      ],
+      [
+       525,
+       -8
+      ],
+      [
+       550,
+       -46
+      ],
+      [
+       575,
+       -80
+      ],
+      [
+       600,
+       -107
+      ],
+      [
+       625,
+       -124
+      ],
+      [
+       650,
+       -130
+      ],
+      [
+       675,
+       -124
+      ],
+      [
+       700,
+       -107
+      ],
+      [
+       725,
+       -80
+      ],
+      [
+       750,
+       -46
+      ],
+      [
+       775,
+       -8
+      ],
+      [
+       800,
+       31
+      ],
+      [
+       825,
+       67
+      ],
+      [
+       850,
+       97
+      ],
+      [
+       875,
+       119
+      ],
+      [
+       900,
+       129
+      ],
+      [
+       925,
+       128
+      ],
+      [
+       950,
+       115
+      ],
+      [
+       975,
+       92
+      ],
+      [
+       1000,
+       60
+      ],
+      [
+       1025,
+       23
+      ],
+      [
+       1050,
+       -16
+      ],
+      [
+       1075,
+       -53
+      ],
+      [
+       1100,
+       -86
+      ],
+      [
+       1125,
+       -111
+      ],
+      [
+       1150,
+       -126
+      ],
+      [
+       1175,
+       -130
+      ],
+      [
+       1200,
+       -122
+      ],
+      [
+       1225,
+       -102
+      ],
+      [
+       1250,
+       -74
+      ],
+      [
+       1275,
+       -39
+      ],
+      [
+       1300,
+       0
+      ],
+      [
+       1325,
+       39
+      ],
+      [
+       1350,
+       74
+      ],
+      [
+       1375,
+       102
+      ],
+      [
+       1400,
+       122
+      ],
+      [
+       1425,
+       130
+      ],
+      [
+       1450,
+       126
+      ],
+      [
+       1475,
+       111
+      ],
+      [
+       1500,
+       86
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 6,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e3",
+     "x": 680,
+     "y": 300,
+     "text": "Transverse, shear waves",
+     "fontSize": 48,
+     "strokeColor": "#8ce99a",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "e4",
+     "x": 280,
+     "y": 490,
+     "width": 0,
+     "height": 260,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       260
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 2,
+     "startArrowhead": "arrow"
+    },
+    {
+     "type": "arrow",
+     "id": "e5",
+     "x": 1710,
+     "y": 500,
+     "width": 0,
+     "height": 260,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       260
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 2,
+     "startArrowhead": "arrow"
+    },
+    {
+     "type": "text",
+     "id": "e6",
+     "x": 560,
+     "y": 790,
+     "text": "vibration: perpendicular",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "e7",
+     "x": 300,
+     "y": 900,
+     "width": 1300,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1300,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e8",
+     "x": 730,
+     "y": 930,
+     "text": "wave travels",
+     "fontSize": 48,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e9",
+     "x": 1420,
+     "y": 296,
+     "text": "Slower than P",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 THREE WAVES",
+   "heading": "Surface waves: the L waves",
+   "say": [
+    "L waves travel along the surface of the Earth.",
+    "Love waves and Rayleigh waves are surface waves.",
+    "They are the slowest of the three.",
+    "But they cause the highest damage."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "e1",
+     "x": 100,
+     "y": 720,
+     "width": 1720,
+     "height": 280,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "line",
+     "id": "e2",
+     "x": 100,
+     "y": 710,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       40,
+       -24
+      ],
+      [
+       80,
+       -35
+      ],
+      [
+       120,
+       -28
+      ],
+      [
+       160,
+       -6
+      ],
+      [
+       200,
+       18
+      ],
+      [
+       240,
+       34
+      ],
+      [
+       280,
+       31
+      ],
+      [
+       320,
+       13
+      ],
+      [
+       360,
+       -13
+      ],
+      [
+       400,
+       -31
+      ],
+      [
+       440,
+       -34
+      ],
+      [
+       480,
+       -18
+      ],
+      [
+       520,
+       6
+      ],
+      [
+       560,
+       28
+      ],
+      [
+       600,
+       35
+      ],
+      [
+       640,
+       24
+      ],
+      [
+       680,
+       0
+      ],
+      [
+       720,
+       -24
+      ],
+      [
+       760,
+       -35
+      ],
+      [
+       800,
+       -28
+      ],
+      [
+       840,
+       -6
+      ],
+      [
+       880,
+       18
+      ],
+      [
+       920,
+       34
+      ],
+      [
+       960,
+       31
+      ],
+      [
+       1000,
+       13
+      ],
+      [
+       1040,
+       -13
+      ],
+      [
+       1080,
+       -31
+      ],
+      [
+       1120,
+       -34
+      ],
+      [
+       1160,
+       -18
+      ],
+      [
+       1200,
+       6
+      ],
+      [
+       1240,
+       28
+      ],
+      [
+       1280,
+       35
+      ],
+      [
+       1320,
+       24
+      ],
+      [
+       1360,
+       0
+      ],
+      [
+       1400,
+       -24
+      ],
+      [
+       1440,
+       -35
+      ],
+      [
+       1480,
+       -28
+      ],
+      [
+       1520,
+       -6
+      ],
+      [
+       1560,
+       18
+      ],
+      [
+       1600,
+       34
+      ],
+      [
+       1640,
+       31
+      ],
+      [
+       1680,
+       13
+      ],
+      [
+       1720,
+       -13
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 7,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e3",
+     "x": 640,
+     "y": 800,
+     "text": "travel along the surface",
+     "fontSize": 48,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "e4",
+     "x": 150,
+     "y": 290,
+     "width": 420,
+     "height": 130,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Love waves",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e5",
+     "x": 640,
+     "y": 290,
+     "width": 460,
+     "height": 130,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Rayleigh waves",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e6",
+     "x": 1300,
+     "y": 320,
+     "text": "Slowest",
+     "fontSize": 72,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "e7",
+     "icon": "fluent-emoji-flat:derelict-house",
+     "x": 260,
+     "y": 450,
+     "width": 220,
+     "height": 220,
+     "step": 3
+    },
+    {
+     "type": "image",
+     "id": "e8",
+     "icon": "fluent-emoji-flat:derelict-house",
+     "x": 820,
+     "y": 450,
+     "width": 220,
+     "height": 220,
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "e9",
+     "x": 1270,
+     "y": 470,
+     "width": 500,
+     "height": 140,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Highest damage",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 THREE WAVES",
+   "heading": "What can they pass through?",
+   "say": [
+    "P waves can travel through solids, liquids and gases.",
+    "S waves can travel through solids only.",
+    "So a liquid stops the S waves.",
+    "P waves also cause lower damage than the surface waves."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "e1",
+     "x": 560,
+     "y": 270,
+     "text": "Solid",
+     "fontSize": 56,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e2",
+     "x": 1010,
+     "y": 270,
+     "text": "Liquid",
+     "fontSize": 56,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e3",
+     "x": 1490,
+     "y": 270,
+     "text": "Gas",
+     "fontSize": 56,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e4",
+     "x": 130,
+     "y": 420,
+     "text": "P waves",
+     "fontSize": 56,
+     "strokeColor": "#74c0fc",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e5",
+     "x": 130,
+     "y": 650,
+     "text": "S waves",
+     "fontSize": 56,
+     "strokeColor": "#8ce99a",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "e6",
+     "x": 500,
+     "y": 370,
+     "width": 320,
+     "height": 170,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "passes",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e7",
+     "x": 950,
+     "y": 370,
+     "width": 320,
+     "height": 170,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "passes",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e8",
+     "x": 1400,
+     "y": 370,
+     "width": 320,
+     "height": 170,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "passes",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e9",
+     "x": 500,
+     "y": 600,
+     "width": 320,
+     "height": 170,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "passes",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e10",
+     "x": 950,
+     "y": 600,
+     "width": 320,
+     "height": 170,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "stopped",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e11",
+     "x": 1400,
+     "y": 600,
+     "width": 320,
+     "height": 170,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "stopped",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "e12",
+     "icon": "fluent-emoji-flat:droplet",
+     "x": 1050,
+     "y": 800,
+     "width": 150,
+     "height": 150,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "e13",
+     "x": 130,
+     "y": 850,
+     "width": 700,
+     "height": 140,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "P: lower damage",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e14",
+     "x": 1300,
+     "y": 850,
+     "width": 520,
+     "height": 140,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "L: highest",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 READING THE LAYERS",
+   "heading": "Waves reveal the layers",
+   "say": [
+    "Wave speed changes when the density of the material changes.",
+    "So at a boundary, a wave can be reflected back.",
+    "Or it can be refracted, which means it bends.",
+    "This reflection and refraction reveal the layers inside the Earth."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "e1",
+     "x": 100,
+     "y": 280,
+     "width": 1180,
+     "height": 330,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e2",
+     "x": 100,
+     "y": 610,
+     "width": 1180,
+     "height": 390,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "e3",
+     "x": 140,
+     "y": 310,
+     "text": "One density",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e4",
+     "x": 140,
+     "y": 930,
+     "text": "Another density",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "e5",
+     "x": 100,
+     "y": 610,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1180,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 7,
+     "step": 0
+    },
+    {
+     "type": "arrow",
+     "id": "e6",
+     "x": 480,
+     "y": 400,
+     "width": 200,
+     "height": 200,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       200,
+       200
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "arrow",
+     "id": "e7",
+     "x": 690,
+     "y": 600,
+     "width": 370,
+     "height": -260,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       370,
+       -260
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e8",
+     "x": 930,
+     "y": 520,
+     "text": "reflected",
+     "fontSize": 44,
+     "strokeColor": "#8ce99a",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "e9",
+     "x": 690,
+     "y": 620,
+     "width": 160,
+     "height": 330,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       160,
+       330
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e10",
+     "x": 910,
+     "y": 850,
+     "text": "refracted",
+     "fontSize": 44,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "e11",
+     "icon": "fluent-emoji-flat:magnifying-glass-tilted-left",
+     "x": 1440,
+     "y": 330,
+     "width": 240,
+     "height": 240,
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "e12",
+     "x": 1340,
+     "y": 640,
+     "width": 480,
+     "height": 240,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Boundaries reveal\nthe layers",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 READING THE LAYERS",
+   "heading": "The clue of the liquid core",
+   "say": [
+    "Now follow the S waves going down into the Earth.",
+    "They vanish in the outer core.",
+    "Since S waves travel only through solids, the outer core must be liquid."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "e1",
+     "x": 280,
+     "y": 280,
+     "width": 720,
+     "height": 720,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "e2",
+     "x": 440,
+     "y": 440,
+     "width": 400,
+     "height": 400,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "e3",
+     "x": 555,
+     "y": 555,
+     "width": 170,
+     "height": 170,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "e4",
+     "x": 618,
+     "y": 258,
+     "width": 44,
+     "height": 44,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "e5",
+     "x": 640,
+     "y": 285,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -130,
+       203
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 6,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "e6",
+     "x": 488,
+     "y": 466,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       44,
+       44
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 7,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "e7",
+     "x": 532,
+     "y": 466,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -44,
+       44
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 7,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "e8",
+     "x": 640,
+     "y": 285,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       155
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 6,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "e9",
+     "x": 618,
+     "y": 418,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       44,
+       44
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 7,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "e10",
+     "x": 662,
+     "y": 418,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -44,
+       44
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 7,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "e11",
+     "x": 640,
+     "y": 285,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       130,
+       203
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 6,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "e12",
+     "x": 748,
+     "y": 466,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       44,
+       44
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 7,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "e13",
+     "x": 792,
+     "y": 466,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -44,
+       44
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 7,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e14",
+     "x": 1100,
+     "y": 330,
+     "text": "S waves",
+     "fontSize": 56,
+     "strokeColor": "#8ce99a",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e15",
+     "x": 1100,
+     "y": 480,
+     "text": "vanish in the outer core",
+     "fontSize": 52,
+     "strokeColor": "#ff8787",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "e16",
+     "x": 1100,
+     "y": 640,
+     "width": 700,
+     "height": 190,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Outer core is liquid",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "e17",
+     "icon": "fluent-emoji-flat:droplet",
+     "x": 1370,
+     "y": 860,
+     "width": 150,
+     "height": 150,
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 SHADOW ZONE",
+   "heading": "Where P waves go missing",
+   "say": [
+    "Between the mantle and the core lies an important boundary.",
+    "Here P waves are strongly refracted, so they bend sharply.",
+    "So no direct P waves reach about 105 to 145 degrees from the epicentre."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "e1",
+     "x": 650,
+     "y": 340,
+     "width": 620,
+     "height": 620,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "e2",
+     "x": 790,
+     "y": 480,
+     "width": 340,
+     "height": 340,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "e3",
+     "x": 938,
+     "y": 318,
+     "width": 44,
+     "height": 44,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e4",
+     "x": 1010,
+     "y": 262,
+     "text": "epicentre",
+     "fontSize": 40,
+     "strokeColor": "#ff8787",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e5",
+     "x": 100,
+     "y": 300,
+     "text": "mantle",
+     "fontSize": 48,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "e6",
+     "x": 270,
+     "y": 330,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       475,
+       190
+      ]
+     ],
+     "strokeColor": "#a5d8ff",
+     "strokeWidth": 2,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e7",
+     "x": 100,
+     "y": 760,
+     "text": "core",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "e8",
+     "x": 220,
+     "y": 790,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       660,
+       -80
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 2,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "e9",
+     "x": 960,
+     "y": 340,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       176,
+       187
+      ],
+      [
+       300,
+       363
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 5,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "e10",
+     "x": 960,
+     "y": 340,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       77,
+       159
+      ],
+      [
+       69,
+       350
+      ],
+      [
+       106,
+       601
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 5,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "e11",
+     "x": 1293,
+     "y": 739,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -4,
+       14
+      ],
+      [
+       -9,
+       29
+      ],
+      [
+       -15,
+       43
+      ],
+      [
+       -21,
+       57
+      ],
+      [
+       -27,
+       70
+      ],
+      [
+       -34,
+       83
+      ],
+      [
+       -42,
+       96
+      ],
+      [
+       -51,
+       109
+      ],
+      [
+       -60,
+       121
+      ],
+      [
+       -69,
+       132
+      ],
+      [
+       -79,
+       144
+      ],
+      [
+       -89,
+       155
+      ],
+      [
+       -100,
+       165
+      ],
+      [
+       -111,
+       175
+      ],
+      [
+       -123,
+       184
+      ],
+      [
+       -135,
+       193
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 12,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "e12",
+     "x": 960,
+     "y": 340,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -176,
+       187
+      ],
+      [
+       -300,
+       363
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 5,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "e13",
+     "x": 960,
+     "y": 340,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -77,
+       159
+      ],
+      [
+       -69,
+       350
+      ],
+      [
+       -106,
+       601
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 5,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "e14",
+     "x": 627,
+     "y": 739,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       4,
+       14
+      ],
+      [
+       9,
+       29
+      ],
+      [
+       15,
+       43
+      ],
+      [
+       21,
+       57
+      ],
+      [
+       27,
+       70
+      ],
+      [
+       34,
+       83
+      ],
+      [
+       42,
+       96
+      ],
+      [
+       51,
+       109
+      ],
+      [
+       60,
+       121
+      ],
+      [
+       69,
+       132
+      ],
+      [
+       79,
+       144
+      ],
+      [
+       89,
+       155
+      ],
+      [
+       100,
+       165
+      ],
+      [
+       111,
+       175
+      ],
+      [
+       123,
+       184
+      ],
+      [
+       135,
+       193
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 12,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e15",
+     "x": 1420,
+     "y": 640,
+     "text": "P waves bend",
+     "fontSize": 48,
+     "strokeColor": "#74c0fc",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e16",
+     "x": 1400,
+     "y": 860,
+     "text": "no direct P",
+     "fontSize": 52,
+     "strokeColor": "#ff8787",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e17",
+     "x": 100,
+     "y": 640,
+     "text": "105° to 145°",
+     "fontSize": 56,
+     "strokeColor": "#ff8787",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 SHADOW ZONE",
+   "heading": "The shadow zone",
+   "say": [
+    "S waves are absent everywhere beyond about 105 degrees.",
+    "So the belt from 105 to 145 degrees gets neither P nor S waves.",
+    "This belt is called the shadow zone.",
+    "Each earthquake has its own shadow zone, set by its epicentre."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "e1",
+     "x": 650,
+     "y": 340,
+     "width": 620,
+     "height": 620,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "e2",
+     "x": 790,
+     "y": 480,
+     "width": 340,
+     "height": 340,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "e3",
+     "x": 938,
+     "y": 318,
+     "width": 44,
+     "height": 44,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e4",
+     "x": 1010,
+     "y": 262,
+     "text": "epicentre",
+     "fontSize": 40,
+     "strokeColor": "#ff8787",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "e5",
+     "x": 1284,
+     "y": 737,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -18,
+       52
+      ],
+      [
+       -45,
+       99
+      ],
+      [
+       -79,
+       142
+      ],
+      [
+       -120,
+       179
+      ],
+      [
+       -166,
+       209
+      ],
+      [
+       -216,
+       231
+      ],
+      [
+       -269,
+       244
+      ],
+      [
+       -324,
+       248
+      ],
+      [
+       -378,
+       244
+      ],
+      [
+       -431,
+       231
+      ],
+      [
+       -482,
+       209
+      ],
+      [
+       -528,
+       179
+      ],
+      [
+       -568,
+       142
+      ],
+      [
+       -602,
+       99
+      ],
+      [
+       -629,
+       52
+      ],
+      [
+       -647,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 9,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e6",
+     "x": 100,
+     "y": 880,
+     "text": "no S waves",
+     "fontSize": 52,
+     "strokeColor": "#8ce99a",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e7",
+     "x": 100,
+     "y": 950,
+     "text": "beyond 105°",
+     "fontSize": 44,
+     "strokeColor": "#8ce99a",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "e8",
+     "x": 1313,
+     "y": 744,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -4,
+       15
+      ],
+      [
+       -10,
+       30
+      ],
+      [
+       -15,
+       45
+      ],
+      [
+       -22,
+       60
+      ],
+      [
+       -29,
+       74
+      ],
+      [
+       -36,
+       88
+      ],
+      [
+       -45,
+       102
+      ],
+      [
+       -54,
+       115
+      ],
+      [
+       -63,
+       128
+      ],
+      [
+       -73,
+       140
+      ],
+      [
+       -83,
+       152
+      ],
+      [
+       -94,
+       164
+      ],
+      [
+       -106,
+       175
+      ],
+      [
+       -118,
+       185
+      ],
+      [
+       -130,
+       195
+      ],
+      [
+       -143,
+       205
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 16,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "e9",
+     "x": 607,
+     "y": 744,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       4,
+       15
+      ],
+      [
+       10,
+       30
+      ],
+      [
+       15,
+       45
+      ],
+      [
+       22,
+       60
+      ],
+      [
+       29,
+       74
+      ],
+      [
+       36,
+       88
+      ],
+      [
+       45,
+       102
+      ],
+      [
+       54,
+       115
+      ],
+      [
+       63,
+       128
+      ],
+      [
+       73,
+       140
+      ],
+      [
+       83,
+       152
+      ],
+      [
+       94,
+       164
+      ],
+      [
+       106,
+       175
+      ],
+      [
+       118,
+       185
+      ],
+      [
+       130,
+       195
+      ],
+      [
+       143,
+       205
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 16,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e10",
+     "x": 1420,
+     "y": 830,
+     "text": "neither P nor S",
+     "fontSize": 50,
+     "strokeColor": "#ff8787",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e11",
+     "x": 1420,
+     "y": 910,
+     "text": "105° to 145°",
+     "fontSize": 48,
+     "strokeColor": "#ff8787",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "e12",
+     "x": 100,
+     "y": 330,
+     "width": 440,
+     "height": 170,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Shadow zone",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "e13",
+     "icon": "fluent-emoji-flat:round-pushpin",
+     "x": 1470,
+     "y": 320,
+     "width": 150,
+     "height": 150,
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "e14",
+     "x": 1360,
+     "y": 500,
+     "width": 470,
+     "height": 200,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "New epicentre,\nnew shadow zone",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 RECORDING",
+   "heading": "The seismograph",
+   "say": [
+    "A seismograph records seismic waves.",
+    "Inside it is a vibrating rod or a pendulum.",
+    "When the tremors arrive, it starts vibrating.",
+    "And the waves are recorded."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "e1",
+     "x": 120,
+     "y": 920,
+     "width": 1700,
+     "height": 80,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "ground",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "e2",
+     "x": 220,
+     "y": 920,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -600
+      ],
+      [
+       420,
+       -600
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 10,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "e3",
+     "x": 1000,
+     "y": 460,
+     "width": 780,
+     "height": 340,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "e4",
+     "x": 1190,
+     "y": 330,
+     "text": "Seismograph",
+     "fontSize": 64,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "e5",
+     "x": 540,
+     "y": 320,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       320
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 6,
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "e6",
+     "x": 470,
+     "y": 640,
+     "width": 140,
+     "height": 140,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e7",
+     "x": 260,
+     "y": 830,
+     "text": "rod or pendulum",
+     "fontSize": 44,
+     "strokeColor": "#74c0fc",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "e8",
+     "x": 430,
+     "y": 660,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -44,
+       50
+      ],
+      [
+       0,
+       100
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 5,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "e9",
+     "x": 650,
+     "y": 660,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       44,
+       50
+      ],
+      [
+       0,
+       100
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 5,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "e10",
+     "icon": "fluent-emoji-flat:collision",
+     "x": 740,
+     "y": 760,
+     "width": 140,
+     "height": 140,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "e11",
+     "x": 1040,
+     "y": 630,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       39,
+       0
+      ],
+      [
+       78,
+       8
+      ],
+      [
+       117,
+       -10
+      ],
+      [
+       156,
+       18
+      ],
+      [
+       195,
+       -30
+      ],
+      [
+       234,
+       60
+      ],
+      [
+       273,
+       -90
+      ],
+      [
+       312,
+       120
+      ],
+      [
+       351,
+       -110
+      ],
+      [
+       390,
+       95
+      ],
+      [
+       429,
+       -70
+      ],
+      [
+       468,
+       50
+      ],
+      [
+       507,
+       -35
+      ],
+      [
+       546,
+       22
+      ],
+      [
+       585,
+       -14
+      ],
+      [
+       624,
+       8
+      ],
+      [
+       663,
+       -4
+      ],
+      [
+       702,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 5,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "e12",
+     "x": 1270,
+     "y": 830,
+     "text": "recorded waves",
+     "fontSize": 48,
+     "strokeColor": "#8ce99a",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "LISTEN DEEP",
+   "subtitle": "Waves reveal the hidden layers",
+   "say": [
+    "P waves come first, S waves follow, and surface waves arrive last.",
+    "The missing waves tell their own story about the liquid core.",
+    "By listening to the ground, we learn what we can never see."
+   ]
+  }
+ ]
+}
