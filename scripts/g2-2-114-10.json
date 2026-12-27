@@ -1,0 +1,1082 @@
+{
+ "id": "g2-2-114-10",
+ "topic": "Union Public Service Commission and State Public Service Commissions – Composition, Functions, Removal",
+ "title": "Constitutional Provisions – Articles 309-323",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Indian Polity",
+   "title": "CIVIL SERVICES AND PSCs",
+   "subtitle": "Constitutional Provisions from Article 309",
+   "highlight": [],
+   "say": [
+    "Who sets the rules for a government officer, and who protects that officer?",
+    "Let us walk through the constitutional articles on services and Public Service Commissions."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 SERVICE RULES",
+   "heading": "Joining and holding office",
+   "say": [
+    "Picture a young officer joining government service.",
+    "Article 309 deals with recruitment and the conditions of service.",
+    "Article 310 gives the Doctrine of Pleasure.",
+    "Members of the Union, All-India and defence services hold office during the pleasure of the President.",
+    "Those in State services hold office during the pleasure of the Governor."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "officer",
+     "icon": "fluent-emoji-flat:man-office-worker",
+     "x": 130,
+     "y": 270,
+     "width": 220,
+     "height": 220,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "newo",
+     "x": 118,
+     "y": 510,
+     "text": "New officer",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 370,
+     "y": 380,
+     "width": 190,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       190,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "a309",
+     "x": 580,
+     "y": 290,
+     "width": 1180,
+     "height": 180,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Article 309: recruitment and service conditions",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "a310",
+     "x": 610,
+     "y": 520,
+     "width": 700,
+     "height": 140,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "label": {
+      "text": "Article 310: Pleasure",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "scroll",
+     "icon": "fluent-emoji-flat:scroll",
+     "x": 1360,
+     "y": 500,
+     "width": 170,
+     "height": 170,
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "tp",
+     "x": 760,
+     "y": 665,
+     "width": 260,
+     "height": 115,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -260,
+       115
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "a310"
+     },
+     "end": {
+      "id": "pres"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "pres",
+     "x": 150,
+     "y": 790,
+     "width": 720,
+     "height": 120,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Pleasure of the President",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "u",
+     "x": 173,
+     "y": 940,
+     "text": "Union, All-India, defence services",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    },
+    {
+     "type": "arrow",
+     "id": "tg",
+     "x": 1160,
+     "y": 665,
+     "width": 260,
+     "height": 115,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       260,
+       115
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 4,
+     "start": {
+      "id": "a310"
+     },
+     "end": {
+      "id": "gov"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "gov",
+     "x": 1050,
+     "y": 790,
+     "width": 720,
+     "height": 120,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Pleasure of the Governor",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "st",
+     "x": 1271,
+     "y": 940,
+     "text": "State services",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 4
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 SERVICE RULES",
+   "heading": "Article 311: the shield",
+   "say": [
+    "But pleasure does not leave the civil servant unprotected.",
+    "Article 311 gives safeguards to civil servants.",
+    "No authority below the appointing authority can dismiss the officer.",
+    "There must also be an inquiry, with a reasonable hearing."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "officer",
+     "icon": "fluent-emoji-flat:man-office-worker",
+     "x": 180,
+     "y": 480,
+     "width": 240,
+     "height": 240,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "cs",
+     "x": 149,
+     "y": 750,
+     "text": "Civil servant",
+     "fontSize": 42,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "shield",
+     "icon": "fluent-emoji-flat:shield",
+     "x": 500,
+     "y": 480,
+     "width": 240,
+     "height": 240,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "sh",
+     "x": 492,
+     "y": 750,
+     "text": "Article 311",
+     "fontSize": 42,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "top",
+     "x": 960,
+     "y": 270,
+     "width": 800,
+     "height": 120,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Appointing authority",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "lad",
+     "x": 1360,
+     "y": 390,
+     "width": 0,
+     "height": 110,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       110
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "low",
+     "x": 960,
+     "y": 500,
+     "width": 800,
+     "height": 120,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Subordinate authority",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "nod",
+     "x": 1059,
+     "y": 645,
+     "text": "Cannot dismiss the officer",
+     "fontSize": 42,
+     "strokeColor": "#ff8787",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "inq",
+     "x": 960,
+     "y": 770,
+     "width": 360,
+     "height": 160,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Inquiry",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "ih",
+     "x": 1335,
+     "y": 850,
+     "width": 45,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       45,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "inq"
+     },
+     "end": {
+      "id": "hear"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "hear",
+     "x": 1395,
+     "y": 770,
+     "width": 365,
+     "height": 160,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Fair hearing",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "rh",
+     "x": 1151,
+     "y": 955,
+     "text": "A reasonable hearing",
+     "fontSize": 38,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 ALL INDIA SERVICES",
+   "heading": "Article 312: a new service",
+   "say": [
+    "Next comes Article 312, on All India Services.",
+    "Parliament may create a new All India Service.",
+    "First, the Rajya Sabha has to pass a resolution.",
+    "It needs two-thirds of the members present and voting."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "art",
+     "x": 130,
+     "y": 290,
+     "width": 520,
+     "height": 130,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Article 312",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "bld",
+     "icon": "fluent-emoji-flat:classical-building",
+     "x": 1420,
+     "y": 290,
+     "width": 260,
+     "height": 260,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "parl",
+     "x": 1270,
+     "y": 580,
+     "width": 560,
+     "height": 140,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "New All India Service",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "rs",
+     "x": 130,
+     "y": 570,
+     "width": 520,
+     "height": 160,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Rajya Sabha",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "vote",
+     "icon": "fluent-emoji-flat:ballot-box-with-ballot",
+     "x": 290,
+     "y": 780,
+     "width": 180,
+     "height": 180,
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "go",
+     "x": 665,
+     "y": 650,
+     "width": 550,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       550,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "res",
+     "x": 819,
+     "y": 580,
+     "text": "Resolution",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "tt",
+     "x": 764,
+     "y": 690,
+     "text": "Two-thirds",
+     "fontSize": 64,
+     "strokeColor": "#8ce99a",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "pv",
+     "x": 742,
+     "y": 790,
+     "text": "present and voting",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    },
+    {
+     "type": "ellipse",
+     "id": "frac",
+     "x": 810,
+     "y": 280,
+     "width": 260,
+     "height": 220,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "label": {
+      "text": "2/3",
+      "fontSize": 72,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 COMMISSIONS",
+   "heading": "The Public Service Commissions",
+   "say": [
+    "Now we reach the Public Service Commissions.",
+    "Article 315 provides for commissions for the Union and the States.",
+    "Article 316 covers the appointment and term of members.",
+    "Article 317 deals with their removal and suspension.",
+    "Article 320 sets out the functions of the commissions."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "road",
+     "x": 100,
+     "y": 640,
+     "width": 1720,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1720,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "cls",
+     "icon": "fluent-emoji-flat:classical-building",
+     "x": 130,
+     "y": 300,
+     "width": 220,
+     "height": 220,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "psc",
+     "x": 556,
+     "y": 370,
+     "text": "Public Service Commissions",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "d1",
+     "x": 260,
+     "y": 615,
+     "width": 50,
+     "height": 50,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "c1",
+     "x": 110,
+     "y": 730,
+     "width": 360,
+     "height": 140,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Article 315",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t1",
+     "x": 122,
+     "y": 900,
+     "text": "Union and States",
+     "fontSize": 38,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "d2",
+     "x": 690,
+     "y": 615,
+     "width": 50,
+     "height": 50,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "c2",
+     "x": 535,
+     "y": 730,
+     "width": 360,
+     "height": 140,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Article 316",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t2",
+     "x": 537,
+     "y": 900,
+     "text": "Appointment, term",
+     "fontSize": 38,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "d3",
+     "x": 1140,
+     "y": 615,
+     "width": 50,
+     "height": 50,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "c3",
+     "x": 985,
+     "y": 730,
+     "width": 360,
+     "height": 140,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Article 317",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t3",
+     "x": 966,
+     "y": 900,
+     "text": "Removal, suspension",
+     "fontSize": 38,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "ellipse",
+     "id": "d4",
+     "x": 1590,
+     "y": 615,
+     "width": 50,
+     "height": 50,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4
+    },
+    {
+     "type": "rectangle",
+     "id": "c4",
+     "x": 1435,
+     "y": 730,
+     "width": 360,
+     "height": 140,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Article 320",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t4",
+     "x": 1520,
+     "y": 900,
+     "text": "Functions",
+     "fontSize": 38,
+     "strokeColor": "#f1f3f5",
+     "step": 4
+    },
+    {
+     "type": "image",
+     "id": "cal",
+     "icon": "fluent-emoji-flat:calendar",
+     "x": 1540,
+     "y": 320,
+     "width": 170,
+     "height": 170,
+     "step": 4
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 COMMISSIONS",
+   "heading": "How long does a member serve?",
+   "say": [
+    "Finally, compare how long a member serves.",
+    "A member of the Union Public Service Commission serves six years, or up to age sixty-five.",
+    "Whichever of these comes earlier ends the term.",
+    "A State Public Service Commission member serves six years, or up to age sixty-two."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "hg",
+     "icon": "fluent-emoji-flat:hourglass-not-done",
+     "x": 860,
+     "y": 270,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "mid",
+     "x": 960,
+     "y": 500,
+     "width": 0,
+     "height": 500,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       500
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "u",
+     "x": 150,
+     "y": 300,
+     "width": 620,
+     "height": 130,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "UPSC member",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "u6",
+     "x": 130,
+     "y": 520,
+     "width": 300,
+     "height": 220,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "label": {
+      "text": "6 years",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "or1",
+     "x": 445,
+     "y": 610,
+     "text": "or",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "u65",
+     "x": 510,
+     "y": 520,
+     "width": 300,
+     "height": 220,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "label": {
+      "text": "Age 65",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "early",
+     "x": 206,
+     "y": 800,
+     "text": "Whichever is earlier",
+     "fontSize": 48,
+     "strokeColor": "#8ce99a",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "s",
+     "x": 1150,
+     "y": 300,
+     "width": 620,
+     "height": 130,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "State PSC member",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "s6",
+     "x": 1110,
+     "y": 520,
+     "width": 300,
+     "height": 220,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "label": {
+      "text": "6 years",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "or2",
+     "x": 1425,
+     "y": 610,
+     "text": "or",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    },
+    {
+     "type": "ellipse",
+     "id": "s62",
+     "x": 1490,
+     "y": 520,
+     "width": 300,
+     "height": 220,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "label": {
+      "text": "Age 62",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "gap",
+     "x": 1197,
+     "y": 800,
+     "text": "Upper age is lower here",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "SERVE FAIRLY",
+   "subtitle": "Pleasure, safeguards, commissions",
+   "say": [
+    "The Constitution balances the pleasure of the head with safeguards for the officer.",
+    "Remember the article numbers, the two-thirds resolution, and the ages sixty-five and sixty-two."
+   ]
+  }
+ ]
+}
