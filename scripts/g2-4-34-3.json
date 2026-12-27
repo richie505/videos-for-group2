@@ -1,0 +1,2163 @@
+{
+ "id": "g2-4-34-3",
+ "topic": "Rainfall Distribution, Variability, El Nino, Drought and Flood-prone Areas",
+ "title": "Rainfall Variability, El Nino and IMD Rainfall Categories",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Indian Geography",
+   "title": "HOW RELIABLE IS THE RAIN?",
+   "subtitle": "Variability, El Nino and IMD categories",
+   "highlight": [
+    "Rajasthan",
+    "Gujarat",
+    "Kerala",
+    "Meghalaya"
+   ],
+   "say": [
+    "Kerala and western Rajasthan both receive monsoon rain, but not with equal reliability.",
+    "Why can one region trust its rain more than another?"
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 VARIABILITY",
+   "heading": "Measuring rainfall variability",
+   "say": [
+    "We measure rainfall variability with the coefficient of variation, or C V.",
+    "Divide the standard deviation by the mean.",
+    "Then multiply the answer by one hundred.",
+    "Remember the key rule: low rainfall areas have the highest variability."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "e1",
+     "x": 100,
+     "y": 430,
+     "width": 300,
+     "height": 200,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "CV",
+      "fontSize": 72,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e2",
+     "x": 100,
+     "y": 660,
+     "text": "Coefficient of variation",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e3",
+     "x": 450,
+     "y": 495,
+     "text": "=",
+     "fontSize": 72,
+     "strokeColor": "#e7f5ff",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e4",
+     "x": 575,
+     "y": 400,
+     "text": "Standard deviation",
+     "fontSize": 56,
+     "strokeColor": "#74c0fc",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "e5",
+     "x": 540,
+     "y": 530,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       610,
+       -5
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 5,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e6",
+     "x": 775,
+     "y": 580,
+     "text": "Mean",
+     "fontSize": 56,
+     "strokeColor": "#8ce99a",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e7",
+     "x": 1200,
+     "y": 490,
+     "text": "× 100",
+     "fontSize": 72,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "low",
+     "x": 200,
+     "y": 800,
+     "width": 500,
+     "height": 150,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Low rainfall",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "high",
+     "x": 1180,
+     "y": 800,
+     "width": 600,
+     "height": 150,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Highest variability",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e8",
+     "x": 715,
+     "y": 875,
+     "width": 450,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       450,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "low"
+     },
+     "end": {
+      "id": "high"
+     }
+    },
+    {
+     "type": "image",
+     "id": "e9",
+     "icon": "fluent-emoji-flat:straight-ruler",
+     "x": 1530,
+     "y": 290,
+     "width": 160,
+     "height": 160,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "e10",
+     "icon": "fluent-emoji-flat:cactus",
+     "x": 760,
+     "y": 710,
+     "width": 130,
+     "height": 130,
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 VARIABILITY",
+   "heading": "The steady rainfall regions",
+   "say": [
+    "Where the C V is below twenty five per cent, rainfall is fairly dependable.",
+    "This group includes the west coast and the Western Ghats.",
+    "It also includes the North East and Meghalaya.",
+    "Kerala and West Bengal belong here too."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "e11",
+     "x": 750,
+     "y": 270,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       100,
+       33
+      ],
+      [
+       125,
+       122
+      ],
+      [
+       175,
+       174
+      ],
+      [
+       250,
+       217
+      ],
+      [
+       350,
+       230
+      ],
+      [
+       375,
+       260
+      ],
+      [
+       450,
+       250
+      ],
+      [
+       525,
+       199
+      ],
+      [
+       575,
+       224
+      ],
+      [
+       525,
+       276
+      ],
+      [
+       500,
+       339
+      ],
+      [
+       465,
+       378
+      ],
+      [
+       450,
+       326
+      ],
+      [
+       400,
+       296
+      ],
+      [
+       365,
+       276
+      ],
+      [
+       355,
+       319
+      ],
+      [
+       375,
+       383
+      ],
+      [
+       325,
+       390
+      ],
+      [
+       275,
+       436
+      ],
+      [
+       200,
+       515
+      ],
+      [
+       155,
+       556
+      ],
+      [
+       150,
+       671
+      ],
+      [
+       88,
+       732
+      ],
+      [
+       50,
+       684
+      ],
+      [
+       12,
+       582
+      ],
+      [
+       -25,
+       480
+      ],
+      [
+       -32,
+       403
+      ],
+      [
+       -100,
+       408
+      ],
+      [
+       -140,
+       344
+      ],
+      [
+       -75,
+       314
+      ],
+      [
+       -110,
+       250
+      ],
+      [
+       -50,
+       224
+      ],
+      [
+       12,
+       148
+      ],
+      [
+       -5,
+       72
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "e12",
+     "icon": "fluent-emoji-flat:cloud-with-rain",
+     "x": 1600,
+     "y": 270,
+     "width": 160,
+     "height": 160,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e13",
+     "x": 120,
+     "y": 300,
+     "text": "CV below 25%",
+     "fontSize": 60,
+     "strokeColor": "#8ce99a",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e14",
+     "x": 120,
+     "y": 390,
+     "text": "Reliable rain",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "e15",
+     "x": 715,
+     "y": 745,
+     "width": 34,
+     "height": 34,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "e16",
+     "x": 120,
+     "y": 640,
+     "width": 400,
+     "height": 90,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "West coast",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "e17",
+     "x": 520,
+     "y": 685,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       195,
+       77
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "e18",
+     "x": 758,
+     "y": 835,
+     "width": 34,
+     "height": 34,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "e19",
+     "x": 120,
+     "y": 780,
+     "width": 400,
+     "height": 90,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Western Ghats",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "e20",
+     "x": 520,
+     "y": 825,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       238,
+       27
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "e21",
+     "x": 1245,
+     "y": 508,
+     "width": 34,
+     "height": 34,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "e22",
+     "x": 1430,
+     "y": 480,
+     "width": 380,
+     "height": 90,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "North East",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "e23",
+     "x": 1430,
+     "y": 525,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -151,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "e24",
+     "x": 1158,
+     "y": 541,
+     "width": 34,
+     "height": 34,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "e25",
+     "x": 1430,
+     "y": 620,
+     "width": 380,
+     "height": 90,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Meghalaya",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "e26",
+     "x": 1430,
+     "y": 665,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -238,
+       -107
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "e27",
+     "x": 795,
+     "y": 937,
+     "width": 34,
+     "height": 34,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "e28",
+     "x": 120,
+     "y": 920,
+     "width": 400,
+     "height": 90,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Kerala",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "e29",
+     "x": 520,
+     "y": 965,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       275,
+       -11
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "ellipse",
+     "id": "e30",
+     "x": 1078,
+     "y": 597,
+     "width": 34,
+     "height": 34,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "e31",
+     "x": 1430,
+     "y": 780,
+     "width": 380,
+     "height": 90,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "West Bengal",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "e32",
+     "x": 1430,
+     "y": 825,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -318,
+       -211
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 VARIABILITY",
+   "heading": "The most variable regions",
+   "say": [
+    "At the other end, the C V is above fifty per cent.",
+    "Western Rajasthan is one such region.",
+    "Kachchh and the Gujarat side also fall here.",
+    "So does Ladakh.",
+    "In parts of these dry regions, it even crosses sixty per cent."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "e33",
+     "x": 750,
+     "y": 270,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       100,
+       33
+      ],
+      [
+       125,
+       122
+      ],
+      [
+       175,
+       174
+      ],
+      [
+       250,
+       217
+      ],
+      [
+       350,
+       230
+      ],
+      [
+       375,
+       260
+      ],
+      [
+       450,
+       250
+      ],
+      [
+       525,
+       199
+      ],
+      [
+       575,
+       224
+      ],
+      [
+       525,
+       276
+      ],
+      [
+       500,
+       339
+      ],
+      [
+       465,
+       378
+      ],
+      [
+       450,
+       326
+      ],
+      [
+       400,
+       296
+      ],
+      [
+       365,
+       276
+      ],
+      [
+       355,
+       319
+      ],
+      [
+       375,
+       383
+      ],
+      [
+       325,
+       390
+      ],
+      [
+       275,
+       436
+      ],
+      [
+       200,
+       515
+      ],
+      [
+       155,
+       556
+      ],
+      [
+       150,
+       671
+      ],
+      [
+       88,
+       732
+      ],
+      [
+       50,
+       684
+      ],
+      [
+       12,
+       582
+      ],
+      [
+       -25,
+       480
+      ],
+      [
+       -32,
+       403
+      ],
+      [
+       -100,
+       408
+      ],
+      [
+       -140,
+       344
+      ],
+      [
+       -75,
+       314
+      ],
+      [
+       -110,
+       250
+      ],
+      [
+       -50,
+       224
+      ],
+      [
+       12,
+       148
+      ],
+      [
+       -5,
+       72
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e34",
+     "x": 110,
+     "y": 300,
+     "text": "CV above 50%",
+     "fontSize": 60,
+     "strokeColor": "#ff8787",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e35",
+     "x": 110,
+     "y": 390,
+     "text": "Unreliable rain",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "e36",
+     "icon": "fluent-emoji-flat:sun",
+     "x": 1620,
+     "y": 270,
+     "width": 150,
+     "height": 150,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "e37",
+     "x": 658,
+     "y": 516,
+     "width": 34,
+     "height": 34,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "e38",
+     "x": 110,
+     "y": 500,
+     "width": 420,
+     "height": 90,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "West Rajasthan",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "e39",
+     "x": 530,
+     "y": 545,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       128,
+       -12
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "e40",
+     "x": 633,
+     "y": 592,
+     "width": 34,
+     "height": 34,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "e41",
+     "x": 110,
+     "y": 720,
+     "width": 420,
+     "height": 90,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Kachchh, Gujarat",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "e42",
+     "x": 530,
+     "y": 765,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       103,
+       -156
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "e43",
+     "x": 821,
+     "y": 312,
+     "width": 34,
+     "height": 34,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "e44",
+     "x": 1400,
+     "y": 460,
+     "width": 360,
+     "height": 90,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Ladakh",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "e45",
+     "x": 1400,
+     "y": 505,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -545,
+       -176
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "e46",
+     "x": 1320,
+     "y": 720,
+     "width": 500,
+     "height": 190,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Over 60% in parts",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "e47",
+     "icon": "fluent-emoji-flat:cactus",
+     "x": 1500,
+     "y": 920,
+     "width": 100,
+     "height": 100,
+     "step": 4
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 OCEAN SIGNALS",
+   "heading": "What is El Nino?",
+   "say": [
+    "Now look far away, at the central and east Pacific Ocean.",
+    "In an El Nino, these waters are at least half a degree Celsius warmer.",
+    "This warmth must persist for five overlapping three month periods.",
+    "El Nino weakens our monsoon."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "e48",
+     "x": 120,
+     "y": 285,
+     "text": "Central and east Pacific Ocean",
+     "fontSize": 48,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "e49",
+     "x": 100,
+     "y": 446,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       60,
+       28
+      ],
+      [
+       120,
+       0
+      ],
+      [
+       180,
+       28
+      ],
+      [
+       240,
+       0
+      ],
+      [
+       300,
+       28
+      ],
+      [
+       360,
+       0
+      ],
+      [
+       420,
+       28
+      ],
+      [
+       480,
+       0
+      ],
+      [
+       540,
+       28
+      ],
+      [
+       600,
+       0
+      ],
+      [
+       660,
+       28
+      ],
+      [
+       720,
+       0
+      ],
+      [
+       780,
+       28
+      ],
+      [
+       840,
+       0
+      ],
+      [
+       900,
+       28
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "e50",
+     "x": 100,
+     "y": 786,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       60,
+       28
+      ],
+      [
+       120,
+       0
+      ],
+      [
+       180,
+       28
+      ],
+      [
+       240,
+       0
+      ],
+      [
+       300,
+       28
+      ],
+      [
+       360,
+       0
+      ],
+      [
+       420,
+       28
+      ],
+      [
+       480,
+       0
+      ],
+      [
+       540,
+       28
+      ],
+      [
+       600,
+       0
+      ],
+      [
+       660,
+       28
+      ],
+      [
+       720,
+       0
+      ],
+      [
+       780,
+       28
+      ],
+      [
+       840,
+       0
+      ],
+      [
+       900,
+       28
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "e51",
+     "x": 230,
+     "y": 520,
+     "width": 640,
+     "height": 220,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "label": {
+      "text": "0.5 °C or more warmer",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "e52",
+     "icon": "fluent-emoji-flat:thermometer",
+     "x": 900,
+     "y": 540,
+     "width": 160,
+     "height": 160,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e53",
+     "x": 1140,
+     "y": 285,
+     "text": "Five overlapping periods",
+     "fontSize": 42,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "e54",
+     "x": 1140,
+     "y": 370,
+     "width": 270,
+     "height": 58,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "3 months",
+      "fontSize": 30,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e55",
+     "x": 1240,
+     "y": 445,
+     "width": 270,
+     "height": 58,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "3 months",
+      "fontSize": 30,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e56",
+     "x": 1340,
+     "y": 520,
+     "width": 270,
+     "height": 58,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "3 months",
+      "fontSize": 30,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e57",
+     "x": 1440,
+     "y": 595,
+     "width": 270,
+     "height": 58,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "3 months",
+      "fontSize": 30,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e58",
+     "x": 1540,
+     "y": 670,
+     "width": 270,
+     "height": 58,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "3 months",
+      "fontSize": 30,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e59",
+     "x": 560,
+     "y": 890,
+     "width": 800,
+     "height": 120,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "El Nino weakens the monsoon",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "e60",
+     "icon": "fluent-emoji-flat:cloud-with-rain",
+     "x": 1500,
+     "y": 850,
+     "width": 160,
+     "height": 160,
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 OCEAN SIGNALS",
+   "heading": "Three ocean signals",
+   "say": [
+    "So El Nino pulls the monsoon down.",
+    "La Nina, on the other hand, generally strengthens the monsoon.",
+    "A positive Indian Ocean Dipole, called positive I O D, can offset El Nino."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "mon",
+     "x": 700,
+     "y": 560,
+     "width": 520,
+     "height": 220,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Indian monsoon",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "e61",
+     "icon": "fluent-emoji-flat:cloud-with-rain",
+     "x": 880,
+     "y": 330,
+     "width": 160,
+     "height": 160,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "el",
+     "x": 110,
+     "y": 320,
+     "width": 430,
+     "height": 160,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "El Nino",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e62",
+     "x": 480,
+     "y": 490,
+     "width": 210,
+     "height": 100,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       210,
+       100
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 0,
+     "start": {
+      "id": "el"
+     },
+     "end": {
+      "id": "mon"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e63",
+     "x": 270,
+     "y": 600,
+     "text": "Weakens",
+     "fontSize": 42,
+     "strokeColor": "#ff8787",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "la",
+     "x": 1380,
+     "y": 320,
+     "width": 430,
+     "height": 160,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "La Nina",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e64",
+     "x": 1440,
+     "y": 490,
+     "width": 205,
+     "height": 100,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -205,
+       100
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "la"
+     },
+     "end": {
+      "id": "mon"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e65",
+     "x": 1450,
+     "y": 600,
+     "text": "Strengthens",
+     "fontSize": 42,
+     "strokeColor": "#8ce99a",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e66",
+     "x": 1450,
+     "y": 660,
+     "text": "(generally)",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "iod",
+     "x": 110,
+     "y": 820,
+     "width": 520,
+     "height": 160,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Positive IOD",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e67",
+     "x": 210,
+     "y": 805,
+     "width": 0,
+     "height": 310,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -310
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "iod"
+     },
+     "end": {
+      "id": "el"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e68",
+     "x": 260,
+     "y": 730,
+     "text": "Can offset",
+     "fontSize": 42,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "e69",
+     "icon": "fluent-emoji-flat:water-wave",
+     "x": 720,
+     "y": 850,
+     "width": 140,
+     "height": 140,
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 IMD MEASURES",
+   "heading": "IMD season categories",
+   "say": [
+    "The India Meteorological Department compares the season's rain with the L P A, the long period average.",
+    "Below ninety per cent is called deficient.",
+    "Ninety to ninety five per cent is below normal.",
+    "Ninety six to one hundred and four per cent is normal.",
+    "One hundred and five to one hundred and ten is above normal.",
+    "Anything above one hundred and ten per cent is excess."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "e70",
+     "x": 120,
+     "y": 280,
+     "text": "All-India season rainfall",
+     "fontSize": 48,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e71",
+     "x": 120,
+     "y": 350,
+     "text": "as % of LPA",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "e72",
+     "icon": "fluent-emoji-flat:umbrella-with-rain-drops",
+     "x": 250,
+     "y": 520,
+     "width": 260,
+     "height": 260,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "e81",
+     "x": 700,
+     "y": 870,
+     "width": 620,
+     "height": 125,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Deficient",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e82",
+     "x": 1390,
+     "y": 905,
+     "text": "below 90",
+     "fontSize": 52,
+     "strokeColor": "#ff8787",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "e79",
+     "x": 700,
+     "y": 720,
+     "width": 620,
+     "height": 125,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Below normal",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e80",
+     "x": 1390,
+     "y": 755,
+     "text": "90 to 95",
+     "fontSize": 52,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "e77",
+     "x": 700,
+     "y": 570,
+     "width": 620,
+     "height": 125,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Normal",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e78",
+     "x": 1390,
+     "y": 605,
+     "text": "96 to 104",
+     "fontSize": 52,
+     "strokeColor": "#8ce99a",
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "e75",
+     "x": 700,
+     "y": 420,
+     "width": 620,
+     "height": 125,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Above normal",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e76",
+     "x": 1390,
+     "y": 455,
+     "text": "105 to 110",
+     "fontSize": 52,
+     "strokeColor": "#74c0fc",
+     "step": 4
+    },
+    {
+     "type": "rectangle",
+     "id": "e73",
+     "x": 700,
+     "y": 270,
+     "width": 620,
+     "height": 125,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 5,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Excess",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e74",
+     "x": 1390,
+     "y": 305,
+     "text": "above 110",
+     "fontSize": 52,
+     "strokeColor": "#ffd43b",
+     "step": 5
+    },
+    {
+     "type": "arrow",
+     "id": "e83",
+     "x": 1760,
+     "y": 990,
+     "width": 0,
+     "height": 700,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -700
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 5
+    },
+    {
+     "type": "image",
+     "id": "e84",
+     "icon": "fluent-emoji-flat:sun",
+     "x": 420,
+     "y": 850,
+     "width": 130,
+     "height": 130,
+     "step": 1
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 IMD MEASURES",
+   "heading": "What is a rainy day?",
+   "say": [
+    "When does the India Meteorological Department count a day as rainy?",
+    "The rainfall must be two point five millimetres or more.",
+    "It is measured over twenty four hours.",
+    "Only then is it counted as a rainy day."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "e85",
+     "icon": "fluent-emoji-flat:cloud-with-rain",
+     "x": 330,
+     "y": 270,
+     "width": 240,
+     "height": 240,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "e86",
+     "x": 300,
+     "y": 560,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       410
+      ],
+      [
+       300,
+       410
+      ],
+      [
+       300,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 6,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "e87",
+     "x": 310,
+     "y": 840,
+     "width": 280,
+     "height": 120,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "line",
+     "id": "e88",
+     "x": 260,
+     "y": 840,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       420,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 5,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e89",
+     "x": 710,
+     "y": 815,
+     "text": "2.5 mm or more",
+     "fontSize": 60,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "e90",
+     "x": 1230,
+     "y": 420,
+     "width": 360,
+     "height": 360,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "e91",
+     "x": 1410,
+     "y": 600,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -120
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 6,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "e92",
+     "x": 1410,
+     "y": 600,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       90,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 6,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e93",
+     "x": 1280,
+     "y": 820,
+     "text": "In 24 hours",
+     "fontSize": 52,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "e94",
+     "x": 780,
+     "y": 930,
+     "width": 900,
+     "height": 90,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "That counts as one rainy day",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "TRUST THE RAIN?",
+   "subtitle": "Less rain often means less certainty",
+   "say": [
+    "Think of rainfall as two questions: how much falls, and how reliably it comes.",
+    "The dry regions struggle on both counts, and distant oceans can add to the risk.",
+    "So revise the regions, the ocean signals and the I M D bands together."
+   ]
+  }
+ ]
+}
