@@ -1,0 +1,2059 @@
+{
+ "id": "g2-2-90-4",
+ "topic": "Budget in Parliament – Stages, Cut Motions, Appropriation and Finance Bills, Funds",
+ "title": "Appropriation Bill, Finance Bill and Parliamentary Control over Finance",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Indian Polity",
+   "title": "MONEY NEEDS PARLIAMENT",
+   "subtitle": "Appropriation and Finance Bills",
+   "highlight": [],
+   "say": [
+    "Who decides how public money is spent, and how people are taxed?",
+    "Let us follow the two Bills that give Parliament this control."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 APPROPRIATION BILL",
+   "heading": "A locked treasury",
+   "say": [
+    "Picture the Consolidated Fund of India as a locked treasury.",
+    "The Appropriation Bill is the key that authorises money to be withdrawn from it.",
+    "It covers two things: voted grants and charged expenditure."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "i1",
+     "icon": "fluent-emoji-flat:bank",
+     "x": 810,
+     "y": 290,
+     "width": 260,
+     "height": 260,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "cfi",
+     "x": 640,
+     "y": 570,
+     "width": 600,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Consolidated Fund of India",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i2",
+     "icon": "fluent-emoji-flat:locked",
+     "x": 1100,
+     "y": 400,
+     "width": 150,
+     "height": 150,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "ab",
+     "x": 120,
+     "y": 420,
+     "width": 400,
+     "height": 160,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Appropriation Bill",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i3",
+     "icon": "fluent-emoji-flat:key",
+     "x": 230,
+     "y": 620,
+     "width": 180,
+     "height": 180,
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a4",
+     "x": 520,
+     "y": 520,
+     "width": 120,
+     "height": 90,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       120,
+       90
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 1,
+     "start": {
+      "id": "ab"
+     },
+     "end": {
+      "id": "cfi"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "vg",
+     "x": 400,
+     "y": 840,
+     "width": 460,
+     "height": 130,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Voted grants",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "ce",
+     "x": 1020,
+     "y": 840,
+     "width": 520,
+     "height": 130,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Charged expenditure",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a5",
+     "x": 800,
+     "y": 690,
+     "width": 170,
+     "height": 150,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -170,
+       150
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 4,
+     "step": 2,
+     "start": {
+      "id": "cfi"
+     },
+     "end": {
+      "id": "vg"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a6",
+     "x": 1080,
+     "y": 690,
+     "width": 200,
+     "height": 150,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       200,
+       150
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 2,
+     "start": {
+      "id": "cfi"
+     },
+     "end": {
+      "id": "ce"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 APPROPRIATION BILL",
+   "heading": "Passage and Article 114(3)",
+   "say": [
+    "The Bill is passed by both Houses of Parliament, as a Money Bill.",
+    "Article 114 clause 3 sets a strict rule.",
+    "No money can be withdrawn except under an appropriation made by law.",
+    "Even charged expenditure is included in this rule."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "i7",
+     "icon": "fluent-emoji-flat:classical-building",
+     "x": 220,
+     "y": 270,
+     "width": 220,
+     "height": 220,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t8",
+     "x": 226,
+     "y": 510,
+     "text": "Lok Sabha",
+     "fontSize": 42,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "i9",
+     "icon": "fluent-emoji-flat:classical-building",
+     "x": 820,
+     "y": 270,
+     "width": 220,
+     "height": 220,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t10",
+     "x": 803,
+     "y": 510,
+     "text": "Rajya Sabha",
+     "fontSize": 42,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "arrow",
+     "id": "a11",
+     "x": 480,
+     "y": 390,
+     "width": 310,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       310,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "b12",
+     "x": 1280,
+     "y": 320,
+     "width": 500,
+     "height": 140,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Passed as a Money Bill",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "art",
+     "x": 120,
+     "y": 680,
+     "width": 480,
+     "height": 180,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Article 114(3)",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i13",
+     "icon": "fluent-emoji-flat:scroll",
+     "x": 270,
+     "y": 870,
+     "width": 140,
+     "height": 140,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "law",
+     "x": 860,
+     "y": 680,
+     "width": 440,
+     "height": 180,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Appropriation by law",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a14",
+     "x": 600,
+     "y": 770,
+     "width": 260,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       260,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 2,
+     "start": {
+      "id": "art"
+     },
+     "end": {
+      "id": "law"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i15",
+     "icon": "fluent-emoji-flat:money-bag",
+     "x": 1500,
+     "y": 620,
+     "width": 220,
+     "height": 220,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t16",
+     "x": 1402,
+     "y": 860,
+     "text": "No law, no withdrawal",
+     "fontSize": 36,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "a17",
+     "x": 1300,
+     "y": 770,
+     "width": 180,
+     "height": 30,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       180,
+       -30
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "b18",
+     "x": 1340,
+     "y": 920,
+     "width": 500,
+     "height": 90,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Charged spending too",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 APPROPRIATION BILL",
+   "heading": "The Bill cannot be reshaped",
+   "say": [
+    "Members cannot use amendments to reshape this Bill.",
+    "No amendment may vary the amount of a voted grant.",
+    "Nor may it alter the destination of that grant.",
+    "It also cannot vary the charged expenditure."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "t19",
+     "x": 688,
+     "y": 270,
+     "text": "No amendment may...",
+     "fontSize": 52,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "i38",
+     "icon": "fluent-emoji-flat:prohibited",
+     "x": 300,
+     "y": 255,
+     "width": 100,
+     "height": 100,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "b20",
+     "x": 130,
+     "y": 370,
+     "width": 460,
+     "height": 600,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "image",
+     "id": "i21",
+     "icon": "fluent-emoji-flat:coin",
+     "x": 250,
+     "y": 440,
+     "width": 220,
+     "height": 220,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "l22",
+     "x": 240,
+     "y": 430,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       240,
+       240
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 10,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "l23",
+     "x": 480,
+     "y": 430,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -240,
+       240
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 10,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t24",
+     "x": 192,
+     "y": 740,
+     "text": "Change the amount",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t25",
+     "x": 202,
+     "y": 810,
+     "text": "of a voted grant",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "b26",
+     "x": 730,
+     "y": 370,
+     "width": 460,
+     "height": 600,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "image",
+     "id": "i27",
+     "icon": "fluent-emoji-flat:briefcase",
+     "x": 850,
+     "y": 440,
+     "width": 220,
+     "height": 220,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "l28",
+     "x": 840,
+     "y": 430,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       240,
+       240
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 10,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "l29",
+     "x": 1080,
+     "y": 430,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -240,
+       240
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 10,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t30",
+     "x": 752,
+     "y": 740,
+     "text": "Alter the destination",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t31",
+     "x": 802,
+     "y": 810,
+     "text": "of a voted grant",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "b32",
+     "x": 1330,
+     "y": 370,
+     "width": 460,
+     "height": 600,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "image",
+     "id": "i33",
+     "icon": "fluent-emoji-flat:receipt",
+     "x": 1450,
+     "y": 440,
+     "width": 220,
+     "height": 220,
+     "step": 3
+    },
+    {
+     "type": "line",
+     "id": "l34",
+     "x": 1440,
+     "y": 430,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       240,
+       240
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 10,
+     "step": 3
+    },
+    {
+     "type": "line",
+     "id": "l35",
+     "x": 1680,
+     "y": 430,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -240,
+       240
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 10,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "t36",
+     "x": 1481,
+     "y": 740,
+     "text": "Vary the",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "t37",
+     "x": 1372,
+     "y": 810,
+     "text": "charged expenditure",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 FINANCE BILL",
+   "heading": "The Bill for taxes",
+   "say": [
+    "Spending is one side; taxes are the other.",
+    "The Finance Bill gives effect to the government's tax proposals.",
+    "Under Article 265, changes in existing tax rates need a law.",
+    "That change usually comes through the Finance Bill."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "i39",
+     "icon": "fluent-emoji-flat:money-with-wings",
+     "x": 250,
+     "y": 300,
+     "width": 220,
+     "height": 220,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t40",
+     "x": 263,
+     "y": 540,
+     "text": "Spending",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "i41",
+     "icon": "fluent-emoji-flat:coin",
+     "x": 1450,
+     "y": 300,
+     "width": 220,
+     "height": 220,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t42",
+     "x": 1500,
+     "y": 540,
+     "text": "Taxes",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l43",
+     "x": 960,
+     "y": 290,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       300
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "tp",
+     "x": 120,
+     "y": 720,
+     "width": 460,
+     "height": 160,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Tax proposals",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "fb",
+     "x": 760,
+     "y": 720,
+     "width": 420,
+     "height": 160,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Finance Bill",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a44",
+     "x": 580,
+     "y": 800,
+     "width": 180,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       180,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 1,
+     "start": {
+      "id": "tp"
+     },
+     "end": {
+      "id": "fb"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "rc",
+     "x": 1360,
+     "y": 700,
+     "width": 460,
+     "height": 200,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Rate change needs law",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t45",
+     "x": 1457,
+     "y": 930,
+     "text": "Article 265",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "a46",
+     "x": 1180,
+     "y": 800,
+     "width": 180,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       180,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 3,
+     "start": {
+      "id": "fb"
+     },
+     "end": {
+      "id": "rc"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t47",
+     "x": 805,
+     "y": 910,
+     "text": "The usual route",
+     "fontSize": 40,
+     "strokeColor": "#8ce99a",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 FINANCE BILL",
+   "heading": "Which tax amendments are allowed?",
+   "say": [
+    "Here members do get some room to amend.",
+    "An amendment to reduce or abolish a tax can be moved.",
+    "But an amendment to increase a tax cannot be moved."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "am",
+     "x": 710,
+     "y": 280,
+     "width": 500,
+     "height": 130,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Finance Bill amendments",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "rd",
+     "x": 160,
+     "y": 520,
+     "width": 640,
+     "height": 200,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Reduce or abolish a tax",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a48",
+     "x": 720,
+     "y": 410,
+     "width": 200,
+     "height": 110,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -200,
+       110
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 4,
+     "step": 1,
+     "start": {
+      "id": "am"
+     },
+     "end": {
+      "id": "rd"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i49",
+     "icon": "fluent-emoji-flat:check-mark-button",
+     "x": 390,
+     "y": 770,
+     "width": 180,
+     "height": 180,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t50",
+     "x": 348,
+     "y": 970,
+     "text": "Can be moved",
+     "fontSize": 40,
+     "strokeColor": "#8ce99a",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "inc",
+     "x": 1120,
+     "y": 520,
+     "width": 640,
+     "height": 200,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a51",
+     "x": 1200,
+     "y": 410,
+     "width": 200,
+     "height": 110,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       200,
+       110
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 4,
+     "step": 2,
+     "start": {
+      "id": "am"
+     },
+     "end": {
+      "id": "inc"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i52",
+     "icon": "fluent-emoji-flat:chart-increasing",
+     "x": 1350,
+     "y": 530,
+     "width": 180,
+     "height": 180,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "l53",
+     "x": 1345,
+     "y": 525,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       190,
+       190
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 10,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "l54",
+     "x": 1535,
+     "y": 525,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -190,
+       190
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 10,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t55",
+     "x": 1271,
+     "y": 770,
+     "text": "Increase a tax",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t56",
+     "x": 1275,
+     "y": 860,
+     "text": "Cannot be moved",
+     "fontSize": 40,
+     "strokeColor": "#ff8787",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 FINANCE BILL",
+   "heading": "A 75 day clock",
+   "say": [
+    "The Finance Bill also works against a deadline.",
+    "It must be enacted within seventy five days.",
+    "This comes from the Provisional Collection of Taxes Act of 1931."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "i57",
+     "icon": "fluent-emoji-flat:tear-off-calendar",
+     "x": 160,
+     "y": 330,
+     "width": 260,
+     "height": 260,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "fb2",
+     "x": 200,
+     "y": 650,
+     "width": 420,
+     "height": 130,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Finance Bill",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "l58",
+     "x": 640,
+     "y": 715,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1000,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 6,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "law2",
+     "x": 1640,
+     "y": 645,
+     "width": 140,
+     "height": 140,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "i59",
+     "icon": "fluent-emoji-flat:check-mark-button",
+     "x": 1665,
+     "y": 670,
+     "width": 90,
+     "height": 90,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t60",
+     "x": 1633,
+     "y": 820,
+     "text": "Enacted",
+     "fontSize": 40,
+     "strokeColor": "#8ce99a",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t61",
+     "x": 894,
+     "y": 580,
+     "text": "Within 75 days",
+     "fontSize": 64,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "l62",
+     "x": 640,
+     "y": 685,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       60
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 6,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "l63",
+     "x": 1600,
+     "y": 685,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       60
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 6,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "b64",
+     "x": 460,
+     "y": 880,
+     "width": 1100,
+     "height": 130,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Provisional Collection of Taxes Act, 1931",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i65",
+     "icon": "fluent-emoji-flat:scroll",
+     "x": 1000,
+     "y": 290,
+     "width": 220,
+     "height": 220,
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 MONEY BILL",
+   "heading": "What Article 110(1) covers",
+   "say": [
+    "Article 110 clause 1 defines what a Money Bill covers.",
+    "It includes custody of the Consolidated Fund and the Contingency Fund.",
+    "It also includes appropriation of money out of the Consolidated Fund."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "mb",
+     "x": 660,
+     "y": 280,
+     "width": 600,
+     "height": 150,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Money Bill: Art. 110(1)",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "cu",
+     "x": 120,
+     "y": 580,
+     "width": 760,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Custody of the two Funds",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a66",
+     "x": 780,
+     "y": 430,
+     "width": 240,
+     "height": 150,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -240,
+       150
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 1,
+     "start": {
+      "id": "mb"
+     },
+     "end": {
+      "id": "cu"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i67",
+     "icon": "fluent-emoji-flat:locked",
+     "x": 180,
+     "y": 770,
+     "width": 180,
+     "height": 180,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t68",
+     "x": 423,
+     "y": 790,
+     "text": "Consolidated Fund",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t69",
+     "x": 434,
+     "y": 880,
+     "text": "Contingency Fund",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "ap",
+     "x": 1040,
+     "y": 580,
+     "width": 760,
+     "height": 150,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Appropriation from the CFI",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a70",
+     "x": 1140,
+     "y": 430,
+     "width": 240,
+     "height": 150,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       240,
+       150
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 2,
+     "start": {
+      "id": "mb"
+     },
+     "end": {
+      "id": "ap"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i71",
+     "icon": "fluent-emoji-flat:bank",
+     "x": 1100,
+     "y": 770,
+     "width": 200,
+     "height": 200,
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "a72",
+     "x": 1330,
+     "y": 870,
+     "width": 220,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       220,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "i73",
+     "icon": "fluent-emoji-flat:money-bag",
+     "x": 1580,
+     "y": 770,
+     "width": 200,
+     "height": 200,
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 CONTROL OVER MONEY",
+   "heading": "Four checkpoints",
+   "say": [
+    "So how does Parliament control finance?",
+    "First, the Annual Financial Statement is placed before it.",
+    "Second, money is withdrawn only after the Appropriation Act.",
+    "Third, it deals with supplementary grants and vote on account.",
+    "Fourth, it takes up the Finance Bill."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "l74",
+     "x": 110,
+     "y": 720,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1700,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 8,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t91",
+     "x": 617,
+     "y": 290,
+     "text": "Parliament's checkpoints",
+     "fontSize": 52,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "i75",
+     "icon": "fluent-emoji-flat:ledger",
+     "x": 215,
+     "y": 440,
+     "width": 190,
+     "height": 190,
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "b76",
+     "x": 285,
+     "y": 695,
+     "width": 50,
+     "height": 50,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t77",
+     "x": 160,
+     "y": 800,
+     "text": "Annual Financial",
+     "fontSize": 34,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t78",
+     "x": 160,
+     "y": 870,
+     "text": "Statement placed",
+     "fontSize": 34,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "i79",
+     "icon": "fluent-emoji-flat:locked",
+     "x": 655,
+     "y": 440,
+     "width": 190,
+     "height": 190,
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "b80",
+     "x": 725,
+     "y": 695,
+     "width": 50,
+     "height": 50,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t81",
+     "x": 572,
+     "y": 800,
+     "text": "Withdraw only after",
+     "fontSize": 34,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t82",
+     "x": 591,
+     "y": 870,
+     "text": "Appropriation Act",
+     "fontSize": 34,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "i83",
+     "icon": "fluent-emoji-flat:spiral-calendar",
+     "x": 1095,
+     "y": 440,
+     "width": 190,
+     "height": 190,
+     "step": 3
+    },
+    {
+     "type": "ellipse",
+     "id": "b84",
+     "x": 1165,
+     "y": 695,
+     "width": 50,
+     "height": 50,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "t85",
+     "x": 1003,
+     "y": 800,
+     "text": "Supplementary grants",
+     "fontSize": 34,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "t86",
+     "x": 1012,
+     "y": 870,
+     "text": "and vote on account",
+     "fontSize": 34,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    },
+    {
+     "type": "image",
+     "id": "i87",
+     "icon": "fluent-emoji-flat:receipt",
+     "x": 1535,
+     "y": 440,
+     "width": 190,
+     "height": 190,
+     "step": 4
+    },
+    {
+     "type": "ellipse",
+     "id": "b88",
+     "x": 1605,
+     "y": 695,
+     "width": 50,
+     "height": 50,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "t89",
+     "x": 1518,
+     "y": 800,
+     "text": "Finance Bill",
+     "fontSize": 34,
+     "strokeColor": "#f1f3f5",
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "t90",
+     "x": 1546,
+     "y": 870,
+     "text": "for taxes",
+     "fontSize": 34,
+     "strokeColor": "#a5d8ff",
+     "step": 4
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 CONTROL OVER MONEY",
+   "heading": "Who prepares, who is missing",
+   "say": [
+    "The Budget itself is prepared by the Department of Economic Affairs.",
+    "India, however, has no Parliamentary Budget Office."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "i92",
+     "icon": "fluent-emoji-flat:briefcase",
+     "x": 330,
+     "y": 330,
+     "width": 260,
+     "height": 260,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "dea",
+     "x": 160,
+     "y": 680,
+     "width": 600,
+     "height": 200,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Dept. of Economic Affairs",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t93",
+     "x": 230,
+     "y": 930,
+     "text": "Prepares the Budget",
+     "fontSize": 44,
+     "strokeColor": "#8ce99a",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l94",
+     "x": 960,
+     "y": 300,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       700
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "i95",
+     "icon": "fluent-emoji-flat:classical-building",
+     "x": 1320,
+     "y": 340,
+     "width": 280,
+     "height": 280,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "l96",
+     "x": 1320,
+     "y": 340,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       280,
+       280
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 10,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "l97",
+     "x": 1600,
+     "y": 340,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -280,
+       280
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 10,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t98",
+     "x": 1163,
+     "y": 720,
+     "text": "Parliamentary Budget Office",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t99",
+     "x": 1275,
+     "y": 820,
+     "text": "India has none",
+     "fontSize": 48,
+     "strokeColor": "#ff8787",
+     "step": 1
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 CONTROL OVER MONEY",
+   "heading": "One important exception",
+   "say": [
+    "There is one more point to remember.",
+    "Payments from the Public Account need no authorisation by Parliament.",
+    "The Consolidated Fund, in contrast, needs an appropriation by law."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "b100",
+     "x": 120,
+     "y": 290,
+     "width": 760,
+     "height": 720,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b101",
+     "x": 1040,
+     "y": 290,
+     "width": 760,
+     "height": 720,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "t102",
+     "x": 284,
+     "y": 340,
+     "text": "Public Account",
+     "fontSize": 56,
+     "strokeColor": "#8ce99a",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "i103",
+     "icon": "fluent-emoji-flat:money-with-wings",
+     "x": 370,
+     "y": 480,
+     "width": 260,
+     "height": 260,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t104",
+     "x": 269,
+     "y": 800,
+     "text": "Disbursements need no",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t105",
+     "x": 203,
+     "y": 870,
+     "text": "authorisation by Parliament",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t106",
+     "x": 1158,
+     "y": 340,
+     "text": "Consolidated Fund",
+     "fontSize": 56,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "i107",
+     "icon": "fluent-emoji-flat:locked",
+     "x": 1290,
+     "y": 480,
+     "width": 260,
+     "height": 260,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t108",
+     "x": 1244,
+     "y": 800,
+     "text": "Withdrawal needs",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t109",
+     "x": 1200,
+     "y": 870,
+     "text": "appropriation by law",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "PARLIAMENT'S PURSE",
+   "subtitle": "Spend by law, tax by law",
+   "say": [
+    "The Appropriation Bill governs spending from the Consolidated Fund.",
+    "The Finance Bill gives effect to taxes.",
+    "Together, they keep the purse answerable to Parliament."
+   ]
+  }
+ ]
+}
