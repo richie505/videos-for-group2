@@ -1,0 +1,1257 @@
+{
+ "id": "g2-4-54-3",
+ "topic": "Andhra Pradesh – Cropping Pattern, Major Crops, Horticulture, Aquaculture and Fisheries",
+ "title": "Land Holdings and Land Use",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Andhra Pradesh Economy",
+   "title": "LAND HOLDINGS",
+   "subtitle": "Farm sizes and land use",
+   "highlight": [
+    "Andhra Pradesh"
+   ],
+   "say": [
+    "How big is a typical farm in Andhra Pradesh?",
+    "Let us learn land holdings and land use."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 HOLDING SIZES",
+   "heading": "A farm under one hectare",
+   "say": [
+    "Picture a farmer working a very small piece of land.",
+    "If it is less than one hectare, it is called a marginal holding.",
+    "This is how the Agriculture Census begins sorting farms by size."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "plot",
+     "x": 180,
+     "y": 400,
+     "width": 760,
+     "height": 500,
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "line",
+     "id": "f1",
+     "x": 230,
+     "y": 540,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       660,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "f2",
+     "x": 230,
+     "y": 660,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       660,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "f3",
+     "x": 230,
+     "y": 780,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       660,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "farmer",
+     "icon": "fluent-emoji-flat:farmer",
+     "x": 430,
+     "y": 300,
+     "width": 220,
+     "height": 220,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "m",
+     "x": 1120,
+     "y": 420,
+     "width": 640,
+     "height": 200,
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "MARGINAL",
+      "fontSize": 64,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "lt",
+     "x": 1224,
+     "y": 660,
+     "text": "Less than 1 ha",
+     "fontSize": 56,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "scroll",
+     "icon": "fluent-emoji-flat:scroll",
+     "x": 1160,
+     "y": 790,
+     "width": 180,
+     "height": 180,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "ac",
+     "x": 1370,
+     "y": 850,
+     "text": "Agriculture Census",
+     "fontSize": 38,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 HOLDING SIZES",
+   "heading": "Five sizes of holdings",
+   "say": [
+    "First comes the marginal holding, below one hectare.",
+    "A small holding is from one to two hectares.",
+    "A semi-medium holding is from two to four hectares.",
+    "A medium holding is from four to ten hectares.",
+    "A large holding is above ten hectares, completing the five classes."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "b0",
+     "x": 100,
+     "y": 730,
+     "width": 310,
+     "height": 170,
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Below 1 ha",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "n0",
+     "x": 171,
+     "y": 670,
+     "text": "Marginal",
+     "fontSize": 38,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "b1",
+     "x": 450,
+     "y": 640,
+     "width": 310,
+     "height": 260,
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "1 to 2 ha",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "n1",
+     "x": 552,
+     "y": 580,
+     "text": "Small",
+     "fontSize": 38,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "b2",
+     "x": 800,
+     "y": 550,
+     "width": 310,
+     "height": 350,
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "2 to 4 ha",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "n2",
+     "x": 840,
+     "y": 490,
+     "text": "Semi-medium",
+     "fontSize": 38,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "b3",
+     "x": 1150,
+     "y": 450,
+     "width": 310,
+     "height": 450,
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "4 to 10 ha",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "n3",
+     "x": 1242,
+     "y": 390,
+     "text": "Medium",
+     "fontSize": 38,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "b4",
+     "x": 1500,
+     "y": 350,
+     "width": 310,
+     "height": 550,
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Above 10 ha",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "n4",
+     "x": 1602,
+     "y": 290,
+     "text": "Large",
+     "fontSize": 38,
+     "strokeColor": "#f1f3f5",
+     "step": 4
+    },
+    {
+     "type": "line",
+     "id": "base",
+     "x": 90,
+     "y": 915,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1730,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "sh",
+     "icon": "fluent-emoji-flat:sheaf-of-rice",
+     "x": 160,
+     "y": 370,
+     "width": 180,
+     "height": 180,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "cap",
+     "x": 696,
+     "y": 950,
+     "text": "Five classes of holdings",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 4
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 THE SMALL FARMER",
+   "heading": "Average holding, 2015-16",
+   "say": [
+    "Now compare the average holding in the year 2015-16.",
+    "In Andhra Pradesh, it was zero point nine four hectares.",
+    "For India as a whole, it was one point zero eight hectares.",
+    "So the average farm in the state was smaller than the national one."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "axis",
+     "x": 200,
+     "y": 900,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1520,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "tr",
+     "icon": "fluent-emoji-flat:tractor",
+     "x": 180,
+     "y": 300,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "ap",
+     "x": 420,
+     "y": 430,
+     "width": 340,
+     "height": 470,
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Andhra",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "apv",
+     "x": 451,
+     "y": 350,
+     "text": "0.94 ha",
+     "fontSize": 72,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "in",
+     "x": 1100,
+     "y": 360,
+     "width": 340,
+     "height": 540,
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "India",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "inv",
+     "x": 1131,
+     "y": 280,
+     "text": "1.08 ha",
+     "fontSize": 72,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "lvl",
+     "x": 780,
+     "y": 360,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       300,
+       0
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "line",
+     "id": "lvl2",
+     "x": 780,
+     "y": 430,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       300,
+       0
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "sm",
+     "x": 809,
+     "y": 540,
+     "text": "AP smaller",
+     "fontSize": 44,
+     "strokeColor": "#ff8787",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "yr",
+     "x": 828,
+     "y": 940,
+     "text": "Year 2015-16",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 THE SMALL FARMER",
+   "heading": "Who are India's farmers?",
+   "say": [
+    "Think of the farmers across India.",
+    "About eighty-six point two per cent of them share one feature.",
+    "They are small and marginal farmers, holding up to two hectares.",
+    "Remember that this figure is for India, not only Andhra Pradesh."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "p0",
+     "icon": "fluent-emoji-flat:farmer",
+     "x": 130,
+     "y": 380,
+     "width": 160,
+     "height": 160,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "p1",
+     "icon": "fluent-emoji-flat:farmer",
+     "x": 320,
+     "y": 380,
+     "width": 160,
+     "height": 160,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "p2",
+     "icon": "fluent-emoji-flat:farmer",
+     "x": 510,
+     "y": 380,
+     "width": 160,
+     "height": 160,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "p3",
+     "icon": "fluent-emoji-flat:farmer",
+     "x": 700,
+     "y": 380,
+     "width": 160,
+     "height": 160,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "p4",
+     "icon": "fluent-emoji-flat:farmer",
+     "x": 890,
+     "y": 380,
+     "width": 160,
+     "height": 160,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "p5",
+     "icon": "fluent-emoji-flat:farmer",
+     "x": 130,
+     "y": 650,
+     "width": 160,
+     "height": 160,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "p6",
+     "icon": "fluent-emoji-flat:farmer",
+     "x": 320,
+     "y": 650,
+     "width": 160,
+     "height": 160,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "p7",
+     "icon": "fluent-emoji-flat:farmer",
+     "x": 510,
+     "y": 650,
+     "width": 160,
+     "height": 160,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "p8",
+     "icon": "fluent-emoji-flat:farmer",
+     "x": 700,
+     "y": 650,
+     "width": 160,
+     "height": 160,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "p9",
+     "icon": "fluent-emoji-flat:farmer",
+     "x": 890,
+     "y": 650,
+     "width": 160,
+     "height": 160,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "br",
+     "x": 120,
+     "y": 330,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -30
+      ],
+      [
+       940,
+       -30
+      ],
+      [
+       940,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "pct",
+     "x": 1180,
+     "y": 330,
+     "width": 600,
+     "height": 420,
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "label": {
+      "text": "86.2%",
+      "fontSize": 110,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "ab",
+     "x": 1238,
+     "y": 780,
+     "text": "About 86.2% of farmers",
+     "fontSize": 40,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "sm",
+     "x": 200,
+     "y": 900,
+     "width": 760,
+     "height": 100,
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Small + marginal: up to 2 ha",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "ind",
+     "x": 1286,
+     "y": 930,
+     "text": "All India figure",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 THE SMALL FARMER",
+   "heading": "Marginal farmers' area, 2010-11",
+   "say": [
+    "Next, look at Andhra Pradesh in 2010-11.",
+    "We ask where marginal farmers held the largest area.",
+    "The answer is East Godavari district."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "yr",
+     "x": 140,
+     "y": 440,
+     "width": 460,
+     "height": 300,
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "label": {
+      "text": "AP 2010-11",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "h",
+     "icon": "fluent-emoji-flat:house-with-garden",
+     "x": 260,
+     "y": 770,
+     "width": 210,
+     "height": 210,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "q",
+     "x": 760,
+     "y": 450,
+     "width": 440,
+     "height": 280,
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Highest area?",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "qs",
+     "x": 804,
+     "y": 770,
+     "text": "Marginal farmers",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 615,
+     "y": 590,
+     "width": 130,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       130,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "yr"
+     },
+     "end": {
+      "id": "q"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "eg",
+     "x": 1360,
+     "y": 400,
+     "width": 460,
+     "height": 380,
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "label": {
+      "text": "East Godavari",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1215,
+     "y": 590,
+     "width": 130,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       130,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "q"
+     },
+     "end": {
+      "id": "eg"
+     }
+    },
+    {
+     "type": "image",
+     "id": "sh",
+     "icon": "fluent-emoji-flat:sheaf-of-rice",
+     "x": 1490,
+     "y": 810,
+     "width": 200,
+     "height": 200,
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 UNDIVIDED ANDHRA",
+   "heading": "Census of 2005-06",
+   "say": [
+    "Let us go back to undivided Andhra Pradesh.",
+    "The Agriculture Census of 2005-06 counted about one hundred and twenty lakh operational holdings.",
+    "The average holding then was about one point two hectares.",
+    "You can also remember it as about one and a quarter hectares."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "un",
+     "x": 120,
+     "y": 300,
+     "width": 620,
+     "height": 110,
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Undivided AP",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "h1",
+     "icon": "fluent-emoji-flat:houses",
+     "x": 160,
+     "y": 480,
+     "width": 240,
+     "height": 240,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "h2",
+     "icon": "fluent-emoji-flat:houses",
+     "x": 460,
+     "y": 480,
+     "width": 240,
+     "height": 240,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "cnt",
+     "x": 122,
+     "y": 780,
+     "text": "About 120 lakh",
+     "fontSize": 80,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "cnt2",
+     "x": 187,
+     "y": 900,
+     "text": "operational holdings",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "div",
+     "x": 900,
+     "y": 320,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       660
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "avg",
+     "x": 1120,
+     "y": 340,
+     "width": 620,
+     "height": 300,
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "About 1.2 ha",
+      "fontSize": 72,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "avl",
+     "x": 1166,
+     "y": 680,
+     "text": "Average holding, 2005-06",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "q",
+     "x": 1180,
+     "y": 780,
+     "width": 500,
+     "height": 190,
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "label": {
+      "text": "About 1¼ ha",
+      "fontSize": 54,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 UNDIVIDED ANDHRA",
+   "heading": "Current fallow land, 2006-07",
+   "say": [
+    "One last figure is about land use.",
+    "In 2006-07, Andhra Pradesh had current fallow land.",
+    "Its area was six point zero two lakh hectares."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "field",
+     "x": 120,
+     "y": 420,
+     "width": 900,
+     "height": 520,
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "line",
+     "id": "r1",
+     "x": 180,
+     "y": 540,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       200,
+       30
+      ],
+      [
+       420,
+       0
+      ],
+      [
+       600,
+       25
+      ],
+      [
+       780,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "r2",
+     "x": 180,
+     "y": 680,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       220,
+       -25
+      ],
+      [
+       430,
+       10
+      ],
+      [
+       640,
+       -15
+      ],
+      [
+       780,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "r3",
+     "x": 180,
+     "y": 820,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       190,
+       25
+      ],
+      [
+       400,
+       -5
+      ],
+      [
+       620,
+       30
+      ],
+      [
+       780,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "cf",
+     "x": 277,
+     "y": 320,
+     "text": "Current fallow land",
+     "fontSize": 56,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "yr",
+     "x": 1200,
+     "y": 320,
+     "width": 480,
+     "height": 220,
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "label": {
+      "text": "AP 2006-07",
+      "fontSize": 50,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "v",
+     "x": 1120,
+     "y": 640,
+     "width": 660,
+     "height": 240,
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "6.02 lakh ha",
+      "fontSize": 80,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a",
+     "x": 1440,
+     "y": 552,
+     "width": 0,
+     "height": 76,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       76
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "yr"
+     },
+     "end": {
+      "id": "v"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "SMALL FARMS",
+   "subtitle": "Know the classes and the numbers",
+   "say": [
+    "Most of India's farmers work small pieces of land.",
+    "Learn the five size classes, then fix each figure to its year.",
+    "That way, the numbers will not get mixed up."
+   ]
+  }
+ ]
+}
