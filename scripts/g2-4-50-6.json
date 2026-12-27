@@ -1,0 +1,2191 @@
+{
+ "id": "g2-4-50-6",
+ "topic": "Energy Resources - Coal, Petroleum, Gas, Hydel, Nuclear, Renewable; India and Ap",
+ "title": "Nuclear Power",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Energy Resources",
+   "title": "NUCLEAR POWER",
+   "subtitle": "Plants, fuel and the three stages",
+   "highlight": [],
+   "say": [
+    "Some beach sands in India hold thorium, a future nuclear fuel.",
+    "Let us follow India's nuclear power, from plants to law."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 THE PLANTS",
+   "heading": "The first steps",
+   "say": [
+    "India's first reactor was Apsara, started in August 1956.",
+    "It stood at Bhabha Atomic Research Centre, Trombay.",
+    "Apsara was also Asia's first research reactor.",
+    "In 1969 came India's first nuclear power station, Tarapur.",
+    "Tarapur is near Boisar, in Palghar district of Maharashtra.",
+    "Its boiling water reactors were built by the United States."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "road",
+     "x": 120,
+     "y": 720,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1680,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 5,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "d1w",
+     "x": 260,
+     "y": 640,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -156.0
+      ],
+      [
+       39.0,
+       -221.0
+      ],
+      [
+       130.0,
+       -249.6
+      ],
+      [
+       221.0,
+       -221.0
+      ],
+      [
+       260,
+       -156.0
+      ],
+      [
+       260,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "y1",
+     "x": 290,
+     "y": 750,
+     "width": 200,
+     "height": 90,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "1956",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "ap",
+     "x": 221,
+     "y": 860,
+     "text": "Apsara reactor",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "tr",
+     "x": 261,
+     "y": 930,
+     "text": "BARC, Trombay",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "asia",
+     "x": 150,
+     "y": 270,
+     "width": 600,
+     "height": 90,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Asia's first research reactor",
+      "fontSize": 30,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 560,
+     "y": 795,
+     "width": 640,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       640,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "y1"
+     },
+     "end": {
+      "id": "y2"
+     }
+    },
+    {
+     "type": "line",
+     "id": "d2w",
+     "x": 1280,
+     "y": 640,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -180.0
+      ],
+      [
+       45.0,
+       -255.0
+      ],
+      [
+       150.0,
+       -288.0
+      ],
+      [
+       255.0,
+       -255.0
+      ],
+      [
+       300,
+       -180.0
+      ],
+      [
+       300,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "y2",
+     "x": 1220,
+     "y": 750,
+     "width": 200,
+     "height": 90,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "1969",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "tp",
+     "x": 1091,
+     "y": 860,
+     "text": "Tarapur: first power station",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "pl",
+     "x": 1121,
+     "y": 930,
+     "text": "Palghar, near Boisar, Maharashtra",
+     "fontSize": 34,
+     "strokeColor": "#a5d8ff",
+     "step": 4
+    },
+    {
+     "type": "rectangle",
+     "id": "us",
+     "x": 1190,
+     "y": 270,
+     "width": 480,
+     "height": 75,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 5,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "US-built BWRs",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "fl",
+     "icon": "fluent-emoji-flat:atom-symbol",
+     "x": 840,
+     "y": 440,
+     "width": 200,
+     "height": 200,
+     "step": 5
+    }
+   ]
+  },
+  {
+   "kind": "map",
+   "chapter": "01 THE PLANTS",
+   "heading": "Where the reactors stand",
+   "view": "india",
+   "say": [
+    "Here are some stations on the map.",
+    "Tarapur is on the western side, and Rawatbhata is in Rajasthan.",
+    "Narora is in Uttar Pradesh, and Kaiga is in Karnataka.",
+    "In the far south, Tamil Nadu has Kudankulam."
+   ],
+   "pins": [
+    {
+     "place": "Tarapur, Palghar",
+     "label": "Tarapur",
+     "sub": "Maharashtra",
+     "detail": "First nuclear power station, 1969",
+     "at": 1
+    },
+    {
+     "place": "Rawatbhata, Chittorgarh",
+     "label": "Rawatbhata",
+     "sub": "Rajasthan",
+     "detail": "Oldest PHWR site",
+     "at": 1,
+     "ll": [
+      75.592,
+      24.93
+     ]
+    },
+    {
+     "place": "Narora, Bulandshahr",
+     "label": "Narora",
+     "sub": "Uttar Pradesh",
+     "detail": "PHWR",
+     "at": 2,
+     "ll": [
+      78.387,
+      28.201
+     ]
+    },
+    {
+     "place": "Kaiga, Uttara Kannada",
+     "label": "Kaiga",
+     "sub": "Karnataka",
+     "detail": "Kaiga-4 was the 20th reactor",
+     "at": 2
+    },
+    {
+     "place": "Kudankulam, Tirunelveli",
+     "label": "Kudankulam",
+     "sub": "Tamil Nadu",
+     "detail": "Russian VVER-1000",
+     "at": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 THE PLANTS",
+   "heading": "Four heavy water sites",
+   "say": [
+    "Rawatbhata is in Chittorgarh, Rajasthan, near Kota.",
+    "Built in 1973 with Canadian help, it is the oldest pressurised heavy water site.",
+    "Its seventh unit, begun in July 2011, was counted as India's twenty fifth.",
+    "In Uttara Kannada, Karnataka, Kaiga's fourth unit was India's twentieth reactor.",
+    "Kakrapar, in Surat in Gujarat, got the first seven hundred megawatt heavy water reactors.",
+    "Narora in Uttar Pradesh is also a heavy water station."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "rb",
+     "x": 100,
+     "y": 270,
+     "width": 800,
+     "height": 330,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "rbt",
+     "x": 357,
+     "y": 300,
+     "text": "Rawatbhata",
+     "fontSize": 52,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "rbp",
+     "x": 191,
+     "y": 385,
+     "text": "Chittorgarh, near Kota, Rajasthan",
+     "fontSize": 34,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "rba",
+     "x": 301,
+     "y": 465,
+     "text": "Canadian help, 1973",
+     "fontSize": 38,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "rbb",
+     "x": 333,
+     "y": 525,
+     "text": "Oldest PHWR site",
+     "fontSize": 38,
+     "strokeColor": "#8ce99a",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "r7",
+     "x": 182,
+     "y": 620,
+     "text": "RAPP-7: 25th unit, begun July 2011",
+     "fontSize": 34,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "kg",
+     "x": 1020,
+     "y": 270,
+     "width": 800,
+     "height": 330,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "kgt",
+     "x": 1348,
+     "y": 300,
+     "text": "Kaiga",
+     "fontSize": 52,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "kgp",
+     "x": 1186,
+     "y": 385,
+     "text": "Uttara Kannada, Karnataka",
+     "fontSize": 34,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "kga",
+     "x": 1347,
+     "y": 465,
+     "text": "Kaiga-4",
+     "fontSize": 38,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "kgb",
+     "x": 1211,
+     "y": 525,
+     "text": "India's 20th reactor",
+     "fontSize": 38,
+     "strokeColor": "#8ce99a",
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "kk",
+     "x": 100,
+     "y": 680,
+     "width": 800,
+     "height": 330,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "kkt",
+     "x": 386,
+     "y": 710,
+     "text": "Kakrapar",
+     "fontSize": 52,
+     "strokeColor": "#ffd43b",
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "kkp",
+     "x": 369,
+     "y": 795,
+     "text": "Surat, Gujarat",
+     "fontSize": 34,
+     "strokeColor": "#a5d8ff",
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "kka",
+     "x": 375,
+     "y": 875,
+     "text": "First 700 MW",
+     "fontSize": 38,
+     "strokeColor": "#f1f3f5",
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "kkb",
+     "x": 448,
+     "y": 935,
+     "text": "PHWRs",
+     "fontSize": 38,
+     "strokeColor": "#8ce99a",
+     "step": 4
+    },
+    {
+     "type": "rectangle",
+     "id": "nr",
+     "x": 1020,
+     "y": 680,
+     "width": 800,
+     "height": 330,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 5,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "nrt",
+     "x": 1334,
+     "y": 710,
+     "text": "Narora",
+     "fontSize": 52,
+     "strokeColor": "#ffd43b",
+     "step": 5
+    },
+    {
+     "type": "text",
+     "id": "nrp",
+     "x": 1298,
+     "y": 795,
+     "text": "Uttar Pradesh",
+     "fontSize": 34,
+     "strokeColor": "#a5d8ff",
+     "step": 5
+    },
+    {
+     "type": "text",
+     "id": "nra",
+     "x": 1274,
+     "y": 875,
+     "text": "A PHWR station",
+     "fontSize": 38,
+     "strokeColor": "#f1f3f5",
+     "step": 5
+    },
+    {
+     "type": "text",
+     "id": "nrb",
+     "x": 1127,
+     "y": 935,
+     "text": "Natural uranium, heavy water",
+     "fontSize": 38,
+     "strokeColor": "#8ce99a",
+     "step": 5
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 THE PLANTS",
+   "heading": "Two southern giants",
+   "say": [
+    "Kudankulam, in Tirunelveli district of Tamil Nadu, is built with Russia.",
+    "The agreement between the two governments was signed in 1988.",
+    "It uses Russian V V E R one thousand reactors, and six units are agreed.",
+    "Kalpakkam, in Chengalpattu district, has the Madras Atomic Power Station.",
+    "It had India's first fully indigenous heavy water reactor.",
+    "The prototype fast breeder reactor there went critical on 6 April 2026."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "k1w",
+     "x": 180,
+     "y": 560,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -168.0
+      ],
+      [
+       42.0,
+       -238.0
+      ],
+      [
+       140.0,
+       -268.8
+      ],
+      [
+       238.0,
+       -238.0
+      ],
+      [
+       280,
+       -168.0
+      ],
+      [
+       280,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "kt",
+     "x": 536,
+     "y": 330,
+     "text": "Kudankulam",
+     "fontSize": 56,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "kp",
+     "x": 542,
+     "y": 420,
+     "text": "Tirunelveli, TN",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "ru",
+     "x": 100,
+     "y": 620,
+     "width": 300,
+     "height": 90,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Russia",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "ig",
+     "x": 440,
+     "y": 620,
+     "width": 380,
+     "height": 90,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Agreement 1988",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "vv",
+     "x": 100,
+     "y": 760,
+     "width": 720,
+     "height": 90,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "VVER-1000 reactors",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "u0",
+     "x": 100,
+     "y": 890,
+     "width": 95,
+     "height": 95,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "1",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "u1",
+     "x": 225,
+     "y": 890,
+     "width": 95,
+     "height": 95,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "2",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "u2",
+     "x": 350,
+     "y": 890,
+     "width": 95,
+     "height": 95,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "3",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "u3",
+     "x": 475,
+     "y": 890,
+     "width": 95,
+     "height": 95,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "4",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "u4",
+     "x": 600,
+     "y": 890,
+     "width": 95,
+     "height": 95,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "5",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "u5",
+     "x": 725,
+     "y": 890,
+     "width": 95,
+     "height": 95,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "6",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "mid",
+     "x": 960,
+     "y": 270,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       730
+      ]
+     ],
+     "strokeColor": "#a5d8ff",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "line",
+     "id": "k2w",
+     "x": 1100,
+     "y": 560,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -168.0
+      ],
+      [
+       42.0,
+       -238.0
+      ],
+      [
+       140.0,
+       -268.8
+      ],
+      [
+       238.0,
+       -238.0
+      ],
+      [
+       280,
+       -168.0
+      ],
+      [
+       280,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "mt",
+     "x": 1461,
+     "y": 330,
+     "text": "Kalpakkam",
+     "fontSize": 56,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "mp",
+     "x": 1442,
+     "y": 420,
+     "text": "Chengalpattu, TN",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "maps",
+     "x": 1060,
+     "y": 620,
+     "width": 760,
+     "height": 90,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Madras Atomic Power Station",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "ind",
+     "x": 1060,
+     "y": 750,
+     "width": 760,
+     "height": 90,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "First fully indigenous PHWR",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "pf",
+     "x": 1060,
+     "y": 880,
+     "width": 760,
+     "height": 110,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 5,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "PFBR critical: 6 April 2026",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 THE PLANTS",
+   "heading": "Proposed plants",
+   "say": [
+    "Two plants are still proposed.",
+    "Kovvada, in Srikakulam district of Andhra Pradesh, is planned with the United States.",
+    "It would use the American A P one thousand design.",
+    "Jaitapur, in Ratnagiri district of Maharashtra, is planned with France.",
+    "The plan there is for six E P R reactors."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "cr",
+     "icon": "fluent-emoji-flat:building-construction",
+     "x": 870,
+     "y": 270,
+     "width": 180,
+     "height": 180,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "pr",
+     "x": 854,
+     "y": 480,
+     "text": "PROPOSED",
+     "fontSize": 48,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "coast",
+     "x": 100,
+     "y": 900,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       200,
+       -30
+      ],
+      [
+       420,
+       10
+      ],
+      [
+       640,
+       -20
+      ],
+      [
+       800,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 5,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "kv",
+     "x": 100,
+     "y": 300,
+     "width": 640,
+     "height": 200,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Kovvada",
+      "fontSize": 64,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "kvp",
+     "x": 148,
+     "y": 540,
+     "text": "Srikakulam, Andhra Pradesh",
+     "fontSize": 38,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "usa",
+     "x": 170,
+     "y": 660,
+     "width": 500,
+     "height": 120,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "USA: AP1000",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "coast2",
+     "x": 1120,
+     "y": 900,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       160,
+       20
+      ],
+      [
+       360,
+       -30
+      ],
+      [
+       560,
+       10
+      ],
+      [
+       700,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 5,
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "jp",
+     "x": 1180,
+     "y": 300,
+     "width": 640,
+     "height": 200,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Jaitapur",
+      "fontSize": 64,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "jpp",
+     "x": 1270,
+     "y": 540,
+     "text": "Ratnagiri, Maharashtra",
+     "fontSize": 38,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "fr",
+     "x": 1250,
+     "y": 660,
+     "width": 500,
+     "height": 120,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "France: 6 EPRs",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 FUEL AND STAGES",
+   "heading": "The three-stage programme",
+   "say": [
+    "Homi J Bhabha framed a three stage programme in 1954.",
+    "India adopted it in 1958, mainly to use its own thorium.",
+    "Stage one uses heavy water reactors, with natural uranium and heavy water.",
+    "Stage two uses fast breeder reactors, fuelled with plutonium.",
+    "A fast breeder makes more fuel than it uses.",
+    "Stage three turns to thorium, in the advanced heavy water reactor."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "bh",
+     "x": 100,
+     "y": 270,
+     "width": 560,
+     "height": 110,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Homi J. Bhabha, 1954",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "ad",
+     "x": 720,
+     "y": 270,
+     "width": 480,
+     "height": 110,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Adopted 1958",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "th",
+     "x": 1324,
+     "y": 300,
+     "text": "Goal: use thorium",
+     "fontSize": 44,
+     "strokeColor": "#8ce99a",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "s1",
+     "x": 100,
+     "y": 560,
+     "width": 460,
+     "height": 220,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Stage I: PHWR",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "s1a",
+     "x": 182,
+     "y": 810,
+     "text": "Natural uranium",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "s1b",
+     "x": 201,
+     "y": 865,
+     "text": "+ heavy water",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 575,
+     "y": 670,
+     "width": 140,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       140,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "s1"
+     },
+     "end": {
+      "id": "s2"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "s2",
+     "x": 730,
+     "y": 490,
+     "width": 460,
+     "height": 290,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Stage II: Breeder",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "s2a",
+     "x": 821,
+     "y": 810,
+     "text": "Plutonium fuel",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "s2b",
+     "x": 722,
+     "y": 900,
+     "text": "Breeds more than it uses",
+     "fontSize": 36,
+     "strokeColor": "#ffd43b",
+     "step": 4
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1205,
+     "y": 670,
+     "width": 140,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       140,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 5,
+     "start": {
+      "id": "s2"
+     },
+     "end": {
+      "id": "s3"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "s3",
+     "x": 1360,
+     "y": 430,
+     "width": 460,
+     "height": 350,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 5,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Stage III: AHWR",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "s3a",
+     "x": 1505,
+     "y": 810,
+     "text": "Thorium",
+     "fontSize": 44,
+     "strokeColor": "#8ce99a",
+     "step": 5
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 FUEL AND STAGES",
+   "heading": "Uranium: India and world",
+   "say": [
+    "India's uranium ore is low grade.",
+    "It comes from Jaduguda and Narwapahar in Singhbhum, Jharkhand.",
+    "These mines are run by the Uranium Corporation of India.",
+    "Andhra Pradesh has Tummalapalle, in Y S R Kadapa district.",
+    "In the world, Australia has the largest reserves, about 28 per cent.",
+    "Kazakhstan is the top producer, with about 43 per cent."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "rk",
+     "icon": "fluent-emoji-flat:rock",
+     "x": 420,
+     "y": 270,
+     "width": 180,
+     "height": 180,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "lg",
+     "x": 353,
+     "y": 480,
+     "text": "Low-grade ore",
+     "fontSize": 44,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "jh",
+     "x": 100,
+     "y": 580,
+     "width": 820,
+     "height": 150,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Jaduguda, Narwapahar",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "jhp",
+     "x": 312,
+     "y": 745,
+     "text": "Singhbhum, Jharkhand",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "uc",
+     "x": 300,
+     "y": 810,
+     "width": 420,
+     "height": 80,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Run by UCIL",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "tm",
+     "x": 100,
+     "y": 920,
+     "width": 820,
+     "height": 90,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Tummalapalle, YSR Kadapa, AP",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "mid",
+     "x": 960,
+     "y": 270,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       730
+      ]
+     ],
+     "strokeColor": "#a5d8ff",
+     "strokeWidth": 3,
+     "step": 4
+    },
+    {
+     "type": "image",
+     "id": "gl",
+     "icon": "fluent-emoji-flat:globe-showing-asia-australia",
+     "x": 1310,
+     "y": 270,
+     "width": 180,
+     "height": 180,
+     "step": 4
+    },
+    {
+     "type": "rectangle",
+     "id": "au",
+     "x": 1130,
+     "y": 830,
+     "width": 260,
+     "height": 170,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "28%",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "aul",
+     "x": 1161,
+     "y": 760,
+     "text": "Australia",
+     "fontSize": 40,
+     "strokeColor": "#ffd43b",
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "aus",
+     "x": 1102,
+     "y": 500,
+     "text": "Largest reserves",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 4
+    },
+    {
+     "type": "rectangle",
+     "id": "kz",
+     "x": 1530,
+     "y": 740,
+     "width": 260,
+     "height": 260,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 5,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "43%",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "kzl",
+     "x": 1550,
+     "y": 670,
+     "text": "Kazakhstan",
+     "fontSize": 40,
+     "strokeColor": "#ffd43b",
+     "step": 5
+    },
+    {
+     "type": "text",
+     "id": "kzs",
+     "x": 1541,
+     "y": 560,
+     "text": "Top producer",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 5
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 FUEL AND STAGES",
+   "heading": "Thorium in the sands",
+   "say": [
+    "Thorium is linked to monazite and ilmenite beach sands.",
+    "These sands are found in Kerala and Tamil Nadu.",
+    "They are also found in Andhra Pradesh and Odisha.",
+    "India has about a quarter of the world's thorium.",
+    "Budget 2026 to 27 made the duty on monazite nil."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "bc",
+     "icon": "fluent-emoji-flat:beach-with-umbrella",
+     "x": 140,
+     "y": 270,
+     "width": 240,
+     "height": 240,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "mz",
+     "x": 544,
+     "y": 300,
+     "text": "Monazite and ilmenite sands",
+     "fontSize": 56,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "sand",
+     "x": 100,
+     "y": 620,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       200,
+       -40
+      ],
+      [
+       420,
+       20
+      ],
+      [
+       660,
+       -30
+      ],
+      [
+       900,
+       10
+      ],
+      [
+       1200,
+       -30
+      ],
+      [
+       1720,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 6,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "kl",
+     "x": 120,
+     "y": 680,
+     "width": 380,
+     "height": 110,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Kerala",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "tn",
+     "x": 550,
+     "y": 680,
+     "width": 380,
+     "height": 110,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Tamil Nadu",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "ap",
+     "x": 980,
+     "y": 680,
+     "width": 400,
+     "height": 110,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Andhra Pradesh",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "od",
+     "x": 1430,
+     "y": 680,
+     "width": 380,
+     "height": 110,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Odisha",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "q",
+     "x": 300,
+     "y": 850,
+     "width": 560,
+     "height": 140,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "About 25% of world",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "bd",
+     "x": 1060,
+     "y": 850,
+     "width": 700,
+     "height": 140,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Budget 2026-27: nil duty",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 GROWTH AND LAW",
+   "heading": "Growing capacity",
+   "say": [
+    "Nuclear capacity is 8.78 gigawatts.",
+    "The target is 22.38 gigawatts by 2031 to 32.",
+    "In 2011, a joint company called Anushakti Vidyut Nigam was formed.",
+    "The Nuclear Power Corporation holds 51 per cent, and N T P C holds 49.",
+    "The Shanti Act of 2025 repeals the Atomic Energy Act of 1962.",
+    "It also repeals the nuclear liability law of 2010, and admits private companies."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "base",
+     "x": 100,
+     "y": 720,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       760,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "c1",
+     "x": 180,
+     "y": 590,
+     "width": 220,
+     "height": 130,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "c1t",
+     "x": 198,
+     "y": 520,
+     "text": "8.78 GW",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "c1l",
+     "x": 260,
+     "y": 745,
+     "text": "Now",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "c2",
+     "x": 540,
+     "y": 390,
+     "width": 220,
+     "height": 330,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "c2t",
+     "x": 544,
+     "y": 320,
+     "text": "22.38 GW",
+     "fontSize": 48,
+     "strokeColor": "#8ce99a",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "c2l",
+     "x": 581,
+     "y": 745,
+     "text": "2031-32",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "av",
+     "x": 1000,
+     "y": 300,
+     "width": 800,
+     "height": 110,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Anushakti Vidyut Nigam, 2011",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "np",
+     "x": 1000,
+     "y": 460,
+     "width": 408,
+     "height": 130,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "NPCIL 51%",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "nt",
+     "x": 1408,
+     "y": 460,
+     "width": 392,
+     "height": 130,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "NTPC 49%",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "sc",
+     "icon": "fluent-emoji-flat:scroll",
+     "x": 150,
+     "y": 840,
+     "width": 150,
+     "height": 150,
+     "step": 4
+    },
+    {
+     "type": "rectangle",
+     "id": "sh",
+     "x": 360,
+     "y": 850,
+     "width": 520,
+     "height": 130,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "SHANTI Act 2025",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "x1",
+     "x": 1000,
+     "y": 690,
+     "width": 800,
+     "height": 100,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Repeals Atomic Energy Act, 1962",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "x2",
+     "x": 1000,
+     "y": 810,
+     "width": 800,
+     "height": 100,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 5,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Repeals CLNDA, 2010",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "x3",
+     "x": 1000,
+     "y": 930,
+     "width": 800,
+     "height": 90,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 5,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Admits private companies",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "THORIUM",
+   "subtitle": "Three stages, one long goal",
+   "say": [
+    "India's nuclear story began with one small reactor at Trombay.",
+    "The plan runs from uranium, to plutonium, to thorium.",
+    "Remember the places, stages and law."
+   ]
+  }
+ ]
+}
