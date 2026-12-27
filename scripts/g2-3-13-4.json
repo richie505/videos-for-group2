@@ -1,0 +1,1798 @@
+{
+ "id": "g2-3-13-4",
+ "topic": "Employment Generation Schemes - Mgnrega, Pmegp, Ddu-gky, Pm-svanidhi, Atmanirbhar Packages",
+ "title": "Other Employment and Skilling Schemes",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Indian Economy",
+   "title": "JOBS AND SKILLING SCHEMES",
+   "subtitle": "Other employment and skilling schemes",
+   "highlight": [],
+   "say": [
+    "A street vendor, a village youth and a returning migrant all need work.",
+    "Which government scheme is meant for each of them?"
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 OWN WORK",
+   "heading": "PMEGP: start a micro-enterprise",
+   "say": [
+    "PMEGP began in 2008, under the Ministry of MSME.",
+    "It is run by KVIC.",
+    "It brought together two older schemes, PMRY and REGP.",
+    "The margin money support ranges from fifteen to thirty-five per cent."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "msme",
+     "x": 100,
+     "y": 290,
+     "width": 500,
+     "height": 170,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Ministry of MSME",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "yr",
+     "x": 250,
+     "y": 490,
+     "text": "since 2008",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "kvic",
+     "x": 760,
+     "y": 290,
+     "width": 380,
+     "height": 170,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Run by KVIC",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 610,
+     "y": 375,
+     "width": 140,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       140,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "msme"
+     },
+     "end": {
+      "id": "kvic"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "pmry",
+     "x": 100,
+     "y": 620,
+     "width": 320,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "PMRY",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "regp",
+     "x": 100,
+     "y": 840,
+     "width": 320,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "REGP",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "pmegp",
+     "x": 650,
+     "y": 690,
+     "width": 400,
+     "height": 200,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "label": {
+      "text": "PMEGP",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 430,
+     "y": 690,
+     "width": 210,
+     "height": 60,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       210,
+       60
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "pmry"
+     },
+     "end": {
+      "id": "pmegp"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a3",
+     "x": 430,
+     "y": 900,
+     "width": 210,
+     "height": 60,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       210,
+       -60
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "regp"
+     },
+     "end": {
+      "id": "pmegp"
+     }
+    },
+    {
+     "type": "image",
+     "id": "fac",
+     "icon": "fluent-emoji-flat:factory",
+     "x": 1420,
+     "y": 290,
+     "width": 240,
+     "height": 240,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "mm",
+     "x": 1250,
+     "y": 620,
+     "text": "Margin money",
+     "fontSize": 52,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "m15",
+     "x": 1250,
+     "y": 720,
+     "width": 220,
+     "height": 150,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "15%",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "to",
+     "x": 1515,
+     "y": 765,
+     "text": "to",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "m35",
+     "x": 1600,
+     "y": 720,
+     "width": 220,
+     "height": 150,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "35%",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 OWN WORK",
+   "heading": "PMEGP: limits and reach",
+   "say": [
+    "The cap is fifty lakh rupees for a manufacturing unit.",
+    "For a service unit, the cap is twenty lakh rupees.",
+    "It met its target of four point zero two lakh micro-enterprises.",
+    "Eighty per cent are rural, and forty per cent are women."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "mf",
+     "x": 200,
+     "y": 460,
+     "width": 320,
+     "height": 480,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "₹50 lakh",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "mfl",
+     "x": 220,
+     "y": 380,
+     "text": "Manufacturing",
+     "fontSize": 48,
+     "strokeColor": "#74c0fc",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "sv",
+     "x": 620,
+     "y": 748,
+     "width": 320,
+     "height": 192,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "₹20 lakh",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "svl",
+     "x": 690,
+     "y": 668,
+     "text": "Service",
+     "fontSize": 48,
+     "strokeColor": "#8ce99a",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "base",
+     "x": 140,
+     "y": 942,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       860,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "tg",
+     "x": 1200,
+     "y": 290,
+     "text": "Target met",
+     "fontSize": 48,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "num",
+     "x": 1160,
+     "y": 380,
+     "width": 600,
+     "height": 180,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "4.02 lakh units",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "ru",
+     "x": 1160,
+     "y": 640,
+     "width": 280,
+     "height": 280,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "label": {
+      "text": "80% rural",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "wo",
+     "x": 1480,
+     "y": 640,
+     "width": 280,
+     "height": 280,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "label": {
+      "text": "40% women",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 OWN WORK",
+   "heading": "Vendors and artisans",
+   "say": [
+    "PM-SVANidhi comes under the Ministry of Housing and Urban Affairs.",
+    "It gives street vendors working-capital loans without any collateral.",
+    "PM Vishwakarma is under the Ministry of MSME.",
+    "It covers eighteen traditional artisan trades."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "h1",
+     "x": 100,
+     "y": 280,
+     "width": 760,
+     "height": 120,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "PM-SVANidhi",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "m1",
+     "x": 200,
+     "y": 430,
+     "text": "Housing and Urban Affairs",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "cart",
+     "icon": "fluent-emoji-flat:shopping-cart",
+     "x": 140,
+     "y": 560,
+     "width": 220,
+     "height": 220,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "loan",
+     "x": 460,
+     "y": 600,
+     "width": 400,
+     "height": 150,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Loan",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "wc",
+     "x": 180,
+     "y": 830,
+     "text": "Working capital",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "nc",
+     "x": 180,
+     "y": 910,
+     "text": "No collateral",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "div",
+     "x": 960,
+     "y": 290,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       700
+      ]
+     ],
+     "strokeColor": "#a5d8ff",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "h2",
+     "x": 1060,
+     "y": 280,
+     "width": 760,
+     "height": 120,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "PM Vishwakarma",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "m2",
+     "x": 1240,
+     "y": 430,
+     "text": "Ministry of MSME",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "ham",
+     "icon": "fluent-emoji-flat:hammer-and-wrench",
+     "x": 1100,
+     "y": 590,
+     "width": 220,
+     "height": 220,
+     "step": 3
+    },
+    {
+     "type": "ellipse",
+     "id": "n18",
+     "x": 1430,
+     "y": 560,
+     "width": 340,
+     "height": 300,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "label": {
+      "text": "18",
+      "fontSize": 72,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "tr",
+     "x": 1250,
+     "y": 910,
+     "text": "traditional artisan trades",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 RURAL SKILLS",
+   "heading": "DDU-GKY: skills that lead to jobs",
+   "say": [
+    "DDU-GKY started in 2014, under the Ministry of Rural Development.",
+    "It gives placement-linked skilling to poor rural youth.",
+    "The age group is fifteen to thirty-five years.",
+    "The upper age limit is relaxed for vulnerable groups.",
+    "It is the skilling arm of NRLM."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "h",
+     "x": 100,
+     "y": 280,
+     "text": "Rural Development, 2014",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "y",
+     "x": 100,
+     "y": 500,
+     "width": 400,
+     "height": 180,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Poor rural youth",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "s",
+     "x": 760,
+     "y": 500,
+     "width": 400,
+     "height": 180,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Skill training",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "j",
+     "x": 1420,
+     "y": 500,
+     "width": 400,
+     "height": 180,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Placement",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 510,
+     "y": 590,
+     "width": 240,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       240,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "y"
+     },
+     "end": {
+      "id": "s"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1170,
+     "y": 590,
+     "width": 240,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       240,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "s"
+     },
+     "end": {
+      "id": "j"
+     }
+    },
+    {
+     "type": "image",
+     "id": "cap",
+     "icon": "fluent-emoji-flat:graduation-cap",
+     "x": 880,
+     "y": 300,
+     "width": 170,
+     "height": 170,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "bc",
+     "icon": "fluent-emoji-flat:briefcase",
+     "x": 1540,
+     "y": 300,
+     "width": 170,
+     "height": 170,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "age",
+     "x": 150,
+     "y": 720,
+     "text": "Age 15 to 35",
+     "fontSize": 52,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "rel",
+     "x": 100,
+     "y": 810,
+     "text": "Upper limit relaxed for",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "rel2",
+     "x": 100,
+     "y": 865,
+     "text": "vulnerable groups",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "nr",
+     "x": 760,
+     "y": 830,
+     "width": 1060,
+     "height": 160,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Skilling arm of NRLM",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 RURAL SKILLS",
+   "heading": "DDU-GKY: who and how",
+   "say": [
+    "It serves rural poor youth in general, both girls and boys.",
+    "The aim is to turn the demographic surplus into a dividend.",
+    "In a project, the State's share can partly be in kind.",
+    "Up to ten per cent of the State's contribution can be in kind."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "g",
+     "icon": "fluent-emoji-flat:woman-student",
+     "x": 130,
+     "y": 290,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "bo",
+     "icon": "fluent-emoji-flat:man-student",
+     "x": 390,
+     "y": 290,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "gb",
+     "x": 160,
+     "y": 520,
+     "text": "Girls and boys",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "sur",
+     "x": 760,
+     "y": 330,
+     "width": 420,
+     "height": 170,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Youth surplus",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "div",
+     "x": 1400,
+     "y": 330,
+     "width": 420,
+     "height": 170,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Dividend",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 1190,
+     "y": 415,
+     "width": 200,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       200,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "sur"
+     },
+     "end": {
+      "id": "div"
+     }
+    },
+    {
+     "type": "text",
+     "id": "st",
+     "x": 100,
+     "y": 680,
+     "text": "State share in a project",
+     "fontSize": 48,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "cash",
+     "x": 100,
+     "y": 780,
+     "width": 1500,
+     "height": 160,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Rest of the State share",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "kind",
+     "x": 1600,
+     "y": 780,
+     "width": 220,
+     "height": 160,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "10%",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "kl",
+     "x": 1420,
+     "y": 690,
+     "text": "In kind: up to 10%",
+     "fontSize": 40,
+     "strokeColor": "#ffa94d",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 COVID AND JOBS",
+   "heading": "Garib Kalyan Rojgar Abhiyan",
+   "say": [
+    "In 2020 came the Garib Kalyan Rojgar Abhiyan, under Rural Development.",
+    "It was a campaign for returnee migrants.",
+    "It ran for one hundred and twenty-five days.",
+    "It covered one hundred and sixteen districts in six States."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "h",
+     "x": 100,
+     "y": 280,
+     "text": "2020, Rural Development",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "city",
+     "x": 100,
+     "y": 480,
+     "width": 380,
+     "height": 220,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "City work",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "vil",
+     "x": 1440,
+     "y": 480,
+     "width": 380,
+     "height": 220,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Home village",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 500,
+     "y": 590,
+     "width": 920,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       920,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "city"
+     },
+     "end": {
+      "id": "vil"
+     }
+    },
+    {
+     "type": "text",
+     "id": "mg",
+     "x": 750,
+     "y": 510,
+     "text": "Returnee migrants",
+     "fontSize": 48,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "tr",
+     "icon": "fluent-emoji-flat:train",
+     "x": 870,
+     "y": 630,
+     "width": 180,
+     "height": 180,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "ho",
+     "icon": "fluent-emoji-flat:houses",
+     "x": 1550,
+     "y": 290,
+     "width": 170,
+     "height": 170,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "d",
+     "x": 150,
+     "y": 830,
+     "width": 480,
+     "height": 160,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "125 days",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "di",
+     "x": 720,
+     "y": 830,
+     "width": 480,
+     "height": 160,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "116 districts",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "st",
+     "x": 1290,
+     "y": 830,
+     "width": 480,
+     "height": 160,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "6 States",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 COVID AND JOBS",
+   "heading": "Atmanirbhar Bharat: the job side",
+   "say": [
+    "In 2020, the Atmanirbhar Bharat COVID packages also had employment parts.",
+    "One was the Garib Kalyan Rojgar Abhiyan.",
+    "Another was PM-SVANidhi for street vendors.",
+    "The third was extra funds for MGNREGS."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "at",
+     "x": 610,
+     "y": 290,
+     "width": 700,
+     "height": 200,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Atmanirbhar Bharat 2020",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "mask",
+     "icon": "fluent-emoji-flat:face-with-medical-mask",
+     "x": 180,
+     "y": 300,
+     "width": 180,
+     "height": 180,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "mb",
+     "icon": "fluent-emoji-flat:money-bag",
+     "x": 1560,
+     "y": 300,
+     "width": 180,
+     "height": 180,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "g",
+     "x": 100,
+     "y": 760,
+     "width": 500,
+     "height": 200,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Rojgar Abhiyan",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "p",
+     "x": 710,
+     "y": 760,
+     "width": 500,
+     "height": 200,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "PM-SVANidhi",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "m",
+     "x": 1320,
+     "y": 760,
+     "width": 500,
+     "height": 200,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Extra MGNREGS funds",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 700,
+     "y": 500,
+     "width": 330,
+     "height": 245,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -330,
+       245
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "at"
+     },
+     "end": {
+      "id": "g"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 960,
+     "y": 510,
+     "width": 0,
+     "height": 235,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       235
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "at"
+     },
+     "end": {
+      "id": "p"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a3",
+     "x": 1220,
+     "y": 500,
+     "width": 330,
+     "height": 245,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       330,
+       245
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "at"
+     },
+     "end": {
+      "id": "m"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 COVID AND JOBS",
+   "heading": "National Career Service, 2015",
+   "say": [
+    "The National Career Service began in 2015.",
+    "It is under Labour and Employment, not the DoPT.",
+    "It is a job-matching portal for all job seekers."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "n",
+     "x": 100,
+     "y": 290,
+     "width": 720,
+     "height": 180,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "National Career Service",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "y",
+     "x": 340,
+     "y": 500,
+     "text": "since 2015",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "l",
+     "x": 1060,
+     "y": 290,
+     "width": 740,
+     "height": 180,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Labour and Employment",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "nd",
+     "x": 1280,
+     "y": 500,
+     "text": "Not the DoPT",
+     "fontSize": 48,
+     "strokeColor": "#ff8787",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "se",
+     "x": 100,
+     "y": 740,
+     "width": 460,
+     "height": 200,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "All job seekers",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "po",
+     "x": 730,
+     "y": 740,
+     "width": 460,
+     "height": 200,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Job portal",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "jb",
+     "x": 1360,
+     "y": 740,
+     "width": 460,
+     "height": 200,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Jobs",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 570,
+     "y": 840,
+     "width": 150,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       150,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "se"
+     },
+     "end": {
+      "id": "po"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1200,
+     "y": 840,
+     "width": 150,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       150,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "po"
+     },
+     "end": {
+      "id": "jb"
+     }
+    },
+    {
+     "type": "image",
+     "id": "lap",
+     "icon": "fluent-emoji-flat:laptop",
+     "x": 875,
+     "y": 560,
+     "width": 170,
+     "height": 170,
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 COVID AND JOBS",
+   "heading": "Swachh Survekshan Grameen",
+   "say": [
+    "One more fact sits on this page, about rural cleanliness.",
+    "Swachh Survekshan Grameen, or SSG, was the first rural cleanliness ranking.",
+    "It was launched in August 2018."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "br",
+     "icon": "fluent-emoji-flat:broom",
+     "x": 180,
+     "y": 330,
+     "width": 240,
+     "height": 240,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "vh",
+     "icon": "fluent-emoji-flat:house-with-garden",
+     "x": 180,
+     "y": 680,
+     "width": 240,
+     "height": 240,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "ssg",
+     "x": 620,
+     "y": 320,
+     "width": 1180,
+     "height": 180,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Swachh Survekshan Grameen",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "fr",
+     "x": 900,
+     "y": 540,
+     "text": "First rural cleanliness ranking",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "p2",
+     "x": 740,
+     "y": 800,
+     "width": 280,
+     "height": 180,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "2nd",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "p1",
+     "x": 1040,
+     "y": 680,
+     "width": 280,
+     "height": 300,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "1st",
+      "fontSize": 60,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "p3",
+     "x": 1340,
+     "y": 860,
+     "width": 280,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "3rd",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "dt",
+     "x": 1420,
+     "y": 650,
+     "text": "August 2018",
+     "fontSize": 56,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "RIGHT FIT",
+   "subtitle": "Each scheme has its own target group",
+   "say": [
+    "Vendors, artisans, rural youth and migrants each have a scheme in mind.",
+    "For every scheme, remember the ministry, the group and one key number.",
+    "Then the names will not get mixed up."
+   ]
+  }
+ ]
+}
