@@ -1,0 +1,3224 @@
+{
+ "id": "g2-4-17-5",
+ "topic": "Insolation and Heat Budget; Distribution of Temperature, Inversion",
+ "title": "Distribution of Temperature – Isotherms, Lapse Rate, Inversion",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Geography",
+   "title": "HOW HEAT IS SPREAD",
+   "subtitle": "Isotherms, lapse rate and inversion",
+   "highlight": [],
+   "say": [
+    "On a foggy winter morning in north India, the air above can be warmer than the ground.",
+    "Let us see how temperature spreads, across the Earth and up into the sky."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 ACROSS THE EARTH",
+   "heading": "Isotherms",
+   "say": [
+    "Isotherms are lines that join places of equal temperature.",
+    "The temperatures are first reduced to sea level.",
+    "Isotherms are more regular in the Southern Hemisphere, which is mostly ocean."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "x": 100,
+     "y": 270,
+     "width": 800,
+     "height": 420,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "id": "e1"
+    },
+    {
+     "type": "text",
+     "x": 376,
+     "y": 295,
+     "text": "Isotherm",
+     "fontSize": 56,
+     "strokeColor": "#ffd43b",
+     "step": 0,
+     "id": "e2"
+    },
+    {
+     "type": "line",
+     "x": 150,
+     "y": 412,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       57,
+       36
+      ],
+      [
+       114,
+       0
+      ],
+      [
+       171,
+       36
+      ],
+      [
+       228,
+       0
+      ],
+      [
+       285,
+       36
+      ],
+      [
+       342,
+       0
+      ],
+      [
+       399,
+       36
+      ],
+      [
+       456,
+       0
+      ],
+      [
+       513,
+       36
+      ],
+      [
+       570,
+       0
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 4,
+     "step": 0,
+     "id": "e3"
+    },
+    {
+     "type": "ellipse",
+     "x": 750,
+     "y": 400,
+     "width": 110,
+     "height": 60,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "same",
+      "fontSize": 26,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e4"
+    },
+    {
+     "type": "line",
+     "x": 150,
+     "y": 512,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       57,
+       36
+      ],
+      [
+       114,
+       0
+      ],
+      [
+       171,
+       36
+      ],
+      [
+       228,
+       0
+      ],
+      [
+       285,
+       36
+      ],
+      [
+       342,
+       0
+      ],
+      [
+       399,
+       36
+      ],
+      [
+       456,
+       0
+      ],
+      [
+       513,
+       36
+      ],
+      [
+       570,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 0,
+     "id": "e5"
+    },
+    {
+     "type": "ellipse",
+     "x": 750,
+     "y": 500,
+     "width": 110,
+     "height": 60,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "same",
+      "fontSize": 26,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e6"
+    },
+    {
+     "type": "line",
+     "x": 150,
+     "y": 612,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       57,
+       36
+      ],
+      [
+       114,
+       0
+      ],
+      [
+       171,
+       36
+      ],
+      [
+       228,
+       0
+      ],
+      [
+       285,
+       36
+      ],
+      [
+       342,
+       0
+      ],
+      [
+       399,
+       36
+      ],
+      [
+       456,
+       0
+      ],
+      [
+       513,
+       36
+      ],
+      [
+       570,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 0,
+     "id": "e7"
+    },
+    {
+     "type": "ellipse",
+     "x": 750,
+     "y": 600,
+     "width": 110,
+     "height": 60,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "same",
+      "fontSize": 26,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e8"
+    },
+    {
+     "type": "text",
+     "x": 120,
+     "y": 720,
+     "text": "Each line: one temperature",
+     "fontSize": 38,
+     "strokeColor": "#a5d8ff",
+     "step": 0,
+     "id": "e9"
+    },
+    {
+     "type": "line",
+     "x": 1020,
+     "y": 620,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       130,
+       -140
+      ],
+      [
+       210,
+       -60
+      ],
+      [
+       330,
+       -250
+      ],
+      [
+       480,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 4,
+     "step": 1,
+     "id": "e10"
+    },
+    {
+     "type": "line",
+     "x": 980,
+     "y": 620,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       820,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 5,
+     "step": 1,
+     "id": "e11"
+    },
+    {
+     "type": "ellipse",
+     "x": 1334,
+     "y": 355,
+     "width": 32,
+     "height": 32,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "id": "e12"
+    },
+    {
+     "type": "arrow",
+     "x": 1350,
+     "y": 400,
+     "width": 0,
+     "height": 208,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       208
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 1,
+     "id": "e13"
+    },
+    {
+     "type": "text",
+     "x": 1520,
+     "y": 420,
+     "text": "Reduced to",
+     "fontSize": 40,
+     "strokeColor": "#ffd43b",
+     "step": 1,
+     "id": "e14"
+    },
+    {
+     "type": "text",
+     "x": 1520,
+     "y": 475,
+     "text": "sea level",
+     "fontSize": 40,
+     "strokeColor": "#ffd43b",
+     "step": 1,
+     "id": "e15"
+    },
+    {
+     "type": "text",
+     "x": 1640,
+     "y": 640,
+     "text": "Sea level",
+     "fontSize": 34,
+     "strokeColor": "#74c0fc",
+     "step": 1,
+     "id": "e16"
+    },
+    {
+     "type": "rectangle",
+     "x": 100,
+     "y": 800,
+     "width": 800,
+     "height": 200,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "id": "e17"
+    },
+    {
+     "type": "text",
+     "x": 130,
+     "y": 820,
+     "text": "North: less ocean",
+     "fontSize": 36,
+     "strokeColor": "#ffa94d",
+     "step": 2,
+     "id": "e18"
+    },
+    {
+     "type": "line",
+     "x": 150,
+     "y": 895,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       58,
+       70
+      ],
+      [
+       116,
+       0
+      ],
+      [
+       175,
+       70
+      ],
+      [
+       233,
+       0
+      ],
+      [
+       291,
+       70
+      ],
+      [
+       350,
+       0
+      ],
+      [
+       408,
+       70
+      ],
+      [
+       466,
+       0
+      ],
+      [
+       525,
+       70
+      ],
+      [
+       583,
+       0
+      ],
+      [
+       641,
+       70
+      ],
+      [
+       700,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 2,
+     "id": "e19"
+    },
+    {
+     "type": "rectangle",
+     "x": 1000,
+     "y": 800,
+     "width": 820,
+     "height": 200,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "id": "e20"
+    },
+    {
+     "type": "text",
+     "x": 1030,
+     "y": 820,
+     "text": "South: mostly ocean, regular",
+     "fontSize": 36,
+     "strokeColor": "#8ce99a",
+     "step": 2,
+     "id": "e21"
+    },
+    {
+     "type": "line",
+     "x": 1030,
+     "y": 940,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       750,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 5,
+     "step": 2,
+     "id": "e22"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:water-wave",
+     "x": 1650,
+     "y": 690,
+     "width": 100,
+     "height": 100,
+     "step": 2,
+     "id": "e23"
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 ACROSS THE EARTH",
+   "heading": "Hottest belt and thermal equator",
+   "say": [
+    "The highest temperatures are not at the Equator.",
+    "They are found around twenty degrees north, in the subtropical deserts.",
+    "The thermal equator is the line of highest mean temperature.",
+    "It lies north of the geographical equator, as the Northern Hemisphere has more land.",
+    "It also moves with the Sun."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "x": 560,
+     "y": 270,
+     "width": 740,
+     "height": 740,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "id": "globe"
+    },
+    {
+     "type": "line",
+     "x": 580,
+     "y": 700,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       700,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 0,
+     "id": "e2"
+    },
+    {
+     "type": "text",
+     "x": 1350,
+     "y": 678,
+     "text": "Geographical equator",
+     "fontSize": 38,
+     "strokeColor": "#e7f5ff",
+     "step": 0,
+     "id": "e3"
+    },
+    {
+     "type": "line",
+     "x": 664,
+     "y": 440,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       532,
+       0
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 8,
+     "step": 1,
+     "id": "e4"
+    },
+    {
+     "type": "text",
+     "x": 1350,
+     "y": 400,
+     "text": "Around 20° North",
+     "fontSize": 44,
+     "strokeColor": "#ff8787",
+     "step": 1,
+     "id": "e5"
+    },
+    {
+     "type": "text",
+     "x": 1350,
+     "y": 460,
+     "text": "Subtropical deserts",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 1,
+     "id": "e6"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:desert",
+     "x": 1630,
+     "y": 250,
+     "width": 140,
+     "height": 140,
+     "step": 1,
+     "id": "e7"
+    },
+    {
+     "type": "line",
+     "x": 590,
+     "y": 558,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       56,
+       44
+      ],
+      [
+       113,
+       0
+      ],
+      [
+       170,
+       44
+      ],
+      [
+       226,
+       0
+      ],
+      [
+       283,
+       44
+      ],
+      [
+       340,
+       0
+      ],
+      [
+       396,
+       44
+      ],
+      [
+       453,
+       0
+      ],
+      [
+       510,
+       44
+      ],
+      [
+       566,
+       0
+      ],
+      [
+       623,
+       44
+      ],
+      [
+       680,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 5,
+     "step": 2,
+     "id": "e8"
+    },
+    {
+     "type": "text",
+     "x": 1350,
+     "y": 558,
+     "text": "Thermal equator",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 2,
+     "id": "e9"
+    },
+    {
+     "type": "text",
+     "x": 100,
+     "y": 560,
+     "text": "More land in",
+     "fontSize": 40,
+     "strokeColor": "#8ce99a",
+     "step": 3,
+     "id": "e10"
+    },
+    {
+     "type": "text",
+     "x": 100,
+     "y": 615,
+     "text": "the north",
+     "fontSize": 40,
+     "strokeColor": "#8ce99a",
+     "step": 3,
+     "id": "e11"
+    },
+    {
+     "type": "arrow",
+     "x": 430,
+     "y": 695,
+     "width": 0,
+     "height": -110,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -110
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 3,
+     "id": "e12"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:globe-showing-asia-australia",
+     "x": 160,
+     "y": 330,
+     "width": 180,
+     "height": 180,
+     "step": 3,
+     "id": "e13"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:sun",
+     "x": 150,
+     "y": 780,
+     "width": 180,
+     "height": 180,
+     "step": 4,
+     "id": "e14"
+    },
+    {
+     "type": "arrow",
+     "x": 440,
+     "y": 940,
+     "width": 0,
+     "height": -180,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -180
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 4,
+     "id": "e15"
+    },
+    {
+     "type": "arrow",
+     "x": 490,
+     "y": 760,
+     "width": 0,
+     "height": 180,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       180
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 4,
+     "id": "e16"
+    },
+    {
+     "type": "text",
+     "x": 100,
+     "y": 975,
+     "text": "Moves with the Sun",
+     "fontSize": 36,
+     "strokeColor": "#ffa94d",
+     "step": 4,
+     "id": "e17"
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 ACROSS THE EARTH",
+   "heading": "Two isotherms that matter for India",
+   "say": [
+    "In India, the January isotherm of eighteen degrees Celsius is important.",
+    "It divides the country into a tropical south and a sub-tropical north.",
+    "The winter isotherm of twenty degrees runs from the Tapi mouth to the Mahanadi delta."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "x": 100,
+     "y": 270,
+     "text": "January isotherm",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 0,
+     "id": "e1"
+    },
+    {
+     "type": "line",
+     "x": 100,
+     "y": 606,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       74,
+       28
+      ],
+      [
+       148,
+       0
+      ],
+      [
+       222,
+       28
+      ],
+      [
+       296,
+       0
+      ],
+      [
+       370,
+       28
+      ],
+      [
+       444,
+       0
+      ],
+      [
+       518,
+       28
+      ],
+      [
+       592,
+       0
+      ],
+      [
+       666,
+       28
+      ],
+      [
+       740,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 6,
+     "step": 0,
+     "id": "e2"
+    },
+    {
+     "type": "text",
+     "x": 408,
+     "y": 540,
+     "text": "18°C",
+     "fontSize": 56,
+     "strokeColor": "#ffd43b",
+     "step": 0,
+     "id": "e3"
+    },
+    {
+     "type": "rectangle",
+     "x": 100,
+     "y": 340,
+     "width": 740,
+     "height": 170,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Sub-tropical: north",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e4"
+    },
+    {
+     "type": "rectangle",
+     "x": 100,
+     "y": 730,
+     "width": 740,
+     "height": 170,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Tropical: south",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e5"
+    },
+    {
+     "type": "line",
+     "x": 930,
+     "y": 270,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       740
+      ]
+     ],
+     "strokeColor": "#a5d8ff",
+     "strokeWidth": 2,
+     "step": 2,
+     "id": "e6"
+    },
+    {
+     "type": "text",
+     "x": 1000,
+     "y": 270,
+     "text": "Winter isotherm: 20°C",
+     "fontSize": 44,
+     "strokeColor": "#8ce99a",
+     "step": 2,
+     "id": "e7"
+    },
+    {
+     "type": "ellipse",
+     "x": 1060,
+     "y": 620,
+     "width": 44,
+     "height": 44,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "id": "e8"
+    },
+    {
+     "type": "ellipse",
+     "x": 1700,
+     "y": 680,
+     "width": 44,
+     "height": 44,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "id": "e9"
+    },
+    {
+     "type": "line",
+     "x": 1104,
+     "y": 642,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       126,
+       -52
+      ],
+      [
+       266,
+       8
+      ],
+      [
+       416,
+       -32
+      ],
+      [
+       596,
+       60
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 6,
+     "step": 2,
+     "id": "e10"
+    },
+    {
+     "type": "text",
+     "x": 1000,
+     "y": 520,
+     "text": "Tapi mouth",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 2,
+     "id": "e11"
+    },
+    {
+     "type": "text",
+     "x": 1506,
+     "y": 750,
+     "text": "Mahanadi delta",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 2,
+     "id": "e12"
+    },
+    {
+     "type": "text",
+     "x": 1010,
+     "y": 730,
+     "text": "West",
+     "fontSize": 34,
+     "strokeColor": "#a5d8ff",
+     "step": 2,
+     "id": "e13"
+    },
+    {
+     "type": "text",
+     "x": 1710,
+     "y": 590,
+     "text": "East",
+     "fontSize": 34,
+     "strokeColor": "#a5d8ff",
+     "step": 2,
+     "id": "e14"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:thermometer",
+     "x": 1270,
+     "y": 800,
+     "width": 180,
+     "height": 180,
+     "step": 2,
+     "id": "e15"
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 ACROSS THE EARTH",
+   "heading": "What controls temperature",
+   "say": [
+    "Latitude and altitude control temperature; the high Himalayas are cool.",
+    "Distance from the sea matters too.",
+    "Cold ocean currents lower the temperature along coasts.",
+    "Relief and cloud cover also play their part."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "x": 760,
+     "y": 510,
+     "width": 400,
+     "height": 240,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Temperature",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "temp"
+    },
+    {
+     "type": "rectangle",
+     "x": 100,
+     "y": 270,
+     "width": 500,
+     "height": 200,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "id": "e2"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:globe-with-meridians",
+     "x": 120,
+     "y": 310,
+     "width": 120,
+     "height": 120,
+     "step": 0,
+     "id": "e3"
+    },
+    {
+     "type": "text",
+     "x": 260,
+     "y": 315,
+     "text": "Latitude",
+     "fontSize": 42,
+     "strokeColor": "#ffd43b",
+     "step": 0,
+     "id": "e4"
+    },
+    {
+     "type": "text",
+     "x": 260,
+     "y": 390,
+     "text": "North or south",
+     "fontSize": 32,
+     "strokeColor": "#a5d8ff",
+     "step": 0,
+     "id": "e5"
+    },
+    {
+     "type": "rectangle",
+     "x": 710,
+     "y": 270,
+     "width": 500,
+     "height": 200,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "id": "e6"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:snow-capped-mountain",
+     "x": 730,
+     "y": 310,
+     "width": 120,
+     "height": 120,
+     "step": 0,
+     "id": "e7"
+    },
+    {
+     "type": "text",
+     "x": 870,
+     "y": 315,
+     "text": "Altitude",
+     "fontSize": 42,
+     "strokeColor": "#ffd43b",
+     "step": 0,
+     "id": "e8"
+    },
+    {
+     "type": "text",
+     "x": 870,
+     "y": 390,
+     "text": "Himalayas cool",
+     "fontSize": 32,
+     "strokeColor": "#a5d8ff",
+     "step": 0,
+     "id": "e9"
+    },
+    {
+     "type": "rectangle",
+     "x": 1320,
+     "y": 270,
+     "width": 500,
+     "height": 200,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "id": "e10"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:beach-with-umbrella",
+     "x": 1340,
+     "y": 310,
+     "width": 120,
+     "height": 120,
+     "step": 1,
+     "id": "e11"
+    },
+    {
+     "type": "text",
+     "x": 1480,
+     "y": 315,
+     "text": "Sea distance",
+     "fontSize": 42,
+     "strokeColor": "#ffd43b",
+     "step": 1,
+     "id": "e12"
+    },
+    {
+     "type": "text",
+     "x": 1480,
+     "y": 390,
+     "text": "Near or far",
+     "fontSize": 32,
+     "strokeColor": "#a5d8ff",
+     "step": 1,
+     "id": "e13"
+    },
+    {
+     "type": "rectangle",
+     "x": 100,
+     "y": 800,
+     "width": 500,
+     "height": 200,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "id": "e14"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:water-wave",
+     "x": 120,
+     "y": 840,
+     "width": 120,
+     "height": 120,
+     "step": 2,
+     "id": "e15"
+    },
+    {
+     "type": "text",
+     "x": 260,
+     "y": 845,
+     "text": "Currents",
+     "fontSize": 42,
+     "strokeColor": "#ffd43b",
+     "step": 2,
+     "id": "e16"
+    },
+    {
+     "type": "text",
+     "x": 260,
+     "y": 920,
+     "text": "Cold ones cool",
+     "fontSize": 32,
+     "strokeColor": "#a5d8ff",
+     "step": 2,
+     "id": "e17"
+    },
+    {
+     "type": "rectangle",
+     "x": 710,
+     "y": 800,
+     "width": 500,
+     "height": 200,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "id": "e18"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:mountain",
+     "x": 730,
+     "y": 840,
+     "width": 120,
+     "height": 120,
+     "step": 3,
+     "id": "e19"
+    },
+    {
+     "type": "text",
+     "x": 870,
+     "y": 845,
+     "text": "Relief",
+     "fontSize": 42,
+     "strokeColor": "#ffd43b",
+     "step": 3,
+     "id": "e20"
+    },
+    {
+     "type": "text",
+     "x": 870,
+     "y": 920,
+     "text": "Shape of land",
+     "fontSize": 32,
+     "strokeColor": "#a5d8ff",
+     "step": 3,
+     "id": "e21"
+    },
+    {
+     "type": "rectangle",
+     "x": 1320,
+     "y": 800,
+     "width": 500,
+     "height": 200,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "id": "e22"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:cloud",
+     "x": 1340,
+     "y": 840,
+     "width": 120,
+     "height": 120,
+     "step": 3,
+     "id": "e23"
+    },
+    {
+     "type": "text",
+     "x": 1480,
+     "y": 845,
+     "text": "Clouds",
+     "fontSize": 42,
+     "strokeColor": "#ffd43b",
+     "step": 3,
+     "id": "e24"
+    },
+    {
+     "type": "text",
+     "x": 1480,
+     "y": 920,
+     "text": "Cloud cover",
+     "fontSize": 32,
+     "strokeColor": "#a5d8ff",
+     "step": 3,
+     "id": "e25"
+    },
+    {
+     "type": "arrow",
+     "x": 520,
+     "y": 475,
+     "width": 280,
+     "height": 75,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       280,
+       75
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 0,
+     "start": {
+      "id": "e2"
+     },
+     "end": {
+      "id": "temp"
+     },
+     "id": "e26"
+    },
+    {
+     "type": "arrow",
+     "x": 960,
+     "y": 475,
+     "width": 0,
+     "height": 30,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       30
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 0,
+     "start": {
+      "id": "e6"
+     },
+     "end": {
+      "id": "temp"
+     },
+     "id": "e27"
+    },
+    {
+     "type": "arrow",
+     "x": 1400,
+     "y": 475,
+     "width": -280,
+     "height": 75,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -280,
+       75
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "e10"
+     },
+     "end": {
+      "id": "temp"
+     },
+     "id": "e28"
+    },
+    {
+     "type": "arrow",
+     "x": 520,
+     "y": 795,
+     "width": 280,
+     "height": -85,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       280,
+       -85
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "e14"
+     },
+     "end": {
+      "id": "temp"
+     },
+     "id": "e29"
+    },
+    {
+     "type": "arrow",
+     "x": 960,
+     "y": 795,
+     "width": 0,
+     "height": -40,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -40
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "e18"
+     },
+     "end": {
+      "id": "temp"
+     },
+     "id": "e30"
+    },
+    {
+     "type": "arrow",
+     "x": 1400,
+     "y": 795,
+     "width": -280,
+     "height": -85,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -280,
+       -85
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "e22"
+     },
+     "end": {
+      "id": "temp"
+     },
+     "id": "e31"
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 UP INTO THE SKY",
+   "heading": "The normal lapse rate",
+   "say": [
+    "Now go upwards, where the air usually gets colder with height.",
+    "The normal lapse rate is six and a half degrees Celsius per kilometre.",
+    "The reason is that the ground heats the air from below.",
+    "Higher air is thinner, and has less water vapour and dust."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "x": 100,
+     "y": 960,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1720,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 6,
+     "step": 0,
+     "id": "e1"
+    },
+    {
+     "type": "line",
+     "x": 160,
+     "y": 960,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       290,
+       -560
+      ],
+      [
+       400,
+       -420
+      ],
+      [
+       500,
+       -530
+      ],
+      [
+       740,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 0,
+     "id": "e2"
+    },
+    {
+     "type": "arrow",
+     "x": 1030,
+     "y": 940,
+     "width": 0,
+     "height": -650,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -650
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 0,
+     "id": "e3"
+    },
+    {
+     "type": "text",
+     "x": 1060,
+     "y": 290,
+     "text": "Higher",
+     "fontSize": 40,
+     "strokeColor": "#74c0fc",
+     "step": 0,
+     "id": "e4"
+    },
+    {
+     "type": "text",
+     "x": 1060,
+     "y": 350,
+     "text": "= colder",
+     "fontSize": 40,
+     "strokeColor": "#74c0fc",
+     "step": 0,
+     "id": "e5"
+    },
+    {
+     "type": "rectangle",
+     "x": 1280,
+     "y": 290,
+     "width": 540,
+     "height": 230,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "id": "e6"
+    },
+    {
+     "type": "text",
+     "x": 1451,
+     "y": 320,
+     "text": "6.5°C",
+     "fontSize": 72,
+     "strokeColor": "#ffd43b",
+     "step": 1,
+     "id": "e7"
+    },
+    {
+     "type": "text",
+     "x": 1416,
+     "y": 430,
+     "text": "fall per km",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 1,
+     "id": "e8"
+    },
+    {
+     "type": "arrow",
+     "x": 1120,
+     "y": 945,
+     "width": 0,
+     "height": -145,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -145
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 2,
+     "id": "e9"
+    },
+    {
+     "type": "arrow",
+     "x": 1240,
+     "y": 945,
+     "width": 0,
+     "height": -145,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -145
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 2,
+     "id": "e10"
+    },
+    {
+     "type": "arrow",
+     "x": 1360,
+     "y": 945,
+     "width": 0,
+     "height": -145,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -145
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 2,
+     "id": "e11"
+    },
+    {
+     "type": "text",
+     "x": 1430,
+     "y": 850,
+     "text": "Ground heats",
+     "fontSize": 40,
+     "strokeColor": "#ff8787",
+     "step": 2,
+     "id": "e12"
+    },
+    {
+     "type": "text",
+     "x": 1430,
+     "y": 905,
+     "text": "air from below",
+     "fontSize": 40,
+     "strokeColor": "#ff8787",
+     "step": 2,
+     "id": "e13"
+    },
+    {
+     "type": "ellipse",
+     "x": 200,
+     "y": 300,
+     "width": 16,
+     "height": 16,
+     "strokeColor": "#a5d8ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "id": "e14"
+    },
+    {
+     "type": "ellipse",
+     "x": 330,
+     "y": 330,
+     "width": 16,
+     "height": 16,
+     "strokeColor": "#a5d8ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "id": "e15"
+    },
+    {
+     "type": "ellipse",
+     "x": 620,
+     "y": 290,
+     "width": 16,
+     "height": 16,
+     "strokeColor": "#a5d8ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "id": "e16"
+    },
+    {
+     "type": "ellipse",
+     "x": 810,
+     "y": 340,
+     "width": 16,
+     "height": 16,
+     "strokeColor": "#a5d8ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "id": "e17"
+    },
+    {
+     "type": "text",
+     "x": 1280,
+     "y": 590,
+     "text": "Higher air: thinner",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 3,
+     "id": "e18"
+    },
+    {
+     "type": "text",
+     "x": 1280,
+     "y": 655,
+     "text": "Less water vapour",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 3,
+     "id": "e19"
+    },
+    {
+     "type": "text",
+     "x": 1280,
+     "y": 720,
+     "text": "Less dust",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 3,
+     "id": "e20"
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 INVERSION",
+   "heading": "When the rule flips",
+   "say": [
+    "Sometimes temperature rises with height instead of falling.",
+    "This is called a temperature inversion.",
+    "It is favoured by long winter nights and clear skies.",
+    "Calm, dry air and snow cover also help."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "x": 100,
+     "y": 700,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       780,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 5,
+     "step": 0,
+     "id": "e1"
+    },
+    {
+     "type": "arrow",
+     "x": 200,
+     "y": 680,
+     "width": 0,
+     "height": -380,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -380
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 0,
+     "id": "e2"
+    },
+    {
+     "type": "text",
+     "x": 240,
+     "y": 300,
+     "text": "Normal: cooler upward",
+     "fontSize": 36,
+     "strokeColor": "#74c0fc",
+     "step": 0,
+     "id": "e3"
+    },
+    {
+     "type": "rectangle",
+     "x": 330,
+     "y": 360,
+     "width": 450,
+     "height": 110,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Cool",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e4"
+    },
+    {
+     "type": "rectangle",
+     "x": 330,
+     "y": 560,
+     "width": 450,
+     "height": 110,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Warm",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e5"
+    },
+    {
+     "type": "line",
+     "x": 1020,
+     "y": 700,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       780,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 5,
+     "step": 0,
+     "id": "e6"
+    },
+    {
+     "type": "arrow",
+     "x": 1120,
+     "y": 680,
+     "width": 0,
+     "height": -380,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -380
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 0,
+     "id": "e7"
+    },
+    {
+     "type": "text",
+     "x": 1160,
+     "y": 300,
+     "text": "Flipped: warmer upward",
+     "fontSize": 36,
+     "strokeColor": "#ff8787",
+     "step": 0,
+     "id": "e8"
+    },
+    {
+     "type": "rectangle",
+     "x": 1250,
+     "y": 360,
+     "width": 450,
+     "height": 110,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Warm",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e9"
+    },
+    {
+     "type": "rectangle",
+     "x": 1250,
+     "y": 560,
+     "width": 450,
+     "height": 110,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Cold",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e10"
+    },
+    {
+     "type": "text",
+     "x": 1144,
+     "y": 715,
+     "text": "Temperature inversion",
+     "fontSize": 46,
+     "strokeColor": "#ffd43b",
+     "step": 1,
+     "id": "e11"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:crescent-moon",
+     "x": 190,
+     "y": 790,
+     "width": 140,
+     "height": 140,
+     "step": 2,
+     "id": "e12"
+    },
+    {
+     "type": "text",
+     "x": 91,
+     "y": 955,
+     "text": "Long winter night",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 2,
+     "id": "e13"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:star",
+     "x": 620,
+     "y": 790,
+     "width": 140,
+     "height": 140,
+     "step": 2,
+     "id": "e14"
+    },
+    {
+     "type": "text",
+     "x": 600,
+     "y": 955,
+     "text": "Clear sky",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 2,
+     "id": "e15"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:leaf-fluttering-in-wind",
+     "x": 1050,
+     "y": 790,
+     "width": 140,
+     "height": 140,
+     "step": 3,
+     "id": "e16"
+    },
+    {
+     "type": "text",
+     "x": 991,
+     "y": 955,
+     "text": "Calm, dry air",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 3,
+     "id": "e17"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:snowflake",
+     "x": 1480,
+     "y": 790,
+     "width": 140,
+     "height": 140,
+     "step": 3,
+     "id": "e18"
+    },
+    {
+     "type": "text",
+     "x": 1451,
+     "y": 955,
+     "text": "Snow cover",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 3,
+     "id": "e19"
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 INVERSION",
+   "heading": "Fog, frost and smog",
+   "say": [
+    "Inversion brings fog, frost and smog.",
+    "It traps pollutants in the lowest layer of air, called the planetary boundary layer.",
+    "Smog forms when an inversion lid stops air from mixing up and down.",
+    "The pollutants stay near the ground, as in the north Indian winter fog."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:fog",
+     "x": 130,
+     "y": 280,
+     "width": 170,
+     "height": 170,
+     "step": 0,
+     "id": "e1"
+    },
+    {
+     "type": "text",
+     "x": 178,
+     "y": 460,
+     "text": "Fog",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 0,
+     "id": "e2"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:snowflake",
+     "x": 420,
+     "y": 280,
+     "width": 170,
+     "height": 170,
+     "step": 0,
+     "id": "e3"
+    },
+    {
+     "type": "text",
+     "x": 444,
+     "y": 460,
+     "text": "Frost",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 0,
+     "id": "e4"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:factory",
+     "x": 710,
+     "y": 280,
+     "width": 170,
+     "height": 170,
+     "step": 0,
+     "id": "e5"
+    },
+    {
+     "type": "text",
+     "x": 746,
+     "y": 460,
+     "text": "Smog",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 0,
+     "id": "e6"
+    },
+    {
+     "type": "line",
+     "x": 100,
+     "y": 980,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1720,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 6,
+     "step": 0,
+     "id": "e7"
+    },
+    {
+     "type": "line",
+     "x": 100,
+     "y": 620,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1720,
+       0
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 10,
+     "step": 2,
+     "id": "e8"
+    },
+    {
+     "type": "text",
+     "x": 1100,
+     "y": 540,
+     "text": "Inversion lid: warm air",
+     "fontSize": 42,
+     "strokeColor": "#ff8787",
+     "step": 2,
+     "id": "e9"
+    },
+    {
+     "type": "rectangle",
+     "x": 100,
+     "y": 660,
+     "width": 1720,
+     "height": 290,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "id": "e10"
+    },
+    {
+     "type": "text",
+     "x": 130,
+     "y": 680,
+     "text": "Planetary boundary layer",
+     "fontSize": 38,
+     "strokeColor": "#a5d8ff",
+     "step": 1,
+     "id": "e11"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:factory",
+     "x": 180,
+     "y": 780,
+     "width": 160,
+     "height": 160,
+     "step": 1,
+     "id": "e12"
+    },
+    {
+     "type": "ellipse",
+     "x": 420,
+     "y": 800,
+     "width": 44,
+     "height": 32,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "id": "e13"
+    },
+    {
+     "type": "ellipse",
+     "x": 520,
+     "y": 880,
+     "width": 44,
+     "height": 32,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "id": "e14"
+    },
+    {
+     "type": "ellipse",
+     "x": 640,
+     "y": 760,
+     "width": 44,
+     "height": 32,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "id": "e15"
+    },
+    {
+     "type": "ellipse",
+     "x": 760,
+     "y": 860,
+     "width": 44,
+     "height": 32,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "id": "e16"
+    },
+    {
+     "type": "ellipse",
+     "x": 900,
+     "y": 790,
+     "width": 44,
+     "height": 32,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "id": "e17"
+    },
+    {
+     "type": "ellipse",
+     "x": 1020,
+     "y": 890,
+     "width": 44,
+     "height": 32,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "id": "e18"
+    },
+    {
+     "type": "ellipse",
+     "x": 1160,
+     "y": 800,
+     "width": 44,
+     "height": 32,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "id": "e19"
+    },
+    {
+     "type": "ellipse",
+     "x": 1280,
+     "y": 870,
+     "width": 44,
+     "height": 32,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "id": "e20"
+    },
+    {
+     "type": "ellipse",
+     "x": 1420,
+     "y": 770,
+     "width": 44,
+     "height": 32,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "id": "e21"
+    },
+    {
+     "type": "ellipse",
+     "x": 1540,
+     "y": 870,
+     "width": 44,
+     "height": 32,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "id": "e22"
+    },
+    {
+     "type": "ellipse",
+     "x": 1680,
+     "y": 800,
+     "width": 44,
+     "height": 32,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "id": "e23"
+    },
+    {
+     "type": "arrow",
+     "x": 1000,
+     "y": 760,
+     "width": 0,
+     "height": -95,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -95
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 2,
+     "id": "e24"
+    },
+    {
+     "type": "text",
+     "x": 1050,
+     "y": 690,
+     "text": "No up and down mixing",
+     "fontSize": 38,
+     "strokeColor": "#e7f5ff",
+     "step": 2,
+     "id": "e25"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:foggy",
+     "x": 1650,
+     "y": 300,
+     "width": 170,
+     "height": 170,
+     "step": 3,
+     "id": "e26"
+    },
+    {
+     "type": "text",
+     "x": 1100,
+     "y": 360,
+     "text": "North Indian",
+     "fontSize": 40,
+     "strokeColor": "#ffd43b",
+     "step": 3,
+     "id": "e27"
+    },
+    {
+     "type": "text",
+     "x": 1100,
+     "y": 420,
+     "text": "winter fog",
+     "fontSize": 40,
+     "strokeColor": "#ffd43b",
+     "step": 3,
+     "id": "e28"
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 INVERSION",
+   "heading": "Surface and valley inversion",
+   "say": [
+    "A surface or radiation inversion comes from the ground cooling at night.",
+    "In a valley inversion, cold air drains down the slopes.",
+    "It makes frost pockets on the valley floor.",
+    "So orchards are planted on the upper slopes."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "x": 100,
+     "y": 270,
+     "text": "Surface (radiation)",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 0,
+     "id": "e1"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:crescent-moon",
+     "x": 130,
+     "y": 350,
+     "width": 150,
+     "height": 150,
+     "step": 0,
+     "id": "e2"
+    },
+    {
+     "type": "line",
+     "x": 100,
+     "y": 900,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       620,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 6,
+     "step": 0,
+     "id": "e3"
+    },
+    {
+     "type": "arrow",
+     "x": 220,
+     "y": 870,
+     "width": 0,
+     "height": -190,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -190
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 0,
+     "id": "e4"
+    },
+    {
+     "type": "arrow",
+     "x": 380,
+     "y": 870,
+     "width": 0,
+     "height": -190,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -190
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 0,
+     "id": "e5"
+    },
+    {
+     "type": "arrow",
+     "x": 540,
+     "y": 870,
+     "width": 0,
+     "height": -190,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -190
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 0,
+     "id": "e6"
+    },
+    {
+     "type": "text",
+     "x": 232,
+     "y": 590,
+     "text": "Ground loses heat",
+     "fontSize": 38,
+     "strokeColor": "#ff8787",
+     "step": 0,
+     "id": "e7"
+    },
+    {
+     "type": "text",
+     "x": 267,
+     "y": 940,
+     "text": "Night cooling",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 0,
+     "id": "e8"
+    },
+    {
+     "type": "line",
+     "x": 790,
+     "y": 270,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       740
+      ]
+     ],
+     "strokeColor": "#a5d8ff",
+     "strokeWidth": 2,
+     "step": 1,
+     "id": "e9"
+    },
+    {
+     "type": "text",
+     "x": 1090,
+     "y": 270,
+     "text": "Valley (air drainage)",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 1,
+     "id": "e10"
+    },
+    {
+     "type": "line",
+     "x": 860,
+     "y": 450,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       340,
+       450
+      ],
+      [
+       620,
+       450
+      ],
+      [
+       960,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 6,
+     "step": 1,
+     "id": "e11"
+    },
+    {
+     "type": "arrow",
+     "x": 945,
+     "y": 500,
+     "width": 205,
+     "height": 272,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       205,
+       272
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 1,
+     "id": "e12"
+    },
+    {
+     "type": "arrow",
+     "x": 1735,
+     "y": 500,
+     "width": -205,
+     "height": 272,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -205,
+       272
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 1,
+     "id": "e13"
+    },
+    {
+     "type": "text",
+     "x": 1175,
+     "y": 560,
+     "text": "Cold air drains",
+     "fontSize": 40,
+     "strokeColor": "#74c0fc",
+     "step": 1,
+     "id": "e14"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:snowflake",
+     "x": 1230,
+     "y": 780,
+     "width": 100,
+     "height": 100,
+     "step": 2,
+     "id": "e15"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:snowflake",
+     "x": 1350,
+     "y": 780,
+     "width": 100,
+     "height": 100,
+     "step": 2,
+     "id": "e16"
+    },
+    {
+     "type": "text",
+     "x": 1194,
+     "y": 940,
+     "text": "Frost pocket",
+     "fontSize": 44,
+     "strokeColor": "#74c0fc",
+     "step": 2,
+     "id": "e17"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:deciduous-tree",
+     "x": 860,
+     "y": 350,
+     "width": 100,
+     "height": 100,
+     "step": 3,
+     "id": "e18"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:deciduous-tree",
+     "x": 1720,
+     "y": 350,
+     "width": 100,
+     "height": 100,
+     "step": 3,
+     "id": "e19"
+    },
+    {
+     "type": "text",
+     "x": 1142,
+     "y": 400,
+     "text": "Orchards higher up",
+     "fontSize": 40,
+     "strokeColor": "#8ce99a",
+     "step": 3,
+     "id": "e20"
+    },
+    {
+     "type": "arrow",
+     "x": 1100,
+     "y": 420,
+     "width": -125,
+     "height": -10,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -125,
+       -10
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 3,
+     "id": "e21"
+    },
+    {
+     "type": "arrow",
+     "x": 1590,
+     "y": 420,
+     "width": 120,
+     "height": -10,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       120,
+       -10
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 3,
+     "id": "e22"
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 INVERSION",
+   "heading": "Frontal and permanent inversion",
+   "say": [
+    "A frontal inversion occurs along a front.",
+    "Here warm air lies over a wedge of cold air.",
+    "The stratosphere is a permanent inversion layer."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "x": 100,
+     "y": 270,
+     "text": "Frontal",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 0,
+     "id": "e1"
+    },
+    {
+     "type": "line",
+     "x": 100,
+     "y": 900,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       840,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 6,
+     "step": 0,
+     "id": "e2"
+    },
+    {
+     "type": "line",
+     "x": 160,
+     "y": 900,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       740,
+       -400
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 6,
+     "step": 0,
+     "id": "e3"
+    },
+    {
+     "type": "text",
+     "x": 930,
+     "y": 450,
+     "text": "Front",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 0,
+     "id": "e4"
+    },
+    {
+     "type": "text",
+     "x": 560,
+     "y": 800,
+     "text": "Cold wedge",
+     "fontSize": 44,
+     "strokeColor": "#74c0fc",
+     "step": 1,
+     "id": "e5"
+    },
+    {
+     "type": "text",
+     "x": 180,
+     "y": 500,
+     "text": "Warm air above",
+     "fontSize": 44,
+     "strokeColor": "#ffa94d",
+     "step": 1,
+     "id": "e6"
+    },
+    {
+     "type": "arrow",
+     "x": 200,
+     "y": 760,
+     "width": 250,
+     "height": -140,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       250,
+       -140
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "id": "e7"
+    },
+    {
+     "type": "line",
+     "x": 1090,
+     "y": 270,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       740
+      ]
+     ],
+     "strokeColor": "#a5d8ff",
+     "strokeWidth": 2,
+     "step": 2,
+     "id": "e8"
+    },
+    {
+     "type": "text",
+     "x": 1160,
+     "y": 270,
+     "text": "Permanent",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 2,
+     "id": "e9"
+    },
+    {
+     "type": "rectangle",
+     "x": 1160,
+     "y": 370,
+     "width": 660,
+     "height": 310,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "id": "e10"
+    },
+    {
+     "type": "text",
+     "x": 1318,
+     "y": 420,
+     "text": "Stratosphere",
+     "fontSize": 52,
+     "strokeColor": "#f1f3f5",
+     "step": 2,
+     "id": "e11"
+    },
+    {
+     "type": "text",
+     "x": 1354,
+     "y": 560,
+     "text": "Warmer upward",
+     "fontSize": 38,
+     "strokeColor": "#ffd43b",
+     "step": 2,
+     "id": "e12"
+    },
+    {
+     "type": "arrow",
+     "x": 1230,
+     "y": 650,
+     "width": 0,
+     "height": -250,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -250
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 2,
+     "id": "e13"
+    },
+    {
+     "type": "rectangle",
+     "x": 1160,
+     "y": 710,
+     "width": 660,
+     "height": 200,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Lower air",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e14"
+    },
+    {
+     "type": "line",
+     "x": 1160,
+     "y": 950,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       660,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 6,
+     "step": 2,
+     "id": "e15"
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "HEAT MAP",
+   "subtitle": "Across the Earth and up the sky",
+   "say": [
+    "Isotherms show how heat spreads across the Earth.",
+    "The lapse rate shows how it changes with height.",
+    "And when warm air sits above cold, remember inversion, with its fog, frost and smog."
+   ]
+  }
+ ]
+}
