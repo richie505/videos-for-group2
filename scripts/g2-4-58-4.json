@@ -1,0 +1,997 @@
+{
+ "id": "g2-4-58-4",
+ "topic": "India – Automobile, Engineering, Electronics, Pharmaceutical and It Industries",
+ "title": "IT and Software",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Indian Economy",
+   "title": "IT AND SOFTWARE",
+   "subtitle": "Why it moves, and where it settled",
+   "highlight": [
+    "Karnataka"
+   ],
+   "say": [
+    "Some industries stay close to mines and raw materials.",
+    "So what pulls a software company to one particular city?"
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 A FOOTLOOSE INDUSTRY",
+   "heading": "What does footloose mean?",
+   "say": [
+    "Information technology, or IT, is called a footloose industry.",
+    "Raw materials do not decide where it goes.",
+    "Instead, engineering talent pulls it in.",
+    "A strong tech ecosystem pulls it too."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "it",
+     "x": 660,
+     "y": 520,
+     "width": 600,
+     "height": 220,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "IT industry",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "lap",
+     "icon": "fluent-emoji-flat:laptop",
+     "x": 870,
+     "y": 300,
+     "width": 180,
+     "height": 180,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "foot",
+     "x": 760,
+     "y": 800,
+     "text": "Footloose",
+     "fontSize": 68,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "raw",
+     "x": 100,
+     "y": 540,
+     "width": 420,
+     "height": 180,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Raw materials",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "rock",
+     "icon": "fluent-emoji-flat:rock",
+     "x": 220,
+     "y": 330,
+     "width": 180,
+     "height": 180,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "x1",
+     "x": 575,
+     "y": 600,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       80,
+       80
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 8,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "x2",
+     "x": 655,
+     "y": 600,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -80,
+       80
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 8,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "nopull",
+     "x": 150,
+     "y": 760,
+     "text": "Does not decide",
+     "fontSize": 40,
+     "strokeColor": "#ff8787",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "talent",
+     "x": 1340,
+     "y": 310,
+     "width": 490,
+     "height": 160,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Engineering talent",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "cap",
+     "icon": "fluent-emoji-flat:graduation-cap",
+     "x": 1130,
+     "y": 280,
+     "width": 160,
+     "height": 160,
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 1350,
+     "y": 420,
+     "width": 190,
+     "height": 120,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -190,
+       120
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "talent"
+     },
+     "end": {
+      "id": "it"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "eco",
+     "x": 1360,
+     "y": 790,
+     "width": 460,
+     "height": 160,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Tech ecosystem",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "bulb",
+     "icon": "fluent-emoji-flat:light-bulb",
+     "x": 1180,
+     "y": 840,
+     "width": 160,
+     "height": 160,
+     "step": 3
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1350,
+     "y": 820,
+     "width": 190,
+     "height": 100,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -190,
+       -100
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "eco"
+     },
+     "end": {
+      "id": "it"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 STPI",
+   "heading": "STPI: set up in 1991",
+   "say": [
+    "Now remember one short name, STPI.",
+    "STPI was set up in 1991.",
+    "Keep the name and the year together."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "stpi",
+     "x": 660,
+     "y": 300,
+     "width": 600,
+     "height": 200,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "STPI",
+      "fontSize": 110,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "off",
+     "icon": "fluent-emoji-flat:office-building",
+     "x": 330,
+     "y": 290,
+     "width": 220,
+     "height": 220,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "desk",
+     "icon": "fluent-emoji-flat:desktop-computer",
+     "x": 1370,
+     "y": 290,
+     "width": 220,
+     "height": 220,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "road",
+     "x": 160,
+     "y": 760,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1600,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 8,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "pole",
+     "x": 960,
+     "y": 640,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       120
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 6,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "yr",
+     "x": 790,
+     "y": 800,
+     "width": 340,
+     "height": 160,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "1991",
+      "fontSize": 90,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 960,
+     "y": 515,
+     "width": 0,
+     "height": 110,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       110
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "stpi"
+     }
+    },
+    {
+     "type": "text",
+     "id": "l1",
+     "x": 300,
+     "y": 850,
+     "text": "STPI",
+     "fontSize": 56,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "l2",
+     "x": 1330,
+     "y": 850,
+     "text": "Set up",
+     "fontSize": 56,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 480,
+     "y": 880,
+     "width": 290,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       290,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "l1"
+     },
+     "end": {
+      "id": "yr"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a3",
+     "x": 1310,
+     "y": 880,
+     "width": 160,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -160,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "l2"
+     },
+     "end": {
+      "id": "yr"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "map",
+   "chapter": "03 SILICON NAMES",
+   "heading": "Two cities, two nicknames",
+   "view": "south",
+   "say": [
+    "Bengaluru is called the Silicon Valley of India.",
+    "Hyderabad has its own nickname, Cyberabad."
+   ],
+   "pins": [
+    {
+     "place": "Bengaluru, Bengaluru Urban",
+     "label": "Bengaluru",
+     "sub": "KARNATAKA",
+     "detail": "Silicon Valley of India",
+     "at": 0
+    },
+    {
+     "place": "Hyderabad, Hyderabad",
+     "label": "Hyderabad",
+     "sub": "TELANGANA",
+     "detail": "Known as Cyberabad",
+     "at": 1
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 SILICON NAMES",
+   "heading": "City title and state title",
+   "say": [
+    "Bengaluru has the greatest IT capacity among cities.",
+    "Its state, Karnataka, is called the Silicon State.",
+    "Karnataka is also the largest software exporter."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "city",
+     "x": 110,
+     "y": 330,
+     "width": 700,
+     "height": 190,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Bengaluru",
+      "fontSize": 68,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "cap1",
+     "x": 180,
+     "y": 570,
+     "text": "Greatest IT capacity",
+     "fontSize": 52,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "b1",
+     "x": 200,
+     "y": 960,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -190
+      ],
+      [
+       110,
+       -190
+      ],
+      [
+       110,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "b2",
+     "x": 360,
+     "y": 960,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -300
+      ],
+      [
+       120,
+       -300
+      ],
+      [
+       120,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "b3",
+     "x": 530,
+     "y": 960,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -240
+      ],
+      [
+       110,
+       -240
+      ],
+      [
+       110,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "gr",
+     "x": 140,
+     "y": 960,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       600,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "state",
+     "x": 1100,
+     "y": 330,
+     "width": 700,
+     "height": 190,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Karnataka",
+      "fontSize": 68,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "cap2",
+     "x": 1260,
+     "y": 570,
+     "text": "Silicon State",
+     "fontSize": 60,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 825,
+     "y": 425,
+     "width": 260,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       260,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "city"
+     },
+     "end": {
+      "id": "state"
+     }
+    },
+    {
+     "type": "image",
+     "id": "glob",
+     "icon": "fluent-emoji-flat:globe-showing-asia-australia",
+     "x": 1580,
+     "y": 720,
+     "width": 220,
+     "height": 220,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "pkg",
+     "icon": "fluent-emoji-flat:package",
+     "x": 1110,
+     "y": 730,
+     "width": 200,
+     "height": 200,
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1330,
+     "y": 830,
+     "width": 230,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       230,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "cap3",
+     "x": 1060,
+     "y": 960,
+     "text": "Largest software exporter",
+     "fontSize": 46,
+     "strokeColor": "#8ce99a",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 SILICON NAMES",
+   "heading": "Keep the three names apart",
+   "say": [
+    "Silicon Valley of India means the city, Bengaluru.",
+    "Silicon State means the state, Karnataka.",
+    "And Cyberabad means Hyderabad."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "n1",
+     "x": 100,
+     "y": 320,
+     "width": 800,
+     "height": 170,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Silicon Valley of India",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "p1",
+     "x": 1220,
+     "y": 320,
+     "width": 600,
+     "height": 170,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Bengaluru",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 915,
+     "y": 405,
+     "width": 290,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       290,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 0,
+     "start": {
+      "id": "n1"
+     },
+     "end": {
+      "id": "p1"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "n2",
+     "x": 100,
+     "y": 560,
+     "width": 800,
+     "height": 170,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Silicon State",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "p2",
+     "x": 1220,
+     "y": 560,
+     "width": 600,
+     "height": 170,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Karnataka",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 915,
+     "y": 645,
+     "width": 290,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       290,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "n2"
+     },
+     "end": {
+      "id": "p2"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "n3",
+     "x": 100,
+     "y": 800,
+     "width": 800,
+     "height": 170,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Cyberabad",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "p3",
+     "x": 1220,
+     "y": 800,
+     "width": 600,
+     "height": 170,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Hyderabad",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a3",
+     "x": 915,
+     "y": 885,
+     "width": 290,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       290,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "n3"
+     },
+     "end": {
+      "id": "p3"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "TALENT PULLS",
+   "subtitle": "STPI 1991 and the silicon names",
+   "say": [
+    "Information technology goes where talent and a tech ecosystem are.",
+    "Remember STPI in 1991, and keep the three nicknames clear.",
+    "Which of them names a whole state?"
+   ]
+  }
+ ]
+}
