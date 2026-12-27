@@ -1,0 +1,2213 @@
+{
+ "id": "g2-4-19-4",
+ "topic": "Humidity, Evaporation, Condensation, Clouds and Forms of Precipitation",
+ "title": "Cloud Seeding and Acid Rain",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Geography",
+   "title": "SEEDING AND ACID RAIN",
+   "subtitle": "Making rain, and rain that harms",
+   "highlight": [],
+   "say": [
+    "Can people coax a cloud to rain, and can that rain ever turn harmful?"
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 CLOUD SEEDING",
+   "heading": "The main seeding agent",
+   "say": [
+    "In cloud seeding, the main agent is silver iodide.",
+    "Its crystal shape mimics the shape of ice.",
+    "So it is the chief material used to seed a cloud."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "agi",
+     "x": 160,
+     "y": 330,
+     "width": 400,
+     "height": 300,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "Silver iodide",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "agif",
+     "x": 300,
+     "y": 660,
+     "text": "AgI",
+     "fontSize": 56,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "ice",
+     "x": 760,
+     "y": 330,
+     "width": 400,
+     "height": 300,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "label": {
+      "text": "Ice crystal",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "same",
+     "x": 575,
+     "y": 480,
+     "width": 170,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       170,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "agi"
+     },
+     "end": {
+      "id": "ice"
+     }
+    },
+    {
+     "type": "text",
+     "id": "mim",
+     "x": 790,
+     "y": 660,
+     "text": "shape it mimics",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "snow",
+     "icon": "fluent-emoji-flat:snowflake",
+     "x": 890,
+     "y": 750,
+     "width": 160,
+     "height": 160,
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "c1",
+     "x": 1340,
+     "y": 350,
+     "width": 300,
+     "height": 170,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "c2",
+     "x": 1480,
+     "y": 300,
+     "width": 240,
+     "height": 180,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "c3",
+     "x": 1420,
+     "y": 420,
+     "width": 380,
+     "height": 170,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "to",
+     "x": 1180,
+     "y": 480,
+     "width": 150,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       150,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "main",
+     "x": 1340,
+     "y": 660,
+     "text": "Main seeding agent",
+     "fontSize": 40,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "r0",
+     "x": 1450,
+     "y": 740,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -18,
+       80
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "r1",
+     "x": 1510,
+     "y": 770,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -18,
+       80
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "r2",
+     "x": 1570,
+     "y": 740,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -18,
+       80
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "r3",
+     "x": 1630,
+     "y": 770,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -18,
+       80
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "r4",
+     "x": 1690,
+     "y": 740,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -18,
+       80
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "r5",
+     "x": 1750,
+     "y": 770,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -18,
+       80
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 CLOUD SEEDING",
+   "heading": "Seeding in Andhra Pradesh",
+   "say": [
+    "Andhra Pradesh carried out cloud seeding in July two thousand and four.",
+    "It used a mix of silver iodide and sodium chloride."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "yr",
+     "x": 130,
+     "y": 290,
+     "text": "Andhra Pradesh, July 2004",
+     "fontSize": 52,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "tl",
+     "x": 130,
+     "y": 370,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       700,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "plane",
+     "icon": "fluent-emoji-flat:small-airplane",
+     "x": 250,
+     "y": 430,
+     "width": 240,
+     "height": 240,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "c1",
+     "x": 1030,
+     "y": 330,
+     "width": 380,
+     "height": 200,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "c2",
+     "x": 1270,
+     "y": 280,
+     "width": 330,
+     "height": 230,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "c3",
+     "x": 1420,
+     "y": 370,
+     "width": 340,
+     "height": 180,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "mix",
+     "x": 130,
+     "y": 780,
+     "width": 720,
+     "height": 130,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Silver iodide + sodium chloride",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "spray",
+     "x": 530,
+     "y": 560,
+     "width": 450,
+     "height": 60,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       450,
+       -60
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "r0",
+     "x": 1150,
+     "y": 610,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -18,
+       90
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "r1",
+     "x": 1220,
+     "y": 640,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -18,
+       90
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "r2",
+     "x": 1290,
+     "y": 610,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -18,
+       90
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "r3",
+     "x": 1360,
+     "y": 640,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -18,
+       90
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "r4",
+     "x": 1430,
+     "y": 610,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -18,
+       90
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "r5",
+     "x": 1500,
+     "y": 640,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -18,
+       90
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "r6",
+     "x": 1570,
+     "y": 610,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -18,
+       90
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "r7",
+     "x": 1640,
+     "y": 640,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -18,
+       90
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "r8",
+     "x": 1710,
+     "y": 610,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -18,
+       90
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "gr",
+     "x": 950,
+     "y": 880,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       880,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 5,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "s1",
+     "icon": "fluent-emoji-flat:seedling",
+     "x": 1100,
+     "y": 890,
+     "width": 120,
+     "height": 120,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "s2",
+     "icon": "fluent-emoji-flat:seedling",
+     "x": 1500,
+     "y": 890,
+     "width": 120,
+     "height": 120,
+     "step": 1
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 CLOUD SEEDING",
+   "heading": "The big limit",
+   "say": [
+    "Seeding has one clear limit.",
+    "It cannot make rain out of an empty sky.",
+    "It works only when suitable clouds already exist."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "p1",
+     "x": 100,
+     "y": 280,
+     "width": 800,
+     "height": 720,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "h1",
+     "x": 340,
+     "y": 310,
+     "text": "Clear sky",
+     "fontSize": 48,
+     "strokeColor": "#ff8787",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "sun",
+     "icon": "fluent-emoji-flat:sun",
+     "x": 390,
+     "y": 420,
+     "width": 220,
+     "height": 220,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "noc",
+     "x": 300,
+     "y": 690,
+     "width": 400,
+     "height": 150,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "x1",
+     "x": 330,
+     "y": 700,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       340,
+       130
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 7,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "x2",
+     "x": 670,
+     "y": 700,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -340,
+       130
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 7,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "nr",
+     "x": 360,
+     "y": 900,
+     "text": "No rain made",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "p2",
+     "x": 1020,
+     "y": 280,
+     "width": 800,
+     "height": 720,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "h2",
+     "x": 1190,
+     "y": 310,
+     "text": "Suitable clouds",
+     "fontSize": 48,
+     "strokeColor": "#8ce99a",
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "c1",
+     "x": 1160,
+     "y": 430,
+     "width": 320,
+     "height": 180,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "c2",
+     "x": 1370,
+     "y": 400,
+     "width": 300,
+     "height": 200,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "r0",
+     "x": 1230,
+     "y": 660,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -18,
+       90
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "r1",
+     "x": 1300,
+     "y": 690,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -18,
+       90
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "r2",
+     "x": 1370,
+     "y": 660,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -18,
+       90
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "r3",
+     "x": 1440,
+     "y": 690,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -18,
+       90
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "r4",
+     "x": 1510,
+     "y": 660,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -18,
+       90
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "r5",
+     "x": 1580,
+     "y": 690,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -18,
+       90
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "r6",
+     "x": 1650,
+     "y": 660,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -18,
+       90
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "ok",
+     "x": 1230,
+     "y": 900,
+     "text": "Seeding can work",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 ACID RAIN",
+   "heading": "What makes rain acidic?",
+   "say": [
+    "Now for the harmful side, which is acid rain.",
+    "Rain is called acid rain when its pH is below five point six.",
+    "It comes mainly from sulphur dioxide and oxides of nitrogen."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "q",
+     "x": 100,
+     "y": 290,
+     "text": "Acidity on the pH scale",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "rest",
+     "x": 760,
+     "y": 480,
+     "width": 1040,
+     "height": 130,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "l",
+     "x": 120,
+     "y": 640,
+     "text": "More acidic",
+     "fontSize": 36,
+     "strokeColor": "#ff8787",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "h",
+     "x": 1580,
+     "y": 640,
+     "text": "Less acidic",
+     "fontSize": 36,
+     "strokeColor": "#74c0fc",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "acid",
+     "x": 120,
+     "y": 480,
+     "width": 640,
+     "height": 130,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Acid rain zone",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "mark",
+     "x": 760,
+     "y": 420,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       250
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 7,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "v",
+     "x": 690,
+     "y": 325,
+     "text": "pH 5.6",
+     "fontSize": 56,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "so",
+     "x": 420,
+     "y": 790,
+     "width": 360,
+     "height": 170,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "label": {
+      "text": "SO2",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "no",
+     "x": 1140,
+     "y": 790,
+     "width": 360,
+     "height": 170,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "label": {
+      "text": "NOx",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "main",
+     "x": 850,
+     "y": 855,
+     "text": "Mainly from",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 540,
+     "y": 780,
+     "width": 60,
+     "height": 90,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -60,
+       -90
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1260,
+     "y": 780,
+     "width": 650,
+     "height": 110,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -650,
+       -110
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 ACID RAIN",
+   "heading": "Coal power stations",
+   "say": [
+    "Coal based thermal power stations are one cause of acid rain.",
+    "They do so through sulphur dioxide and oxides of nitrogen.",
+    "Here, the cause is not the oxides of carbon."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "plant",
+     "x": 160,
+     "y": 720,
+     "width": 640,
+     "height": 260,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Coal thermal station",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "ch1",
+     "x": 240,
+     "y": 480,
+     "width": 100,
+     "height": 240,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "ch2",
+     "x": 560,
+     "y": 480,
+     "width": 100,
+     "height": 240,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "g1",
+     "x": 180,
+     "y": 300,
+     "width": 330,
+     "height": 140,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "label": {
+      "text": "SO2",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "g2",
+     "x": 540,
+     "y": 300,
+     "width": 330,
+     "height": 140,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "label": {
+      "text": "NOx",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "to",
+     "x": 900,
+     "y": 370,
+     "width": 180,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       180,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "cl",
+     "x": 1110,
+     "y": 290,
+     "width": 420,
+     "height": 180,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "label": {
+      "text": "Acid rain",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "r0",
+     "x": 1190,
+     "y": 500,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -18,
+       70
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "r1",
+     "x": 1260,
+     "y": 530,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -18,
+       70
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "r2",
+     "x": 1330,
+     "y": 500,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -18,
+       70
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "r3",
+     "x": 1400,
+     "y": 530,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -18,
+       70
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "r4",
+     "x": 1470,
+     "y": 500,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -18,
+       70
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "cox",
+     "x": 1180,
+     "y": 680,
+     "width": 360,
+     "height": 160,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "x1",
+     "x": 1210,
+     "y": 690,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       300,
+       140
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 8,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "x2",
+     "x": 1510,
+     "y": 690,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -300,
+       140
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 8,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "n",
+     "x": 1100,
+     "y": 880,
+     "text": "Not the oxides of carbon",
+     "fontSize": 40,
+     "strokeColor": "#ff8787",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 ACID RAIN",
+   "heading": "Three gases in the rain",
+   "say": [
+    "Carbon dioxide, sulphur dioxide and nitrogen dioxide are three such gases.",
+    "They dissolve in rain water and give acid rain.",
+    "These same gases also pollute the air."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "a",
+     "x": 120,
+     "y": 290,
+     "width": 400,
+     "height": 170,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "CO2",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "b",
+     "x": 120,
+     "y": 540,
+     "width": 400,
+     "height": 170,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "SO2",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "c",
+     "x": 120,
+     "y": 790,
+     "width": 400,
+     "height": 170,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "NO2",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "cl",
+     "x": 850,
+     "y": 460,
+     "width": 480,
+     "height": 300,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "label": {
+      "text": "Rain water",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 535,
+     "y": 390,
+     "width": 320,
+     "height": 140,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       320,
+       140
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "a"
+     },
+     "end": {
+      "id": "cl"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 535,
+     "y": 625,
+     "width": 300,
+     "height": 10,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       300,
+       -10
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "b"
+     },
+     "end": {
+      "id": "cl"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a3",
+     "x": 535,
+     "y": 860,
+     "width": 330,
+     "height": 150,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       330,
+       -150
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "c"
+     },
+     "end": {
+      "id": "cl"
+     }
+    },
+    {
+     "type": "text",
+     "id": "ac",
+     "x": 980,
+     "y": 930,
+     "text": "Acid rain",
+     "fontSize": 56,
+     "strokeColor": "#ff8787",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "r0",
+     "x": 960,
+     "y": 790,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -18,
+       70
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "r1",
+     "x": 1030,
+     "y": 820,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -18,
+       70
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "r2",
+     "x": 1100,
+     "y": 790,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -18,
+       70
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "r3",
+     "x": 1170,
+     "y": 820,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -18,
+       70
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "r4",
+     "x": 1240,
+     "y": 790,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -18,
+       70
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "air",
+     "x": 1470,
+     "y": 470,
+     "width": 370,
+     "height": 280,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Dirty air",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "fac",
+     "icon": "fluent-emoji-flat:factory",
+     "x": 1555,
+     "y": 270,
+     "width": 180,
+     "height": 180,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "ap",
+     "x": 1470,
+     "y": 790,
+     "text": "They pollute air",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 RAIN AS CLEANER",
+   "heading": "Rain also cleans",
+   "say": [
+    "Yet rain also helps a polluted environment.",
+    "Falling drops clean it as they come down.",
+    "They wash dust and gases out of the air."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "p1",
+     "x": 100,
+     "y": 280,
+     "width": 780,
+     "height": 720,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "h1",
+     "x": 260,
+     "y": 310,
+     "text": "Before the rain",
+     "fontSize": 48,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "d0",
+     "x": 170,
+     "y": 440,
+     "width": 44,
+     "height": 44,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "d1",
+     "x": 330,
+     "y": 530,
+     "width": 44,
+     "height": 44,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "d2",
+     "x": 490,
+     "y": 460,
+     "width": 44,
+     "height": 44,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "d3",
+     "x": 650,
+     "y": 560,
+     "width": 44,
+     "height": 44,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "d4",
+     "x": 250,
+     "y": 660,
+     "width": 44,
+     "height": 44,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "d5",
+     "x": 430,
+     "y": 700,
+     "width": 44,
+     "height": 44,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "d6",
+     "x": 600,
+     "y": 720,
+     "width": 44,
+     "height": 44,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "d7",
+     "x": 750,
+     "y": 670,
+     "width": 44,
+     "height": 44,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "du",
+     "x": 330,
+     "y": 900,
+     "text": "Dust and gases",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "arrow",
+     "id": "go",
+     "x": 910,
+     "y": 640,
+     "width": 100,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       100,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "p2",
+     "x": 1040,
+     "y": 280,
+     "width": 780,
+     "height": 720,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "h2",
+     "x": 1230,
+     "y": 310,
+     "text": "Rain falls",
+     "fontSize": 48,
+     "strokeColor": "#8ce99a",
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "c1",
+     "x": 1180,
+     "y": 400,
+     "width": 300,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "c2",
+     "x": 1390,
+     "y": 390,
+     "width": 300,
+     "height": 160,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "r0",
+     "x": 1200,
+     "y": 600,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -18,
+       100
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "r1",
+     "x": 1275,
+     "y": 630,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -18,
+       100
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "r2",
+     "x": 1350,
+     "y": 600,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -18,
+       100
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "r3",
+     "x": 1425,
+     "y": 630,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -18,
+       100
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "r4",
+     "x": 1500,
+     "y": 600,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -18,
+       100
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "r5",
+     "x": 1575,
+     "y": 630,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -18,
+       100
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "r6",
+     "x": 1650,
+     "y": 600,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -18,
+       100
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "r7",
+     "x": 1725,
+     "y": 630,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -18,
+       100
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "cl",
+     "x": 1200,
+     "y": 900,
+     "text": "Washed out of the air",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "t1",
+     "icon": "fluent-emoji-flat:deciduous-tree",
+     "x": 1120,
+     "y": 740,
+     "width": 140,
+     "height": 140,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "t2",
+     "icon": "fluent-emoji-flat:deciduous-tree",
+     "x": 1600,
+     "y": 740,
+     "width": 140,
+     "height": 140,
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "LOOK UP",
+   "subtitle": "Rain can be made, spoilt and cleansing",
+   "say": [
+    "Silver iodide can help a suitable cloud to rain.",
+    "Sulphur and nitrogen gases can turn that rain acidic.",
+    "So cleaner air above us also means kinder rain."
+   ]
+  }
+ ]
+}
