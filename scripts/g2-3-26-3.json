@@ -1,0 +1,1809 @@
+{
+ "id": "g2-3-26-3",
+ "topic": "Methods of Measuring National Income – Product, Income and Expenditure Methods; Difficulties",
+ "title": "Circular Flow, Output = Income and Equilibrium",
+ "scenes": [
+  {
+   "kind": "title",
+   "say": [
+    "How does money travel round an economy and come back again?",
+    "Today we follow the circular flow of income."
+   ],
+   "kicker": "Indian Economy",
+   "title": "THE CIRCULAR FLOW",
+   "subtitle": "Output, income and equilibrium",
+   "highlight": []
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 TWO FLOWS",
+   "say": [
+    "Picture a household whose members work for a firm.",
+    "The firm pays them, and the household spends on what firms make.",
+    "So households and firms keep passing things to each other."
+   ],
+   "heading": "Two players, one loop",
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "b1",
+     "x": 100,
+     "y": 440,
+     "width": 400,
+     "height": 400,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "image",
+     "id": "i2",
+     "icon": "fluent-emoji-flat:house-with-garden",
+     "x": 200,
+     "y": 500,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t3",
+     "x": 168,
+     "y": 740,
+     "text": "Households",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "b4",
+     "x": 1420,
+     "y": 440,
+     "width": 400,
+     "height": 400,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "image",
+     "id": "i5",
+     "icon": "fluent-emoji-flat:factory",
+     "x": 1520,
+     "y": 500,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t6",
+     "x": 1554,
+     "y": 740,
+     "text": "Firms",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "arrow",
+     "id": "a7",
+     "x": 520,
+     "y": 520,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       880,
+       0
+      ]
+     ],
+     "width": 880,
+     "height": 0,
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t8",
+     "x": 707,
+     "y": 455,
+     "text": "firm pays the household",
+     "fontSize": 40,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a9",
+     "x": 520,
+     "y": 760,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       880,
+       0
+      ]
+     ],
+     "width": 880,
+     "height": 0,
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t10",
+     "x": 685,
+     "y": 785,
+     "text": "household spends on goods",
+     "fontSize": 40,
+     "strokeColor": "#8ce99a",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "i11",
+     "icon": "fluent-emoji-flat:coin",
+     "x": 890,
+     "y": 560,
+     "width": 140,
+     "height": 140,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t12",
+     "x": 472,
+     "y": 920,
+     "text": "A circle between households and firms",
+     "fontSize": 48,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "i13",
+     "icon": "fluent-emoji-flat:recycling-symbol",
+     "x": 300,
+     "y": 880,
+     "width": 130,
+     "height": 130,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "i14",
+     "icon": "fluent-emoji-flat:recycling-symbol",
+     "x": 1490,
+     "y": 880,
+     "width": 130,
+     "height": 130,
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 TWO FLOWS",
+   "say": [
+    "First come the real flows, which move services and goods.",
+    "Factor services go from households to firms.",
+    "Goods and services come back from firms to households."
+   ],
+   "heading": "Real flows: services and goods",
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "b15",
+     "x": 100,
+     "y": 440,
+     "width": 400,
+     "height": 400,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "image",
+     "id": "i16",
+     "icon": "fluent-emoji-flat:house-with-garden",
+     "x": 200,
+     "y": 500,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t17",
+     "x": 168,
+     "y": 740,
+     "text": "Households",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "b18",
+     "x": 1420,
+     "y": 440,
+     "width": 400,
+     "height": 400,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "image",
+     "id": "i19",
+     "icon": "fluent-emoji-flat:factory",
+     "x": 1520,
+     "y": 500,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t20",
+     "x": 1554,
+     "y": 740,
+     "text": "Firms",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t21",
+     "x": 812,
+     "y": 290,
+     "text": "REAL FLOW",
+     "fontSize": 60,
+     "strokeColor": "#74c0fc",
+     "step": 0
+    },
+    {
+     "type": "arrow",
+     "id": "a22",
+     "x": 520,
+     "y": 520,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       880,
+       0
+      ]
+     ],
+     "width": 880,
+     "height": 0,
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t23",
+     "x": 762,
+     "y": 450,
+     "text": "Factor services",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t24",
+     "x": 772,
+     "y": 545,
+     "text": "households to firms",
+     "fontSize": 36,
+     "strokeColor": "#74c0fc",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "i25",
+     "icon": "fluent-emoji-flat:factory-worker",
+     "x": 890,
+     "y": 590,
+     "width": 140,
+     "height": 140,
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a26",
+     "x": 1400,
+     "y": 790,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -880,
+       0
+      ]
+     ],
+     "width": 880,
+     "height": 0,
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t27",
+     "x": 722,
+     "y": 820,
+     "text": "Goods and services",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t28",
+     "x": 772,
+     "y": 890,
+     "text": "firms to households",
+     "fontSize": 36,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "i29",
+     "icon": "fluent-emoji-flat:package",
+     "x": 1190,
+     "y": 620,
+     "width": 140,
+     "height": 140,
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 TWO FLOWS",
+   "say": [
+    "Money moves in the opposite direction to the real flows.",
+    "Factor payments go from firms to households.",
+    "Consumption spending goes from households to firms.",
+    "Each real flow is matched by a money flow."
+   ],
+   "heading": "Money flows: the other way",
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "b30",
+     "x": 100,
+     "y": 440,
+     "width": 400,
+     "height": 400,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "image",
+     "id": "i31",
+     "icon": "fluent-emoji-flat:house-with-garden",
+     "x": 200,
+     "y": 500,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t32",
+     "x": 168,
+     "y": 740,
+     "text": "Households",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "b33",
+     "x": 1420,
+     "y": 440,
+     "width": 400,
+     "height": 400,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "image",
+     "id": "i34",
+     "icon": "fluent-emoji-flat:factory",
+     "x": 1520,
+     "y": 500,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t35",
+     "x": 1554,
+     "y": 740,
+     "text": "Firms",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t36",
+     "x": 795,
+     "y": 290,
+     "text": "MONEY FLOW",
+     "fontSize": 60,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "i37",
+     "icon": "fluent-emoji-flat:coin",
+     "x": 890,
+     "y": 590,
+     "width": 140,
+     "height": 140,
+     "step": 0
+    },
+    {
+     "type": "arrow",
+     "id": "a38",
+     "x": 1400,
+     "y": 520,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -880,
+       0
+      ]
+     ],
+     "width": 880,
+     "height": 0,
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t39",
+     "x": 762,
+     "y": 450,
+     "text": "Factor payments",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t40",
+     "x": 772,
+     "y": 545,
+     "text": "firms to households",
+     "fontSize": 36,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a41",
+     "x": 520,
+     "y": 790,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       880,
+       0
+      ]
+     ],
+     "width": 880,
+     "height": 0,
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t42",
+     "x": 696,
+     "y": 820,
+     "text": "Consumption spending",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t43",
+     "x": 772,
+     "y": 890,
+     "text": "households to firms",
+     "fontSize": 36,
+     "strokeColor": "#8ce99a",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "b44",
+     "x": 460,
+     "y": 940,
+     "width": 1000,
+     "height": 75,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Real one way, money the other",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 LEAKS AND INJECTIONS",
+   "say": [
+    "Think of the flow as water in a tank.",
+    "Three things are called leakages, because they take money out.",
+    "The first is saving, written as S.",
+    "The second is taxes, written as T.",
+    "The third is imports, written as M."
+   ],
+   "heading": "Money can leak out",
+   "elements": [
+    {
+     "type": "line",
+     "id": "a45",
+     "x": 700,
+     "y": 450,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       430
+      ],
+      [
+       520,
+       430
+      ],
+      [
+       520,
+       0
+      ]
+     ],
+     "width": 520,
+     "height": 430,
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 5,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t46",
+     "x": 828,
+     "y": 600,
+     "text": "Circular\nflow",
+     "fontSize": 60,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "i47",
+     "icon": "fluent-emoji-flat:droplet",
+     "x": 900,
+     "y": 780,
+     "width": 90,
+     "height": 90,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "i48",
+     "icon": "fluent-emoji-flat:droplet",
+     "x": 1000,
+     "y": 770,
+     "width": 90,
+     "height": 90,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t49",
+     "x": 617,
+     "y": 300,
+     "text": "LEAKAGES: money goes out",
+     "fontSize": 52,
+     "strokeColor": "#ff8787",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a50",
+     "x": 680,
+     "y": 540,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -180,
+       0
+      ]
+     ],
+     "width": 180,
+     "height": 0,
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "b51",
+     "x": 120,
+     "y": 490,
+     "width": 360,
+     "height": 100,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Saving (S)",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i52",
+     "icon": "fluent-emoji-flat:bank",
+     "x": 190,
+     "y": 620,
+     "width": 130,
+     "height": 130,
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "a53",
+     "x": 1240,
+     "y": 540,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       180,
+       0
+      ]
+     ],
+     "width": 180,
+     "height": 0,
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "b54",
+     "x": 1440,
+     "y": 490,
+     "width": 360,
+     "height": 100,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Taxes (T)",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i55",
+     "icon": "fluent-emoji-flat:coin",
+     "x": 1560,
+     "y": 620,
+     "width": 130,
+     "height": 130,
+     "step": 3
+    },
+    {
+     "type": "arrow",
+     "id": "a56",
+     "x": 960,
+     "y": 895,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       35
+      ]
+     ],
+     "width": 0,
+     "height": 35,
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 4
+    },
+    {
+     "type": "rectangle",
+     "id": "b57",
+     "x": 780,
+     "y": 935,
+     "width": 360,
+     "height": 85,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Imports (M)",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i58",
+     "icon": "fluent-emoji-flat:ship",
+     "x": 1180,
+     "y": 900,
+     "width": 120,
+     "height": 120,
+     "step": 4
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 LEAKS AND INJECTIONS",
+   "say": [
+    "Injections do the opposite, and add money into the flow.",
+    "Investment, written as I, is one injection.",
+    "Government spending, written as G, is another.",
+    "Exports, written as X, complete the set."
+   ],
+   "heading": "Money can be poured in",
+   "elements": [
+    {
+     "type": "line",
+     "id": "a59",
+     "x": 700,
+     "y": 500,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       430
+      ],
+      [
+       520,
+       430
+      ],
+      [
+       520,
+       0
+      ]
+     ],
+     "width": 520,
+     "height": 430,
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 5,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t60",
+     "x": 828,
+     "y": 680,
+     "text": "Circular\nflow",
+     "fontSize": 60,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t61",
+     "x": 588,
+     "y": 290,
+     "text": "INJECTIONS: money comes in",
+     "fontSize": 52,
+     "strokeColor": "#8ce99a",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "b62",
+     "x": 160,
+     "y": 420,
+     "width": 420,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Investment (I)",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a63",
+     "x": 600,
+     "y": 475,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       160,
+       0
+      ],
+      [
+       160,
+       165
+      ]
+     ],
+     "width": 160,
+     "height": 165,
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "i64",
+     "icon": "fluent-emoji-flat:factory",
+     "x": 290,
+     "y": 570,
+     "width": 160,
+     "height": 160,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "b65",
+     "x": 750,
+     "y": 360,
+     "width": 420,
+     "height": 90,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Govt spending (G)",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a66",
+     "x": 960,
+     "y": 465,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       175
+      ]
+     ],
+     "width": 0,
+     "height": 175,
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "b67",
+     "x": 1340,
+     "y": 420,
+     "width": 420,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Exports (X)",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a68",
+     "x": 1320,
+     "y": 475,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -160,
+       0
+      ],
+      [
+       -160,
+       165
+      ]
+     ],
+     "width": 160,
+     "height": 165,
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "image",
+     "id": "i69",
+     "icon": "fluent-emoji-flat:ship",
+     "x": 1470,
+     "y": 570,
+     "width": 160,
+     "height": 160,
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 LEAKS AND INJECTIONS",
+   "say": [
+    "It helps to remember them as three pairs.",
+    "Saving stands opposite investment.",
+    "Taxes stand opposite government spending.",
+    "Imports stand opposite exports."
+   ],
+   "heading": "Three matching pairs",
+   "elements": [
+    {
+     "type": "text",
+     "id": "t70",
+     "x": 397,
+     "y": 290,
+     "text": "LEAKAGES",
+     "fontSize": 56,
+     "strokeColor": "#ff8787",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t71",
+     "x": 1246,
+     "y": 290,
+     "text": "INJECTIONS",
+     "fontSize": 56,
+     "strokeColor": "#8ce99a",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "a72",
+     "x": 960,
+     "y": 290,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       700
+      ]
+     ],
+     "width": 0,
+     "height": 700,
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "b73",
+     "x": 240,
+     "y": 420,
+     "width": 560,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Saving (S)",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b74",
+     "x": 1120,
+     "y": 420,
+     "width": 560,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Investment (I)",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b75",
+     "x": 240,
+     "y": 620,
+     "width": 560,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Taxes (T)",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b76",
+     "x": 1120,
+     "y": 620,
+     "width": 560,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Govt spending (G)",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b77",
+     "x": 240,
+     "y": 820,
+     "width": 560,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Imports (M)",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b78",
+     "x": 1120,
+     "y": 820,
+     "width": 560,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Exports (X)",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 EQUILIBRIUM",
+   "say": [
+    "Now take a simple economy with only households and firms.",
+    "It is in equilibrium when planned saving equals planned investment.",
+    "In short, S equals I.",
+    "This is the same as aggregate income equalling aggregate expenditure.",
+    "We write it as Y equals C plus I."
+   ],
+   "heading": "Two sectors: households and firms",
+   "elements": [
+    {
+     "type": "image",
+     "id": "i79",
+     "icon": "fluent-emoji-flat:house",
+     "x": 200,
+     "y": 300,
+     "width": 150,
+     "height": 150,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "i80",
+     "icon": "fluent-emoji-flat:factory",
+     "x": 1570,
+     "y": 300,
+     "width": 150,
+     "height": 150,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t81",
+     "x": 703,
+     "y": 330,
+     "text": "Two-sector economy",
+     "fontSize": 52,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "a82",
+     "x": 400,
+     "y": 560,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1120,
+       0
+      ]
+     ],
+     "width": 1120,
+     "height": 0,
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 6,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "a83",
+     "x": 960,
+     "y": 570,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -110,
+       220
+      ],
+      [
+       110,
+       220
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "width": 220,
+     "height": 220,
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "b84",
+     "x": 420,
+     "y": 440,
+     "width": 400,
+     "height": 105,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Planned S",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b85",
+     "x": 1100,
+     "y": 440,
+     "width": 400,
+     "height": 105,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Planned I",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t86",
+     "x": 940,
+     "y": 450,
+     "text": "=",
+     "fontSize": 72,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t87",
+     "x": 381,
+     "y": 650,
+     "text": "S = I",
+     "fontSize": 72,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t88",
+     "x": 432,
+     "y": 830,
+     "text": "Aggregate income = aggregate expenditure",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "b89",
+     "x": 660,
+     "y": 915,
+     "width": 600,
+     "height": 100,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Y = C + I",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 EQUILIBRIUM",
+   "say": [
+    "An open economy also has taxes, government spending and trade.",
+    "Here all leakages must equal all injections.",
+    "So S plus T plus M equals I plus G plus X."
+   ],
+   "heading": "The open economy",
+   "elements": [
+    {
+     "type": "image",
+     "id": "i90",
+     "icon": "fluent-emoji-flat:bank",
+     "x": 300,
+     "y": 290,
+     "width": 150,
+     "height": 150,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "i91",
+     "icon": "fluent-emoji-flat:ship",
+     "x": 1470,
+     "y": 290,
+     "width": 150,
+     "height": 150,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t92",
+     "x": 775,
+     "y": 330,
+     "text": "Open economy",
+     "fontSize": 56,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "a93",
+     "x": 400,
+     "y": 640,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1120,
+       0
+      ]
+     ],
+     "width": 1120,
+     "height": 0,
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 6,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "a94",
+     "x": 960,
+     "y": 650,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -110,
+       220
+      ],
+      [
+       110,
+       220
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "width": 220,
+     "height": 220,
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "b95",
+     "x": 420,
+     "y": 500,
+     "width": 420,
+     "height": 125,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Leakages",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b96",
+     "x": 1080,
+     "y": 500,
+     "width": 420,
+     "height": 125,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Injections",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t97",
+     "x": 940,
+     "y": 520,
+     "text": "=",
+     "fontSize": 72,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t98",
+     "x": 322,
+     "y": 720,
+     "text": "S + T + M",
+     "fontSize": 64,
+     "strokeColor": "#ff8787",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t99",
+     "x": 1282,
+     "y": 720,
+     "text": "I + G + X",
+     "fontSize": 64,
+     "strokeColor": "#8ce99a",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "b100",
+     "x": 510,
+     "y": 900,
+     "width": 900,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "S + T + M = I + G + X",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 OUTPUT AND INCOME",
+   "say": [
+    "Finally, why is national product equal to national income?",
+    "When firms produce, they pay out factor incomes.",
+    "The value produced reaches people as those incomes.",
+    "So national product equals national income."
+   ],
+   "heading": "Why output equals income",
+   "elements": [
+    {
+     "type": "image",
+     "id": "i101",
+     "icon": "fluent-emoji-flat:factory",
+     "x": 190,
+     "y": 400,
+     "width": 240,
+     "height": 240,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t102",
+     "x": 178,
+     "y": 670,
+     "text": "Production",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "i103",
+     "icon": "fluent-emoji-flat:balance-scale",
+     "x": 890,
+     "y": 290,
+     "width": 140,
+     "height": 140,
+     "step": 0
+    },
+    {
+     "type": "arrow",
+     "id": "a104",
+     "x": 480,
+     "y": 520,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       300,
+       0
+      ]
+     ],
+     "width": 300,
+     "height": 0,
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "b105",
+     "x": 800,
+     "y": 450,
+     "width": 420,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Factor incomes",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i106",
+     "icon": "fluent-emoji-flat:coin",
+     "x": 940,
+     "y": 620,
+     "width": 130,
+     "height": 130,
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a107",
+     "x": 1240,
+     "y": 520,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       260,
+       0
+      ]
+     ],
+     "width": 260,
+     "height": 0,
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "i108",
+     "icon": "fluent-emoji-flat:houses",
+     "x": 1540,
+     "y": 400,
+     "width": 240,
+     "height": 240,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t109",
+     "x": 1528,
+     "y": 670,
+     "text": "Households",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "b110",
+     "x": 360,
+     "y": 840,
+     "width": 1200,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "National product = National income",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "say": [
+    "Remember the loop: services and goods go one way, money comes back the other.",
+    "In equilibrium, what leaks out equals what is put in.",
+    "And what a nation produces is what it earns."
+   ],
+   "title": "FULL CIRCLE",
+   "subtitle": "Leakages equal injections"
+  }
+ ]
+}
