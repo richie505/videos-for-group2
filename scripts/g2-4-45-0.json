@@ -1,0 +1,3712 @@
+{
+ "id": "g2-4-45-0",
+ "topic": "Disaster Management Framework – Dm Act 2005, Ndma, Ndrf, Early Warning Systems",
+ "title": "Disaster Management Cycle – Phases and Measures",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Disaster Management",
+   "title": "THE DISASTER CYCLE",
+   "subtitle": "Phases and measures, before to after",
+   "highlight": [],
+   "say": [
+    "A mock drill, an embankment and a rebuilt bridge.",
+    "Each belongs to a different phase of managing disasters."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 THE CYCLE",
+   "heading": "Four phases, one continuous cycle",
+   "say": [
+    "The cycle has four phases: mitigation, preparedness, response and recovery.",
+    "The cycle is continuous.",
+    "Lessons learnt during recovery feed back into prevention.",
+    "After a disaster, the phases are sequential, and sometimes simultaneous."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "mit",
+     "x": 760,
+     "y": 270,
+     "width": 400,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Mitigation",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "pre",
+     "x": 1300,
+     "y": 540,
+     "width": 420,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Preparedness",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "res",
+     "x": 760,
+     "y": 830,
+     "width": 400,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Response",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "rec",
+     "x": 200,
+     "y": 540,
+     "width": 420,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Recovery",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e1",
+     "x": 1175,
+     "y": 345,
+     "width": 325,
+     "height": 180,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       325,
+       180
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "mit"
+     },
+     "end": {
+      "id": "pre"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e2",
+     "x": 1500,
+     "y": 695,
+     "width": 325,
+     "height": 205,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -325,
+       205
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "pre"
+     },
+     "end": {
+      "id": "res"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e3",
+     "x": 745,
+     "y": 900,
+     "width": 335,
+     "height": 205,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -335,
+       -205
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "res"
+     },
+     "end": {
+      "id": "rec"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e4",
+     "x": 410,
+     "y": 525,
+     "width": 335,
+     "height": 180,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       335,
+       -180
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "rec"
+     },
+     "end": {
+      "id": "mit"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e5",
+     "x": 727,
+     "y": 580,
+     "text": "a continuous cycle",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e6",
+     "x": 200,
+     "y": 330,
+     "text": "lessons feed\nprevention",
+     "fontSize": 40,
+     "strokeColor": "#8ce99a",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e7",
+     "x": 1416,
+     "y": 750,
+     "text": "after a disaster:\nin sequence, or\nat the same time",
+     "fontSize": 38,
+     "strokeColor": "#ffa94d",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 THE CYCLE",
+   "heading": "How FEMA defines the four",
+   "say": [
+    "FEMA defines mitigation as minimising the effects of a disaster.",
+    "Preparedness means planning how to respond.",
+    "Response is the effort to minimise hazards created by a disaster.",
+    "Recovery means returning the community to normal."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "e1",
+     "x": 753,
+     "y": 260,
+     "text": "FEMA definitions",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "e2",
+     "x": 140,
+     "y": 360,
+     "width": 420,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Mitigation",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e3",
+     "x": 760,
+     "y": 360,
+     "width": 1040,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "minimising the effects of disaster",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e4",
+     "x": 575,
+     "y": 420,
+     "width": 170,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       170,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 0,
+     "start": {
+      "id": "e2"
+     },
+     "end": {
+      "id": "e3"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e5",
+     "x": 140,
+     "y": 525,
+     "width": 420,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Preparedness",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e6",
+     "x": 760,
+     "y": 525,
+     "width": 1040,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "planning how to respond",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e7",
+     "x": 575,
+     "y": 585,
+     "width": 170,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       170,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "e5"
+     },
+     "end": {
+      "id": "e6"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e8",
+     "x": 140,
+     "y": 690,
+     "width": 420,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Response",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e9",
+     "x": 760,
+     "y": 690,
+     "width": 1040,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "efforts to minimise hazards created by a disaster",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e10",
+     "x": 575,
+     "y": 750,
+     "width": 170,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       170,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "e8"
+     },
+     "end": {
+      "id": "e9"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e11",
+     "x": 140,
+     "y": 855,
+     "width": 420,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Recovery",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e12",
+     "x": 760,
+     "y": 855,
+     "width": 1040,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "returning the community to normal",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e13",
+     "x": 575,
+     "y": 915,
+     "width": 170,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       170,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "e11"
+     },
+     "end": {
+      "id": "e12"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 THE CYCLE",
+   "heading": "Before, during and after",
+   "say": [
+    "Before a disaster come prevention, mitigation and preparedness.",
+    "During the disaster comes response.",
+    "After it come recovery, rehabilitation and reconstruction.",
+    "Relief provides food, shelter and medical help to victims, during and after.",
+    "A proactive strategy mainly aims at saving lives and reducing damage."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "e1",
+     "x": 100,
+     "y": 640,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1720,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 6,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e2",
+     "x": 274,
+     "y": 270,
+     "text": "PRE-DISASTER",
+     "fontSize": 48,
+     "strokeColor": "#8ce99a",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "e5",
+     "x": 230,
+     "y": 350,
+     "width": 400,
+     "height": 75,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Prevention",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e6",
+     "x": 230,
+     "y": 440,
+     "width": 400,
+     "height": 75,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Mitigation",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e7",
+     "x": 230,
+     "y": 530,
+     "width": 400,
+     "height": 75,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Preparedness",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e3",
+     "x": 922,
+     "y": 270,
+     "text": "DURING",
+     "fontSize": 48,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "e8",
+     "x": 820,
+     "y": 420,
+     "width": 360,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Response",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "e12",
+     "x": 720,
+     "y": 330,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       360
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e4",
+     "x": 1352,
+     "y": 270,
+     "text": "POST-DISASTER",
+     "fontSize": 48,
+     "strokeColor": "#74c0fc",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "e9",
+     "x": 1320,
+     "y": 350,
+     "width": 400,
+     "height": 75,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Recovery",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e10",
+     "x": 1320,
+     "y": 440,
+     "width": 400,
+     "height": 75,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Rehabilitation",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e11",
+     "x": 1320,
+     "y": 530,
+     "width": 400,
+     "height": 75,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Reconstruction",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "e13",
+     "x": 1250,
+     "y": 330,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       360
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "e14",
+     "x": 560,
+     "y": 710,
+     "width": 800,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Relief: food, shelter, medical help",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e15",
+     "x": 709,
+     "y": 850,
+     "text": "during and after the disaster",
+     "fontSize": 32,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    },
+    {
+     "type": "image",
+     "id": "e16",
+     "icon": "fluent-emoji-flat:shield",
+     "x": 160,
+     "y": 780,
+     "width": 160,
+     "height": 160,
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "e17",
+     "x": 425,
+     "y": 930,
+     "text": "Proactive strategy: save lives, reduce damage",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 4
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 BEFORE",
+   "heading": "Prevention and mitigation",
+   "say": [
+    "Prevention is proactive and long-term; it stops a hazard becoming a disaster.",
+    "It uses land-use zoning, control on deforestation and on where industries come up.",
+    "Mitigation reduces the risk, the likelihood and the damaging effects of disaster.",
+    "It is the most cost-effective phase.",
+    "Measures include building codes, quake-resistant buildings, embankments and afforestation.",
+    "Insurance, hazard maps and retrofitting are mitigation too.",
+    "So are vulnerability analysis and risk assessment."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "e1",
+     "x": 100,
+     "y": 270,
+     "width": 780,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "PREVENTION",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e2",
+     "x": 266,
+     "y": 405,
+     "text": "proactive and long-term",
+     "fontSize": 36,
+     "strokeColor": "#74c0fc",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e3",
+     "x": 178,
+     "y": 460,
+     "text": "stops a hazard becoming a disaster",
+     "fontSize": 34,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "e4",
+     "x": 170,
+     "y": 550,
+     "width": 640,
+     "height": 100,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Land-use zoning",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e5",
+     "x": 170,
+     "y": 680,
+     "width": 640,
+     "height": 100,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Regulating deforestation",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e6",
+     "x": 170,
+     "y": 810,
+     "width": 640,
+     "height": 100,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Controlling industrial siting",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "e19",
+     "icon": "fluent-emoji-flat:brick",
+     "x": 420,
+     "y": 930,
+     "width": 90,
+     "height": 90,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "e7",
+     "x": 1040,
+     "y": 270,
+     "width": 780,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "MITIGATION",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e8",
+     "x": 1090,
+     "y": 405,
+     "text": "reduces risk, likelihood and damage",
+     "fontSize": 36,
+     "strokeColor": "#8ce99a",
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "e18",
+     "x": 960,
+     "y": 280,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       720
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e9",
+     "x": 1132,
+     "y": 460,
+     "text": "the most cost-effective phase",
+     "fontSize": 38,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "e10",
+     "x": 1040,
+     "y": 540,
+     "width": 375,
+     "height": 85,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Building codes",
+      "fontSize": 30,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e11",
+     "x": 1040,
+     "y": 645,
+     "width": 375,
+     "height": 85,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Quake-safe buildings",
+      "fontSize": 30,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e12",
+     "x": 1040,
+     "y": 750,
+     "width": 375,
+     "height": 85,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Embankments",
+      "fontSize": 30,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e13",
+     "x": 1040,
+     "y": 855,
+     "width": 375,
+     "height": 85,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Afforestation",
+      "fontSize": 30,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e14",
+     "x": 1445,
+     "y": 540,
+     "width": 375,
+     "height": 85,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 5,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Insurance",
+      "fontSize": 30,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e15",
+     "x": 1445,
+     "y": 645,
+     "width": 375,
+     "height": 85,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 5,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Hazard maps",
+      "fontSize": 30,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e16",
+     "x": 1445,
+     "y": 750,
+     "width": 375,
+     "height": 85,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 5,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Retrofitting",
+      "fontSize": 30,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e17",
+     "x": 1040,
+     "y": 960,
+     "width": 780,
+     "height": 60,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 6,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Vulnerability analysis, risk assessment",
+      "fontSize": 30,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 BEFORE",
+   "heading": "Two kinds of mitigation",
+   "say": [
+    "Structural mitigation means seismic-resistant buildings, flood barriers, embankments and cyclone shelters.",
+    "For earthquakes, the key is building codes.",
+    "For cyclones, plant trees along the coast.",
+    "Non-structural mitigation means awareness campaigns and public education.",
+    "It also covers early warning and land-use rules.",
+    "Educated communities more often follow these rules and warnings, helping in the long term."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "e1",
+     "x": 330,
+     "y": 265,
+     "text": "STRUCTURAL",
+     "fontSize": 52,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "e4",
+     "x": 140,
+     "y": 560,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -130
+      ],
+      [
+       110,
+       -200
+      ],
+      [
+       220,
+       -130
+      ],
+      [
+       220,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e5",
+     "x": 103,
+     "y": 575,
+     "text": "seismic-resistant\nbuildings",
+     "fontSize": 32,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "e6",
+     "x": 420,
+     "y": 560,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       70,
+       -130
+      ],
+      [
+       190,
+       -130
+      ],
+      [
+       260,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e7",
+     "x": 420,
+     "y": 575,
+     "text": "flood barriers,\nembankments",
+     "fontSize": 32,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "e8",
+     "x": 730,
+     "y": 560,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -120
+      ],
+      [
+       80,
+       -180
+      ],
+      [
+       160,
+       -120
+      ],
+      [
+       160,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e9",
+     "x": 741,
+     "y": 575,
+     "text": "cyclone\nshelters",
+     "fontSize": 32,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "e10",
+     "x": 120,
+     "y": 690,
+     "width": 360,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Earthquakes:\nbuilding codes",
+      "fontSize": 32,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e11",
+     "x": 520,
+     "y": 690,
+     "width": 380,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Cyclones: trees\nalong the coast",
+      "fontSize": 32,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e2",
+     "x": 1253,
+     "y": 265,
+     "text": "NON-STRUCTURAL",
+     "fontSize": 52,
+     "strokeColor": "#74c0fc",
+     "step": 3
+    },
+    {
+     "type": "line",
+     "id": "e3",
+     "x": 960,
+     "y": 270,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       610
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "image",
+     "id": "e12",
+     "icon": "fluent-emoji-flat:megaphone",
+     "x": 1350,
+     "y": 340,
+     "width": 200,
+     "height": 200,
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "e13",
+     "x": 1040,
+     "y": 560,
+     "width": 780,
+     "height": 70,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Awareness campaigns, public education",
+      "fontSize": 32,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e14",
+     "x": 1040,
+     "y": 645,
+     "width": 780,
+     "height": 70,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Community awareness",
+      "fontSize": 32,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e15",
+     "x": 1040,
+     "y": 730,
+     "width": 780,
+     "height": 70,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Early warning",
+      "fontSize": 32,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e16",
+     "x": 1040,
+     "y": 815,
+     "width": 780,
+     "height": 70,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Land-use rules",
+      "fontSize": 32,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e17",
+     "x": 283,
+     "y": 940,
+     "text": "Educated communities follow land-use rules and warnings more often",
+     "fontSize": 38,
+     "strokeColor": "#ffd43b",
+     "step": 5
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 BEFORE",
+   "heading": "Tools of mitigation",
+   "say": [
+    "Early warning, such as tsunami detection buoys, is a crucial component of mitigation.",
+    "It gives timely information for preparedness and response.",
+    "Seismic retrofitting strengthens existing, old buildings against earthquakes.",
+    "Floodplain zoning restricts construction in flood-prone areas.",
+    "Afforestation, or planting trees, reduces landslide and flood risk.",
+    "Disaster-resistant design uses materials and techniques that minimise damage."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "e1",
+     "x": 80,
+     "y": 640,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       90,
+       -25
+      ],
+      [
+       180,
+       0
+      ],
+      [
+       270,
+       -25
+      ],
+      [
+       360,
+       0
+      ],
+      [
+       450,
+       -25
+      ],
+      [
+       540,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "e2",
+     "x": 270,
+     "y": 500,
+     "width": 150,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "e3",
+     "x": 345,
+     "y": 500,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -100
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "e4",
+     "icon": "fluent-emoji-flat:bell",
+     "x": 370,
+     "y": 330,
+     "width": 120,
+     "height": 120,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e5",
+     "x": 126,
+     "y": 680,
+     "text": "tsunami detection buoys",
+     "fontSize": 36,
+     "strokeColor": "#74c0fc",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "e6",
+     "x": 80,
+     "y": 780,
+     "width": 560,
+     "height": 160,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Early warning: timely\ninformation to prepare\nand respond",
+      "fontSize": 32,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e7",
+     "x": 720,
+     "y": 280,
+     "width": 500,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Seismic retrofitting",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e8",
+     "x": 1310,
+     "y": 280,
+     "width": 520,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "strengthen old buildings",
+      "fontSize": 30,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e9",
+     "x": 1232,
+     "y": 345,
+     "width": 66,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       66,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "e7"
+     },
+     "end": {
+      "id": "e8"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e10",
+     "x": 720,
+     "y": 465,
+     "width": 500,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Floodplain zoning",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e11",
+     "x": 1310,
+     "y": 465,
+     "width": 520,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "restrict building on flood land",
+      "fontSize": 30,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e12",
+     "x": 1232,
+     "y": 530,
+     "width": 66,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       66,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "e10"
+     },
+     "end": {
+      "id": "e11"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e13",
+     "x": 720,
+     "y": 650,
+     "width": 500,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Afforestation",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e14",
+     "x": 1310,
+     "y": 650,
+     "width": 520,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "fewer landslides and floods",
+      "fontSize": 30,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e15",
+     "x": 1232,
+     "y": 715,
+     "width": 66,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       66,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 4,
+     "start": {
+      "id": "e13"
+     },
+     "end": {
+      "id": "e14"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e16",
+     "x": 720,
+     "y": 835,
+     "width": 500,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 5,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Disaster-resistant design",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e17",
+     "x": 1310,
+     "y": 835,
+     "width": 520,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 5,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "materials that limit damage",
+      "fontSize": 30,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e18",
+     "x": 1232,
+     "y": 900,
+     "width": 66,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       66,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 5,
+     "start": {
+      "id": "e16"
+     },
+     "end": {
+      "id": "e17"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 BEFORE",
+   "heading": "Mitigation is hazard-specific",
+   "say": [
+    "Mitigation is not a single strategy for all disasters; it depends on the hazard.",
+    "It brings rapid recovery, fewer deaths and lower financial impact.",
+    "Its types are avoidance, minimisation and compensatory mitigation.",
+    "Flood levees are an example of hazard-specific control.",
+    "Before a cyclone, revamp drainage and conserve wetlands.",
+    "Also build cyclone shelters, and keep coastal trees and forests."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "e1",
+     "x": 560,
+     "y": 260,
+     "width": 800,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Specific to each hazard",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e2",
+     "x": 100,
+     "y": 430,
+     "width": 520,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Rapid recovery",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e3",
+     "x": 700,
+     "y": 430,
+     "width": 520,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Fewer deaths",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e4",
+     "x": 1300,
+     "y": 430,
+     "width": 520,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Lower financial impact",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e5",
+     "x": 265,
+     "y": 590,
+     "text": "Types of mitigation",
+     "fontSize": 42,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "e6",
+     "x": 160,
+     "y": 665,
+     "width": 640,
+     "height": 80,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Avoidance",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e7",
+     "x": 160,
+     "y": 765,
+     "width": 640,
+     "height": 80,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Minimisation",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e8",
+     "x": 160,
+     "y": 865,
+     "width": 640,
+     "height": 80,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Compensatory",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e9",
+     "x": 140,
+     "y": 975,
+     "text": "hazard-specific control: flood levees",
+     "fontSize": 34,
+     "strokeColor": "#74c0fc",
+     "step": 3
+    },
+    {
+     "type": "line",
+     "id": "e10",
+     "x": 960,
+     "y": 590,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       420
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "e11",
+     "x": 1219,
+     "y": 590,
+     "text": "Before a cyclone",
+     "fontSize": 42,
+     "strokeColor": "#ffa94d",
+     "step": 4
+    },
+    {
+     "type": "rectangle",
+     "id": "e12",
+     "x": 1070,
+     "y": 665,
+     "width": 660,
+     "height": 72,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Revamp drainage",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e13",
+     "x": 1070,
+     "y": 755,
+     "width": 660,
+     "height": 72,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Conserve wetlands",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e14",
+     "x": 1070,
+     "y": 845,
+     "width": 660,
+     "height": 72,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 5,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Build cyclone shelters",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e15",
+     "x": 1070,
+     "y": 935,
+     "width": 660,
+     "height": 72,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 5,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Keep coastal trees and forests",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "e16",
+     "icon": "fluent-emoji-flat:deciduous-tree",
+     "x": 1740,
+     "y": 850,
+     "width": 100,
+     "height": 100,
+     "step": 5
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 BEFORE",
+   "heading": "Preparedness: getting ready",
+   "say": [
+    "Preparedness is described as the first and critical step.",
+    "It includes early warning, through CAP-SACHET.",
+    "People learn evacuation routes and practise them through mock drills.",
+    "Food, water and supplies are stockpiled.",
+    "Aapda Mitra and Emergency Operation Centres are also part of it.",
+    "Contingency plans use simple language, giving basic information and the steps to take.",
+    "Community Based Disaster Management involves local people in preparing and responding."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "hub",
+     "x": 720,
+     "y": 540,
+     "width": 480,
+     "height": 170,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "PREPAREDNESS\nfirst and critical step",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "p0",
+     "x": 100,
+     "y": 270,
+     "width": 480,
+     "height": 180,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Early warning:\nCAP-SACHET",
+      "fontSize": 32,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e1",
+     "x": 705,
+     "y": 565,
+     "width": 110,
+     "height": 205,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -110,
+       -205
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "hub"
+     },
+     "end": {
+      "id": "p0"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "p1",
+     "x": 100,
+     "y": 520,
+     "width": 480,
+     "height": 180,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Teach evacuation\nroutes",
+      "fontSize": 32,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e2",
+     "x": 705,
+     "y": 625,
+     "width": 110,
+     "height": 15,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -110,
+       -15
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "hub"
+     },
+     "end": {
+      "id": "p1"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "p2",
+     "x": 100,
+     "y": 770,
+     "width": 480,
+     "height": 180,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Mock drills: practise\nescape routes",
+      "fontSize": 32,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e3",
+     "x": 705,
+     "y": 685,
+     "width": 110,
+     "height": 175,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -110,
+       175
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "hub"
+     },
+     "end": {
+      "id": "p2"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "p3",
+     "x": 1340,
+     "y": 270,
+     "width": 480,
+     "height": 180,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Stock food, water\nand supplies",
+      "fontSize": 32,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e4",
+     "x": 1215,
+     "y": 565,
+     "width": 110,
+     "height": 205,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       110,
+       -205
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "hub"
+     },
+     "end": {
+      "id": "p3"
+     }
+    },
+    {
+     "type": "image",
+     "id": "e7",
+     "icon": "fluent-emoji-flat:package",
+     "x": 900,
+     "y": 300,
+     "width": 130,
+     "height": 130,
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "p4",
+     "x": 1340,
+     "y": 520,
+     "width": 480,
+     "height": 180,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Aapda Mitra and\nEmergency Operation\nCentres",
+      "fontSize": 32,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e5",
+     "x": 1215,
+     "y": 625,
+     "width": 110,
+     "height": 15,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       110,
+       -15
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 4,
+     "start": {
+      "id": "hub"
+     },
+     "end": {
+      "id": "p4"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "p5",
+     "x": 1340,
+     "y": 770,
+     "width": 480,
+     "height": 180,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 5,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Contingency plans:\nsimple language,\nbasic facts, steps",
+      "fontSize": 32,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e6",
+     "x": 1215,
+     "y": 685,
+     "width": 110,
+     "height": 175,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       110,
+       175
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 5,
+     "start": {
+      "id": "hub"
+     },
+     "end": {
+      "id": "p5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e8",
+     "x": 660,
+     "y": 860,
+     "width": 600,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 6,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "CBDM: local people help\nprepare and respond",
+      "fontSize": 32,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 RESPONSE",
+   "heading": "Response: every minute counts",
+   "say": [
+    "Response is time-critical, during or just after the disaster.",
+    "The sequence is early warning, evacuation, rescue, shelters, then emergency medical care and water.",
+    "Search and rescue is the major post-disaster operation.",
+    "Response also covers evacuation, first aid, temporary shelter, food, water, and law and order."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "e1",
+     "x": 364,
+     "y": 265,
+     "text": "Time-critical, during or just after the disaster",
+     "fontSize": 46,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "f0",
+     "x": 90,
+     "y": 390,
+     "width": 270,
+     "height": 160,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Early\nwarning",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "f1",
+     "x": 460,
+     "y": 390,
+     "width": 270,
+     "height": 160,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Evacuation",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e2",
+     "x": 368,
+     "y": 470,
+     "width": 80,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       80,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "f0"
+     },
+     "end": {
+      "id": "f1"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "f2",
+     "x": 830,
+     "y": 390,
+     "width": 270,
+     "height": 160,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Rescue",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e3",
+     "x": 738,
+     "y": 470,
+     "width": 80,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       80,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "f1"
+     },
+     "end": {
+      "id": "f2"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "f3",
+     "x": 1200,
+     "y": 390,
+     "width": 270,
+     "height": 160,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Shelters",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e4",
+     "x": 1108,
+     "y": 470,
+     "width": 80,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       80,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "f2"
+     },
+     "end": {
+      "id": "f3"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "f4",
+     "x": 1570,
+     "y": 390,
+     "width": 270,
+     "height": 160,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Medical\nand water",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e5",
+     "x": 1478,
+     "y": 470,
+     "width": 80,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       80,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "f3"
+     },
+     "end": {
+      "id": "f4"
+     }
+    },
+    {
+     "type": "image",
+     "id": "e6",
+     "icon": "fluent-emoji-flat:rescue-workers-helmet",
+     "x": 865,
+     "y": 575,
+     "width": 140,
+     "height": 140,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e7",
+     "x": 373,
+     "y": 730,
+     "text": "search and rescue: the major post-disaster operation",
+     "fontSize": 40,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "e8",
+     "x": 90,
+     "y": 850,
+     "width": 330,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Evacuation",
+      "fontSize": 30,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e9",
+     "x": 440,
+     "y": 850,
+     "width": 330,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "First aid",
+      "fontSize": 30,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e10",
+     "x": 790,
+     "y": 850,
+     "width": 330,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Temporary shelter",
+      "fontSize": 30,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e11",
+     "x": 1140,
+     "y": 850,
+     "width": 330,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Food and water",
+      "fontSize": 30,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e12",
+     "x": 1490,
+     "y": 850,
+     "width": 330,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Law and order",
+      "fontSize": 30,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 RESPONSE",
+   "heading": "Who responds, and how",
+   "say": [
+    "The community is the first responder.",
+    "In cities, civic bodies, the fire brigade and police respond.",
+    "The district administration has the basic responsibility, and the Collector is pivotal.",
+    "Rescue follows three principles: Search, Find, Rescue.",
+    "Immediate rescue needs trained people, equipment, communication, first aid and transport.",
+    "After a tsunami or earthquake, manpower, equipment and method matter; money is not essential.",
+    "The Incident Command System is a standard way to manage incidents of all kinds and sizes.",
+    "India's version is the Incident Response System, under NDMA guidelines of 2010."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "e1",
+     "x": 100,
+     "y": 270,
+     "width": 520,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Community: first responder",
+      "fontSize": 32,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e2",
+     "x": 100,
+     "y": 420,
+     "width": 520,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Urban: civic bodies,\nfire brigade, police",
+      "fontSize": 32,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e3",
+     "x": 100,
+     "y": 610,
+     "width": 520,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "District administration:\nbasic duty, Collector pivotal",
+      "fontSize": 28,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e4",
+     "x": 741,
+     "y": 270,
+     "text": "SEARCH, FIND, RESCUE",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    },
+    {
+     "type": "image",
+     "id": "e5",
+     "icon": "fluent-emoji-flat:ambulance",
+     "x": 935,
+     "y": 345,
+     "width": 130,
+     "height": 130,
+     "step": 4
+    },
+    {
+     "type": "rectangle",
+     "id": "e6",
+     "x": 770,
+     "y": 500,
+     "width": 460,
+     "height": 60,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Trained people",
+      "fontSize": 32,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e7",
+     "x": 770,
+     "y": 570,
+     "width": 460,
+     "height": 60,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Equipment",
+      "fontSize": 32,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e8",
+     "x": 770,
+     "y": 640,
+     "width": 460,
+     "height": 60,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Communication",
+      "fontSize": 32,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e9",
+     "x": 770,
+     "y": 710,
+     "width": 460,
+     "height": 60,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "First aid",
+      "fontSize": 32,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e10",
+     "x": 770,
+     "y": 780,
+     "width": 460,
+     "height": 60,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Transport",
+      "fontSize": 32,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e11",
+     "x": 1389,
+     "y": 290,
+     "text": "Tsunami or quake rescue",
+     "fontSize": 34,
+     "strokeColor": "#ffa94d",
+     "step": 5
+    },
+    {
+     "type": "rectangle",
+     "id": "e12",
+     "x": 1400,
+     "y": 360,
+     "width": 400,
+     "height": 80,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 5,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Manpower",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e13",
+     "x": 1400,
+     "y": 460,
+     "width": 400,
+     "height": 80,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 5,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Equipment",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e14",
+     "x": 1400,
+     "y": 560,
+     "width": 400,
+     "height": 80,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 5,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Method",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e15",
+     "x": 1410,
+     "y": 680,
+     "text": "money is not essential",
+     "fontSize": 32,
+     "strokeColor": "#ff8787",
+     "step": 5
+    },
+    {
+     "type": "rectangle",
+     "id": "ics",
+     "x": 100,
+     "y": 860,
+     "width": 800,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 6,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Incident Command System:\nincidents of all kinds and sizes",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "irs",
+     "x": 1100,
+     "y": 860,
+     "width": 720,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 7,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "India: Incident Response System\nNDMA guidelines, 2010",
+      "fontSize": 32,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e16",
+     "x": 915,
+     "y": 930,
+     "width": 170,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       170,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 7,
+     "start": {
+      "id": "ics"
+     },
+     "end": {
+      "id": "irs"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 RECOVERY",
+   "heading": "Recovery: back on our feet",
+   "say": [
+    "After the disaster, the path runs from relief to restoration, reconstruction and resilient rebuilding.",
+    "Recovery includes both rehabilitation and reconstruction.",
+    "It rebuilds infrastructure and restores the area to its normal, pre-disaster state.",
+    "It also covers livelihoods, compensation and psycho-social care.",
+    "The guiding idea is Build Back Better.",
+    "This means rebuilding roads and bridges, upgrading transit shelters, and adding amenities in relocated settlements."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "r0",
+     "x": 100,
+     "y": 570,
+     "width": 330,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Relief",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r1",
+     "x": 550,
+     "y": 475,
+     "width": 330,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Restoration",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e1",
+     "x": 445,
+     "y": 630,
+     "width": 93,
+     "height": 65,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       93,
+       -65
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 0,
+     "start": {
+      "id": "r0"
+     },
+     "end": {
+      "id": "r1"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r2",
+     "x": 1000,
+     "y": 380,
+     "width": 330,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Recon-\nstruction",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e2",
+     "x": 895,
+     "y": 535,
+     "width": 93,
+     "height": 65,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       93,
+       -65
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 0,
+     "start": {
+      "id": "r1"
+     },
+     "end": {
+      "id": "r2"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r3",
+     "x": 1450,
+     "y": 285,
+     "width": 330,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Resilient\nrebuilding",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e3",
+     "x": 1345,
+     "y": 440,
+     "width": 93,
+     "height": 65,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       93,
+       -65
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 0,
+     "start": {
+      "id": "r2"
+     },
+     "end": {
+      "id": "r3"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e4",
+     "x": 146,
+     "y": 280,
+     "text": "Recovery = rehabilitation\n+ reconstruction",
+     "fontSize": 42,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "e5",
+     "x": 100,
+     "y": 780,
+     "width": 520,
+     "height": 200,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Restore normalcy and\nthe pre-disaster state",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e6",
+     "x": 700,
+     "y": 780,
+     "width": 520,
+     "height": 200,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Livelihoods, compensation,\npsycho-social care",
+      "fontSize": 30,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e7",
+     "x": 1300,
+     "y": 780,
+     "width": 520,
+     "height": 100,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Build Back Better",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "e10",
+     "icon": "fluent-emoji-flat:building-construction",
+     "x": 870,
+     "y": 580,
+     "width": 160,
+     "height": 160,
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "e8",
+     "x": 1293,
+     "y": 900,
+     "text": "roads, bridges, transit shelters,",
+     "fontSize": 30,
+     "strokeColor": "#74c0fc",
+     "step": 5
+    },
+    {
+     "type": "text",
+     "id": "e9",
+     "x": 1333,
+     "y": 950,
+     "text": "amenities in new settlements",
+     "fontSize": 30,
+     "strokeColor": "#74c0fc",
+     "step": 5
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "BE READY",
+   "subtitle": "Plan, prepare and mitigate together",
+   "say": [
+    "Remember: mitigation cuts risk, preparedness drills and stocks, and response acts during the disaster.",
+    "Better planning, preparedness awareness and mitigation together reduce the impact of disasters."
+   ]
+  }
+ ]
+}
