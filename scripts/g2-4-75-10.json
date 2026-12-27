@@ -1,0 +1,813 @@
+{
+ "id": "g2-4-75-10",
+ "topic": "India - Sex Ratio and Child Sex Ratio: Trends, Regional Pattern, Causes",
+ "title": "Surveys Beyond the Census – NSS 75th Round and PLFS",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Indian Society",
+   "title": "SURVEYS BEYOND CENSUS",
+   "subtitle": "NSS 75th round and PLFS",
+   "highlight": [
+    "Kerala",
+    "Andhra Pradesh"
+   ],
+   "say": [
+    "One state reports a literacy rate of 96.2 percent, another only 66.4 percent.",
+    "These figures come from a sample survey, not from the Census."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 THE SURVEY",
+   "heading": "Surveys beyond the Census",
+   "say": [
+    "This lesson looks at surveys beyond the Census, under N S S and P L F S.",
+    "The figures we study come from the N S S 75th round.",
+    "The survey ran from July 2017 to June 2018.",
+    "It was carried out by the N S O."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "census",
+     "x": 100,
+     "y": 280,
+     "width": 380,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Census",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "surveys",
+     "x": 770,
+     "y": 280,
+     "width": 420,
+     "height": 150,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Surveys beyond",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a0",
+     "x": 490,
+     "y": 355,
+     "width": 270,
+     "height": 0,
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "start": {
+      "id": "census"
+     },
+     "end": {
+      "id": "surveys"
+     },
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "plfs",
+     "x": 1300,
+     "y": 330,
+     "text": "NSS and PLFS",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "nss",
+     "x": 710,
+     "y": 540,
+     "width": 540,
+     "height": 160,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "NSS 75th round",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 980,
+     "y": 440,
+     "width": 0,
+     "height": 90,
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "start": {
+      "id": "surveys"
+     },
+     "end": {
+      "id": "nss"
+     },
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "clip",
+     "icon": "fluent-emoji-flat:clipboard",
+     "x": 300,
+     "y": 520,
+     "width": 200,
+     "height": 200,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "road",
+     "x": 260,
+     "y": 860,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1400,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "t1",
+     "x": 260,
+     "y": 830,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       60
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 5,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "t2",
+     "x": 1660,
+     "y": 830,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       60
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 5,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "d1",
+     "x": 170,
+     "y": 920,
+     "text": "July 2017",
+     "fontSize": 48,
+     "strokeColor": "#8ce99a",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "d2",
+     "x": 1560,
+     "y": 920,
+     "text": "June 2018",
+     "fontSize": 48,
+     "strokeColor": "#8ce99a",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "cal",
+     "icon": "fluent-emoji-flat:spiral-calendar",
+     "x": 890,
+     "y": 750,
+     "width": 90,
+     "height": 90,
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "nso",
+     "x": 1430,
+     "y": 530,
+     "width": 340,
+     "height": 180,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "label": {
+      "text": "NSO",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1420,
+     "y": 620,
+     "width": -160,
+     "height": 0,
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "start": {
+      "id": "nso"
+     },
+     "end": {
+      "id": "nss"
+     },
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "stat",
+   "chapter": "02 ALL INDIA",
+   "value": "77.7",
+   "unit": "percent",
+   "label": "India's literacy rate",
+   "note": "NSS 75th round, July 2017 to June 2018",
+   "view": "india",
+   "highlight": [],
+   "say": [
+    "For India as a whole, the survey puts the literacy rate at 77.7 percent.",
+    "Keep this national figure in mind while we compare the states."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 STATE RANKING",
+   "heading": "Who stands at the top and bottom?",
+   "say": [
+    "Among the states, Kerala stands at the top with 96.2 percent.",
+    "Andhra Pradesh stands at the bottom with 66.4 percent.",
+    "So the lowest state in this ranking is our own Andhra Pradesh.",
+    "Both can be set against the India figure of 77.7 percent."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "base",
+     "x": 160,
+     "y": 910,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1600,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "ke",
+     "x": 300,
+     "y": 381,
+     "width": 260,
+     "height": 519,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "96.2%",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "ken",
+     "x": 370,
+     "y": 940,
+     "text": "Kerala",
+     "fontSize": 36,
+     "strokeColor": "#8ce99a",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "tro",
+     "icon": "fluent-emoji-flat:trophy",
+     "x": 600,
+     "y": 390,
+     "width": 160,
+     "height": 160,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "ap",
+     "x": 1340,
+     "y": 541,
+     "width": 260,
+     "height": 359,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "66.4%",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "apn",
+     "x": 1331,
+     "y": 940,
+     "text": "Andhra Pradesh",
+     "fontSize": 36,
+     "strokeColor": "#ff8787",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "low",
+     "x": 1270,
+     "y": 300,
+     "width": 400,
+     "height": 110,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Lowest state",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "al",
+     "x": 1470,
+     "y": 420,
+     "width": 0,
+     "height": 110,
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "start": {
+      "id": "low"
+     },
+     "end": {
+      "id": "ap"
+     },
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "in",
+     "x": 820,
+     "y": 480,
+     "width": 260,
+     "height": 420,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "77.7%",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "inn",
+     "x": 900,
+     "y": 940,
+     "text": "India",
+     "fontSize": 36,
+     "strokeColor": "#74c0fc",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 STATE RANKING",
+   "heading": "Climbing up from the bottom",
+   "say": [
+    "Now picture a ladder of the three lowest states.",
+    "The lowest step is Andhra Pradesh, at 66.4 percent.",
+    "Next comes Rajasthan, with 69.7 percent.",
+    "After Rajasthan comes Bihar, with 70.9 percent."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "lad",
+     "x": 120,
+     "y": 300,
+     "text": "Three lowest states",
+     "fontSize": 56,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "stairs",
+     "x": 160,
+     "y": 980,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1620,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "s1",
+     "x": 220,
+     "y": 760,
+     "width": 480,
+     "height": 200,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "66.4%",
+      "fontSize": 64,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "s1n",
+     "x": 326,
+     "y": 690,
+     "text": "Andhra Pradesh",
+     "fontSize": 40,
+     "strokeColor": "#ff8787",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "s2",
+     "x": 720,
+     "y": 620,
+     "width": 480,
+     "height": 340,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "69.7%",
+      "fontSize": 64,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "s2n",
+     "x": 861,
+     "y": 550,
+     "text": "Rajasthan",
+     "fontSize": 40,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "s3",
+     "x": 1220,
+     "y": 480,
+     "width": 480,
+     "height": 480,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "70.9%",
+      "fontSize": 64,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "s3n",
+     "x": 1405,
+     "y": 410,
+     "text": "Bihar",
+     "fontSize": 40,
+     "strokeColor": "#74c0fc",
+     "step": 3
+    },
+    {
+     "type": "image",
+     "id": "chart",
+     "icon": "fluent-emoji-flat:bar-chart",
+     "x": 800,
+     "y": 270,
+     "width": 180,
+     "height": 180,
+     "step": 0
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 RECAP",
+   "heading": "The whole table at a glance",
+   "say": [
+    "Let us revise the whole table once.",
+    "The N S S 75th round ran from July 2017 to June 2018.",
+    "India recorded 77.7 percent, and Kerala led with 96.2 percent.",
+    "At the bottom were Andhra Pradesh, then Rajasthan, then Bihar."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "books",
+     "icon": "fluent-emoji-flat:books",
+     "x": 110,
+     "y": 280,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "h",
+     "x": 560,
+     "y": 290,
+     "width": 800,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Survey, India, Ranking",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "n",
+     "x": 90,
+     "y": 560,
+     "width": 500,
+     "height": 220,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "NSS 75th round",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "nd",
+     "x": 130,
+     "y": 820,
+     "text": "Jul 2017 to Jun 2018",
+     "fontSize": 36,
+     "strokeColor": "#74c0fc",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "i",
+     "x": 710,
+     "y": 560,
+     "width": 500,
+     "height": 220,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "India 77.7%",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "k",
+     "x": 1330,
+     "y": 500,
+     "width": 500,
+     "height": 130,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Kerala 96.2%",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "a",
+     "x": 1330,
+     "y": 670,
+     "width": 500,
+     "height": 100,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "AP 66.4%",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r",
+     "x": 1330,
+     "y": 790,
+     "width": 500,
+     "height": 100,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Rajasthan 69.7%",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b",
+     "x": 1330,
+     "y": 910,
+     "width": 500,
+     "height": 100,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Bihar 70.9%",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "LOOK AGAIN",
+   "subtitle": "Kerala at the top, AP at the bottom",
+   "say": [
+    "A survey gives us another window on literacy, beyond the Census.",
+    "For Andhra Pradesh, the last place in this ranking is worth remembering.",
+    "Ask yourself what it would take to climb even one step."
+   ]
+  }
+ ]
+}
