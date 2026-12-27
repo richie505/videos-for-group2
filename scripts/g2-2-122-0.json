@@ -1,0 +1,1929 @@
+{
+ "id": "g2-2-122-0",
+ "topic": "Custodial Violence, Encounter Deaths, Prison Reforms, Death Penalty Debate",
+ "title": "Prisons, Custody and Parole – Law and Administration",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Indian Polity and Governance",
+   "title": "PRISONS AND CUSTODY",
+   "subtitle": "Who runs jails and who holds the accused",
+   "highlight": [],
+   "say": [
+    "Picture an accused person behind the bars of a jail.",
+    "Who runs that jail, and who may question the person inside?"
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 WHO RUNS PRISONS",
+   "heading": "A State List subject",
+   "say": [
+    "Start with the Seventh Schedule of the Constitution.",
+    "It places prisons, and persons detained therein, in the State List, at Entry four.",
+    "So the States manage prisons, each with its own rules."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "court",
+     "icon": "fluent-emoji-flat:classical-building",
+     "x": 170,
+     "y": 330,
+     "width": 230,
+     "height": 230,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "sch",
+     "x": 110,
+     "y": 600,
+     "text": "Seventh Schedule",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 540,
+     "y": 450,
+     "width": 150,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       150,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "list",
+     "x": 720,
+     "y": 270,
+     "width": 1000,
+     "height": 380,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "sl",
+     "x": 1060,
+     "y": 305,
+     "text": "STATE LIST",
+     "fontSize": 56,
+     "strokeColor": "#74c0fc",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e4",
+     "x": 1130,
+     "y": 400,
+     "text": "Entry 4",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "pr",
+     "x": 800,
+     "y": 500,
+     "text": "Prisons / persons detained therein",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1220,
+     "y": 665,
+     "width": 0,
+     "height": 95,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       95
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "a3",
+     "x": 900,
+     "y": 665,
+     "width": 110,
+     "height": 95,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -110,
+       95
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "a4",
+     "x": 1540,
+     "y": 665,
+     "width": 110,
+     "height": 95,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       110,
+       95
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "s1",
+     "x": 620,
+     "y": 780,
+     "width": 340,
+     "height": 200,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "State A\nown rules",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "s2",
+     "x": 1050,
+     "y": 780,
+     "width": 340,
+     "height": 200,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "State B\nown rules",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "s3",
+     "x": 1480,
+     "y": 780,
+     "width": 340,
+     "height": 200,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "State C\nown rules",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "mg",
+     "x": 130,
+     "y": 850,
+     "text": "States manage",
+     "fontSize": 52,
+     "strokeColor": "#8ce99a",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 WHO RUNS PRISONS",
+   "heading": "The thread from 1894",
+   "say": [
+    "There is also a historical thread, the Prisons Act of eighteen ninety four.",
+    "This colonial law kept prisons with the Provincial Governments, which are now the State Governments.",
+    "The Constitution continues this, with prisons in the State List, Entry four, so States manage them."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "scr",
+     "icon": "fluent-emoji-flat:scroll",
+     "x": 160,
+     "y": 300,
+     "width": 220,
+     "height": 220,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "act",
+     "x": 90,
+     "y": 560,
+     "width": 420,
+     "height": 200,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Prisons Act\n1894",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 530,
+     "y": 660,
+     "width": 200,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       200,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "act"
+     },
+     "end": {
+      "id": "prov"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "prov",
+     "x": 750,
+     "y": 560,
+     "width": 430,
+     "height": 200,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Provincial\nGovernments",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "col",
+     "x": 170,
+     "y": 790,
+     "text": "Colonial law",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1200,
+     "y": 660,
+     "width": 190,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       190,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "prov"
+     },
+     "end": {
+      "id": "state"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "state",
+     "x": 1410,
+     "y": 560,
+     "width": 420,
+     "height": 200,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "State\nGovernments",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "then",
+     "x": 910,
+     "y": 490,
+     "text": "then",
+     "fontSize": 42,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "now",
+     "x": 1575,
+     "y": 490,
+     "text": "now",
+     "fontSize": 42,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "br",
+     "x": 960,
+     "y": 790,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       90
+      ],
+      [
+       660,
+       90
+      ],
+      [
+       660,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "why",
+     "x": 900,
+     "y": 920,
+     "text": "Why States manage prisons today",
+     "fontSize": 44,
+     "strokeColor": "#8ce99a",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 THE PRISON LAWS",
+   "heading": "Prisons Act 1894: who makes rules",
+   "say": [
+    "Under this Act, the power to make rules rests with these governments.",
+    "Alongside it, each State has its jail manual.",
+    "The Bureau of Police Research and Development, or B P R and D, has only an advisory role."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "off",
+     "icon": "fluent-emoji-flat:classical-building",
+     "x": 180,
+     "y": 300,
+     "width": 220,
+     "height": 220,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "gov",
+     "x": 90,
+     "y": 580,
+     "width": 420,
+     "height": 190,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "State\nGovernment",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 530,
+     "y": 675,
+     "width": 180,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       180,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "rule",
+     "x": 730,
+     "y": 580,
+     "width": 400,
+     "height": 190,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Power to\nmake rules",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "bk",
+     "icon": "fluent-emoji-flat:books",
+     "x": 820,
+     "y": 285,
+     "width": 220,
+     "height": 220,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "jm",
+     "x": 800,
+     "y": 520,
+     "text": "State jail manuals",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "bulb",
+     "icon": "fluent-emoji-flat:light-bulb",
+     "x": 1500,
+     "y": 300,
+     "width": 220,
+     "height": 220,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "bpr",
+     "x": 1400,
+     "y": 580,
+     "width": 420,
+     "height": 190,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "BPR&D",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "adv",
+     "x": 1490,
+     "y": 800,
+     "text": "Advisory",
+     "fontSize": 48,
+     "strokeColor": "#74c0fc",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "foot",
+     "x": 610,
+     "y": 900,
+     "text": "Rules and manuals sit with the States",
+     "fontSize": 44,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 THE PRISON LAWS",
+   "heading": "Model Prisons Act 2023",
+   "say": [
+    "Now come to the Model Prisons Act of twenty twenty three.",
+    "It is a guide from the Ministry of Home Affairs for States to replace the eighteen ninety four Act.",
+    "But remember, this model Act is not binding on the States."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "memo",
+     "icon": "fluent-emoji-flat:memo",
+     "x": 830,
+     "y": 270,
+     "width": 220,
+     "height": 220,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "model",
+     "x": 690,
+     "y": 520,
+     "width": 500,
+     "height": 190,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Model Prisons\nAct 2023",
+      "fontSize": 50,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "mha",
+     "x": 90,
+     "y": 520,
+     "width": 420,
+     "height": 190,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Ministry of\nHome Affairs",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 525,
+     "y": 615,
+     "width": 150,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       150,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "mha"
+     },
+     "end": {
+      "id": "model"
+     }
+    },
+    {
+     "type": "text",
+     "id": "g",
+     "x": 230,
+     "y": 730,
+     "text": "a guide",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "old",
+     "x": 1400,
+     "y": 520,
+     "width": 430,
+     "height": 190,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Prisons Act\n1894",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1205,
+     "y": 615,
+     "width": 180,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       180,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "model"
+     },
+     "end": {
+      "id": "old"
+     }
+    },
+    {
+     "type": "text",
+     "id": "rep",
+     "x": 1470,
+     "y": 730,
+     "text": "to replace",
+     "fontSize": 44,
+     "strokeColor": "#ff8787",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "nb",
+     "x": 610,
+     "y": 840,
+     "width": 660,
+     "height": 140,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "NOT BINDING",
+      "fontSize": 64,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "un",
+     "icon": "fluent-emoji-flat:unlocked",
+     "x": 1360,
+     "y": 830,
+     "width": 160,
+     "height": 160,
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 TWO KINDS OF CUSTODY",
+   "heading": "Judicial custody",
+   "say": [
+    "Next, look at judicial custody.",
+    "Here the accused is in the magistrate's custody and is lodged in jail."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "sc",
+     "icon": "fluent-emoji-flat:balance-scale",
+     "x": 200,
+     "y": 310,
+     "width": 230,
+     "height": 230,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "mag",
+     "x": 100,
+     "y": 620,
+     "width": 440,
+     "height": 200,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Magistrate",
+      "fontSize": 54,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "jc",
+     "x": 750,
+     "y": 285,
+     "text": "Judicial custody",
+     "fontSize": 60,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 565,
+     "y": 720,
+     "width": 500,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       500,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "cu",
+     "x": 665,
+     "y": 655,
+     "text": "custody of",
+     "fontSize": 40,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "per",
+     "icon": "fluent-emoji-flat:bust-in-silhouette",
+     "x": 1310,
+     "y": 560,
+     "width": 220,
+     "height": 220,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "jt",
+     "x": 1100,
+     "y": 450,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       640,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "jb",
+     "x": 1100,
+     "y": 890,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       640,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "j0",
+     "x": 1100.0,
+     "y": 450,
+     "points": [
+      [
+       0.0,
+       0
+      ],
+      [
+       0.0,
+       440
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "j1",
+     "x": 1180.0,
+     "y": 450,
+     "points": [
+      [
+       0.0,
+       0
+      ],
+      [
+       0.0,
+       440
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "j2",
+     "x": 1260.0,
+     "y": 450,
+     "points": [
+      [
+       0.0,
+       0
+      ],
+      [
+       0.0,
+       440
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "j3",
+     "x": 1340.0,
+     "y": 450,
+     "points": [
+      [
+       0.0,
+       0
+      ],
+      [
+       0.0,
+       440
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "j4",
+     "x": 1420.0,
+     "y": 450,
+     "points": [
+      [
+       0.0,
+       0
+      ],
+      [
+       0.0,
+       440
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "j5",
+     "x": 1500.0,
+     "y": 450,
+     "points": [
+      [
+       0.0,
+       0
+      ],
+      [
+       0.0,
+       440
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "j6",
+     "x": 1580.0,
+     "y": 450,
+     "points": [
+      [
+       0.0,
+       0
+      ],
+      [
+       0.0,
+       440
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "j7",
+     "x": 1660.0,
+     "y": 450,
+     "points": [
+      [
+       0.0,
+       0
+      ],
+      [
+       0.0,
+       440
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "j8",
+     "x": 1740.0,
+     "y": 450,
+     "points": [
+      [
+       0.0,
+       0
+      ],
+      [
+       0.0,
+       440
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "jl",
+     "x": 1345,
+     "y": 925,
+     "text": "JAIL",
+     "fontSize": 56,
+     "strokeColor": "#74c0fc",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "acc",
+     "x": 670,
+     "y": 780,
+     "text": "the accused",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 TWO KINDS OF CUSTODY",
+   "heading": "Can the police question him?",
+   "say": [
+    "In judicial custody, the police cannot simply walk in and interrogate.",
+    "They cannot interrogate the accused without the approval of the court."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "pol",
+     "icon": "fluent-emoji-flat:police-officer",
+     "x": 150,
+     "y": 380,
+     "width": 260,
+     "height": 260,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "pl",
+     "x": 190,
+     "y": 670,
+     "text": "Police",
+     "fontSize": 52,
+     "strokeColor": "#74c0fc",
+     "step": 0
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 450,
+     "y": 510,
+     "width": 210,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       210,
+       0
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "gate",
+     "x": 690,
+     "y": 330,
+     "width": 460,
+     "height": 370,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Court's\napproval",
+      "fontSize": 60,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "key",
+     "icon": "fluent-emoji-flat:locked-with-key",
+     "x": 840,
+     "y": 740,
+     "width": 160,
+     "height": 160,
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1170,
+     "y": 510,
+     "width": 190,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       190,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "jt",
+     "x": 1400,
+     "y": 340,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       420,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "jb",
+     "x": 1400,
+     "y": 700,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       420,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "j0",
+     "x": 1400.0,
+     "y": 340,
+     "points": [
+      [
+       0.0,
+       0
+      ],
+      [
+       0.0,
+       360
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "j1",
+     "x": 1470.0,
+     "y": 340,
+     "points": [
+      [
+       0.0,
+       0
+      ],
+      [
+       0.0,
+       360
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "j2",
+     "x": 1540.0,
+     "y": 340,
+     "points": [
+      [
+       0.0,
+       0
+      ],
+      [
+       0.0,
+       360
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "j3",
+     "x": 1610.0,
+     "y": 340,
+     "points": [
+      [
+       0.0,
+       0
+      ],
+      [
+       0.0,
+       360
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "j4",
+     "x": 1680.0,
+     "y": 340,
+     "points": [
+      [
+       0.0,
+       0
+      ],
+      [
+       0.0,
+       360
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "j5",
+     "x": 1750.0,
+     "y": 340,
+     "points": [
+      [
+       0.0,
+       0
+      ],
+      [
+       0.0,
+       360
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "j6",
+     "x": 1820.0,
+     "y": 340,
+     "points": [
+      [
+       0.0,
+       0
+      ],
+      [
+       0.0,
+       360
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "jl",
+     "x": 1455,
+     "y": 735,
+     "text": "Accused in jail",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "q",
+     "x": 430,
+     "y": 940,
+     "text": "No approval, no interrogation",
+     "fontSize": 56,
+     "strokeColor": "#ff8787",
+     "step": 1
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 TWO KINDS OF CUSTODY",
+   "heading": "Police custody and judicial custody",
+   "say": [
+    "Police custody is different.",
+    "It means the lock-up at the police station.",
+    "So ask one question: is the accused at the police station, or in jail?"
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "lp",
+     "x": 90,
+     "y": 270,
+     "width": 800,
+     "height": 640,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "t1",
+     "x": 285,
+     "y": 300,
+     "text": "Police custody",
+     "fontSize": 56,
+     "strokeColor": "#74c0fc",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "car",
+     "icon": "fluent-emoji-flat:police-car",
+     "x": 370,
+     "y": 400,
+     "width": 240,
+     "height": 240,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "roof",
+     "x": 240,
+     "y": 720,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       250,
+       -70
+      ],
+      [
+       500,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 5,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "kt",
+     "x": 300,
+     "y": 720,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       380,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "kb",
+     "x": 300,
+     "y": 870,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       380,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "k0",
+     "x": 300.0,
+     "y": 720,
+     "points": [
+      [
+       0.0,
+       0
+      ],
+      [
+       0.0,
+       150
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "k1",
+     "x": 363.3333333333333,
+     "y": 720,
+     "points": [
+      [
+       0.0,
+       0
+      ],
+      [
+       0.0,
+       150
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "k2",
+     "x": 426.6666666666667,
+     "y": 720,
+     "points": [
+      [
+       0.0,
+       0
+      ],
+      [
+       0.0,
+       150
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "k3",
+     "x": 490.0,
+     "y": 720,
+     "points": [
+      [
+       0.0,
+       0
+      ],
+      [
+       0.0,
+       150
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "k4",
+     "x": 553.3333333333334,
+     "y": 720,
+     "points": [
+      [
+       0.0,
+       0
+      ],
+      [
+       0.0,
+       150
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "k5",
+     "x": 616.6666666666667,
+     "y": 720,
+     "points": [
+      [
+       0.0,
+       0
+      ],
+      [
+       0.0,
+       150
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "k6",
+     "x": 680.0,
+     "y": 720,
+     "points": [
+      [
+       0.0,
+       0
+      ],
+      [
+       0.0,
+       150
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "lk",
+     "x": 245,
+     "y": 930,
+     "text": "Lock-up at police station",
+     "fontSize": 44,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "rp",
+     "x": 1030,
+     "y": 270,
+     "width": 800,
+     "height": 640,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "t2",
+     "x": 1190,
+     "y": 300,
+     "text": "Judicial custody",
+     "fontSize": 56,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "sc",
+     "icon": "fluent-emoji-flat:balance-scale",
+     "x": 1310,
+     "y": 400,
+     "width": 240,
+     "height": 240,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "mt",
+     "x": 1240,
+     "y": 670,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       380,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "mb",
+     "x": 1240,
+     "y": 870,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       380,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "m0",
+     "x": 1240.0,
+     "y": 670,
+     "points": [
+      [
+       0.0,
+       0
+      ],
+      [
+       0.0,
+       200
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "m1",
+     "x": 1303.3333333333333,
+     "y": 670,
+     "points": [
+      [
+       0.0,
+       0
+      ],
+      [
+       0.0,
+       200
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "m2",
+     "x": 1366.6666666666667,
+     "y": 670,
+     "points": [
+      [
+       0.0,
+       0
+      ],
+      [
+       0.0,
+       200
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "m3",
+     "x": 1430.0,
+     "y": 670,
+     "points": [
+      [
+       0.0,
+       0
+      ],
+      [
+       0.0,
+       200
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "m4",
+     "x": 1493.3333333333333,
+     "y": 670,
+     "points": [
+      [
+       0.0,
+       0
+      ],
+      [
+       0.0,
+       200
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "m5",
+     "x": 1556.6666666666667,
+     "y": 670,
+     "points": [
+      [
+       0.0,
+       0
+      ],
+      [
+       0.0,
+       200
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "m6",
+     "x": 1620.0,
+     "y": 670,
+     "points": [
+      [
+       0.0,
+       0
+      ],
+      [
+       0.0,
+       200
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "jl",
+     "x": 1345,
+     "y": 930,
+     "text": "Lodged in jail",
+     "fontSize": 44,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "vs",
+     "x": 928,
+     "y": 560,
+     "text": "or",
+     "fontSize": 56,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "WHOSE CUSTODY",
+   "subtitle": "States run jails; courts guard access",
+   "say": [
+    "Prisons sit in the State List, and the model Act of twenty twenty three only guides.",
+    "In judicial custody, the police need the court's approval before they interrogate.",
+    "Behind every lock, ask who is responsible for the person inside."
+   ]
+  }
+ ]
+}
