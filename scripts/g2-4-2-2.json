@@ -1,0 +1,1198 @@
+{
+ "id": "g2-4-2-2",
+ "topic": "Motions of the Earth – Rotation and Revolution; Effects (day and Night, Coriolis Force, Tides)",
+ "title": "Tides",
+ "scenes": [
+  {
+   "kind": "title",
+   "say": [
+    "High tide comes at eight in the morning today.",
+    "Tomorrow, it comes about fifty two minutes later. Why?"
+   ],
+   "kicker": "Geography",
+   "title": "THE TIDES",
+   "subtitle": "Moon, Sun and the rising sea",
+   "highlight": []
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 WHAT PULLS THE SEA",
+   "say": [
+    "Tides are caused mainly by the gravitational pull of the Moon.",
+    "The gravitational pull of the Sun also plays a part.",
+    "The centrifugal force of the Earth and Moon system matters too.",
+    "That force raises a bulge of water on the far side of the Earth."
+   ],
+   "heading": "What causes tides?",
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "s1",
+     "x": 560,
+     "y": 450,
+     "width": 640,
+     "height": 360,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "s2",
+     "x": 740,
+     "y": 490,
+     "width": 280,
+     "height": 280,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "Earth",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i3",
+     "icon": "fluent-emoji-flat:full-moon",
+     "x": 1560,
+     "y": 540,
+     "width": 180,
+     "height": 180,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t4",
+     "x": 1529,
+     "y": 740,
+     "text": "Moon (main)",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "arrow",
+     "id": "a5",
+     "x": 1525,
+     "y": 630,
+     "width": 290,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -290,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t6",
+     "x": 1277,
+     "y": 570,
+     "text": "strong pull",
+     "fontSize": 34,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t15",
+     "x": 1070,
+     "y": 880,
+     "text": "Moon side bulge",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "arrow",
+     "id": "a16",
+     "x": 1170,
+     "y": 865,
+     "width": 20,
+     "height": 135,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -20,
+       -135
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "i7",
+     "icon": "fluent-emoji-flat:sun",
+     "x": 110,
+     "y": 530,
+     "width": 220,
+     "height": 220,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t8",
+     "x": 184,
+     "y": 770,
+     "text": "Sun",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a9",
+     "x": 360,
+     "y": 680,
+     "width": 170,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       170,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t10",
+     "x": 408,
+     "y": 700,
+     "text": "pull",
+     "fontSize": 34,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a11",
+     "x": 590,
+     "y": 575,
+     "width": 200,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -200,
+       0
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t12",
+     "x": 213,
+     "y": 480,
+     "text": "centrifugal force",
+     "fontSize": 40,
+     "strokeColor": "#ff8787",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t13",
+     "x": 520,
+     "y": 880,
+     "text": "Far side bulge",
+     "fontSize": 44,
+     "strokeColor": "#ffa94d",
+     "step": 3
+    },
+    {
+     "type": "arrow",
+     "id": "a14",
+     "x": 610,
+     "y": 865,
+     "width": 0,
+     "height": 135,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -135
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 THE DAILY RHYTHM",
+   "say": [
+    "Most simply, we speak of the semi-diurnal tide.",
+    "It means two high tides and two low tides every day.",
+    "One high tide and the next are about twelve hours and twenty five minutes apart.",
+    "A falling tide is called ebb, and a rising tide is called flow or flood."
+   ],
+   "heading": "Twice high, twice low",
+   "elements": [
+    {
+     "type": "text",
+     "id": "t17",
+     "x": 698,
+     "y": 270,
+     "text": "Semi-diurnal tide",
+     "fontSize": 56,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l18",
+     "x": 160,
+     "y": 640,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       200,
+       -180
+      ],
+      [
+       400,
+       0
+      ],
+      [
+       600,
+       180
+      ],
+      [
+       800,
+       0
+      ],
+      [
+       1000,
+       -180
+      ],
+      [
+       1200,
+       0
+      ],
+      [
+       1400,
+       180
+      ],
+      [
+       1600,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 5,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t19",
+     "x": 314,
+     "y": 390,
+     "text": "High",
+     "fontSize": 42,
+     "strokeColor": "#8ce99a",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t20",
+     "x": 1114,
+     "y": 390,
+     "text": "High",
+     "fontSize": 42,
+     "strokeColor": "#8ce99a",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t21",
+     "x": 725,
+     "y": 850,
+     "text": "Low",
+     "fontSize": 42,
+     "strokeColor": "#ff8787",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t22",
+     "x": 1525,
+     "y": 850,
+     "text": "Low",
+     "fontSize": 42,
+     "strokeColor": "#ff8787",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "l23",
+     "x": 360,
+     "y": 365,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -25
+      ],
+      [
+       800,
+       -25
+      ],
+      [
+       800,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t24",
+     "x": 324,
+     "y": 940,
+     "text": "High to next high: about 12 h 25 min",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "a25",
+     "x": 470,
+     "y": 445,
+     "width": 110,
+     "height": 100,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       110,
+       100
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "t26",
+     "x": 620,
+     "y": 450,
+     "text": "Ebb: falling",
+     "fontSize": 42,
+     "strokeColor": "#ff8787",
+     "step": 3
+    },
+    {
+     "type": "arrow",
+     "id": "a27",
+     "x": 810,
+     "y": 725,
+     "width": 80,
+     "height": 72,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       80,
+       -72
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "t29",
+     "x": 570,
+     "y": 550,
+     "text": "Flow or flood: rising",
+     "fontSize": 34,
+     "strokeColor": "#8ce99a",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 THE DAILY RHYTHM",
+   "say": [
+    "A lunar day is about twenty four hours and fifty two minutes long.",
+    "So high tide comes about fifty two minutes later each day.",
+    "If it comes at eight in the morning today, expect it at eight fifty two tomorrow."
+   ],
+   "heading": "Later every day",
+   "elements": [
+    {
+     "type": "image",
+     "id": "i30",
+     "icon": "fluent-emoji-flat:crescent-moon",
+     "x": 180,
+     "y": 320,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "s31",
+     "x": 480,
+     "y": 340,
+     "width": 1240,
+     "height": 160,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Lunar day: about 24 h 52 min",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t32",
+     "x": 458,
+     "y": 590,
+     "text": "High tide: about 52 min later each day",
+     "fontSize": 48,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "s33",
+     "x": 200,
+     "y": 720,
+     "width": 520,
+     "height": 200,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Today 8:00 am",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a34",
+     "x": 760,
+     "y": 820,
+     "width": 400,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       400,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t35",
+     "x": 879,
+     "y": 750,
+     "text": "+52 min",
+     "fontSize": 42,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "s36",
+     "x": 1200,
+     "y": 720,
+     "width": 520,
+     "height": 200,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Next day 8:52 am",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 SPRING AND NEAP",
+   "say": [
+    "Spring tides are the highest tides.",
+    "They happen when the Sun, Earth and Moon are in a straight line.",
+    "This occurs at new moon and at full moon, so twice a month."
+   ],
+   "heading": "Spring tides: the highest",
+   "elements": [
+    {
+     "type": "text",
+     "id": "t37",
+     "x": 637,
+     "y": 280,
+     "text": "Spring tide = highest",
+     "fontSize": 56,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "s38",
+     "x": 760,
+     "y": 500,
+     "width": 400,
+     "height": 240,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "s39",
+     "x": 875,
+     "y": 535,
+     "width": 170,
+     "height": 170,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "Earth",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i40",
+     "icon": "fluent-emoji-flat:sun",
+     "x": 140,
+     "y": 510,
+     "width": 220,
+     "height": 220,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t41",
+     "x": 214,
+     "y": 750,
+     "text": "Sun",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "i42",
+     "icon": "fluent-emoji-flat:new-moon",
+     "x": 1330,
+     "y": 550,
+     "width": 140,
+     "height": 140,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "i43",
+     "icon": "fluent-emoji-flat:full-moon",
+     "x": 1640,
+     "y": 550,
+     "width": 140,
+     "height": 140,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "l44",
+     "x": 390,
+     "y": 620,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       340,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "l45",
+     "x": 1180,
+     "y": 620,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       125,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "l46",
+     "x": 1495,
+     "y": 620,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       120,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t47",
+     "x": 773,
+     "y": 440,
+     "text": "one straight line",
+     "fontSize": 40,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t48",
+     "x": 1321,
+     "y": 720,
+     "text": "New moon",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t49",
+     "x": 1621,
+     "y": 720,
+     "text": "Full moon",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "s50",
+     "x": 610,
+     "y": 850,
+     "width": 700,
+     "height": 120,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Twice a month",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 SPRING AND NEAP",
+   "say": [
+    "Neap tides have the lowest range between high and low water.",
+    "Here the Sun and the Moon are at right angles to each other.",
+    "They come at the first and third quarter of the Moon.",
+    "That is about seven days after spring tides, again twice a month."
+   ],
+   "heading": "Neap tides: the lowest range",
+   "elements": [
+    {
+     "type": "text",
+     "id": "t51",
+     "x": 1020,
+     "y": 290,
+     "text": "Neap tide = lowest range",
+     "fontSize": 50,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "s52",
+     "x": 590,
+     "y": 720,
+     "width": 240,
+     "height": 200,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "s53",
+     "x": 645,
+     "y": 755,
+     "width": 130,
+     "height": 130,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "Earth",
+      "fontSize": 28,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i54",
+     "icon": "fluent-emoji-flat:sun",
+     "x": 100,
+     "y": 710,
+     "width": 220,
+     "height": 220,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t55",
+     "x": 175,
+     "y": 950,
+     "text": "Sun",
+     "fontSize": 42,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "i56",
+     "icon": "fluent-emoji-flat:first-quarter-moon",
+     "x": 620,
+     "y": 290,
+     "width": 180,
+     "height": 180,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t57",
+     "x": 859,
+     "y": 350,
+     "text": "Moon",
+     "fontSize": 42,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "l58",
+     "x": 340,
+     "y": 820,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       230,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "l59",
+     "x": 710,
+     "y": 500,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       200
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t61",
+     "x": 760,
+     "y": 620,
+     "text": "90 degrees",
+     "fontSize": 40,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "s62",
+     "x": 1010,
+     "y": 450,
+     "width": 720,
+     "height": 150,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "First and third quarter",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "s63",
+     "x": 1010,
+     "y": 660,
+     "width": 720,
+     "height": 150,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "About 7 days after spring",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "s64",
+     "x": 1010,
+     "y": 870,
+     "width": 720,
+     "height": 120,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Twice a month",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 THE BIGGEST TIDES",
+   "say": [
+    "The highest spring tides come at a full or new moon during an equinox.",
+    "Tides are also larger when the Moon is at perigee, its closest point to the Earth."
+   ],
+   "heading": "When tides grow bigger",
+   "elements": [
+    {
+     "type": "image",
+     "id": "i65",
+     "icon": "fluent-emoji-flat:full-moon",
+     "x": 130,
+     "y": 330,
+     "width": 140,
+     "height": 140,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "i66",
+     "icon": "fluent-emoji-flat:new-moon",
+     "x": 300,
+     "y": 330,
+     "width": 140,
+     "height": 140,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t67",
+     "x": 490,
+     "y": 375,
+     "text": "+ equinox",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "s68",
+     "x": 930,
+     "y": 340,
+     "width": 800,
+     "height": 130,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Highest spring tides",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a69",
+     "x": 780,
+     "y": 405,
+     "width": 120,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       120,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "s70",
+     "x": 560,
+     "y": 620,
+     "width": 800,
+     "height": 330,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "transparent",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "s71",
+     "x": 680,
+     "y": 710,
+     "width": 150,
+     "height": 150,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "label": {
+      "text": "Earth",
+      "fontSize": 30,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i72",
+     "icon": "fluent-emoji-flat:full-moon",
+     "x": 500,
+     "y": 730,
+     "width": 110,
+     "height": 110,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t73",
+     "x": 130,
+     "y": 760,
+     "text": "Perigee",
+     "fontSize": 48,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a74",
+     "x": 350,
+     "y": 785,
+     "width": 130,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       130,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t75",
+     "x": 1430,
+     "y": 700,
+     "text": "Moon closer:",
+     "fontSize": 42,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t76",
+     "x": 1430,
+     "y": 770,
+     "text": "larger tides",
+     "fontSize": 42,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "say": [
+    "So the sea keeps time with the Moon, and the Sun adds its share.",
+    "In line, they give spring tides. At right angles, they give neap tides."
+   ],
+   "title": "TIDES",
+   "subtitle": "In line spring, right angle neap"
+  }
+ ]
+}
