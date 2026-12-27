@@ -1,0 +1,933 @@
+{
+ "id": "g2-2-22-4",
+ "topic": "Crimes Against Women – Trafficking, Honour Crimes, Acid Attacks; Criminal Law Amendments 2013 and 2018",
+ "title": "Trafficking",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Crimes Against Women",
+   "title": "TRAFFICKING",
+   "subtitle": "Palermo Protocol, BNS 143 and ITPA 1956",
+   "highlight": [],
+   "say": [
+    "Suppose a person says yes, and goes along with a trafficker.",
+    "Does that yes protect the trafficker in law?"
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 PALERMO PROTOCOL",
+   "heading": "Palermo Protocol, 2000",
+   "say": [
+    "First comes the Palermo Protocol of the year 2000.",
+    "It prevents trafficking in persons, especially women and children.",
+    "It supplements the UN convention on transnational organised crime, called UNTOC.",
+    "India has ratified this protocol."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "globe",
+     "icon": "fluent-emoji-flat:globe-showing-asia-australia",
+     "x": 190,
+     "y": 270,
+     "width": 240,
+     "height": 240,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "pal",
+     "x": 620,
+     "y": 290,
+     "width": 660,
+     "height": 180,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Palermo Protocol (2000)",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 760,
+     "y": 470,
+     "width": 240,
+     "height": 150,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -240,
+       150
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "start": {
+      "id": "pal"
+     },
+     "end": {
+      "id": "wc"
+     },
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "wc",
+     "x": 120,
+     "y": 620,
+     "width": 700,
+     "height": 380,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "wct1",
+     "x": 215,
+     "y": 650,
+     "text": "Prevents trafficking",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "woman",
+     "icon": "fluent-emoji-flat:woman",
+     "x": 230,
+     "y": 735,
+     "width": 170,
+     "height": 170,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "child",
+     "icon": "fluent-emoji-flat:child",
+     "x": 520,
+     "y": 735,
+     "width": 170,
+     "height": 170,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "wct2",
+     "x": 200,
+     "y": 930,
+     "text": "especially women and children",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1140,
+     "y": 470,
+     "width": 250,
+     "height": 210,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       250,
+       210
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "start": {
+      "id": "pal"
+     },
+     "end": {
+      "id": "untoc"
+     },
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "untoc",
+     "x": 1060,
+     "y": 680,
+     "width": 720,
+     "height": 220,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "UNTOC (UN convention)",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "sup",
+     "x": 1300,
+     "y": 540,
+     "text": "supplements",
+     "fontSize": 40,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "ind",
+     "x": 1385,
+     "y": 285,
+     "width": 450,
+     "height": 190,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "India: ratified",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 BNS AND CONSENT",
+   "heading": "BNS section 143: consent",
+   "say": [
+    "Now come to Indian law.",
+    "Section 143 of the Bharatiya Nyaya Sanhita, or BNS, defines trafficking.",
+    "Here, the victim's consent is immaterial.",
+    "So even a yes from the victim does not excuse trafficking."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "judge",
+     "icon": "fluent-emoji-flat:judge",
+     "x": 140,
+     "y": 280,
+     "width": 230,
+     "height": 230,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "il",
+     "x": 430,
+     "y": 370,
+     "text": "Indian law",
+     "fontSize": 56,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "bns",
+     "x": 130,
+     "y": 530,
+     "width": 620,
+     "height": 180,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "BNS section 143",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 750,
+     "y": 620,
+     "width": 310,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       310,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "start": {
+      "id": "bns"
+     },
+     "end": {
+      "id": "def"
+     },
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "def",
+     "x": 1060,
+     "y": 530,
+     "width": 720,
+     "height": 180,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Defines trafficking",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "yes",
+     "x": 130,
+     "y": 790,
+     "width": 520,
+     "height": 200,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Victim: \"Yes\"",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "imm",
+     "x": 1110,
+     "y": 790,
+     "width": 670,
+     "height": 200,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Consent immaterial",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 650,
+     "y": 890,
+     "width": 460,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       460,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "start": {
+      "id": "yes"
+     },
+     "end": {
+      "id": "imm"
+     },
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "x1",
+     "x": 830,
+     "y": 840,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       100,
+       100
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 8,
+     "step": 3
+    },
+    {
+     "type": "line",
+     "id": "x2",
+     "x": 930,
+     "y": 840,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -100,
+       100
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 8,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "nod",
+     "x": 1150,
+     "y": 310,
+     "text": "No excuse",
+     "fontSize": 64,
+     "strokeColor": "#ff8787",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "nod2",
+     "x": 1150,
+     "y": 400,
+     "text": "even with a yes",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 ITPA 1956",
+   "heading": "ITPA 1956: what is punished",
+   "say": [
+    "Next is the Immoral Traffic Prevention Act of 1956, or ITPA.",
+    "Under it, prostitution is not a crime per se, that is, not by itself.",
+    "But it punishes keeping a brothel.",
+    "It also punishes pimping and soliciting.",
+    "And it punishes living on the earnings of prostitution."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "act",
+     "x": 660,
+     "y": 260,
+     "width": 600,
+     "height": 130,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "ITPA 1956",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 960,
+     "y": 390,
+     "width": 0,
+     "height": 60,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       60
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "start": {
+      "id": "act"
+     },
+     "end": {
+      "id": "ns"
+     },
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "ns",
+     "x": 460,
+     "y": 450,
+     "width": 1000,
+     "height": 160,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Prostitution: not a crime per se",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "sep",
+     "x": 100,
+     "y": 665,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1720,
+       0
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "pun",
+     "x": 110,
+     "y": 600,
+     "text": "Punished:",
+     "fontSize": 44,
+     "strokeColor": "#ff8787",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "br",
+     "x": 100,
+     "y": 700,
+     "width": 390,
+     "height": 160,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Brothel-keeping",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "house",
+     "icon": "fluent-emoji-flat:house",
+     "x": 225,
+     "y": 875,
+     "width": 140,
+     "height": 140,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "pi",
+     "x": 545,
+     "y": 700,
+     "width": 390,
+     "height": 160,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "Pimping",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "so",
+     "x": 990,
+     "y": 700,
+     "width": 390,
+     "height": 160,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "Soliciting",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "talk",
+     "icon": "fluent-emoji-flat:speech-balloon",
+     "x": 1115,
+     "y": 875,
+     "width": 140,
+     "height": 140,
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "ea",
+     "x": 1420,
+     "y": 700,
+     "width": 400,
+     "height": 160,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 4,
+     "label": {
+      "text": "Living on earnings",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "money",
+     "icon": "fluent-emoji-flat:money-bag",
+     "x": 1550,
+     "y": 875,
+     "width": 140,
+     "height": 140,
+     "step": 4
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 PUT TOGETHER",
+   "heading": "Three pillars against trafficking",
+   "say": [
+    "Now put the three together.",
+    "Palermo is the international protocol, and India has ratified it.",
+    "BNS section 143 defines trafficking, and consent does not matter.",
+    "ITPA punishes brothels, pimping, soliciting and living on the earnings."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "roof",
+     "x": 100,
+     "y": 420,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       860,
+       -160
+      ],
+      [
+       1720,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "rt",
+     "x": 760,
+     "y": 335,
+     "text": "Trafficking",
+     "fontSize": 56,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "p1",
+     "x": 150,
+     "y": 460,
+     "width": 460,
+     "height": 420,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "p1a",
+     "x": 270,
+     "y": 520,
+     "text": "Palermo",
+     "fontSize": 52,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "p1b",
+     "x": 215,
+     "y": 640,
+     "text": "International",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "p1c",
+     "x": 215,
+     "y": 750,
+     "text": "India ratified",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "p2",
+     "x": 730,
+     "y": 460,
+     "width": 460,
+     "height": 420,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "p2a",
+     "x": 845,
+     "y": 520,
+     "text": "BNS 143",
+     "fontSize": 52,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "p2b",
+     "x": 850,
+     "y": 640,
+     "text": "Definition",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "p2c",
+     "x": 790,
+     "y": 750,
+     "text": "Consent no bar",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "p3",
+     "x": 1310,
+     "y": 460,
+     "width": 460,
+     "height": 420,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "p3a",
+     "x": 1465,
+     "y": 490,
+     "text": "ITPA",
+     "fontSize": 52,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "p3b",
+     "x": 1450,
+     "y": 580,
+     "text": "Brothels",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "p3c",
+     "x": 1460,
+     "y": 650,
+     "text": "Pimping",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "p3d",
+     "x": 1440,
+     "y": 720,
+     "text": "Soliciting",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "p3e",
+     "x": 1445,
+     "y": 790,
+     "text": "Earnings",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    },
+    {
+     "type": "line",
+     "id": "base",
+     "x": 100,
+     "y": 920,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1720,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 6,
+     "step": 0
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "CONSENT",
+   "subtitle": "Immaterial under BNS section 143",
+   "say": [
+    "Think again about that yes from the start.",
+    "Under BNS section 143, the victim's consent is immaterial.",
+    "The yes does not protect the trafficker."
+   ]
+  }
+ ]
+}
