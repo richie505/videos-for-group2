@@ -1,0 +1,1217 @@
+{
+ "id": "g2-2-142-15",
+ "topic": "Challenges in Local Devolution – Funds, Functions, Functionaries; Parallel Bodies and Capacity Gaps",
+ "title": "Scheme Grants and Municipal Finance",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Local Government Finance",
+   "title": "SVAMITVA AND DRONE MAPS",
+   "subtitle": "From a map to a property tax baseline",
+   "highlight": [],
+   "say": [
+    "How can a drone in the sky help a village with its property tax?"
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 THE SCHEME",
+   "heading": "A village and a question",
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "h1w",
+     "x": 200,
+     "y": 530,
+     "width": 240,
+     "height": 170,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "line",
+     "id": "h1r",
+     "x": 175,
+     "y": 530,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       145,
+       -110
+      ],
+      [
+       290,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "h1d",
+     "x": 295,
+     "y": 600,
+     "width": 55,
+     "height": 100,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "h2w",
+     "x": 560,
+     "y": 590,
+     "width": 240,
+     "height": 170,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "line",
+     "id": "h2r",
+     "x": 535,
+     "y": 590,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       145,
+       -110
+      ],
+      [
+       290,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "h2d",
+     "x": 655,
+     "y": 660,
+     "width": 55,
+     "height": 100,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "h3w",
+     "x": 920,
+     "y": 530,
+     "width": 240,
+     "height": 170,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "line",
+     "id": "h3r",
+     "x": 895,
+     "y": 530,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       145,
+       -110
+      ],
+      [
+       290,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "h3d",
+     "x": 1015,
+     "y": 600,
+     "width": 55,
+     "height": 100,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "line",
+     "id": "ground",
+     "x": 120,
+     "y": 800,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1130,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "q",
+     "x": 1400,
+     "y": 360,
+     "text": "?",
+     "fontSize": 72,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "qb",
+     "x": 1290,
+     "y": 300,
+     "width": 270,
+     "height": 200,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "transparent",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "tax",
+     "x": 1270,
+     "y": 540,
+     "text": "Property tax",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "start",
+     "x": 1270,
+     "y": 620,
+     "text": "Where to begin?",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "name",
+     "x": 460,
+     "y": 880,
+     "width": 1000,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "SVAMITVA",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "pin",
+     "icon": "fluent-emoji-flat:pushpin",
+     "x": 1560,
+     "y": 860,
+     "width": 150,
+     "height": 150,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "row",
+     "x": 1270,
+     "y": 720,
+     "text": "Scheme or reform",
+     "fontSize": 40,
+     "strokeColor": "#ffa94d",
+     "step": 3
+    }
+   ],
+   "say": [
+    "Picture a village with many homes standing side by side.",
+    "To work out property tax, someone needs a clear place to begin.",
+    "This is where a measure called SVAMITVA comes in.",
+    "Remember it as a scheme or reform with one key feature."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 THE SCHEME",
+   "heading": "Mapping from above",
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "drbody",
+     "x": 884.0,
+     "y": 360.0,
+     "width": 132.0,
+     "height": 72.0,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "line",
+     "id": "drarm",
+     "x": 794.0,
+     "y": 360.0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       90.0,
+       30.0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "drarm2",
+     "x": 1016.0,
+     "y": 390,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       90.0,
+       -30.0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "drr1",
+     "x": 722.0,
+     "y": 324.0,
+     "width": 144.0,
+     "height": 36.0,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "drr2",
+     "x": 1034.0,
+     "y": 324.0,
+     "width": 144.0,
+     "height": 36.0,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "dl",
+     "x": 1210,
+     "y": 360,
+     "text": "Drone",
+     "fontSize": 48,
+     "strokeColor": "#74c0fc",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "b1",
+     "x": 880,
+     "y": 450,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -430,
+       220
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 2,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "b2",
+     "x": 1020,
+     "y": 450,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       430,
+       220
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 2,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "aw",
+     "x": 330,
+     "y": 800,
+     "width": 240,
+     "height": 170,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "line",
+     "id": "ar",
+     "x": 305,
+     "y": 800,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       145,
+       -110
+      ],
+      [
+       290,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "ad",
+     "x": 425,
+     "y": 870,
+     "width": 55,
+     "height": 100,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "bw",
+     "x": 830,
+     "y": 800,
+     "width": 240,
+     "height": 170,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "line",
+     "id": "br",
+     "x": 805,
+     "y": 800,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       145,
+       -110
+      ],
+      [
+       290,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "bd",
+     "x": 925,
+     "y": 870,
+     "width": 55,
+     "height": 100,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "cw",
+     "x": 1330,
+     "y": 800,
+     "width": 240,
+     "height": 170,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "line",
+     "id": "cr",
+     "x": 1305,
+     "y": 800,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       145,
+       -110
+      ],
+      [
+       290,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "cd",
+     "x": 1425,
+     "y": 870,
+     "width": 55,
+     "height": 100,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "line",
+     "id": "ground",
+     "x": 200,
+     "y": 970,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1520,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "map",
+     "icon": "fluent-emoji-flat:world-map",
+     "x": 150,
+     "y": 330,
+     "width": 220,
+     "height": 220,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "ml",
+     "x": 170,
+     "y": 580,
+     "text": "Drone maps",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "feat",
+     "x": 1350,
+     "y": 460,
+     "width": 470,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Key feature",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ],
+   "say": [
+    "The feature begins with a drone flying above the ground.",
+    "It looks down over the rural area below.",
+    "What comes out of this work is drone maps.",
+    "So drone maps are the key feature to remember."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 THE TAX BASELINE",
+   "heading": "From map to baseline",
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "m",
+     "x": 100,
+     "y": 460,
+     "width": 460,
+     "height": 300,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "line",
+     "id": "g1",
+     "x": 100,
+     "y": 560,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       460,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 2,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "g2",
+     "x": 100,
+     "y": 660,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       460,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 2,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "g3",
+     "x": 250,
+     "y": 460,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       300
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 2,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "g4",
+     "x": 410,
+     "y": 460,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       300
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 2,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "ml",
+     "x": 200,
+     "y": 800,
+     "text": "Drone maps",
+     "fontSize": 48,
+     "strokeColor": "#74c0fc",
+     "step": 0
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 590,
+     "y": 610,
+     "width": 150,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       150,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "bl",
+     "x": 770,
+     "y": 520,
+     "width": 420,
+     "height": 180,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Baseline",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "bs",
+     "x": 830,
+     "y": 740,
+     "text": "Starting record",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1220,
+     "y": 610,
+     "width": 150,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       150,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "image",
+     "id": "rc",
+     "icon": "fluent-emoji-flat:receipt",
+     "x": 1470,
+     "y": 390,
+     "width": 240,
+     "height": 240,
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "pt",
+     "x": 1400,
+     "y": 680,
+     "width": 430,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Property tax",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "rural",
+     "x": 800,
+     "y": 900,
+     "text": "For rural areas",
+     "fontSize": 48,
+     "strokeColor": "#ffa94d",
+     "step": 4
+    },
+    {
+     "type": "image",
+     "id": "hs",
+     "icon": "fluent-emoji-flat:houses",
+     "x": 1270,
+     "y": 850,
+     "width": 160,
+     "height": 160,
+     "step": 4
+    }
+   ],
+   "say": [
+    "Now follow where those maps lead.",
+    "They give a baseline for property tax.",
+    "A baseline is a starting record that later work can build upon.",
+    "Here that starting record is meant for property tax.",
+    "And remember that the focus here is on rural property."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 THE TAX BASELINE",
+   "heading": "The whole idea in one row",
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "h1",
+     "x": 140,
+     "y": 320,
+     "width": 520,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Scheme or reform",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "h2",
+     "x": 660,
+     "y": 320,
+     "width": 1120,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Feature",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "c1",
+     "x": 140,
+     "y": 450,
+     "width": 520,
+     "height": 230,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "SVAMITVA",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "c2",
+     "x": 660,
+     "y": 450,
+     "width": 1120,
+     "height": 230,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "f1",
+     "x": 730,
+     "y": 540,
+     "text": "Drone maps",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "fa",
+     "x": 1030,
+     "y": 565,
+     "width": 90,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       90,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "f2",
+     "x": 1160,
+     "y": 540,
+     "text": "Rural tax baseline",
+     "fontSize": 48,
+     "strokeColor": "#8ce99a",
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "dbody",
+     "x": 345.5,
+     "y": 837.5,
+     "width": 99.0,
+     "height": 54.0,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "line",
+     "id": "darm",
+     "x": 278.0,
+     "y": 837.5,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       67.5,
+       22.5
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 4
+    },
+    {
+     "type": "line",
+     "id": "darm2",
+     "x": 444.5,
+     "y": 860,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       67.5,
+       -22.5
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 4
+    },
+    {
+     "type": "ellipse",
+     "id": "dr1",
+     "x": 224.0,
+     "y": 810.5,
+     "width": 108.0,
+     "height": 27.0,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4
+    },
+    {
+     "type": "ellipse",
+     "id": "dr2",
+     "x": 458.0,
+     "y": 810.5,
+     "width": 108.0,
+     "height": 27.0,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4
+    },
+    {
+     "type": "arrow",
+     "id": "p1",
+     "x": 540,
+     "y": 855,
+     "width": 210,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       210,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 4
+    },
+    {
+     "type": "image",
+     "id": "mp",
+     "icon": "fluent-emoji-flat:world-map",
+     "x": 800,
+     "y": 760,
+     "width": 190,
+     "height": 190,
+     "step": 4
+    },
+    {
+     "type": "arrow",
+     "id": "p2",
+     "x": 1040,
+     "y": 855,
+     "width": 210,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       210,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 4
+    },
+    {
+     "type": "image",
+     "id": "hh",
+     "icon": "fluent-emoji-flat:houses",
+     "x": 1300,
+     "y": 760,
+     "width": 190,
+     "height": 190,
+     "step": 4
+    }
+   ],
+   "say": [
+    "Let us put the whole idea into one simple row.",
+    "In the first column, write SVAMITVA.",
+    "In the second column, begin with drone maps.",
+    "Then connect them to a rural property tax baseline.",
+    "Drone, map, village. Keep that picture in your mind."
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "MAP FIRST",
+   "subtitle": "Drone maps, then a tax baseline",
+   "say": [
+    "A tax record needs a place to start.",
+    "SVAMITVA uses drone maps to give rural property tax that baseline."
+   ]
+  }
+ ]
+}
