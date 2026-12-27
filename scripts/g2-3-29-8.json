@@ -1,0 +1,995 @@
+{
+ "id": "g2-3-29-8",
+ "topic": "Occupational Structure of India – Trends and Inter-state Variation",
+ "title": "Gig and Platform Work",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Indian Economy",
+   "title": "GIG AND PLATFORM WORK",
+   "subtitle": "Who is a gig worker?",
+   "highlight": [],
+   "say": [
+    "Today we look at gig and platform work.",
+    "Our focus is one important person, the gig worker."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 THE IDEA",
+   "heading": "A question to begin",
+   "say": [
+    "Picture a person who works and earns money.",
+    "But this person is not in the usual job with an employer.",
+    "What do we call such a person, and does the law define it?"
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "ring",
+     "x": 180,
+     "y": 330,
+     "width": 420,
+     "height": 420,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "p",
+     "icon": "fluent-emoji-flat:man-office-worker",
+     "x": 265,
+     "y": 385,
+     "width": 250,
+     "height": 250,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "m",
+     "icon": "fluent-emoji-flat:money-bag",
+     "x": 680,
+     "y": 440,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    },
+    {
+     "type": "arrow",
+     "id": "a0",
+     "x": 610,
+     "y": 540,
+     "width": 60,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       60,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "earn",
+     "x": 690,
+     "y": 670,
+     "text": "Earns money",
+     "fontSize": 44,
+     "strokeColor": "#8ce99a",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "job",
+     "x": 1180,
+     "y": 330,
+     "width": 560,
+     "height": 260,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "off",
+     "icon": "fluent-emoji-flat:office-building",
+     "x": 1240,
+     "y": 370,
+     "width": 180,
+     "height": 180,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "usual",
+     "x": 1460,
+     "y": 430,
+     "text": "Usual job",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "not",
+     "x": 1270,
+     "y": 650,
+     "text": "Not in this box",
+     "fontSize": 44,
+     "strokeColor": "#ff8787",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "q",
+     "x": 420,
+     "y": 850,
+     "width": 1080,
+     "height": 140,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "What is the name? Is it in law?",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 THE IDEA",
+   "heading": "The traditional relationship",
+   "say": [
+    "In a traditional job, there is an employer and an employee.",
+    "The two are tied together in an employer and employee relationship.",
+    "The person earns inside that relationship."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "er",
+     "x": 180,
+     "y": 520,
+     "width": 460,
+     "height": 240,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Employer",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i1",
+     "icon": "fluent-emoji-flat:office-building",
+     "x": 310,
+     "y": 300,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "ee",
+     "x": 1280,
+     "y": 520,
+     "width": 460,
+     "height": 240,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Employee",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i2",
+     "icon": "fluent-emoji-flat:man-office-worker",
+     "x": 1410,
+     "y": 300,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 660,
+     "y": 610,
+     "width": 600,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       600,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "er"
+     },
+     "end": {
+      "id": "ee"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1260,
+     "y": 680,
+     "width": 600,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -600,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "ee"
+     },
+     "end": {
+      "id": "er"
+     }
+    },
+    {
+     "type": "text",
+     "id": "rel",
+     "x": 760,
+     "y": 520,
+     "text": "Tied together",
+     "fontSize": 48,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "m",
+     "icon": "fluent-emoji-flat:money-bag",
+     "x": 880,
+     "y": 780,
+     "width": 160,
+     "height": 160,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "in",
+     "x": 660,
+     "y": 960,
+     "text": "Earnings come from inside",
+     "fontSize": 44,
+     "strokeColor": "#8ce99a",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 THE IDEA",
+   "heading": "The gig worker earns outside it",
+   "say": [
+    "A gig worker is different.",
+    "A gig worker earns outside the traditional employer and employee relationship.",
+    "So the key word to remember is outside."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "circle",
+     "x": 130,
+     "y": 300,
+     "width": 860,
+     "height": 660,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "trad",
+     "x": 330,
+     "y": 400,
+     "text": "Traditional relationship",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "er",
+     "x": 230,
+     "y": 580,
+     "width": 270,
+     "height": 120,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Employer",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "ee",
+     "x": 630,
+     "y": 580,
+     "width": 270,
+     "height": 120,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Employee",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 515,
+     "y": 640,
+     "width": 100,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       100,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 0,
+     "start": {
+      "id": "er"
+     },
+     "end": {
+      "id": "ee"
+     }
+    },
+    {
+     "type": "image",
+     "id": "g",
+     "icon": "fluent-emoji-flat:motor-scooter",
+     "x": 1310,
+     "y": 320,
+     "width": 240,
+     "height": 240,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "gw",
+     "x": 1180,
+     "y": 590,
+     "width": 520,
+     "height": 140,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Gig worker",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "m",
+     "icon": "fluent-emoji-flat:money-bag",
+     "x": 1360,
+     "y": 760,
+     "width": 150,
+     "height": 150,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "earns",
+     "x": 1340,
+     "y": 940,
+     "text": "Earns here",
+     "fontSize": 44,
+     "strokeColor": "#8ce99a",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "out",
+     "x": 1030,
+     "y": 440,
+     "text": "OUTSIDE",
+     "fontSize": 60,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1130,
+     "y": 530,
+     "width": 110,
+     "height": 100,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       110,
+       100
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 THE LAW",
+   "heading": "Now, what does the law say?",
+   "say": [
+    "The gig worker is also named and defined in law.",
+    "The law is the Code on Social Security, 2020.",
+    "Keep both the name of the Code and the year in mind."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "gw",
+     "x": 140,
+     "y": 540,
+     "width": 440,
+     "height": 160,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Gig worker",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "p",
+     "icon": "fluent-emoji-flat:motor-scooter",
+     "x": 250,
+     "y": 300,
+     "width": 220,
+     "height": 220,
+     "step": 0
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 600,
+     "y": 620,
+     "width": 380,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       380,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 0,
+     "start": {
+      "id": "gw"
+     },
+     "end": {
+      "id": "code"
+     }
+    },
+    {
+     "type": "text",
+     "id": "def",
+     "x": 660,
+     "y": 540,
+     "text": "Defined in",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "code",
+     "x": 1000,
+     "y": 330,
+     "width": 760,
+     "height": 600,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "s",
+     "icon": "fluent-emoji-flat:scroll",
+     "x": 1280,
+     "y": 360,
+     "width": 200,
+     "height": 200,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "c1",
+     "x": 1130,
+     "y": 600,
+     "text": "Code on Social Security",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "yr",
+     "x": 1280,
+     "y": 700,
+     "text": "2020",
+     "fontSize": 72,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "u",
+     "x": 1160,
+     "y": 830,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       440,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 THE LAW",
+   "heading": "For the first time",
+   "say": [
+    "This was the first time the gig worker was defined.",
+    "Before this Code, there was no earlier definition of the term.",
+    "The Code of 2020 gave that first definition."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "road",
+     "x": 140,
+     "y": 700,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1640,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "dot",
+     "x": 1060,
+     "y": 650,
+     "width": 100,
+     "height": 100,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "yr",
+     "x": 1045,
+     "y": 790,
+     "text": "2020",
+     "fontSize": 60,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "s",
+     "icon": "fluent-emoji-flat:scroll",
+     "x": 1010,
+     "y": 360,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "first",
+     "x": 1270,
+     "y": 480,
+     "text": "First definition",
+     "fontSize": 52,
+     "strokeColor": "#8ce99a",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "bef",
+     "x": 200,
+     "y": 420,
+     "width": 620,
+     "height": 170,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "No definition yet",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "b",
+     "x": 420,
+     "y": 790,
+     "text": "Before",
+     "fontSize": 52,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "aft",
+     "x": 1250,
+     "y": 800,
+     "width": 500,
+     "height": 150,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Term defined",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 1160,
+     "y": 730,
+     "width": 120,
+     "height": 60,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       120,
+       60
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 PUTTING IT TOGETHER",
+   "heading": "Three points to remember",
+   "say": [
+    "Let us put the page together in three points.",
+    "First, the person is called a gig worker.",
+    "Second, the earning is outside the traditional employer and employee relationship.",
+    "Third, the first definition came in the Code on Social Security, 2020."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "h",
+     "x": 660,
+     "y": 290,
+     "text": "Gig worker: quick recall",
+     "fontSize": 48,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "p",
+     "icon": "fluent-emoji-flat:motor-scooter",
+     "x": 300,
+     "y": 260,
+     "width": 130,
+     "height": 130,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "n1",
+     "x": 140,
+     "y": 440,
+     "width": 130,
+     "height": 130,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "1",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r1",
+     "x": 340,
+     "y": 440,
+     "width": 1400,
+     "height": 130,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Name: gig worker",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "n2",
+     "x": 140,
+     "y": 640,
+     "width": 130,
+     "height": 130,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "2",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r2",
+     "x": 340,
+     "y": 640,
+     "width": 1400,
+     "height": 130,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Earns outside employer and employee ties",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "n3",
+     "x": 140,
+     "y": 840,
+     "width": 130,
+     "height": 130,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "3",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r3",
+     "x": 340,
+     "y": 840,
+     "width": 1400,
+     "height": 130,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "First defined: Code on Social Security, 2020",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "GIG WORKER",
+   "subtitle": "Outside the usual tie, defined in 2020",
+   "say": [
+    "Work does not always come with a traditional employer.",
+    "The Code on Social Security, 2020 first gave such a gig worker a definition.",
+    "When you see the word gig, think of earning outside that relationship."
+   ]
+  }
+ ]
+}
