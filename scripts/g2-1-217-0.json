@@ -1,0 +1,1769 @@
+{
+ "id": "g2-1-217-0",
+ "topic": "Kakatiya Art – Thousand Pillar Temple, Ramappa (unesco 2021), Warangal Fort",
+ "title": "Ramappa (Rudreswara) Temple, Palampet",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Kakatiya Art",
+   "title": "RAMAPPA TEMPLE",
+   "subtitle": "The Rudreswara temple at Palampet",
+   "highlight": [
+    "Telangana"
+   ],
+   "say": [
+    "Picture a temple whose tower is made of bricks that can float.",
+    "This is the Ramappa temple, also called the Rudreswara temple, at Palampet."
+   ]
+  },
+  {
+   "kind": "map",
+   "chapter": "01 WHO AND WHERE",
+   "heading": "Where is it?",
+   "view": "south",
+   "say": [
+    "The temple stands at Palampet, also written Palampeta, in Telangana.",
+    "This place was earlier part of the old Warangal district.",
+    "Since 2019, it has been in Mulugu district."
+   ],
+   "pins": [
+    {
+     "place": "Palampet, Mulugu",
+     "label": "Palampet",
+     "sub": "TELANGANA",
+     "detail": "Ramappa temple, also written Palampeta",
+     "at": 0,
+     "ll": [
+      79.943,
+      18.259
+     ]
+    },
+    {
+     "place": "Warangal, Warangal",
+     "label": "Warangal",
+     "sub": "TELANGANA",
+     "detail": "Old district that included Palampet",
+     "at": 1,
+     "ll": [
+      79.594,
+      17.969
+     ]
+    },
+    {
+     "place": "Mulugu, Mulugu",
+     "label": "Mulugu",
+     "sub": "TELANGANA",
+     "detail": "Palampet's district since 2019",
+     "at": 2,
+     "ll": [
+      79.943,
+      18.191
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 WHO AND WHERE",
+   "heading": "Who built it?",
+   "say": [
+    "The builder was Recherla Rudra, also spelt Racherla Rudra.",
+    "He was a general of the ruler Ganapatideva.",
+    "Remember, he was not a Kakatiya king himself.",
+    "He held the title Kakatiya Rajya Bharadhureya.",
+    "The temple belongs to the time of the Kakatiya dynasty."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "e1",
+     "icon": "fluent-emoji-flat:hammer",
+     "x": 210,
+     "y": 290,
+     "width": 170,
+     "height": 170,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "rudra",
+     "x": 100,
+     "y": 500,
+     "width": 540,
+     "height": 150,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Recherla Rudra",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e2",
+     "x": 155,
+     "y": 680,
+     "text": "Builder (also Racherla)",
+     "fontSize": 34,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "gana",
+     "x": 1220,
+     "y": 500,
+     "width": 600,
+     "height": 150,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Ganapatideva",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "e3",
+     "icon": "fluent-emoji-flat:crown",
+     "x": 1435,
+     "y": 290,
+     "width": 170,
+     "height": 170,
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "e4",
+     "x": 640,
+     "y": 575,
+     "width": 580,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       580,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "rudra"
+     },
+     "end": {
+      "id": "gana"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e5",
+     "x": 826,
+     "y": 515,
+     "text": "general of",
+     "fontSize": 38,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "e6",
+     "x": 720,
+     "y": 280,
+     "width": 420,
+     "height": 120,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Not a king",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "e7",
+     "x": 400,
+     "y": 300,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       70,
+       70
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 6,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "e8",
+     "x": 470,
+     "y": 300,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -70,
+       70
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 6,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "e9",
+     "x": 230,
+     "y": 760,
+     "width": 1000,
+     "height": 130,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Title: Kakatiya Rajya Bharadhureya",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e10",
+     "x": 1320,
+     "y": 760,
+     "width": 500,
+     "height": 130,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Kakatiya dynasty",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 WHO AND WHERE",
+   "heading": "1213 CE: temple and tank",
+   "say": [
+    "The year to remember is 1213 CE.",
+    "Recherla Rudra also built the Ramappa tank, in 1213.",
+    "Both works belong to the reign of Ganapatideva."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "e11",
+     "x": 120,
+     "y": 800,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       710,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 5,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "e12",
+     "x": 1090,
+     "y": 800,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       710,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 5,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "e13",
+     "x": 830,
+     "y": 740,
+     "width": 260,
+     "height": 120,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "1213 CE",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "e14",
+     "icon": "fluent-emoji-flat:hindu-temple",
+     "x": 300,
+     "y": 400,
+     "width": 260,
+     "height": 260,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e15",
+     "x": 284,
+     "y": 680,
+     "text": "Ramappa temple",
+     "fontSize": 38,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "e16",
+     "x": 1180,
+     "y": 520,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       90,
+       130
+      ],
+      [
+       200,
+       170
+      ],
+      [
+       400,
+       170
+      ],
+      [
+       510,
+       130
+      ],
+      [
+       600,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 5,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "e17",
+     "x": 1210,
+     "y": 530,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       90,
+       -20
+      ],
+      [
+       180,
+       0
+      ],
+      [
+       270,
+       -20
+      ],
+      [
+       360,
+       0
+      ],
+      [
+       450,
+       -20
+      ],
+      [
+       540,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "e18",
+     "x": 1270,
+     "y": 590,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       80,
+       -20
+      ],
+      [
+       160,
+       0
+      ],
+      [
+       240,
+       -20
+      ],
+      [
+       320,
+       0
+      ],
+      [
+       400,
+       -20
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e19",
+     "x": 1335,
+     "y": 420,
+     "text": "Ramappa tank",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e20",
+     "x": 1274,
+     "y": 710,
+     "text": "also by Recherla Rudra",
+     "fontSize": 34,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "e21",
+     "x": 460,
+     "y": 900,
+     "width": 1000,
+     "height": 110,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "In the reign of Ganapatideva",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 NAMES AND FORM",
+   "heading": "Its names",
+   "say": [
+    "The temple is known as Rudreswaralayam.",
+    "The deity is Shiva, worshipped as Ramalingeswara.",
+    "Yet the temple is popularly named after its sculptor, Ramappa."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "name",
+     "x": 610,
+     "y": 280,
+     "width": 700,
+     "height": 140,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Rudreswaralayam",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "e22",
+     "icon": "fluent-emoji-flat:hindu-temple",
+     "x": 260,
+     "y": 270,
+     "width": 190,
+     "height": 190,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "deity",
+     "x": 120,
+     "y": 640,
+     "width": 720,
+     "height": 260,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e23",
+     "x": 335,
+     "y": 710,
+     "text": "Deity: Shiva",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e24",
+     "x": 311,
+     "y": 790,
+     "text": "Ramalingeswara",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "e25",
+     "x": 760,
+     "y": 420,
+     "width": 200,
+     "height": 230,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -200,
+       230
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "name"
+     },
+     "end": {
+      "id": "deity"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "sculp",
+     "x": 1080,
+     "y": 640,
+     "width": 720,
+     "height": 260,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e26",
+     "x": 1234,
+     "y": 710,
+     "text": "Sculptor: Ramappa",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e27",
+     "x": 1232,
+     "y": 790,
+     "text": "Temple bears his name",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "e28",
+     "x": 1160,
+     "y": 420,
+     "width": 200,
+     "height": 230,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       200,
+       230
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "name"
+     },
+     "end": {
+      "id": "sculp"
+     }
+    },
+    {
+     "type": "image",
+     "id": "e29",
+     "icon": "fluent-emoji-flat:hammer",
+     "x": 880,
+     "y": 800,
+     "width": 160,
+     "height": 160,
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 NAMES AND FORM",
+   "heading": "One shrine or three?",
+   "say": [
+    "It is described as monolithic, or Ekasila.",
+    "Strictly speaking, it is a single-shrine temple, called ekakuta.",
+    "It stands on a star-shaped platform.",
+    "The Thousand Pillar temple of 1162, in contrast, is a Trikuta."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "e30",
+     "x": 120,
+     "y": 270,
+     "width": 760,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "\"Monolithic\" (Ekasila)",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e31",
+     "x": 350,
+     "y": 480,
+     "width": 300,
+     "height": 240,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "1 shrine",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "e32",
+     "x": 330,
+     "y": 480,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       170,
+       -70
+      ],
+      [
+       340,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 5,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e33",
+     "x": 306,
+     "y": 930,
+     "text": "Ramappa: ekakuta",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "e34",
+     "x": 500,
+     "y": 750,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       80,
+       50
+      ],
+      [
+       230,
+       40
+      ],
+      [
+       170,
+       90
+      ],
+      [
+       260,
+       140
+      ],
+      [
+       90,
+       130
+      ],
+      [
+       0,
+       160
+      ],
+      [
+       -90,
+       130
+      ],
+      [
+       -260,
+       140
+      ],
+      [
+       -170,
+       90
+      ],
+      [
+       -230,
+       40
+      ],
+      [
+       -80,
+       50
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e35",
+     "x": 693,
+     "y": 640,
+     "text": "star platform",
+     "fontSize": 34,
+     "strokeColor": "#8ce99a",
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "e36",
+     "x": 960,
+     "y": 280,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       720
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 2,
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "e37",
+     "x": 1330,
+     "y": 360,
+     "width": 220,
+     "height": 180,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Shrine",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e38",
+     "x": 1070,
+     "y": 600,
+     "width": 220,
+     "height": 180,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Shrine",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e39",
+     "x": 1590,
+     "y": 600,
+     "width": 220,
+     "height": 180,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Shrine",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e40",
+     "x": 1340,
+     "y": 620,
+     "width": 200,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "e41",
+     "x": 1209,
+     "y": 840,
+     "text": "Thousand Pillar, 1162",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "e42",
+     "x": 1198,
+     "y": 930,
+     "text": "Trikuta: three shrines",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 BUILT TO LAST",
+   "heading": "From base to tower",
+   "say": [
+    "Now look at how it was built.",
+    "The platform below follows a star-shaped plan.",
+    "Under it lies a sandbox foundation.",
+    "Above, the tower, or vimana, is made of floating bricks."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "e43",
+     "x": 660,
+     "y": 500,
+     "width": 600,
+     "height": 220,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Temple",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e44",
+     "x": 520,
+     "y": 720,
+     "width": 880,
+     "height": 90,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Star-shaped platform",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e45",
+     "x": 520,
+     "y": 830,
+     "width": 880,
+     "height": 150,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Sandbox foundation",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e46",
+     "x": 1600,
+     "y": 905,
+     "width": 190,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -190,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e47",
+     "x": 1620,
+     "y": 880,
+     "text": "sand",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "e48",
+     "x": 700,
+     "y": 500,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       60,
+       -70
+      ],
+      [
+       100,
+       -70
+      ],
+      [
+       140,
+       -140
+      ],
+      [
+       190,
+       -140
+      ],
+      [
+       220,
+       -210
+      ],
+      [
+       300,
+       -240
+      ],
+      [
+       380,
+       -210
+      ],
+      [
+       410,
+       -140
+      ],
+      [
+       460,
+       -140
+      ],
+      [
+       500,
+       -70
+      ],
+      [
+       540,
+       -70
+      ],
+      [
+       600,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 5,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "e49",
+     "x": 927,
+     "y": 400,
+     "text": "Vimana",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    },
+    {
+     "type": "image",
+     "id": "e50",
+     "icon": "fluent-emoji-flat:brick",
+     "x": 1500,
+     "y": 300,
+     "width": 180,
+     "height": 180,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "e51",
+     "x": 1443,
+     "y": 510,
+     "text": "floating bricks",
+     "fontSize": 38,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "arrow",
+     "id": "e52",
+     "x": 1480,
+     "y": 390,
+     "width": 240,
+     "height": 20,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -240,
+       20
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "image",
+     "id": "e53",
+     "icon": "fluent-emoji-flat:droplet",
+     "x": 240,
+     "y": 330,
+     "width": 160,
+     "height": 160,
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "e54",
+     "x": 120,
+     "y": 520,
+     "width": 440,
+     "height": 100,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Brick floats",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "e55",
+     "x": 130,
+     "y": 660,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       70,
+       -20
+      ],
+      [
+       140,
+       0
+      ],
+      [
+       210,
+       -20
+      ],
+      [
+       280,
+       0
+      ],
+      [
+       350,
+       -20
+      ],
+      [
+       420,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 ART AND HONOUR",
+   "heading": "Dancing figures",
+   "say": [
+    "The sculpture here is a great attraction.",
+    "Madanika bracket figures appear in graceful dance poses.",
+    "There are also 28 Gajakesari figures.",
+    "Gajakesari means a combined elephant and lion."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "e56",
+     "x": 200,
+     "y": 300,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       700,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 6,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "e57",
+     "x": 260,
+     "y": 300,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       700
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 5,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "e58",
+     "x": 340,
+     "y": 300,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       700
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 5,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e59",
+     "x": 392,
+     "y": 960,
+     "text": "Temple pillar and beam",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "e60",
+     "x": 340,
+     "y": 520,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       360,
+       -220
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 6,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "e61",
+     "icon": "fluent-emoji-flat:woman-dancing",
+     "x": 420,
+     "y": 520,
+     "width": 260,
+     "height": 260,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e62",
+     "x": 744,
+     "y": 680,
+     "text": "Madanika",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e63",
+     "x": 711,
+     "y": 750,
+     "text": "bracket figure",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "e64",
+     "x": 1120,
+     "y": 290,
+     "width": 620,
+     "height": 190,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "28 Gajakesari",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "e65",
+     "icon": "fluent-emoji-flat:elephant",
+     "x": 1120,
+     "y": 580,
+     "width": 240,
+     "height": 240,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "e66",
+     "x": 1400,
+     "y": 660,
+     "text": "+",
+     "fontSize": 72,
+     "strokeColor": "#ffa94d",
+     "step": 3
+    },
+    {
+     "type": "image",
+     "id": "e67",
+     "icon": "fluent-emoji-flat:lion",
+     "x": 1500,
+     "y": 580,
+     "width": 240,
+     "height": 240,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "e68",
+     "x": 1224,
+     "y": 880,
+     "text": "elephant and lion",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 ART AND HONOUR",
+   "heading": "Painted ceilings",
+   "say": [
+    "Look up, and the ceilings are painted.",
+    "The scenes come from the Ramayana and the Mahabharata.",
+    "So this is a site of Kakatiya paintings."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "e69",
+     "x": 200,
+     "y": 280,
+     "width": 1520,
+     "height": 450,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "line",
+     "id": "e70",
+     "x": 200,
+     "y": 730,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -60,
+       260
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 5,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "e71",
+     "x": 1720,
+     "y": 730,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       60,
+       260
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 5,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e72",
+     "x": 770,
+     "y": 310,
+     "text": "Painted ceiling",
+     "fontSize": 46,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "e73",
+     "icon": "fluent-emoji-flat:artist-palette",
+     "x": 880,
+     "y": 400,
+     "width": 160,
+     "height": 160,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "e74",
+     "x": 280,
+     "y": 420,
+     "width": 500,
+     "height": 220,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Ramayana",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e75",
+     "x": 1140,
+     "y": 420,
+     "width": 500,
+     "height": 220,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Mahabharata",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e76",
+     "x": 560,
+     "y": 820,
+     "width": 800,
+     "height": 140,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Kakatiya paintings",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 ART AND HONOUR",
+   "heading": "World Heritage",
+   "say": [
+    "The temple received a major honour.",
+    "On 25 July 2021, it became a UNESCO World Heritage Site."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "e77",
+     "icon": "fluent-emoji-flat:trophy",
+     "x": 830,
+     "y": 280,
+     "width": 260,
+     "height": 260,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "t",
+     "x": 160,
+     "y": 480,
+     "width": 460,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Ramappa temple",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "u",
+     "x": 1240,
+     "y": 480,
+     "width": 580,
+     "height": 150,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "UNESCO site",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e78",
+     "x": 620,
+     "y": 555,
+     "width": 620,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       620,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "t"
+     },
+     "end": {
+      "id": "u"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e79",
+     "x": 610,
+     "y": 720,
+     "width": 700,
+     "height": 160,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "25 July 2021",
+      "fontSize": 64,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e80",
+     "x": 709,
+     "y": 930,
+     "text": "World Heritage Site",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "RAMAPPA",
+   "subtitle": "One shrine, many wonders",
+   "say": [
+    "A general built it, yet a sculptor gave it its popular name.",
+    "Recall 1213, floating bricks, the sandbox base and UNESCO in 2021.",
+    "Great art can carry its maker's name across centuries."
+   ]
+  }
+ ]
+}
