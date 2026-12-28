@@ -1,0 +1,2724 @@
+{
+ "id": "g2-1-242-6",
+ "topic": "Folk Arts, Festivals and Fairs of Andhra Pradesh",
+ "title": "Festivals of Andhra Pradesh",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Andhra Pradesh Culture",
+   "title": "FESTIVALS OF ANDHRA",
+   "subtitle": "Harvest, worship, spring and sandal paste",
+   "highlight": [
+    "Andhra Pradesh"
+   ],
+   "say": [
+    "Twenty-one kinds of leaves, a perfume store, and a coat of sandal paste.",
+    "Each one belongs to a festival of Andhra Pradesh."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 NEW YEAR AND HARVEST",
+   "heading": "Ugadi opens the Telugu year",
+   "say": [
+    "Ugadi is the Telugu New Year.",
+    "It comes in Chaitra.",
+    "It is celebrated in Andhra Pradesh, Karnataka and Telangana."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "cal",
+     "x": 150,
+     "y": 330,
+     "width": 620,
+     "height": 560,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "caltop",
+     "x": 150,
+     "y": 330,
+     "width": 620,
+     "height": 130,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Chaitra",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "r1",
+     "x": 300,
+     "y": 290,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       80
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 8,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "r2",
+     "x": 620,
+     "y": 290,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       80
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 8,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "ug",
+     "x": 361,
+     "y": 540,
+     "text": "UGADI",
+     "fontSize": 72,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "ny",
+     "x": 262,
+     "y": 700,
+     "text": "Telugu New Year",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "ap",
+     "x": 1140,
+     "y": 330,
+     "width": 620,
+     "height": 150,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Andhra Pradesh",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "ka",
+     "x": 1140,
+     "y": 535,
+     "width": 620,
+     "height": 150,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Karnataka",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "tg",
+     "x": 1140,
+     "y": 740,
+     "width": 620,
+     "height": 150,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Telangana",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 785,
+     "y": 610,
+     "width": 340,
+     "height": 200,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       340,
+       -200
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "cal"
+     },
+     "end": {
+      "id": "ap"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 785,
+     "y": 610,
+     "width": 340,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       340,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "cal"
+     },
+     "end": {
+      "id": "ka"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a3",
+     "x": 785,
+     "y": 610,
+     "width": 340,
+     "height": 200,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       340,
+       200
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "cal"
+     },
+     "end": {
+      "id": "tg"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 NEW YEAR AND HARVEST",
+   "heading": "From Bhogi to Kanuma",
+   "say": [
+    "Sankranti is the harvest festival of January.",
+    "The celebration begins with Bhogi.",
+    "Next comes the day of Sankranti itself.",
+    "Then follows Kanuma."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "jan",
+     "x": 643,
+     "y": 270,
+     "text": "January harvest festival",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "rice1",
+     "icon": "fluent-emoji-flat:sheaf-of-rice",
+     "x": 100,
+     "y": 330,
+     "width": 220,
+     "height": 220,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "rice2",
+     "icon": "fluent-emoji-flat:sheaf-of-rice",
+     "x": 1600,
+     "y": 330,
+     "width": 220,
+     "height": 220,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "road0",
+     "x": 90,
+     "y": 750,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       120,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 8,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "road1",
+     "x": 575,
+     "y": 750,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       200,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 8,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "road2",
+     "x": 1145,
+     "y": 750,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       200,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 8,
+     "step": 3
+    },
+    {
+     "type": "line",
+     "id": "road3",
+     "x": 1715,
+     "y": 750,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       120,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 8,
+     "step": 3
+    },
+    {
+     "type": "ellipse",
+     "id": "d1",
+     "x": 220,
+     "y": 610,
+     "width": 340,
+     "height": 280,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "label": {
+      "text": "Bhogi",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "d2",
+     "x": 790,
+     "y": 610,
+     "width": 340,
+     "height": 280,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "label": {
+      "text": "Sankranti",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "d3",
+     "x": 1360,
+     "y": 610,
+     "width": 340,
+     "height": 280,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "label": {
+      "text": "Kanuma",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "n1",
+     "x": 330,
+     "y": 520,
+     "text": "First",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "n2",
+     "x": 912,
+     "y": 520,
+     "text": "Then",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "n3",
+     "x": 1409,
+     "y": 940,
+     "text": "After that",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 NEW YEAR AND HARVEST",
+   "say": [
+    "Kanuma is a day of thanksgiving to cattle and birds.",
+    "Sankranti is also known for Gangireddulaata.",
+    "It has Kolla Pandalu, which are cockfights.",
+    "It also has Pottella Pandalu, which are ram fights."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "kt",
+     "x": 176,
+     "y": 280,
+     "text": "Kanuma: thanksgiving",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "cattle",
+     "x": 180,
+     "y": 400,
+     "width": 300,
+     "height": 300,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "cow",
+     "icon": "fluent-emoji-flat:cow",
+     "x": 230,
+     "y": 450,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "cl",
+     "x": 258,
+     "y": 730,
+     "text": "Cattle",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "birds",
+     "x": 530,
+     "y": 400,
+     "width": 300,
+     "height": 300,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "bird",
+     "icon": "fluent-emoji-flat:bird",
+     "x": 580,
+     "y": 450,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "bl",
+     "x": 620,
+     "y": 730,
+     "text": "Birds",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "div",
+     "x": 950,
+     "y": 290,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       700
+      ]
+     ],
+     "strokeColor": "#a5d8ff",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "gang",
+     "x": 1040,
+     "y": 290,
+     "width": 740,
+     "height": 180,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Gangireddulaata",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "kolla",
+     "x": 1040,
+     "y": 540,
+     "width": 500,
+     "height": 180,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "k1",
+     "x": 1132,
+     "y": 575,
+     "text": "Kolla Pandalu",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "k2",
+     "x": 1191,
+     "y": 645,
+     "text": "cockfights",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "rooster",
+     "icon": "fluent-emoji-flat:rooster",
+     "x": 1590,
+     "y": 540,
+     "width": 180,
+     "height": 180,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "pot",
+     "x": 1040,
+     "y": 790,
+     "width": 500,
+     "height": 180,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "p1",
+     "x": 1096,
+     "y": 825,
+     "text": "Pottella Pandalu",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "p2",
+     "x": 1191,
+     "y": 895,
+     "text": "ram fights",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    },
+    {
+     "type": "image",
+     "id": "ram",
+     "icon": "fluent-emoji-flat:ram",
+     "x": 1590,
+     "y": 790,
+     "width": 180,
+     "height": 180,
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 LEAVES AND SPRING",
+   "heading": "Worship with leaves",
+   "say": [
+    "On Vinayaka Chavithi, people worship Vinayaka.",
+    "The worship uses twenty-one kinds of leaves.",
+    "It is called Ekavimsati Patra Puja."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "vc",
+     "x": 180,
+     "y": 300,
+     "text": "Vinayaka Chavithi",
+     "fontSize": 60,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "plate",
+     "x": 260,
+     "y": 480,
+     "width": 400,
+     "height": 400,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "Vinayaka",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "pp",
+     "x": 1050,
+     "y": 280,
+     "text": "Ekavimsati Patra Puja",
+     "fontSize": 52,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "leaf0",
+     "x": 920,
+     "y": 420,
+     "width": 80,
+     "height": 120,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "vein0",
+     "x": 960,
+     "y": 435,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       125
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 2,
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "leaf1",
+     "x": 1050,
+     "y": 420,
+     "width": 80,
+     "height": 120,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "vein1",
+     "x": 1090,
+     "y": 435,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       125
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 2,
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "leaf2",
+     "x": 1180,
+     "y": 420,
+     "width": 80,
+     "height": 120,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "vein2",
+     "x": 1220,
+     "y": 435,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       125
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 2,
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "leaf3",
+     "x": 1310,
+     "y": 420,
+     "width": 80,
+     "height": 120,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "vein3",
+     "x": 1350,
+     "y": 435,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       125
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 2,
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "leaf4",
+     "x": 1440,
+     "y": 420,
+     "width": 80,
+     "height": 120,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "vein4",
+     "x": 1480,
+     "y": 435,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       125
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 2,
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "leaf5",
+     "x": 1570,
+     "y": 420,
+     "width": 80,
+     "height": 120,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "vein5",
+     "x": 1610,
+     "y": 435,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       125
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 2,
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "leaf6",
+     "x": 1700,
+     "y": 420,
+     "width": 80,
+     "height": 120,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "vein6",
+     "x": 1740,
+     "y": 435,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       125
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 2,
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "leaf7",
+     "x": 920,
+     "y": 590,
+     "width": 80,
+     "height": 120,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "vein7",
+     "x": 960,
+     "y": 605,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       125
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 2,
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "leaf8",
+     "x": 1050,
+     "y": 590,
+     "width": 80,
+     "height": 120,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "vein8",
+     "x": 1090,
+     "y": 605,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       125
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 2,
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "leaf9",
+     "x": 1180,
+     "y": 590,
+     "width": 80,
+     "height": 120,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "vein9",
+     "x": 1220,
+     "y": 605,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       125
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 2,
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "leaf10",
+     "x": 1310,
+     "y": 590,
+     "width": 80,
+     "height": 120,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "vein10",
+     "x": 1350,
+     "y": 605,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       125
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 2,
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "leaf11",
+     "x": 1440,
+     "y": 590,
+     "width": 80,
+     "height": 120,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "vein11",
+     "x": 1480,
+     "y": 605,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       125
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 2,
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "leaf12",
+     "x": 1570,
+     "y": 590,
+     "width": 80,
+     "height": 120,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "vein12",
+     "x": 1610,
+     "y": 605,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       125
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 2,
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "leaf13",
+     "x": 1700,
+     "y": 590,
+     "width": 80,
+     "height": 120,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "vein13",
+     "x": 1740,
+     "y": 605,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       125
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 2,
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "leaf14",
+     "x": 920,
+     "y": 760,
+     "width": 80,
+     "height": 120,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "vein14",
+     "x": 960,
+     "y": 775,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       125
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 2,
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "leaf15",
+     "x": 1050,
+     "y": 760,
+     "width": 80,
+     "height": 120,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "vein15",
+     "x": 1090,
+     "y": 775,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       125
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 2,
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "leaf16",
+     "x": 1180,
+     "y": 760,
+     "width": 80,
+     "height": 120,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "vein16",
+     "x": 1220,
+     "y": 775,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       125
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 2,
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "leaf17",
+     "x": 1310,
+     "y": 760,
+     "width": 80,
+     "height": 120,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "vein17",
+     "x": 1350,
+     "y": 775,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       125
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 2,
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "leaf18",
+     "x": 1440,
+     "y": 760,
+     "width": 80,
+     "height": 120,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "vein18",
+     "x": 1480,
+     "y": 775,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       125
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 2,
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "leaf19",
+     "x": 1570,
+     "y": 760,
+     "width": 80,
+     "height": 120,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "vein19",
+     "x": 1610,
+     "y": 775,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       125
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 2,
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "leaf20",
+     "x": 1700,
+     "y": 760,
+     "width": 80,
+     "height": 120,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "vein20",
+     "x": 1740,
+     "y": 775,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       125
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 2,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "c21",
+     "x": 1092,
+     "y": 950,
+     "text": "21 kinds of leaves",
+     "fontSize": 52,
+     "strokeColor": "#8ce99a",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "av",
+     "x": 890,
+     "y": 680,
+     "width": 210,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -210,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "end": {
+      "id": "plate"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 LEAVES AND SPRING",
+   "heading": "A royal favourite under the Reddis",
+   "say": [
+    "Vasantotsavam was the spring festival.",
+    "It was the most popular festival under the Reddi kings.",
+    "One of them was Kumaragiri Reddy.",
+    "He styled himself Karpura Vasantarayalu."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "vas",
+     "x": 640,
+     "y": 300,
+     "width": 640,
+     "height": 200,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Vasantotsavam",
+      "fontSize": 60,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "sp",
+     "x": 778,
+     "y": 530,
+     "text": "Spring festival",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "fl0",
+     "icon": "fluent-emoji-flat:blossom",
+     "x": 230,
+     "y": 300,
+     "width": 190,
+     "height": 190,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "fl1",
+     "icon": "fluent-emoji-flat:cherry-blossom",
+     "x": 1500,
+     "y": 300,
+     "width": 190,
+     "height": 190,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "reddi",
+     "x": 140,
+     "y": 700,
+     "width": 620,
+     "height": 240,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "image",
+     "id": "crown",
+     "icon": "fluent-emoji-flat:crown",
+     "x": 180,
+     "y": 740,
+     "width": 160,
+     "height": 160,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "rk1",
+     "x": 405,
+     "y": 765,
+     "text": "Reddi kings",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "rk2",
+     "x": 418,
+     "y": 850,
+     "text": "most popular",
+     "fontSize": 40,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "ar1",
+     "x": 500,
+     "y": 690,
+     "width": 240,
+     "height": 170,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       240,
+       -170
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "reddi"
+     },
+     "end": {
+      "id": "vas"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "kum",
+     "x": 1060,
+     "y": 640,
+     "width": 720,
+     "height": 140,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Kumaragiri Reddy",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "ar2",
+     "x": 1420,
+     "y": 800,
+     "width": 0,
+     "height": 80,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       80
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "kum"
+     },
+     "end": {
+      "id": "kar"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "kar",
+     "x": 1060,
+     "y": 900,
+     "width": 720,
+     "height": 110,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Karpura Vasantarayalu",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 LEAVES AND SPRING",
+   "heading": "Who supplied the perfumes?",
+   "say": [
+    "The festival had a perfume store called Sugandhabhandagara.",
+    "The merchant Avachi Tippayashetti headed it.",
+    "This store supplied the Vasantotsavam."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "st",
+     "x": 203,
+     "y": 280,
+     "text": "Sugandhabhandagara",
+     "fontSize": 56,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "roof",
+     "x": 140,
+     "y": 500,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       340,
+       -130
+      ],
+      [
+       680,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 5,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "wl",
+     "x": 180,
+     "y": 500,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       450
+      ],
+      [
+       600,
+       450
+      ],
+      [
+       600,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "sh",
+     "x": 180,
+     "y": 720,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       600,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "j0",
+     "icon": "fluent-emoji-flat:lotion-bottle",
+     "x": 215,
+     "y": 580,
+     "width": 120,
+     "height": 120,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "j1",
+     "icon": "fluent-emoji-flat:lotion-bottle",
+     "x": 355,
+     "y": 580,
+     "width": 120,
+     "height": 120,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "j2",
+     "icon": "fluent-emoji-flat:lotion-bottle",
+     "x": 495,
+     "y": 580,
+     "width": 120,
+     "height": 120,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "j3",
+     "icon": "fluent-emoji-flat:lotion-bottle",
+     "x": 635,
+     "y": 580,
+     "width": 120,
+     "height": 120,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "ps",
+     "x": 308,
+     "y": 830,
+     "text": "Perfume store",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "mer",
+     "x": 870,
+     "y": 310,
+     "width": 520,
+     "height": 240,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "m1",
+     "x": 1058,
+     "y": 370,
+     "text": "Avachi",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "m2",
+     "x": 972,
+     "y": 440,
+     "text": "Tippayashetti",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "m3",
+     "x": 943,
+     "y": 580,
+     "text": "merchant and head",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "am",
+     "x": 865,
+     "y": 432,
+     "width": 70,
+     "height": 20,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -70,
+       20
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "mer"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "fest",
+     "x": 1180,
+     "y": 760,
+     "width": 600,
+     "height": 190,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Vasantotsavam",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "as",
+     "x": 800,
+     "y": 855,
+     "width": 360,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       360,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "end": {
+      "id": "fest"
+     }
+    },
+    {
+     "type": "text",
+     "id": "sup",
+     "x": 892,
+     "y": 780,
+     "text": "perfumes",
+     "fontSize": 40,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 WOMEN AND TEMPLE",
+   "heading": "Atla Taddi",
+   "say": [
+    "Another festival is Atla Taddi.",
+    "It is a festival of women.",
+    "It falls in Ashwayuja."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "ring",
+     "x": 460,
+     "y": 430,
+     "width": 1000,
+     "height": 440,
+     "strokeColor": "#b197fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "w0",
+     "icon": "fluent-emoji-flat:woman",
+     "x": 560,
+     "y": 540,
+     "width": 200,
+     "height": 200,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "w1",
+     "icon": "fluent-emoji-flat:woman",
+     "x": 760,
+     "y": 540,
+     "width": 200,
+     "height": 200,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "w2",
+     "icon": "fluent-emoji-flat:woman",
+     "x": 960,
+     "y": 540,
+     "width": 200,
+     "height": 200,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "w3",
+     "icon": "fluent-emoji-flat:woman",
+     "x": 1160,
+     "y": 540,
+     "width": 200,
+     "height": 200,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "wf",
+     "x": 730,
+     "y": 780,
+     "text": "A festival of women",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "month",
+     "x": 660,
+     "y": 900,
+     "width": 600,
+     "height": 110,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Month of Ashwayuja",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 WOMEN AND TEMPLE",
+   "heading": "The sandal paste ritual",
+   "say": [
+    "At Simhachalam, the festival is Chandanotsavam.",
+    "The deity, Sri Varaha Lakshmi Narasimha Swamy, is covered in sandal paste.",
+    "This paste is removed for the Nijaroopa darshan.",
+    "Fresh sandalwood paste is then applied, on Akshaya Tritiya."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "tm",
+     "icon": "fluent-emoji-flat:hindu-temple",
+     "x": 120,
+     "y": 300,
+     "width": 250,
+     "height": 250,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "sim",
+     "x": 100,
+     "y": 580,
+     "text": "Simhachalam",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "ch",
+     "x": 854,
+     "y": 290,
+     "text": "Chandanotsavam",
+     "fontSize": 64,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "sw",
+     "x": 726,
+     "y": 400,
+     "text": "Sri Varaha Lakshmi Narasimha Swamy",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "s1",
+     "x": 480,
+     "y": 540,
+     "width": 360,
+     "height": 260,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "s1a",
+     "x": 550,
+     "y": 625,
+     "text": "Covered in",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "s1b",
+     "x": 528,
+     "y": 690,
+     "text": "sandal paste",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "s2",
+     "x": 960,
+     "y": 540,
+     "width": 360,
+     "height": 260,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "s2a",
+     "x": 1031,
+     "y": 625,
+     "text": "Nijaroopa",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "s2b",
+     "x": 1056,
+     "y": 690,
+     "text": "darshan",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "s3",
+     "x": 1440,
+     "y": 540,
+     "width": 360,
+     "height": 260,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "s3a",
+     "x": 1488,
+     "y": 625,
+     "text": "Fresh sandal",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "s3b",
+     "x": 1477,
+     "y": 690,
+     "text": "paste applied",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "arrow",
+     "id": "c1",
+     "x": 848,
+     "y": 670,
+     "width": 104,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       104,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "s1"
+     },
+     "end": {
+      "id": "s2"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "c2",
+     "x": 1328,
+     "y": 670,
+     "width": 104,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       104,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "s2"
+     },
+     "end": {
+      "id": "s3"
+     }
+    },
+    {
+     "type": "text",
+     "id": "ak",
+     "x": 1438,
+     "y": 850,
+     "text": "Akshaya Tritiya",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "rm",
+     "x": 953,
+     "y": 850,
+     "text": "old paste removed",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 QUICK RECAP",
+   "heading": "Six festivals to remember",
+   "say": [
+    "Remember Ugadi for the New Year, Sankranti for harvest and Vinayaka Chavithi for leaves.",
+    "Remember Vasantotsavam for spring, Atla Taddi for women and Chandanotsavam for sandal paste."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "hub",
+     "x": 750,
+     "y": 540,
+     "width": 420,
+     "height": 220,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "Festivals",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "u",
+     "x": 140,
+     "y": 290,
+     "width": 540,
+     "height": 140,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "u1",
+     "x": 350,
+     "y": 308,
+     "text": "Ugadi",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "u2",
+     "x": 335,
+     "y": 372,
+     "text": "New Year",
+     "fontSize": 34,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "s",
+     "x": 140,
+     "y": 580,
+     "width": 540,
+     "height": 140,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "s1",
+     "x": 301,
+     "y": 598,
+     "text": "Sankranti",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "s2",
+     "x": 344,
+     "y": 662,
+     "text": "Harvest",
+     "fontSize": 34,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "v",
+     "x": 140,
+     "y": 870,
+     "width": 540,
+     "height": 140,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "v1",
+     "x": 204,
+     "y": 888,
+     "text": "Vinayaka Chavithi",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "v2",
+     "x": 326,
+     "y": 952,
+     "text": "21 leaves",
+     "fontSize": 34,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "va",
+     "x": 1240,
+     "y": 290,
+     "width": 540,
+     "height": 140,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "va1",
+     "x": 1352,
+     "y": 308,
+     "text": "Vasantotsavam",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "va2",
+     "x": 1454,
+     "y": 372,
+     "text": "Spring",
+     "fontSize": 34,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "a",
+     "x": 1240,
+     "y": 580,
+     "width": 540,
+     "height": 140,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "a1",
+     "x": 1389,
+     "y": 598,
+     "text": "Atla Taddi",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "a2",
+     "x": 1463,
+     "y": 662,
+     "text": "Women",
+     "fontSize": 34,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "c",
+     "x": 1240,
+     "y": 870,
+     "width": 540,
+     "height": 140,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "c1",
+     "x": 1340,
+     "y": 888,
+     "text": "Chandanotsavam",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "c2",
+     "x": 1398,
+     "y": 952,
+     "text": "Sandal paste",
+     "fontSize": 34,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "hu",
+     "x": 790,
+     "y": 595,
+     "width": 100,
+     "height": 235,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -100,
+       -235
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 0,
+     "start": {
+      "id": "hub"
+     },
+     "end": {
+      "id": "u"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "hs",
+     "x": 790,
+     "y": 650,
+     "width": 100,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -100,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 0,
+     "start": {
+      "id": "hub"
+     },
+     "end": {
+      "id": "s"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "hv",
+     "x": 790,
+     "y": 705,
+     "width": 100,
+     "height": 235,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -100,
+       235
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 0,
+     "start": {
+      "id": "hub"
+     },
+     "end": {
+      "id": "v"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "hva",
+     "x": 1130,
+     "y": 595,
+     "width": 100,
+     "height": 235,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       100,
+       -235
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "hub"
+     },
+     "end": {
+      "id": "va"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "ha",
+     "x": 1130,
+     "y": 650,
+     "width": 100,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       100,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "hub"
+     },
+     "end": {
+      "id": "a"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "hc",
+     "x": 1130,
+     "y": 705,
+     "width": 100,
+     "height": 235,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       100,
+       235
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "hub"
+     },
+     "end": {
+      "id": "c"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "KEEP CELEBRATING",
+   "subtitle": "Each festival has its own marker",
+   "say": [
+    "A festival can carry a season, a ritual or a royal memory.",
+    "Link each name with its one clear marker.",
+    "Then the whole list will stay with you."
+   ]
+  }
+ ]
+}
