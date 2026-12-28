@@ -1,0 +1,1473 @@
+{
+ "id": "g2-1-191-1",
+ "topic": "Vishnukundin Art and Architecture – Undavalli, Mogalrajapuram and Bhairavakonda Caves",
+ "title": "Undavalli Caves",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Vishnukundin Art",
+   "title": "UNDAVALLI CAVES",
+   "subtitle": "Four storeys carved into rock",
+   "highlight": [
+    "Andhra Pradesh"
+   ],
+   "say": [
+    "Imagine a whole building of four storeys, carved out of rock.",
+    "These are the Undavalli Caves."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 PLACE AND PLAN",
+   "heading": "Where are the caves?",
+   "say": [
+    "The Undavalli Caves are in Guntur district.",
+    "They face the city of Vijayawada.",
+    "The Krishna river flows between the caves and the city."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "d",
+     "x": 150,
+     "y": 290,
+     "text": "GUNTUR DISTRICT",
+     "fontSize": 60,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "hill",
+     "x": 120,
+     "y": 820,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       120,
+       -260
+      ],
+      [
+       260,
+       -380
+      ],
+      [
+       430,
+       -300
+      ],
+      [
+       580,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "cave",
+     "x": 300,
+     "y": 660,
+     "width": 220,
+     "height": 140,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Caves",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "city",
+     "x": 1400,
+     "y": 620,
+     "width": 400,
+     "height": 180,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Vijayawada",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "c1",
+     "icon": "fluent-emoji-flat:cityscape",
+     "x": 1500,
+     "y": 380,
+     "width": 200,
+     "height": 200,
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "face",
+     "x": 540,
+     "y": 690,
+     "width": 830,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       830,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "cave"
+     },
+     "end": {
+      "id": "city"
+     }
+    },
+    {
+     "type": "text",
+     "id": "fl",
+     "x": 920,
+     "y": 620,
+     "text": "face",
+     "fontSize": 44,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "r1",
+     "x": 800,
+     "y": 290,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       60,
+       120
+      ],
+      [
+       0,
+       240
+      ],
+      [
+       60,
+       360
+      ],
+      [
+       0,
+       480
+      ],
+      [
+       60,
+       600
+      ],
+      [
+       30,
+       710
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "r2",
+     "x": 1120,
+     "y": 290,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       60,
+       120
+      ],
+      [
+       0,
+       240
+      ],
+      [
+       60,
+       360
+      ],
+      [
+       0,
+       480
+      ],
+      [
+       60,
+       600
+      ],
+      [
+       30,
+       710
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "kr",
+     "x": 910,
+     "y": 890,
+     "text": "Krishna",
+     "fontSize": 48,
+     "strokeColor": "#74c0fc",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "wv",
+     "icon": "fluent-emoji-flat:water-wave",
+     "x": 935,
+     "y": 420,
+     "width": 130,
+     "height": 130,
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 PLACE AND PLAN",
+   "heading": "The plan",
+   "say": [
+    "The structure rises in four storeys.",
+    "Within it, there are three main caves."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "s0",
+     "x": 200,
+     "y": 840,
+     "width": 900,
+     "height": 160,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Ground floor",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "s1",
+     "x": 270,
+     "y": 670,
+     "width": 760,
+     "height": 160,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Storey 2",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "s2",
+     "x": 340,
+     "y": 500,
+     "width": 620,
+     "height": 160,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Storey 3",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "s3",
+     "x": 410,
+     "y": 330,
+     "width": 480,
+     "height": 160,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Storey 4",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "base",
+     "x": 120,
+     "y": 1005,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1060,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "four",
+     "x": 1310,
+     "y": 290,
+     "text": "Four storeys",
+     "fontSize": 56,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "m0",
+     "x": 1300,
+     "y": 430,
+     "width": 440,
+     "height": 140,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Main cave 1",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "m1",
+     "x": 1300,
+     "y": 610,
+     "width": 440,
+     "height": 140,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Main cave 2",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "m2",
+     "x": 1300,
+     "y": 790,
+     "width": 440,
+     "height": 140,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Main cave 3",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "three",
+     "x": 1310,
+     "y": 950,
+     "text": "Three main caves",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 PLACE AND PLAN",
+   "heading": "Carved from the top down",
+   "say": [
+    "The carving was done from the top downwards.",
+    "The upper levels are finely finished.",
+    "The ground floor, however, is crude and unfinished."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "top",
+     "x": 500,
+     "y": 300,
+     "width": 800,
+     "height": 170,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Storey 4",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "mid",
+     "x": 500,
+     "y": 480,
+     "width": 800,
+     "height": 170,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Storey 3",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "low",
+     "x": 500,
+     "y": 660,
+     "width": 800,
+     "height": 170,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Storey 2",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "gr",
+     "x": 500,
+     "y": 840,
+     "width": 800,
+     "height": 170,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Ground floor",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "down",
+     "x": 340,
+     "y": 300,
+     "width": 0,
+     "height": 700,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       700
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "s",
+     "x": 150,
+     "y": 370,
+     "text": "Start",
+     "fontSize": 44,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e",
+     "x": 150,
+     "y": 930,
+     "text": "End",
+     "fontSize": 44,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "pk",
+     "icon": "fluent-emoji-flat:pick",
+     "x": 170,
+     "y": 570,
+     "width": 140,
+     "height": 140,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "fine",
+     "x": 1420,
+     "y": 410,
+     "text": "Finely finished",
+     "fontSize": 44,
+     "strokeColor": "#8ce99a",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "br",
+     "x": 1330,
+     "y": 310,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       40,
+       0
+      ],
+      [
+       40,
+       330
+      ],
+      [
+       0,
+       330
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "sp",
+     "icon": "fluent-emoji-flat:sparkles",
+     "x": 1500,
+     "y": 500,
+     "width": 150,
+     "height": 150,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "cr",
+     "x": 1420,
+     "y": 880,
+     "text": "Crude, unfinished",
+     "fontSize": 44,
+     "strokeColor": "#ff8787",
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "z",
+     "x": 1330,
+     "y": 850,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       40,
+       30
+      ],
+      [
+       10,
+       60
+      ],
+      [
+       50,
+       95
+      ],
+      [
+       15,
+       120
+      ],
+      [
+       35,
+       150
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 THE SCULPTURE",
+   "heading": "The centrepiece",
+   "say": [
+    "The centrepiece is a reclining figure of Lord Vishnu.",
+    "It is monolithic, which means it is made from a single rock.",
+    "He is known here as Ananta Padmanabha Swamy.",
+    "The figure is about five metres long."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "body",
+     "x": 400,
+     "y": 620,
+     "width": 1000,
+     "height": 150,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Reclining Vishnu",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "head",
+     "x": 1420,
+     "y": 560,
+     "width": 190,
+     "height": 190,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "crown",
+     "x": 1450,
+     "y": 565,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       10,
+       -80
+      ],
+      [
+       50,
+       -30
+      ],
+      [
+       70,
+       -110
+      ],
+      [
+       95,
+       -30
+      ],
+      [
+       135,
+       -80
+      ],
+      [
+       130,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "serp",
+     "x": 340,
+     "y": 800,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       160,
+       40
+      ],
+      [
+       320,
+       0
+      ],
+      [
+       480,
+       40
+      ],
+      [
+       640,
+       0
+      ],
+      [
+       800,
+       40
+      ],
+      [
+       960,
+       0
+      ],
+      [
+       1120,
+       40
+      ],
+      [
+       1300,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 5,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "rock",
+     "x": 260,
+     "y": 870,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1420,
+       0
+      ],
+      [
+       1380,
+       70
+      ],
+      [
+       60,
+       70
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "mono",
+     "x": 720,
+     "y": 885,
+     "text": "One single rock",
+     "fontSize": 40,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "name",
+     "x": 480,
+     "y": 290,
+     "text": "Ananta Padmanabha Swamy",
+     "fontSize": 60,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "lot",
+     "icon": "fluent-emoji-flat:lotus",
+     "x": 1650,
+     "y": 300,
+     "width": 170,
+     "height": 170,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "dim",
+     "x": 400,
+     "y": 460,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1210,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "line",
+     "id": "t1",
+     "x": 400,
+     "y": 430,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       60
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "line",
+     "id": "t2",
+     "x": 1610,
+     "y": 430,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       60
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "five",
+     "x": 860,
+     "y": 385,
+     "text": "About 5 m",
+     "fontSize": 52,
+     "strokeColor": "#74c0fc",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 THE SCULPTURE",
+   "heading": "A later change, and a motif",
+   "say": [
+    "The caves also show a later change.",
+    "A Buddha seated in padmasana, the lotus posture, was turned into Vishnu.",
+    "Another thing to remember is the motif here, the purnakumbha, or full pot."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "lc",
+     "x": 150,
+     "y": 290,
+     "text": "Later change",
+     "fontSize": 52,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "bu",
+     "x": 150,
+     "y": 430,
+     "width": 420,
+     "height": 300,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "image",
+     "id": "sit",
+     "icon": "fluent-emoji-flat:person-in-lotus-position",
+     "x": 260,
+     "y": 460,
+     "width": 200,
+     "height": 200,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "bl",
+     "x": 175,
+     "y": 760,
+     "text": "Buddha in padmasana",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "vi",
+     "x": 800,
+     "y": 430,
+     "width": 320,
+     "height": 300,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Vishnu",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "turn",
+     "x": 590,
+     "y": 580,
+     "width": 190,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       190,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "bu"
+     },
+     "end": {
+      "id": "vi"
+     }
+    },
+    {
+     "type": "line",
+     "id": "div",
+     "x": 1230,
+     "y": 290,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       700
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 2,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "mo",
+     "x": 1330,
+     "y": 290,
+     "text": "Motif",
+     "fontSize": 52,
+     "strokeColor": "#8ce99a",
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "pot",
+     "x": 1370,
+     "y": 590,
+     "width": 320,
+     "height": 300,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "neck",
+     "x": 1460,
+     "y": 540,
+     "width": 140,
+     "height": 60,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "line",
+     "id": "lf",
+     "x": 1530,
+     "y": 540,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -140,
+       -90
+      ],
+      [
+       -60,
+       -20
+      ],
+      [
+       -50,
+       -140
+      ],
+      [
+       0,
+       -30
+      ],
+      [
+       50,
+       -140
+      ],
+      [
+       60,
+       -20
+      ],
+      [
+       140,
+       -90
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "pk",
+     "x": 1385,
+     "y": 920,
+     "text": "Purnakumbha",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 CHANGING FAITHS",
+   "heading": "Changing use",
+   "say": [
+    "The use of these caves changed over time.",
+    "First, they were a Jain abode.",
+    "Later, Buddhist monks used them.",
+    "Finally, the site became a Hindu temple."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "road",
+     "x": 120,
+     "y": 720,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       420,
+       40
+      ],
+      [
+       840,
+       -20
+      ],
+      [
+       1260,
+       40
+      ],
+      [
+       1680,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 6,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "tm",
+     "x": 800,
+     "y": 900,
+     "text": "Time",
+     "fontSize": 48,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "arrow",
+     "id": "ta",
+     "x": 940,
+     "y": 930,
+     "width": 400,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       400,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "j",
+     "x": 160,
+     "y": 380,
+     "width": 420,
+     "height": 200,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Jain abode",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "bm",
+     "x": 750,
+     "y": 380,
+     "width": 420,
+     "height": 200,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Buddhist monks",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "h",
+     "x": 1340,
+     "y": 380,
+     "width": 420,
+     "height": 200,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Hindu temple",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 600,
+     "y": 480,
+     "width": 130,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       130,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "j"
+     },
+     "end": {
+      "id": "bm"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1190,
+     "y": 480,
+     "width": 130,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       130,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "bm"
+     },
+     "end": {
+      "id": "h"
+     }
+    },
+    {
+     "type": "image",
+     "id": "tp",
+     "icon": "fluent-emoji-flat:hindu-temple",
+     "x": 1450,
+     "y": 780,
+     "width": 190,
+     "height": 190,
+     "step": 3
+    },
+    {
+     "type": "line",
+     "id": "p1",
+     "x": 370,
+     "y": 600,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       130
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "p2",
+     "x": 960,
+     "y": 600,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       100
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "p3",
+     "x": 1550,
+     "y": 600,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       140
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "UNDAVALLI",
+   "subtitle": "One rock, many faiths",
+   "say": [
+    "Remember the place, the four storeys and the top-down carving.",
+    "Then recall the five metre Vishnu and the purnakumbha.",
+    "One cave site served Jains, Buddhists and Hindus in turn."
+   ]
+  }
+ ]
+}
