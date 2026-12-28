@@ -1,0 +1,1431 @@
+{
+ "id": "g2-5-6-2",
+ "topic": "National S&t Missions – Quantum, Supercomputing, Deep Ocean, BIO-E3, Anrf",
+ "title": "National Quantum Mission (NQM)",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "National S&T Missions",
+   "title": "NATIONAL QUANTUM MISSION",
+   "subtitle": "The qubit, the approval and the money",
+   "highlight": [],
+   "say": [
+    "Imagine one unit of information that can be zero and one together.",
+    "India now has a national mission built around this quantum world."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 THE QUBIT",
+   "heading": "Bit, byte and qubit",
+   "say": [
+    "Start with two familiar words, bit and byte.",
+    "Both of these are classical units.",
+    "The qubit belongs to a different world.",
+    "It is the basic unit of quantum information."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "e1",
+     "icon": "fluent-emoji-flat:laptop",
+     "x": 390,
+     "y": 270,
+     "width": 220,
+     "height": 220,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "e2",
+     "x": 180,
+     "y": 540,
+     "width": 280,
+     "height": 180,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "BIT",
+      "fontSize": 64,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e3",
+     "x": 540,
+     "y": 540,
+     "width": 280,
+     "height": 180,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "BYTE",
+      "fontSize": 64,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "e4",
+     "x": 180,
+     "y": 760,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       40
+      ],
+      [
+       640,
+       40
+      ],
+      [
+       640,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e5",
+     "x": 369,
+     "y": 840,
+     "text": "Classical",
+     "fontSize": 56,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "e6",
+     "x": 960,
+     "y": 290,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       690
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "e7",
+     "icon": "fluent-emoji-flat:atom-symbol",
+     "x": 1330,
+     "y": 270,
+     "width": 220,
+     "height": 220,
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "e8",
+     "x": 1240,
+     "y": 520,
+     "width": 400,
+     "height": 230,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "label": {
+      "text": "QUBIT",
+      "fontSize": 72,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e9",
+     "x": 1440,
+     "y": 770,
+     "width": 0,
+     "height": 80,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       80
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "e10",
+     "x": 1100,
+     "y": 870,
+     "width": 680,
+     "height": 120,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Unit of quantum information",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 THE QUBIT",
+   "heading": "Superposition: 0 and 1 together",
+   "say": [
+    "A classical bit is drawn here on the left.",
+    "A qubit works with an idea called superposition.",
+    "By superposition, it can be zero and one together.",
+    "So bit and byte are classical, but the qubit is quantum."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "e11",
+     "x": 221,
+     "y": 290,
+     "text": "Classical bit",
+     "fontSize": 50,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "e12",
+     "x": 190,
+     "y": 430,
+     "width": 180,
+     "height": 220,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "0",
+      "fontSize": 72,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e13",
+     "x": 410,
+     "y": 430,
+     "width": 180,
+     "height": 220,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "1",
+      "fontSize": 72,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "e14",
+     "x": 880,
+     "y": 290,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       690
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e15",
+     "x": 1307,
+     "y": 270,
+     "text": "Qubit",
+     "fontSize": 56,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "e16",
+     "x": 1110,
+     "y": 370,
+     "width": 540,
+     "height": 540,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e17",
+     "x": 1204,
+     "y": 930,
+     "text": "Superposition",
+     "fontSize": 52,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "e18",
+     "x": 1200,
+     "y": 540,
+     "width": 160,
+     "height": 160,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "label": {
+      "text": "0",
+      "fontSize": 72,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "e19",
+     "x": 1400,
+     "y": 540,
+     "width": 160,
+     "height": 160,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "label": {
+      "text": "1",
+      "fontSize": 72,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e20",
+     "x": 1245,
+     "y": 750,
+     "text": "both together",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "e21",
+     "x": 150,
+     "y": 760,
+     "width": 300,
+     "height": 110,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Classical",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e22",
+     "x": 490,
+     "y": 760,
+     "width": 300,
+     "height": 110,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Quantum",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 THE MISSION",
+   "heading": "Approval and nodal department",
+   "say": [
+    "India has a National Quantum Mission, called NQM.",
+    "The Union Cabinet approved this mission.",
+    "The approval came on 19 April 2023.",
+    "The nodal department for the mission is DST."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "e23",
+     "x": 740,
+     "y": 270,
+     "width": 440,
+     "height": 210,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "NQM",
+      "fontSize": 72,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "e24",
+     "icon": "fluent-emoji-flat:atom-symbol",
+     "x": 1320,
+     "y": 270,
+     "width": 180,
+     "height": 180,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "e25",
+     "icon": "fluent-emoji-flat:classical-building",
+     "x": 240,
+     "y": 560,
+     "width": 240,
+     "height": 240,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "e26",
+     "x": 140,
+     "y": 830,
+     "width": 440,
+     "height": 130,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Union Cabinet",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e27",
+     "x": 500,
+     "y": 585,
+     "width": 262,
+     "height": -145,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       262,
+       -145
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e28",
+     "x": 367,
+     "y": 450,
+     "text": "approved",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "e29",
+     "icon": "fluent-emoji-flat:spiral-calendar",
+     "x": 840,
+     "y": 560,
+     "width": 240,
+     "height": 240,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "e30",
+     "x": 720,
+     "y": 830,
+     "width": 480,
+     "height": 130,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "19 April 2023",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "e31",
+     "icon": "fluent-emoji-flat:bank",
+     "x": 1440,
+     "y": 560,
+     "width": 240,
+     "height": 240,
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "e32",
+     "x": 1340,
+     "y": 830,
+     "width": 440,
+     "height": 130,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Nodal: DST",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e33",
+     "x": 1460,
+     "y": 540,
+     "width": -280,
+     "height": -120,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -280,
+       -120
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 4,
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 THE MISSION",
+   "heading": "The money: total outlay",
+   "say": [
+    "Next comes the money set aside for it.",
+    "The total outlay is ₹6,003.65 crore.",
+    "That is a little over six thousand crore rupees.",
+    "This is the total outlay for the whole mission."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "e34",
+     "x": 200,
+     "y": 900,
+     "width": 150,
+     "height": 56,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "e35",
+     "x": 200,
+     "y": 838,
+     "width": 150,
+     "height": 56,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "e36",
+     "x": 200,
+     "y": 776,
+     "width": 150,
+     "height": 56,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "e37",
+     "x": 380,
+     "y": 900,
+     "width": 150,
+     "height": 56,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "e38",
+     "x": 380,
+     "y": 838,
+     "width": 150,
+     "height": 56,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "e39",
+     "x": 380,
+     "y": 776,
+     "width": 150,
+     "height": 56,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "e40",
+     "x": 380,
+     "y": 714,
+     "width": 150,
+     "height": 56,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "e41",
+     "x": 380,
+     "y": 652,
+     "width": 150,
+     "height": 56,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "e42",
+     "x": 560,
+     "y": 900,
+     "width": 150,
+     "height": 56,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "e43",
+     "x": 560,
+     "y": 838,
+     "width": 150,
+     "height": 56,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "e44",
+     "x": 560,
+     "y": 776,
+     "width": 150,
+     "height": 56,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "e45",
+     "x": 560,
+     "y": 714,
+     "width": 150,
+     "height": 56,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "e46",
+     "x": 560,
+     "y": 652,
+     "width": 150,
+     "height": 56,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "e47",
+     "x": 560,
+     "y": 590,
+     "width": 150,
+     "height": 56,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "e48",
+     "x": 560,
+     "y": 528,
+     "width": 150,
+     "height": 56,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "e49",
+     "icon": "fluent-emoji-flat:coin",
+     "x": 380,
+     "y": 280,
+     "width": 180,
+     "height": 180,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "e50",
+     "x": 860,
+     "y": 330,
+     "width": 880,
+     "height": 260,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "₹6,003.65 crore",
+      "fontSize": 80,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e51",
+     "x": 1300,
+     "y": 610,
+     "width": 0,
+     "height": 110,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       110
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "e52",
+     "x": 960,
+     "y": 740,
+     "width": 680,
+     "height": 110,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Just over ₹6,000 crore",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e53",
+     "x": 1038,
+     "y": 910,
+     "text": "Total for the mission",
+     "fontSize": 48,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 THE MISSION",
+   "heading": "The period: a road of years",
+   "say": [
+    "The mission period starts in 2023-24.",
+    "It then runs all the way to 2030-31.",
+    "That makes a period of eight years."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "e54",
+     "icon": "fluent-emoji-flat:atom-symbol",
+     "x": 870,
+     "y": 270,
+     "width": 180,
+     "height": 180,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "e55",
+     "x": 120,
+     "y": 620,
+     "width": 200,
+     "height": 130,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "23-24",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "e63",
+     "x": 220,
+     "y": 500,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       100
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e64",
+     "x": 91,
+     "y": 440,
+     "text": "Start 2023-24",
+     "fontSize": 44,
+     "strokeColor": "#8ce99a",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "e56",
+     "x": 332,
+     "y": 620,
+     "width": 200,
+     "height": 130,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "24-25",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e57",
+     "x": 544,
+     "y": 620,
+     "width": 200,
+     "height": 130,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "25-26",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e58",
+     "x": 756,
+     "y": 620,
+     "width": 200,
+     "height": 130,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "26-27",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e59",
+     "x": 968,
+     "y": 620,
+     "width": 200,
+     "height": 130,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "27-28",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e60",
+     "x": 1180,
+     "y": 620,
+     "width": 200,
+     "height": 130,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "28-29",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e61",
+     "x": 1392,
+     "y": 620,
+     "width": 200,
+     "height": 130,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "29-30",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e62",
+     "x": 1604,
+     "y": 620,
+     "width": 200,
+     "height": 130,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "30-31",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "e65",
+     "x": 1704,
+     "y": 500,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       100
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e66",
+     "x": 1504,
+     "y": 440,
+     "text": "End 2030-31",
+     "fontSize": 44,
+     "strokeColor": "#ff8787",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "e67",
+     "x": 120,
+     "y": 790,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       50
+      ],
+      [
+       1684,
+       50
+      ],
+      [
+       1684,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e68",
+     "x": 831,
+     "y": 880,
+     "text": "8 years",
+     "fontSize": 72,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 THE MISSION",
+   "heading": "Four details to remember",
+   "say": [
+    "Now let us put the four details side by side.",
+    "Approval was by the Union Cabinet on 19 April 2023.",
+    "The outlay is ₹6,003.65 crore.",
+    "The period is eight years, from 2023-24 to 2030-31.",
+    "And the nodal department is DST."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "e69",
+     "x": 730,
+     "y": 505,
+     "width": 460,
+     "height": 240,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "NQM",
+      "fontSize": 72,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e70",
+     "x": 100,
+     "y": 280,
+     "width": 600,
+     "height": 200,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Cabinet\n19 April 2023",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e71",
+     "x": 710,
+     "y": 450,
+     "width": 110,
+     "height": 75,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       110,
+       75
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "e72",
+     "x": 1220,
+     "y": 280,
+     "width": 600,
+     "height": 200,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Outlay\n₹6,003.65 crore",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e73",
+     "x": 1210,
+     "y": 450,
+     "width": -110,
+     "height": 75,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -110,
+       75
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "e74",
+     "x": 100,
+     "y": 790,
+     "width": 600,
+     "height": 200,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "8 years\n2023-24 to 2030-31",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e75",
+     "x": 710,
+     "y": 810,
+     "width": 110,
+     "height": -75,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       110,
+       -75
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "e76",
+     "x": 1220,
+     "y": 790,
+     "width": 600,
+     "height": 200,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Nodal\nDST",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e77",
+     "x": 1210,
+     "y": 810,
+     "width": -110,
+     "height": -75,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -110,
+       -75
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 4,
+     "step": 4
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "QUBIT",
+   "subtitle": "Zero and one, together",
+   "say": [
+    "Keep the qubit picture in your mind, zero and one together.",
+    "Then attach the mission facts to it, one by one.",
+    "Which of the four details can you recall right now?"
+   ]
+  }
+ ]
+}
