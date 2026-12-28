@@ -1,0 +1,649 @@
+{
+ "id": "g2-3-24-6",
+ "topic": "National Income Concepts – Gdp, Gnp, Ndp, Nnp, Factor Cost vs Market Price, Gva, Deflator",
+ "title": "PPP and India's World Rank",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Indian Economy",
+   "title": "PPP AND WORLD RANK",
+   "subtitle": "Where does India's economy stand?",
+   "highlight": [],
+   "say": [
+    "India is third by one measure and fourth by another.",
+    "Part of the difference lies in what money can actually buy inside India."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 PURCHASING POWER",
+   "heading": "Same basket, different prices",
+   "say": [
+    "Purchasing power parity is written as PPP.",
+    "PPP exchange rates compare the prices of the same basket of goods and services.",
+    "The comparison is made across different countries.",
+    "These rates are estimated under the International Comparison Program of the UN Statistics Division."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "e1",
+     "x": 560,
+     "y": 270,
+     "width": 800,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "PPP: Purchasing Power Parity",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "e2",
+     "icon": "fluent-emoji-flat:basket",
+     "x": 230,
+     "y": 500,
+     "width": 260,
+     "height": 260,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e3",
+     "x": 239,
+     "y": 780,
+     "text": "same basket",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "e4",
+     "icon": "fluent-emoji-flat:basket",
+     "x": 1430,
+     "y": 500,
+     "width": 260,
+     "height": 260,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e5",
+     "x": 1439,
+     "y": 780,
+     "text": "same basket",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "e6",
+     "x": 160,
+     "y": 430,
+     "width": 400,
+     "height": 70,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Country A",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "e7",
+     "x": 1360,
+     "y": 430,
+     "width": 400,
+     "height": 70,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Country B",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "e8",
+     "x": 620,
+     "y": 630,
+     "width": 680,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       680,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "e9",
+     "x": 1300,
+     "y": 690,
+     "width": 680,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -680,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e10",
+     "x": 791,
+     "y": 550,
+     "text": "compare prices",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "e11",
+     "icon": "fluent-emoji-flat:globe-with-meridians",
+     "x": 330,
+     "y": 860,
+     "width": 140,
+     "height": 140,
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "e12",
+     "x": 520,
+     "y": 865,
+     "width": 1220,
+     "height": 130,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "International Comparison Program (ICP), UNSD",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 PURCHASING POWER",
+   "heading": "Why is India bigger in PPP terms?",
+   "say": [
+    "India's GDP in PPP terms is much larger than its GDP at market exchange rates.",
+    "The reason is that prices are lower in India."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "e1",
+     "x": 200,
+     "y": 900,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1000,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 5,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "e2",
+     "x": 320,
+     "y": 660,
+     "width": 280,
+     "height": 240,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e3",
+     "x": 303,
+     "y": 930,
+     "text": "Market-rate GDP",
+     "fontSize": 38,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "e4",
+     "x": 780,
+     "y": 330,
+     "width": 280,
+     "height": 570,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e5",
+     "x": 835,
+     "y": 930,
+     "text": "PPP GDP",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e6",
+     "x": 799,
+     "y": 270,
+     "text": "much larger",
+     "fontSize": 40,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "e7",
+     "icon": "fluent-emoji-flat:shopping-cart",
+     "x": 1420,
+     "y": 420,
+     "width": 240,
+     "height": 240,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e8",
+     "x": 1382,
+     "y": 690,
+     "text": "Lower prices\nin India",
+     "fontSize": 48,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e9",
+     "x": 1383,
+     "y": 850,
+     "text": "money buys more",
+     "fontSize": 38,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "e10",
+     "x": 1330,
+     "y": 560,
+     "width": 240,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -240,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 1
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 INDIA'S RANK",
+   "heading": "Two measures, two ranks",
+   "say": [
+    "Now look at where India stands in the world.",
+    "In PPP GDP, India is third, after China and the USA.",
+    "This follows the World Bank Comparison Program of 2021, and the IMF in 2017.",
+    "In nominal GDP for 2025, India is fourth.",
+    "With this, it overtook Japan."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "e1",
+     "x": 400,
+     "y": 270,
+     "text": "PPP GDP",
+     "fontSize": 52,
+     "strokeColor": "#74c0fc",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e2",
+     "x": 1177,
+     "y": 270,
+     "text": "Nominal GDP, 2025",
+     "fontSize": 52,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "e3",
+     "x": 960,
+     "y": 280,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       730
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "e4",
+     "x": 130,
+     "y": 440,
+     "width": 240,
+     "height": 460,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e5",
+     "x": 204,
+     "y": 470,
+     "text": "1st",
+     "fontSize": 56,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e6",
+     "x": 190,
+     "y": 920,
+     "text": "China",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "e7",
+     "x": 400,
+     "y": 520,
+     "width": 240,
+     "height": 380,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e8",
+     "x": 474,
+     "y": 550,
+     "text": "2nd",
+     "fontSize": 56,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e9",
+     "x": 484,
+     "y": 920,
+     "text": "USA",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "e10",
+     "x": 670,
+     "y": 600,
+     "width": 240,
+     "height": 300,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e11",
+     "x": 744,
+     "y": 630,
+     "text": "3rd",
+     "fontSize": 56,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e12",
+     "x": 730,
+     "y": 920,
+     "text": "India",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e13",
+     "x": 229,
+     "y": 975,
+     "text": "World Bank ICP 2021; IMF 2017",
+     "fontSize": 34,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "e14",
+     "x": 1120,
+     "y": 500,
+     "width": 330,
+     "height": 400,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "e15",
+     "x": 1211,
+     "y": 540,
+     "text": "4th",
+     "fontSize": 90,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "e16",
+     "x": 1214,
+     "y": 700,
+     "text": "India",
+     "fontSize": 52,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "image",
+     "id": "e17",
+     "icon": "fluent-emoji-flat:chart-increasing",
+     "x": 1220,
+     "y": 780,
+     "width": 100,
+     "height": 100,
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "e18",
+     "x": 1520,
+     "y": 640,
+     "width": 300,
+     "height": 260,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Japan",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 4
+    },
+    {
+     "type": "arrow",
+     "id": "e19",
+     "x": 1520,
+     "y": 580,
+     "width": 240,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       240,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "e20",
+     "x": 1546,
+     "y": 500,
+     "text": "overtaken",
+     "fontSize": 38,
+     "strokeColor": "#ff8787",
+     "step": 4
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "THIRD, FOURTH",
+   "subtitle": "PPP GDP and nominal GDP",
+   "say": [
+    "Remember third for PPP GDP, and fourth for nominal GDP in 2025.",
+    "Always check which measure the question is using."
+   ]
+  }
+ ]
+}
