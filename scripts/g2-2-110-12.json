@@ -1,0 +1,1115 @@
+{
+ "id": "g2-2-110-12",
+ "topic": "Centre-state Administrative Relations – Articles 256-263, All India Services, Directions to States",
+ "title": "Concurrent List – Who Executes?",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Indian Polity",
+   "title": "CONCURRENT LIST",
+   "subtitle": "Who executes: Centre or States?",
+   "highlight": [],
+   "say": [
+    "A subject is on the Concurrent List.",
+    "So who actually carries out the work, the Centre or the States?"
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 THE QUESTION",
+   "heading": "Who executes?",
+   "say": [
+    "Think of a file on a Concurrent subject, waiting for action.",
+    "It could travel to the Centre.",
+    "Or it could travel to the States.",
+    "The answer has one default and one exception."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "scroll",
+     "icon": "fluent-emoji-flat:scroll",
+     "x": 835,
+     "y": 300,
+     "width": 250,
+     "height": 250,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "file",
+     "x": 710,
+     "y": 580,
+     "width": 500,
+     "height": 150,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Concurrent subject",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "centre",
+     "x": 110,
+     "y": 340,
+     "width": 420,
+     "height": 240,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "CENTRE",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 690,
+     "y": 620,
+     "width": 140,
+     "height": 110,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -140,
+       -110
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "file"
+     },
+     "end": {
+      "id": "centre"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "states",
+     "x": 1390,
+     "y": 340,
+     "width": 420,
+     "height": 240,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "STATES",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1230,
+     "y": 620,
+     "width": 140,
+     "height": 110,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       140,
+       -110
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "file"
+     },
+     "end": {
+      "id": "states"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "def",
+     "x": 300,
+     "y": 840,
+     "width": 560,
+     "height": 140,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "1. The default",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "exc",
+     "x": 1060,
+     "y": 840,
+     "width": 560,
+     "height": 140,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "2. The exception",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 THE DEFAULT",
+   "heading": "The normal rule",
+   "say": [
+    "Start with the normal rule for Concurrent subjects.",
+    "By default, the executive power stays with the States.",
+    "So the States are the ones who execute."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "subj",
+     "x": 90,
+     "y": 540,
+     "width": 440,
+     "height": 180,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Concurrent\nsubjects",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "dflt",
+     "x": 630,
+     "y": 540,
+     "text": "BY DEFAULT",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 550,
+     "y": 630,
+     "width": 480,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       480,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "subj"
+     },
+     "end": {
+      "id": "hall"
+     }
+    },
+    {
+     "type": "line",
+     "id": "roof",
+     "x": 1060,
+     "y": 470,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       360,
+       -200
+      ],
+      [
+       720,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "frieze",
+     "x": 1080,
+     "y": 480,
+     "width": 680,
+     "height": 90,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "STATES",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "hall",
+     "x": 1050,
+     "y": 590,
+     "width": 740,
+     "height": 300,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "pil0",
+     "x": 1090,
+     "y": 610,
+     "width": 70,
+     "height": 260,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "pil1",
+     "x": 1680,
+     "y": 610,
+     "width": 70,
+     "height": 260,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "base",
+     "x": 1040,
+     "y": 900,
+     "width": 760,
+     "height": 60,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "exec",
+     "x": 1275,
+     "y": 680,
+     "text": "Executive\npower",
+     "fontSize": 56,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "check",
+     "icon": "fluent-emoji-flat:check-mark-button",
+     "x": 660,
+     "y": 680,
+     "width": 200,
+     "height": 200,
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 THE EXCEPTION",
+   "heading": "When the Centre executes",
+   "say": [
+    "Now the exception, where the Centre itself executes.",
+    "This can happen when the Constitution says so.",
+    "It can also happen when a law made by Parliament says so.",
+    "But they must say it expressly, in clear words."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "cen",
+     "x": 1350,
+     "y": 460,
+     "width": 460,
+     "height": 340,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "CENTRE\nexecutes",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "bld",
+     "icon": "fluent-emoji-flat:classical-building",
+     "x": 1465,
+     "y": 260,
+     "width": 190,
+     "height": 190,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "con",
+     "x": 100,
+     "y": 300,
+     "width": 640,
+     "height": 220,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "The Constitution",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 760,
+     "y": 420,
+     "width": 570,
+     "height": 140,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       570,
+       140
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "con"
+     },
+     "end": {
+      "id": "cen"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "par",
+     "x": 100,
+     "y": 740,
+     "width": 640,
+     "height": 220,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "A law made\nby Parliament",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 760,
+     "y": 840,
+     "width": 570,
+     "height": 140,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       570,
+       -140
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "par"
+     },
+     "end": {
+      "id": "cen"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "exp",
+     "x": 640,
+     "y": 560,
+     "width": 520,
+     "height": 150,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "label": {
+      "text": "EXPRESSLY",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 THE EXCEPTION",
+   "heading": "Where is it written?",
+   "say": [
+    "Where do we find this exception? Look at two provisos.",
+    "One is the proviso to Article 73.",
+    "The other is the proviso to Article 162.",
+    "Remember these two numbers together for the exam."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "mag",
+     "icon": "fluent-emoji-flat:magnifying-glass-tilted-left",
+     "x": 870,
+     "y": 330,
+     "width": 180,
+     "height": 180,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "d73",
+     "x": 180,
+     "y": 300,
+     "width": 620,
+     "height": 500,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "d73t",
+     "x": 360,
+     "y": 340,
+     "text": "Article 73",
+     "fontSize": 60,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "d73l0",
+     "x": 250,
+     "y": 450,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       480,
+       0
+      ]
+     ],
+     "strokeColor": "#a5d8ff",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "d73l1",
+     "x": 250,
+     "y": 500,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       480,
+       0
+      ]
+     ],
+     "strokeColor": "#a5d8ff",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "d73pv",
+     "x": 240,
+     "y": 560,
+     "width": 500,
+     "height": 130,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Proviso",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "d73l9",
+     "x": 250,
+     "y": 740,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       360,
+       0
+      ]
+     ],
+     "strokeColor": "#a5d8ff",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "d162",
+     "x": 1120,
+     "y": 300,
+     "width": 620,
+     "height": 500,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "d162t",
+     "x": 1300,
+     "y": 340,
+     "text": "Article 162",
+     "fontSize": 60,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "d162l0",
+     "x": 1190,
+     "y": 450,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       480,
+       0
+      ]
+     ],
+     "strokeColor": "#a5d8ff",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "d162l1",
+     "x": 1190,
+     "y": 500,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       480,
+       0
+      ]
+     ],
+     "strokeColor": "#a5d8ff",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "d162pv",
+     "x": 1180,
+     "y": 560,
+     "width": 500,
+     "height": 130,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Proviso",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "d162l9",
+     "x": 1190,
+     "y": 740,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       360,
+       0
+      ]
+     ],
+     "strokeColor": "#a5d8ff",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "res",
+     "x": 560,
+     "y": 880,
+     "width": 800,
+     "height": 120,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Source of the exception",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 490,
+     "y": 810,
+     "width": 120,
+     "height": 60,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       120,
+       60
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "d73"
+     },
+     "end": {
+      "id": "res"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1430,
+     "y": 810,
+     "width": 120,
+     "height": 60,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -120,
+       60
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "d162"
+     },
+     "end": {
+      "id": "res"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 QUICK TEST",
+   "heading": "One question to ask",
+   "say": [
+    "Here is a quick test for any Concurrent subject.",
+    "Does the Constitution or a Parliamentary law expressly give it to the Centre?",
+    "If yes, the Centre executes it.",
+    "If no, executive power stays with the States."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "start",
+     "x": 690,
+     "y": 270,
+     "width": 540,
+     "height": 130,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Concurrent subject",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "diamond",
+     "id": "q",
+     "x": 660,
+     "y": 480,
+     "width": 600,
+     "height": 320,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "label": {
+      "text": "Expressly\nfor Centre?",
+      "fontSize": 30,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a0",
+     "x": 960,
+     "y": 410,
+     "width": 0,
+     "height": 60,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       60
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "start"
+     },
+     "end": {
+      "id": "q"
+     }
+    },
+    {
+     "type": "text",
+     "id": "qn",
+     "x": 660,
+     "y": 850,
+     "text": "Constitution or Parliament law",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "c",
+     "x": 90,
+     "y": 540,
+     "width": 360,
+     "height": 200,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "CENTRE\nexecutes",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 650,
+     "y": 640,
+     "width": 180,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -180,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "q"
+     },
+     "end": {
+      "id": "c"
+     }
+    },
+    {
+     "type": "text",
+     "id": "yes",
+     "x": 520,
+     "y": 570,
+     "text": "YES",
+     "fontSize": 44,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "s",
+     "x": 1470,
+     "y": 540,
+     "width": 360,
+     "height": 200,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "STATES\nexecute",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1270,
+     "y": 640,
+     "width": 180,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       180,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "q"
+     },
+     "end": {
+      "id": "s"
+     }
+    },
+    {
+     "type": "text",
+     "id": "no",
+     "x": 1335,
+     "y": 570,
+     "text": "NO",
+     "fontSize": 44,
+     "strokeColor": "#8ce99a",
+     "step": 3
+    },
+    {
+     "type": "image",
+     "id": "flag",
+     "icon": "fluent-emoji-flat:check-mark-button",
+     "x": 1570,
+     "y": 780,
+     "width": 170,
+     "height": 170,
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "STATES FIRST",
+   "subtitle": "Centre only when expressly said",
+   "say": [
+    "On Concurrent subjects, think of the States first.",
+    "The Centre steps into execution only when the Constitution or Parliament's law clearly says so.",
+    "Ask for those express words before you choose the Centre."
+   ]
+  }
+ ]
+}
