@@ -1,0 +1,623 @@
+{
+ "id": "g2-3-77-17",
+ "topic": "Goods and Services Tax – Structure, Slabs, Gst Council, Igst Settlement, Compensation Cess",
+ "title": "AP Angle",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Indian Economy",
+   "title": "GST: THE AP ANGLE",
+   "subtitle": "Settlement, revenue and exemption limits",
+   "highlight": [
+    "Andhra Pradesh"
+   ],
+   "say": [
+    "Think of a small shop in Andhra Pradesh selling goods every day.",
+    "What does the Goods and Services Tax mean for that shop, and for the State?"
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 CONSUMING STATE",
+   "heading": "Andhra Pradesh: a consuming State",
+   "say": [
+    "Andhra Pradesh is what we call a consuming State.",
+    "As a consuming State, it gains through the Integrated GST settlement.",
+    "Integrated GST is often written as I G S T."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "ap",
+     "x": 160,
+     "y": 440,
+     "width": 520,
+     "height": 320,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Andhra Pradesh",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "cart",
+     "icon": "fluent-emoji-flat:shopping-cart",
+     "x": 250,
+     "y": 800,
+     "width": 180,
+     "height": 180,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "bags",
+     "icon": "fluent-emoji-flat:shopping-bags",
+     "x": 450,
+     "y": 800,
+     "width": 180,
+     "height": 180,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "cons",
+     "x": 230,
+     "y": 320,
+     "text": "Consuming State",
+     "fontSize": 52,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "igst",
+     "x": 1180,
+     "y": 440,
+     "width": 540,
+     "height": 320,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "IGST settlement",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "gain",
+     "x": 1170,
+     "y": 600,
+     "width": 480,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -480,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "igst"
+     },
+     "end": {
+      "id": "ap"
+     }
+    },
+    {
+     "type": "text",
+     "id": "gainl",
+     "x": 850,
+     "y": 530,
+     "text": "AP gains",
+     "fontSize": 48,
+     "strokeColor": "#8ce99a",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "money",
+     "icon": "fluent-emoji-flat:money-bag",
+     "x": 840,
+     "y": 640,
+     "width": 180,
+     "height": 180,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "full",
+     "x": 1220,
+     "y": 820,
+     "text": "IGST = Integrated GST",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 CONSUMING STATE",
+   "heading": "What makes up Net GST?",
+   "say": [
+    "Now look at the Net GST of the State.",
+    "The first part is the State GST, called S G S T.",
+    "The second part is the share from the Integrated GST settlement.",
+    "Together, these two give Net GST."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "q",
+     "x": 790,
+     "y": 290,
+     "text": "Net GST of AP",
+     "fontSize": 52,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "rec",
+     "icon": "fluent-emoji-flat:receipt",
+     "x": 890,
+     "y": 370,
+     "width": 150,
+     "height": 150,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "sgst",
+     "x": 120,
+     "y": 570,
+     "width": 500,
+     "height": 240,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "SGST",
+      "fontSize": 64,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "sgstl",
+     "x": 270,
+     "y": 840,
+     "text": "State GST",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "plus",
+     "x": 685,
+     "y": 645,
+     "text": "+",
+     "fontSize": 72,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "share",
+     "x": 780,
+     "y": 570,
+     "width": 500,
+     "height": 240,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "IGST share",
+      "fontSize": 54,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "sharel",
+     "x": 830,
+     "y": 840,
+     "text": "from the settlement",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "eq",
+     "x": 1340,
+     "y": 645,
+     "text": "=",
+     "fontSize": 72,
+     "strokeColor": "#ffa94d",
+     "step": 3
+    },
+    {
+     "type": "ellipse",
+     "id": "net",
+     "x": 1430,
+     "y": 540,
+     "width": 390,
+     "height": 300,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "Net GST",
+      "fontSize": 54,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 OWN TAX REVENUE",
+   "heading": "Own tax revenue, 2024-25 RE",
+   "say": [
+    "Next, see the State's own tax revenue for 2024-25, in the Revised Estimates.",
+    "GST is the largest source, with a share of 38 percent.",
+    "State Excise comes second, with 22 percent.",
+    "So, remember the order: GST first, State Excise second."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "base",
+     "x": 200,
+     "y": 900,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1500,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "bank",
+     "icon": "fluent-emoji-flat:bank",
+     "x": 1480,
+     "y": 320,
+     "width": 220,
+     "height": 220,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "re",
+     "x": 210,
+     "y": 300,
+     "text": "RE = Revised Estimates",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "gstbar",
+     "x": 340,
+     "y": 440,
+     "width": 340,
+     "height": 460,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "38%",
+      "fontSize": 72,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "gstl",
+     "x": 450,
+     "y": 930,
+     "text": "GST",
+     "fontSize": 52,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "exbar",
+     "x": 920,
+     "y": 634,
+     "width": 340,
+     "height": 266,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "22%",
+      "fontSize": 72,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "exl",
+     "x": 940,
+     "y": 930,
+     "text": "State Excise",
+     "fontSize": 52,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "first",
+     "x": 445,
+     "y": 370,
+     "text": "1st",
+     "fontSize": 52,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "second",
+     "x": 1055,
+     "y": 560,
+     "text": "2nd",
+     "fontSize": 52,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 EXEMPTION LIMIT",
+   "heading": "Who stays outside GST?",
+   "say": [
+    "Andhra Pradesh is a normal category State for GST exemption limits.",
+    "Suppliers of goods are exempt up to a turnover of 40 lakh rupees.",
+    "For services, the exemption limit is lower, at 20 lakh rupees.",
+    "These limits have applied since the 1st of April 2019."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "cat",
+     "x": 610,
+     "y": 280,
+     "width": 700,
+     "height": 120,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "AP: normal category State",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "shop",
+     "icon": "fluent-emoji-flat:convenience-store",
+     "x": 140,
+     "y": 470,
+     "width": 240,
+     "height": 240,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "goods",
+     "x": 430,
+     "y": 480,
+     "width": 440,
+     "height": 230,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Rs 40 lakh",
+      "fontSize": 60,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "gl",
+     "x": 470,
+     "y": 740,
+     "text": "Goods: turnover limit",
+     "fontSize": 34,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "tool",
+     "icon": "fluent-emoji-flat:hammer-and-wrench",
+     "x": 1000,
+     "y": 470,
+     "width": 240,
+     "height": 240,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "serv",
+     "x": 1300,
+     "y": 480,
+     "width": 440,
+     "height": 230,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Rs 20 lakh",
+      "fontSize": 60,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "sl",
+     "x": 1360,
+     "y": 740,
+     "text": "Services: the limit",
+     "fontSize": 34,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "road",
+     "x": 200,
+     "y": 900,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1520,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 3
+    },
+    {
+     "type": "image",
+     "id": "cal",
+     "icon": "fluent-emoji-flat:spiral-calendar",
+     "x": 560,
+     "y": 910,
+     "width": 110,
+     "height": 110,
+     "step": 3
+    },
+    {
+     "type": "ellipse",
+     "id": "dot",
+     "x": 935,
+     "y": 875,
+     "width": 50,
+     "height": 50,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "since",
+     "x": 740,
+     "y": 945,
+     "text": "Since 1 April 2019",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "QUICK RECAP",
+   "subtitle": "Consume, settle, earn, exempt",
+   "say": [
+    "Andhra Pradesh consumes, and so gains through the settlement.",
+    "GST leads its own tax revenue, and State Excise follows.",
+    "Keep 40 lakh for goods and 20 lakh for services in mind."
+   ]
+  }
+ ]
+}
