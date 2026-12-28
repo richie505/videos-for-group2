@@ -1,0 +1,921 @@
+{
+ "id": "g2-2-133-10",
+ "topic": "Sarkaria Commission (1983) – Recommendations on Legislative, Administrative and Financial Relations",
+ "title": "Committee of Governors, NIC and Inquiry Commissions",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Economy",
+   "title": "TWO KINDS OF FAILURE",
+   "subtitle": "Why the State's role changed",
+   "highlight": [],
+   "say": [
+    "Sometimes markets fail, and sometimes governments fail.",
+    "India's economic story has used both ideas."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 MARKET FAILURE",
+   "heading": "The case for the State",
+   "say": [
+    "The planning-era State rested on the idea of market failure.",
+    "Where markets could not do the job, the government stepped in."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "m",
+     "x": 180,
+     "y": 400,
+     "width": 600,
+     "height": 180,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Market failure",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "p",
+     "x": 1140,
+     "y": 400,
+     "width": 600,
+     "height": 180,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Planning-era\nState",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e3",
+     "x": 780,
+     "y": 490,
+     "width": 360,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       360,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 0,
+     "start": {
+      "id": "m"
+     },
+     "end": {
+      "id": "p"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e4",
+     "x": 866,
+     "y": 420,
+     "text": "justified",
+     "fontSize": 38,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "e5",
+     "icon": "fluent-emoji-flat:shopping-cart",
+     "x": 380,
+     "y": 670,
+     "width": 200,
+     "height": 200,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "e6",
+     "icon": "fluent-emoji-flat:classical-building",
+     "x": 1340,
+     "y": 670,
+     "width": 220,
+     "height": 220,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e7",
+     "x": 775,
+     "y": 780,
+     "text": "State steps in",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "e8",
+     "x": 120,
+     "y": 930,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1680,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 1
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 MARKET FAILURE",
+   "heading": "Four sources of market failure",
+   "say": [
+    "The first source is public goods.",
+    "The second is externalities.",
+    "The third is monopoly.",
+    "The fourth is information asymmetry."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "e1",
+     "x": 80,
+     "y": 280,
+     "width": 800,
+     "height": 330,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "e2",
+     "x": 322,
+     "y": 305,
+     "text": "Public goods",
+     "fontSize": 48,
+     "strokeColor": "#74c0fc",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "e3",
+     "icon": "fluent-emoji-flat:motorway",
+     "x": 390,
+     "y": 400,
+     "width": 180,
+     "height": 180,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "e4",
+     "x": 1040,
+     "y": 280,
+     "width": 800,
+     "height": 330,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "e5",
+     "x": 1268,
+     "y": 305,
+     "text": "Externalities",
+     "fontSize": 48,
+     "strokeColor": "#8ce99a",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "e6",
+     "icon": "fluent-emoji-flat:factory",
+     "x": 1350,
+     "y": 400,
+     "width": 180,
+     "height": 180,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "e7",
+     "x": 80,
+     "y": 660,
+     "width": 800,
+     "height": 330,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "e8",
+     "x": 374,
+     "y": 685,
+     "text": "Monopoly",
+     "fontSize": 48,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "e9",
+     "icon": "fluent-emoji-flat:crown",
+     "x": 390,
+     "y": 780,
+     "width": 180,
+     "height": 180,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "e10",
+     "x": 1040,
+     "y": 660,
+     "width": 800,
+     "height": 330,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "e11",
+     "x": 1163,
+     "y": 685,
+     "text": "Information asymmetry",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    },
+    {
+     "type": "image",
+     "id": "e12",
+     "icon": "fluent-emoji-flat:shushing-face",
+     "x": 1350,
+     "y": 780,
+     "width": 180,
+     "height": 180,
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 GOVERNMENT FAILURE",
+   "heading": "Public sector troubles",
+   "say": [
+    "In 1991, the argument turned to government failure.",
+    "Public sector undertakings showed low efficiency and made losses.",
+    "They faced political interference and had no autonomy.",
+    "Labour problems and project delays added to the trouble."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "e1",
+     "x": 660,
+     "y": 500,
+     "width": 600,
+     "height": 170,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Government failure\n1991",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "e2",
+     "icon": "fluent-emoji-flat:factory",
+     "x": 870,
+     "y": 280,
+     "width": 180,
+     "height": 180,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "e3",
+     "x": 80,
+     "y": 300,
+     "width": 470,
+     "height": 120,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Low efficiency",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e4",
+     "x": 80,
+     "y": 520,
+     "width": 470,
+     "height": 120,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Losses",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e5",
+     "x": 660,
+     "y": 540,
+     "width": 100,
+     "height": 160,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -100,
+       -160
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "e6",
+     "x": 660,
+     "y": 580,
+     "width": 100,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -100,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "e7",
+     "x": 1370,
+     "y": 300,
+     "width": 470,
+     "height": 120,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Political interference",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e8",
+     "x": 1370,
+     "y": 520,
+     "width": 470,
+     "height": 120,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "No autonomy",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e9",
+     "x": 1260,
+     "y": 540,
+     "width": 100,
+     "height": 160,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       100,
+       -160
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "e10",
+     "x": 1260,
+     "y": 580,
+     "width": 100,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       100,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "e11",
+     "x": 330,
+     "y": 840,
+     "width": 520,
+     "height": 130,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Labour problems",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e12",
+     "x": 1070,
+     "y": 840,
+     "width": 520,
+     "height": 130,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Project delays",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e13",
+     "x": 780,
+     "y": 680,
+     "width": 120,
+     "height": 150,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -120,
+       150
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "arrow",
+     "id": "e14",
+     "x": 1140,
+     "y": 680,
+     "width": 120,
+     "height": 150,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       120,
+       150
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 GOVERNMENT FAILURE",
+   "heading": "The theory behind it",
+   "say": [
+    "The idea has a theory behind it, called public choice theory.",
+    "It is linked with James Buchanan.",
+    "This theory is the basis of the government-failure case."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "e1",
+     "icon": "fluent-emoji-flat:books",
+     "x": 260,
+     "y": 400,
+     "width": 240,
+     "height": 240,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "pc",
+     "x": 660,
+     "y": 380,
+     "width": 600,
+     "height": 170,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Public choice\ntheory",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e3",
+     "x": 760,
+     "y": 600,
+     "text": "James Buchanan",
+     "fontSize": 52,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "e4",
+     "x": 960,
+     "y": 690,
+     "width": 0,
+     "height": 100,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       100
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "e5",
+     "x": 610,
+     "y": 800,
+     "width": 700,
+     "height": 150,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Government-failure case",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "e6",
+     "icon": "fluent-emoji-flat:man-teacher",
+     "x": 1420,
+     "y": 420,
+     "width": 240,
+     "height": 240,
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "e7",
+     "x": 520,
+     "y": 500,
+     "width": 120,
+     "height": 30,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       120,
+       -30
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "e8",
+     "x": 760,
+     "y": 670,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       400,
+       0
+      ]
+     ],
+     "strokeColor": "#a5d8ff",
+     "strokeWidth": 3,
+     "step": 1
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 THE BALANCE",
+   "heading": "Weighing both",
+   "say": [
+    "So market failure supported the planning-era State.",
+    "Government failure supported the change in 1991.",
+    "Always ask which kind of failure an argument is pointing at."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "e1",
+     "x": 960,
+     "y": 620,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -90,
+       200
+      ],
+      [
+       90,
+       200
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "e2",
+     "x": 360,
+     "y": 620,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1200,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 7,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "e3",
+     "x": 200,
+     "y": 420,
+     "width": 460,
+     "height": 180,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Market\nfailure",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e4",
+     "x": 1260,
+     "y": 420,
+     "width": 460,
+     "height": 180,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Government\nfailure",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e5",
+     "x": 285,
+     "y": 680,
+     "text": "planning era",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e6",
+     "x": 1428,
+     "y": 680,
+     "text": "1991",
+     "fontSize": 56,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "e7",
+     "icon": "fluent-emoji-flat:thinking-face",
+     "x": 870,
+     "y": 280,
+     "width": 180,
+     "height": 180,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e8",
+     "x": 560,
+     "y": 890,
+     "text": "Which failure are we fixing?",
+     "fontSize": 52,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "BALANCE",
+   "subtitle": "Markets and governments can both fail",
+   "say": [
+    "Neither the market nor the government is perfect.",
+    "Good policy begins by seeing which one is failing, and why."
+   ]
+  }
+ ]
+}
