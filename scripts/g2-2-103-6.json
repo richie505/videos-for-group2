@@ -1,0 +1,2218 @@
+{
+ "id": "g2-2-103-6",
+ "topic": "Supreme Court – Composition, Appointment, Collegium, Njac and Jurisdictions",
+ "title": "Removal of Judges, Independence Safeguards; Supreme Court v. High Court",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Indian Polity",
+   "title": "REMOVING A JUDGE",
+   "subtitle": "Judicial independence, SC and High Court",
+   "highlight": [],
+   "say": [
+    "Can a President simply dismiss a Supreme Court judge? No.",
+    "Let us see how judges are removed and protected."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 REMOVAL",
+   "heading": "The road to removal",
+   "say": [
+    "Article 124, clauses 4 and 5, covers removal.",
+    "Each House of Parliament must pass an address.",
+    "Both Houses must do this in the same session.",
+    "Then the President orders the removal.",
+    "The President cannot remove a judge on his own.",
+    "Nor can the Chief Justice of India."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "art",
+     "x": 602,
+     "y": 265,
+     "text": "Article 124(4) and 124(5)",
+     "fontSize": 52,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "judge",
+     "icon": "fluent-emoji-flat:judge",
+     "x": 110,
+     "y": 300,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "ls",
+     "x": 150,
+     "y": 520,
+     "width": 440,
+     "height": 160,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Lok Sabha",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "rs",
+     "x": 150,
+     "y": 760,
+     "width": 440,
+     "height": 160,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Rajya Sabha",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "addr",
+     "x": 760,
+     "y": 620,
+     "width": 400,
+     "height": 200,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Address",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 590,
+     "y": 600,
+     "width": 170,
+     "height": 80,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       170,
+       80
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "ls"
+     },
+     "end": {
+      "id": "addr"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 590,
+     "y": 840,
+     "width": 170,
+     "height": 80,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       170,
+       -80
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "rs"
+     },
+     "end": {
+      "id": "addr"
+     }
+    },
+    {
+     "type": "image",
+     "id": "cal",
+     "icon": "fluent-emoji-flat:spiral-calendar",
+     "x": 870,
+     "y": 400,
+     "width": 180,
+     "height": 180,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "same",
+     "x": 814,
+     "y": 850,
+     "text": "Same session",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "pres",
+     "x": 1360,
+     "y": 610,
+     "width": 440,
+     "height": 220,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "President's order",
+      "fontSize": 30,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a3",
+     "x": 1160,
+     "y": 720,
+     "width": 200,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       200,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "addr"
+     },
+     "end": {
+      "id": "pres"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "no1",
+     "x": 1330,
+     "y": 370,
+     "width": 500,
+     "height": 120,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 4,
+     "label": {
+      "text": "President alone: NO",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "no2",
+     "x": 1330,
+     "y": 900,
+     "width": 500,
+     "height": 110,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 5,
+     "label": {
+      "text": "CJI alone: NO",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 REMOVAL",
+   "heading": "Special majority and grounds",
+   "say": [
+    "The address needs a special majority in each House.",
+    "First, a majority of the total membership.",
+    "Second, two thirds of the members present and voting.",
+    "The only grounds are proved misbehaviour or incapacity.",
+    "The Constitution defines neither.",
+    "Violation of the Constitution is the ground for impeaching the President."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "sm",
+     "x": 531,
+     "y": 265,
+     "text": "SPECIAL MAJORITY in each House",
+     "fontSize": 52,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "m1",
+     "x": 120,
+     "y": 380,
+     "width": 720,
+     "height": 190,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Majority of total membership",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "plus",
+     "x": 940,
+     "y": 430,
+     "text": "+",
+     "fontSize": 72,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "m2",
+     "x": 1080,
+     "y": 380,
+     "width": 720,
+     "height": 190,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Two thirds present and voting",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "div",
+     "x": 100,
+     "y": 630,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1720,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 3
+    },
+    {
+     "type": "image",
+     "id": "sc",
+     "icon": "fluent-emoji-flat:balance-scale",
+     "x": 860,
+     "y": 660,
+     "width": 200,
+     "height": 200,
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "g1",
+     "x": 170,
+     "y": 700,
+     "width": 600,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "Proved misbehaviour",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "g2",
+     "x": 1150,
+     "y": 700,
+     "width": 600,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "Proved incapacity",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "nd",
+     "x": 584,
+     "y": 890,
+     "text": "Not defined in the Constitution",
+     "fontSize": 44,
+     "strokeColor": "#ff8787",
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "pi",
+     "x": 464,
+     "y": 960,
+     "text": "Violation of the Constitution: President only",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 5
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 REMOVAL",
+   "heading": "Judges (Inquiry) Act, 1968",
+   "say": [
+    "The Judges Inquiry Act, 1968, sets out the steps.",
+    "A motion needs 100 Lok Sabha or 50 Rajya Sabha members.",
+    "The Speaker or Chairman may admit or reject it.",
+    "If admitted, a committee of three inquires.",
+    "It has the Chief Justice or a Supreme Court judge.",
+    "Also a High Court Chief Justice and a distinguished jurist.",
+    "Debate on the motion is allowed."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "sc",
+     "icon": "fluent-emoji-flat:scroll",
+     "x": 110,
+     "y": 270,
+     "width": 170,
+     "height": 170,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "h",
+     "x": 702,
+     "y": 290,
+     "text": "The 1968 procedure",
+     "fontSize": 52,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "mo",
+     "x": 100,
+     "y": 500,
+     "width": 460,
+     "height": 230,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Signed motion",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "n1",
+     "x": 161,
+     "y": 760,
+     "text": "100 Lok Sabha MPs",
+     "fontSize": 36,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "n2",
+     "x": 161,
+     "y": 815,
+     "text": "or 50 Rajya Sabha",
+     "fontSize": 36,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "diamond",
+     "id": "sp",
+     "x": 720,
+     "y": 465,
+     "width": 420,
+     "height": 300,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Admit?",
+      "fontSize": 30,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "spk",
+     "x": 741,
+     "y": 780,
+     "text": "Speaker or Chairman",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "rej",
+     "x": 831,
+     "y": 835,
+     "text": "may reject",
+     "fontSize": 36,
+     "strokeColor": "#ff8787",
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 560,
+     "y": 615,
+     "width": 160,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       160,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "mo"
+     },
+     "end": {
+      "id": "sp"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1140,
+     "y": 615,
+     "width": 160,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       160,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "sp"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "com",
+     "x": 1310,
+     "y": 420,
+     "width": 530,
+     "height": 560,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "ct",
+     "x": 1386,
+     "y": 445,
+     "text": "3-member committee",
+     "fontSize": 38,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "c1",
+     "x": 1340,
+     "y": 530,
+     "width": 470,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 4,
+     "label": {
+      "text": "CJI or SC judge",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "c2",
+     "x": 1340,
+     "y": 680,
+     "width": 470,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 5,
+     "label": {
+      "text": "HC Chief Justice",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "c3",
+     "x": 1340,
+     "y": 830,
+     "width": 470,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 5,
+     "label": {
+      "text": "Distinguished jurist",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "talk",
+     "icon": "fluent-emoji-flat:speaking-head",
+     "x": 620,
+     "y": 880,
+     "width": 130,
+     "height": 130,
+     "step": 6
+    },
+    {
+     "type": "text",
+     "id": "deb",
+     "x": 780,
+     "y": 925,
+     "text": "Debate allowed",
+     "fontSize": 44,
+     "strokeColor": "#8ce99a",
+     "step": 6
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 REMOVAL",
+   "heading": "Same method, and the right word",
+   "say": [
+    "The same mode removes the Comptroller and Auditor General, Article 148.",
+    "And the Chief Election Commissioner, Article 324, clause 5.",
+    "Article 218 applies it to High Court judges.",
+    "For judges, the correct word is removal.",
+    "Impeachment is only for the President, under Article 61."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "core",
+     "x": 680,
+     "y": 290,
+     "width": 560,
+     "height": 170,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Same mode",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "cag",
+     "x": 100,
+     "y": 560,
+     "width": 500,
+     "height": 170,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "CAG: Art. 148",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 760,
+     "y": 440,
+     "width": 330,
+     "height": 120,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -330,
+       120
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 0,
+     "start": {
+      "id": "core"
+     },
+     "end": {
+      "id": "cag"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "cec",
+     "x": 710,
+     "y": 560,
+     "width": 500,
+     "height": 170,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "CEC: Art. 324(5)",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 960,
+     "y": 460,
+     "width": 0,
+     "height": 100,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       100
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "core"
+     },
+     "end": {
+      "id": "cec"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "hc",
+     "x": 1320,
+     "y": 560,
+     "width": 500,
+     "height": 170,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "HC judges: Art. 218",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a3",
+     "x": 1160,
+     "y": 440,
+     "width": 330,
+     "height": 120,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       330,
+       120
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "core"
+     },
+     "end": {
+      "id": "hc"
+     }
+    },
+    {
+     "type": "line",
+     "id": "div",
+     "x": 100,
+     "y": 790,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1720,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "rem",
+     "x": 180,
+     "y": 840,
+     "width": 700,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "Judges: REMOVAL",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "imp",
+     "x": 1040,
+     "y": 840,
+     "width": 700,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 4,
+     "label": {
+      "text": "President: IMPEACHMENT",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "a61",
+     "x": 726,
+     "y": 730,
+     "text": "Art. 61 for the President",
+     "fontSize": 34,
+     "strokeColor": "#ffd43b",
+     "step": 4
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 REAL CASES",
+   "heading": "Has it ever happened?",
+   "say": [
+    "Two cases show how hard removal is.",
+    "In 1993, Justice V. Ramaswami of the Supreme Court faced a motion.",
+    "That motion failed in the Lok Sabha.",
+    "In 2011, Justice Soumitra Sen of Calcutta High Court faced one.",
+    "The Rajya Sabha passed it.",
+    "He resigned on 1 September, before the Lok Sabha vote.",
+    "So far, no judge has been removed."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "g1",
+     "icon": "fluent-emoji-flat:classical-building",
+     "x": 430,
+     "y": 270,
+     "width": 130,
+     "height": 130,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "g2",
+     "icon": "fluent-emoji-flat:classical-building",
+     "x": 1360,
+     "y": 270,
+     "width": 130,
+     "height": 130,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "r1",
+     "x": 150,
+     "y": 430,
+     "width": 680,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "V. Ramaswami, SC, 1993",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r2",
+     "x": 150,
+     "y": 670,
+     "width": 680,
+     "height": 140,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Failed in Lok Sabha",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 490,
+     "y": 580,
+     "width": 0,
+     "height": 90,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       90
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "r1"
+     },
+     "end": {
+      "id": "r2"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "s1",
+     "x": 1090,
+     "y": 430,
+     "width": 680,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "Soumitra Sen, Calcutta HC, 2011",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "s2",
+     "x": 1090,
+     "y": 620,
+     "width": 680,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 4,
+     "label": {
+      "text": "Passed in Rajya Sabha",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1430,
+     "y": 560,
+     "width": 0,
+     "height": 60,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       60
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 4,
+     "start": {
+      "id": "s1"
+     },
+     "end": {
+      "id": "s2"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "s3",
+     "x": 1090,
+     "y": 790,
+     "width": 680,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 5,
+     "label": {
+      "text": "Resigned, 1 Sep 2011",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a3",
+     "x": 1430,
+     "y": 730,
+     "width": 0,
+     "height": 60,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       60
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 5,
+     "start": {
+      "id": "s2"
+     },
+     "end": {
+      "id": "s3"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "none",
+     "x": 330,
+     "y": 930,
+     "width": 1260,
+     "height": 90,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 6,
+     "label": {
+      "text": "No judge removed so far",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 INDEPENDENCE",
+   "heading": "Pillars of independence",
+   "say": [
+    "Several safeguards protect judicial independence.",
+    "For appointment, the President must consult the Chief Justice of India.",
+    "This curtails the discretion of the executive.",
+    "Tenure is secure, with removal only under Article 124, clause 4.",
+    "Salaries, pensions and administrative expenses are charged on the Consolidated Fund of India.",
+    "This means Parliament does not vote on them."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "roof",
+     "x": 120,
+     "y": 420,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       840,
+       -160
+      ],
+      [
+       1680,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 5,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "top",
+     "x": 775,
+     "y": 340,
+     "text": "INDEPENDENCE",
+     "fontSize": 56,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "base",
+     "x": 120,
+     "y": 990,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1680,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 6,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "p1",
+     "x": 180,
+     "y": 450,
+     "width": 460,
+     "height": 520,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "p1a",
+     "x": 276,
+     "y": 480,
+     "text": "Appointment",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "i1",
+     "icon": "fluent-emoji-flat:judge",
+     "x": 320,
+     "y": 560,
+     "width": 180,
+     "height": 180,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "p1b",
+     "x": 267,
+     "y": 780,
+     "text": "CJI consulted",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "p1c",
+     "x": 242,
+     "y": 870,
+     "text": "Executive curbed",
+     "fontSize": 38,
+     "strokeColor": "#8ce99a",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "p2",
+     "x": 730,
+     "y": 450,
+     "width": 460,
+     "height": 520,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "p2a",
+     "x": 887,
+     "y": 480,
+     "text": "Tenure",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    },
+    {
+     "type": "image",
+     "id": "i2",
+     "icon": "fluent-emoji-flat:locked",
+     "x": 870,
+     "y": 560,
+     "width": 180,
+     "height": 180,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "p2b",
+     "x": 795,
+     "y": 780,
+     "text": "Removal only by",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "p2c",
+     "x": 826,
+     "y": 850,
+     "text": "Art. 124(4)",
+     "fontSize": 44,
+     "strokeColor": "#8ce99a",
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "p3",
+     "x": 1280,
+     "y": 450,
+     "width": 460,
+     "height": 520,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "p3a",
+     "x": 1413,
+     "y": 480,
+     "text": "Expenses",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 4
+    },
+    {
+     "type": "image",
+     "id": "i3",
+     "icon": "fluent-emoji-flat:money-bag",
+     "x": 1420,
+     "y": 560,
+     "width": 180,
+     "height": 180,
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "p3b",
+     "x": 1332,
+     "y": 780,
+     "text": "Consolidated Fund",
+     "fontSize": 38,
+     "strokeColor": "#f1f3f5",
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "p3c",
+     "x": 1376,
+     "y": 870,
+     "text": "Non-votable",
+     "fontSize": 44,
+     "strokeColor": "#8ce99a",
+     "step": 5
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 INDEPENDENCE",
+   "heading": "More shields",
+   "say": [
+    "Under Article 121, Parliament cannot discuss judges' conduct.",
+    "The exception is a removal motion.",
+    "Under Article 211, State Legislatures cannot discuss it either.",
+    "A retired Supreme Court judge cannot plead in any court or authority in India.",
+    "This is Article 124, clause 7.",
+    "Parliament can enlarge the jurisdiction of the Supreme Court.",
+    "But it cannot curtail that jurisdiction."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "sh",
+     "icon": "fluent-emoji-flat:shield",
+     "x": 90,
+     "y": 270,
+     "width": 160,
+     "height": 160,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "pa",
+     "x": 300,
+     "y": 290,
+     "width": 660,
+     "height": 170,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Parliament: Art. 121",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "ex",
+     "x": 358,
+     "y": 490,
+     "text": "Except on a removal motion",
+     "fontSize": 38,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "sl",
+     "x": 1100,
+     "y": 290,
+     "width": 700,
+     "height": 170,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "State Legislature: Art. 211",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "nd",
+     "x": 572,
+     "y": 570,
+     "text": "No discussion of judges' conduct",
+     "fontSize": 44,
+     "strokeColor": "#ff8787",
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "d1",
+     "x": 100,
+     "y": 660,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1720,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 3
+    },
+    {
+     "type": "image",
+     "id": "j",
+     "icon": "fluent-emoji-flat:judge",
+     "x": 120,
+     "y": 700,
+     "width": 180,
+     "height": 180,
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "ret",
+     "x": 340,
+     "y": 710,
+     "width": 560,
+     "height": 160,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "Retired SC judge",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "pl",
+     "x": 339,
+     "y": 900,
+     "text": "Cannot plead anywhere in India",
+     "fontSize": 34,
+     "strokeColor": "#ff8787",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "cl",
+     "x": 499,
+     "y": 955,
+     "text": "Art. 124(7)",
+     "fontSize": 40,
+     "strokeColor": "#ffd43b",
+     "step": 4
+    },
+    {
+     "type": "ellipse",
+     "id": "jur",
+     "x": 1180,
+     "y": 690,
+     "width": 460,
+     "height": 170,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 5,
+     "label": {
+      "text": "SC jurisdiction",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "en",
+     "x": 1264,
+     "y": 890,
+     "text": "Enlarge: yes",
+     "fontSize": 44,
+     "strokeColor": "#8ce99a",
+     "step": 5
+    },
+    {
+     "type": "text",
+     "id": "cu",
+     "x": 1276,
+     "y": 955,
+     "text": "Curtail: no",
+     "fontSize": 44,
+     "strokeColor": "#ff8787",
+     "step": 6
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 TWO COURTS",
+   "heading": "Strength, age and removal",
+   "say": [
+    "Now compare the Supreme Court and High Court.",
+    "Parliament fixes Supreme Court strength by law, Article 124, clause 1.",
+    "The President fixes High Court strength, Article 216.",
+    "A Supreme Court judge retires at 65.",
+    "A High Court judge retires at 62.",
+    "Supreme Court removal is under Article 124, clause 4.",
+    "High Court judges go the same way, Article 218."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "hs",
+     "x": 620,
+     "y": 260,
+     "width": 560,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Supreme Court",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "hh",
+     "x": 1240,
+     "y": 260,
+     "width": 560,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "High Court",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "l0",
+     "x": 100,
+     "y": 410,
+     "width": 460,
+     "height": 150,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Strength fixed by",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "s0",
+     "x": 620,
+     "y": 410,
+     "width": 560,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Parliament, Art. 124(1)",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "h0",
+     "x": 1240,
+     "y": 410,
+     "width": 560,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "President, Art. 216",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "l1",
+     "x": 100,
+     "y": 610,
+     "width": 460,
+     "height": 150,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "Retirement age",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "s1",
+     "x": 620,
+     "y": 610,
+     "width": 560,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "65 years",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "h1",
+     "x": 1240,
+     "y": 610,
+     "width": 560,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 4,
+     "label": {
+      "text": "62 years",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "l2",
+     "x": 100,
+     "y": 810,
+     "width": 460,
+     "height": 150,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 5,
+     "label": {
+      "text": "Removal",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "s2",
+     "x": 620,
+     "y": 810,
+     "width": 560,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 5,
+     "label": {
+      "text": "Art. 124(4)",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "h2",
+     "x": 1240,
+     "y": 810,
+     "width": 560,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 6,
+     "label": {
+      "text": "Same mode, Art. 218",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 TWO COURTS",
+   "heading": "Practice and writs",
+   "say": [
+    "A retired Supreme Court judge can plead nowhere in India.",
+    "A retired High Court judge may plead only in the Supreme Court and other High Courts, Article 220.",
+    "Supreme Court writs cover only Fundamental Rights, Article 32.",
+    "High Court writs cover Fundamental Rights and other rights, Article 226.",
+    "It also has superintendence, under Article 227."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "hs",
+     "x": 620,
+     "y": 260,
+     "width": 560,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Supreme Court",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "hh",
+     "x": 1240,
+     "y": 260,
+     "width": 560,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "High Court",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "l0",
+     "x": 100,
+     "y": 410,
+     "width": 460,
+     "height": 150,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Retired judge pleads",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "s0",
+     "x": 620,
+     "y": 410,
+     "width": 560,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Nowhere in India",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "j",
+     "icon": "fluent-emoji-flat:judge",
+     "x": 250,
+     "y": 810,
+     "width": 170,
+     "height": 170,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "h0",
+     "x": 1240,
+     "y": 410,
+     "width": 560,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "SC and other HCs only",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "l1",
+     "x": 100,
+     "y": 610,
+     "width": 460,
+     "height": 150,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Writs",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "s1",
+     "x": 620,
+     "y": 610,
+     "width": 560,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "FRs only, Art. 32",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "sc",
+     "icon": "fluent-emoji-flat:balance-scale",
+     "x": 800,
+     "y": 810,
+     "width": 180,
+     "height": 180,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "h1",
+     "x": 1240,
+     "y": 610,
+     "width": 560,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "FRs and more, Art. 226",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "sup",
+     "x": 1240,
+     "y": 810,
+     "width": 560,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 4,
+     "label": {
+      "text": "Superintendence: 227",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 1520,
+     "y": 760,
+     "width": 0,
+     "height": 50,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       50
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 4,
+     "start": {
+      "id": "h1"
+     },
+     "end": {
+      "id": "sup"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "INDEPENDENT JUDGES",
+   "subtitle": "Hard to remove, free to decide",
+   "say": [
+    "Removal needs proof, inquiry and special majorities.",
+    "These safeguards help judges decide without fear."
+   ]
+  }
+ ]
+}
