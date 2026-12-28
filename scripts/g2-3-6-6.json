@@ -1,0 +1,831 @@
+{
+ "id": "g2-3-6-6",
+ "topic": "India and the Wto - Agreements, Ministerial Conferences, Public Stockholding, Fisheries Subsidies, Appellate Body Crisis",
+ "title": "Dispute Settlement and the Appellate Body Crisis",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "India and the WTO",
+   "title": "APPELLATE BODY CRISIS",
+   "subtitle": "Dispute settlement at the WTO",
+   "highlight": [],
+   "say": [
+    "Picture an important office where the chairs stay empty, because new people are not appointed.",
+    "At the World Trade Organization, this is the story of the Appellate Body."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 THE BODY",
+   "heading": "Where does it belong?",
+   "say": [
+    "Our subject is dispute settlement at the World Trade Organization.",
+    "The key name to remember here is the Appellate Body.",
+    "The trouble around it is known as the Appellate Body crisis."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "globe",
+     "icon": "fluent-emoji-flat:globe-with-meridians",
+     "x": 270,
+     "y": 290,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "wto",
+     "x": 90,
+     "y": 540,
+     "width": 580,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "World Trade Organization",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "ds",
+     "x": 90,
+     "y": 830,
+     "width": 580,
+     "height": 130,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Dispute settlement",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 0
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 380,
+     "y": 680,
+     "width": 0,
+     "height": 140,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       140
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "start": {
+      "id": "wto"
+     },
+     "end": {
+      "id": "ds"
+     },
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "roof",
+     "x": 900,
+     "y": 310,
+     "points": [
+      [
+       0,
+       150
+      ],
+      [
+       300,
+       0
+      ],
+      [
+       600,
+       150
+      ],
+      [
+       0,
+       150
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "p1",
+     "x": 960,
+     "y": 490,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       270
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 6,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "p2",
+     "x": 1110,
+     "y": 490,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       270
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 6,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "p3",
+     "x": 1290,
+     "y": 490,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       270
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 6,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "p4",
+     "x": 1440,
+     "y": 490,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       270
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 6,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "floor",
+     "x": 900,
+     "y": 785,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       600,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "ab",
+     "x": 900,
+     "y": 830,
+     "width": 600,
+     "height": 130,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Appellate Body",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 680,
+     "y": 895,
+     "width": 210,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       210,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "start": {
+      "id": "ds"
+     },
+     "end": {
+      "id": "ab"
+     },
+     "step": 1
+    },
+    {
+     "type": "diamond",
+     "id": "crisis",
+     "x": 1540,
+     "y": 440,
+     "width": 300,
+     "height": 260,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Crisis",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "a3",
+     "x": 1510,
+     "y": 860,
+     "width": 160,
+     "height": 170,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       160,
+       -170
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "start": {
+      "id": "ab"
+     },
+     "end": {
+      "id": "crisis"
+     },
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "warn",
+     "icon": "fluent-emoji-flat:warning",
+     "x": 1615,
+     "y": 270,
+     "width": 150,
+     "height": 150,
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 THE CRISIS",
+   "heading": "Stopped since December 2019",
+   "say": [
+    "The Appellate Body has been non-functional since December 2019.",
+    "Non-functional simply means that it is not able to do its work.",
+    "So keep that month and year firmly in your mind for the exam."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "ab",
+     "x": 120,
+     "y": 360,
+     "width": 540,
+     "height": 160,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Appellate Body",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "road",
+     "x": 120,
+     "y": 800,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       960,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 8,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "mark",
+     "x": 1080,
+     "y": 740,
+     "width": 120,
+     "height": 120,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "date",
+     "x": 940,
+     "y": 900,
+     "text": "December 2019",
+     "fontSize": 56,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "diamond",
+     "id": "nf",
+     "x": 860,
+     "y": 290,
+     "width": 600,
+     "height": 300,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Non-functional",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 675,
+     "y": 440,
+     "width": 215,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       215,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "start": {
+      "id": "ab"
+     },
+     "end": {
+      "id": "nf"
+     },
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1140,
+     "y": 730,
+     "width": 15,
+     "height": 140,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       15,
+       -140
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "start": {
+      "id": "mark"
+     },
+     "end": {
+      "id": "nf"
+     },
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "dead",
+     "x": 1220,
+     "y": 800,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       580,
+       0
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 8,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "stop",
+     "icon": "fluent-emoji-flat:stop-sign",
+     "x": 1580,
+     "y": 320,
+     "width": 180,
+     "height": 180,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "cw",
+     "x": 1550,
+     "y": 530,
+     "text": "cannot work",
+     "fontSize": 40,
+     "strokeColor": "#ff8787",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "cal",
+     "icon": "fluent-emoji-flat:calendar",
+     "x": 720,
+     "y": 850,
+     "width": 130,
+     "height": 130,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "rem",
+     "x": 1380,
+     "y": 880,
+     "text": "date to remember",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "under",
+     "x": 940,
+     "y": 985,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       200,
+       8
+      ],
+      [
+       400,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 5,
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 THE CAUSE",
+   "heading": "Why did it stop working?",
+   "say": [
+    "Now comes the most important question, why did it stop working?",
+    "The answer is that the United States of America blocked appointments.",
+    "With appointments blocked, the Appellate Body could not function."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "stopped",
+     "x": 1180,
+     "y": 290,
+     "width": 620,
+     "height": 150,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Appellate Body stopped",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "why",
+     "x": 860,
+     "y": 310,
+     "text": "Why?",
+     "fontSize": 72,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "think",
+     "icon": "fluent-emoji-flat:classical-building",
+     "x": 190,
+     "y": 280,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "usa",
+     "x": 120,
+     "y": 590,
+     "width": 340,
+     "height": 220,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "USA",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "appt",
+     "x": 760,
+     "y": 620,
+     "width": 500,
+     "height": 160,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Appointments",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 475,
+     "y": 700,
+     "width": 270,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       270,
+       0
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "start": {
+      "id": "usa"
+     },
+     "end": {
+      "id": "appt"
+     },
+     "step": 1,
+     "label": {
+      "text": "blocked",
+      "fontSize": 36
+     }
+    },
+    {
+     "type": "image",
+     "id": "stop",
+     "icon": "fluent-emoji-flat:stop-sign",
+     "x": 930,
+     "y": 830,
+     "width": 160,
+     "height": 160,
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1030,
+     "y": 610,
+     "width": 230,
+     "height": 155,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       230,
+       -155
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "start": {
+      "id": "appt"
+     },
+     "end": {
+      "id": "stopped"
+     },
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "c1",
+     "icon": "fluent-emoji-flat:chair",
+     "x": 1380,
+     "y": 620,
+     "width": 130,
+     "height": 130,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "c2",
+     "icon": "fluent-emoji-flat:chair",
+     "x": 1530,
+     "y": 620,
+     "width": 130,
+     "height": 130,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "c3",
+     "icon": "fluent-emoji-flat:chair",
+     "x": 1680,
+     "y": 620,
+     "width": 130,
+     "height": 130,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "seats",
+     "x": 1400,
+     "y": 790,
+     "text": "seats not filled",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "brace",
+     "x": 1380,
+     "y": 865,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       25
+      ],
+      [
+       430,
+       25
+      ],
+      [
+       430,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "nf",
+     "x": 1440,
+     "y": 930,
+     "text": "cannot function",
+     "fontSize": 44,
+     "strokeColor": "#ff8787",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "REMEMBER",
+   "subtitle": "December 2019 and blocked appointments",
+   "say": [
+    "Remember three things together: the Appellate Body, December 2019, and the USA.",
+    "An institution depends on its people, and blocked appointments can bring it to a halt."
+   ]
+  }
+ ]
+}
