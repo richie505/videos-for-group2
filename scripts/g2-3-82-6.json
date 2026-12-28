@@ -1,0 +1,1211 @@
+{
+ "id": "g2-3-82-6",
+ "topic": "Balance of Payments - Structure, Current and Capital Account, Convertibility, Forex Reserves",
+ "title": "IMF and SDR",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Indian Economy",
+   "title": "IMF AND SDR",
+   "subtitle": "Help when a country runs short",
+   "highlight": [],
+   "say": [
+    "A country cannot cover its foreign payments with its reserves.",
+    "Where can it turn? This is the story of the IMF and the SDR."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 THE IMF'S JOB",
+   "heading": "What the IMF is for",
+   "say": [
+    "The main job of the IMF is to help its members solve balance of payments problems.",
+    "Its loans meet temporary deficits in the balance of payments.",
+    "Development projects are different. Those are the work of the World Bank."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "imf",
+     "x": 120,
+     "y": 420,
+     "width": 420,
+     "height": 300,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "image",
+     "id": "imfic",
+     "icon": "fluent-emoji-flat:bank",
+     "x": 250,
+     "y": 450,
+     "width": 160,
+     "height": 160,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "imft",
+     "x": 290,
+     "y": 640,
+     "text": "IMF",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "mem",
+     "x": 1340,
+     "y": 420,
+     "width": 460,
+     "height": 300,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "memt",
+     "x": 1416,
+     "y": 480,
+     "text": "Member country",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "mems",
+     "x": 1449,
+     "y": 590,
+     "text": "BoP problem",
+     "fontSize": 40,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "arrow",
+     "id": "help",
+     "x": 560,
+     "y": 480,
+     "width": 760,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       760,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "helpt",
+     "x": 801,
+     "y": 420,
+     "text": "helps solve it",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "arrow",
+     "id": "loan",
+     "x": 560,
+     "y": 640,
+     "width": 760,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       760,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "loant",
+     "x": 885,
+     "y": 570,
+     "text": "loans",
+     "fontSize": 40,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "loant2",
+     "x": 688,
+     "y": 675,
+     "text": "for a temporary BoP deficit",
+     "fontSize": 34,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "wb",
+     "x": 620,
+     "y": 820,
+     "width": 640,
+     "height": 170,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "World Bank",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "con",
+     "icon": "fluent-emoji-flat:building-construction",
+     "x": 1380,
+     "y": 820,
+     "width": 170,
+     "height": 170,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "devt",
+     "x": 132,
+     "y": 880,
+     "text": "Development projects",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "dev",
+     "x": 540,
+     "y": 902,
+     "width": 60,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       60,
+       0
+      ]
+     ],
+     "strokeColor": "#a5d8ff",
+     "strokeWidth": 3,
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 THE IMF'S JOB",
+   "heading": "The core function",
+   "say": [
+    "The core function of the IMF is surveillance.",
+    "In simple words, surveillance means keeping watch."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "core",
+     "x": 660,
+     "y": 270,
+     "width": 600,
+     "height": 190,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "SURVEILLANCE",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "glass",
+     "icon": "fluent-emoji-flat:magnifying-glass-tilted-left",
+     "x": 300,
+     "y": 280,
+     "width": 180,
+     "height": 180,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "coret",
+     "x": 1383,
+     "y": 340,
+     "text": "core function",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 760,
+     "y": 460,
+     "width": 360,
+     "height": 240,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -360,
+       240
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 960,
+     "y": 480,
+     "width": 0,
+     "height": 220,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       220
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a3",
+     "x": 1160,
+     "y": 460,
+     "width": 360,
+     "height": 240,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       360,
+       240
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "m1",
+     "x": 160,
+     "y": 720,
+     "width": 440,
+     "height": 170,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Member",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "m2",
+     "x": 740,
+     "y": 720,
+     "width": 440,
+     "height": 170,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Member",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "m3",
+     "x": 1320,
+     "y": 720,
+     "width": 440,
+     "height": 170,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Member",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "watch",
+     "x": 788,
+     "y": 940,
+     "text": "keeping watch",
+     "fontSize": 48,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 LAST RESORT",
+   "heading": "Lender of last resort",
+   "say": [
+    "Sometimes a country's reserves cannot cover its deficit.",
+    "Then the IMF acts as the lender of last resort.",
+    "India drew on the IMF in 1991."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "tank",
+     "x": 160,
+     "y": 400,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       420
+      ],
+      [
+       300,
+       420
+      ],
+      [
+       300,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "water",
+     "x": 180,
+     "y": 720,
+     "width": 260,
+     "height": 85,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "rest",
+     "x": 222,
+     "y": 850,
+     "text": "Reserves",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "def",
+     "x": 580,
+     "y": 400,
+     "width": 300,
+     "height": 420,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Deficit",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "short",
+     "x": 290,
+     "y": 320,
+     "text": "reserves fall short",
+     "fontSize": 44,
+     "strokeColor": "#ff8787",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "buoy",
+     "icon": "fluent-emoji-flat:ring-buoy",
+     "x": 1000,
+     "y": 430,
+     "width": 200,
+     "height": 200,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "lolr",
+     "x": 1300,
+     "y": 420,
+     "width": 500,
+     "height": 220,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "l1",
+     "x": 1417,
+     "y": 470,
+     "text": "IMF: lender",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "l2",
+     "x": 1381,
+     "y": 550,
+     "text": "of last resort",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "save",
+     "x": 1280,
+     "y": 540,
+     "width": 60,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -60,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "save2",
+     "x": 990,
+     "y": 540,
+     "width": 90,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -90,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "road",
+     "x": 1000,
+     "y": 900,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       800,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "y91",
+     "x": 1340,
+     "y": 875,
+     "width": 50,
+     "height": 50,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "yr",
+     "x": 1295,
+     "y": 790,
+     "text": "1991",
+     "fontSize": 64,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "ind",
+     "x": 1134,
+     "y": 945,
+     "text": "India drew on the IMF",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 RESERVE TRANCHE",
+   "heading": "The reserve or gold tranche",
+   "say": [
+    "Each member has a quota in the IMF.",
+    "From it comes the reserve tranche, also called the gold tranche.",
+    "It is the member's unconditional drawing right.",
+    "It works as a credit system of the IMF."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "q1",
+     "x": 200,
+     "y": 480,
+     "width": 520,
+     "height": 420,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "qt",
+     "x": 291,
+     "y": 660,
+     "text": "Member's quota",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "tr",
+     "x": 200,
+     "y": 300,
+     "width": 520,
+     "height": 160,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Reserve tranche",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "gold",
+     "x": 262,
+     "y": 930,
+     "text": "also: gold tranche",
+     "fontSize": 40,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "coin",
+     "icon": "fluent-emoji-flat:coin",
+     "x": 760,
+     "y": 290,
+     "width": 150,
+     "height": 150,
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "d",
+     "x": 940,
+     "y": 380,
+     "width": 260,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       260,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "m",
+     "x": 1220,
+     "y": 290,
+     "width": 560,
+     "height": 180,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Member draws",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "un",
+     "x": 1218,
+     "y": 510,
+     "text": "unconditional drawing right",
+     "fontSize": 38,
+     "strokeColor": "#8ce99a",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "card",
+     "icon": "fluent-emoji-flat:credit-card",
+     "x": 1180,
+     "y": 660,
+     "width": 220,
+     "height": 220,
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "cr",
+     "x": 1430,
+     "y": 680,
+     "width": 400,
+     "height": 200,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "c1",
+     "x": 1509,
+     "y": 715,
+     "text": "IMF credit",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "c2",
+     "x": 1557,
+     "y": 795,
+     "text": "system",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 SDR",
+   "heading": "SDR: paper gold",
+   "say": [
+    "SDR is a reserve asset of the IMF, dating from 1969.",
+    "People call it paper gold.",
+    "Yet it is not paper currency, and it is not metal.",
+    "It exists only as book-keeping entries."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "sdr",
+     "x": 160,
+     "y": 300,
+     "width": 420,
+     "height": 260,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "SDR",
+      "fontSize": 72,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "ra",
+     "x": 183,
+     "y": 600,
+     "text": "IMF reserve asset",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "y69",
+     "x": 300,
+     "y": 670,
+     "text": "1969",
+     "fontSize": 64,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "arrow",
+     "id": "pg",
+     "x": 600,
+     "y": 430,
+     "width": 140,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       140,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "pgt",
+     "x": 775,
+     "y": 400,
+     "text": "\"paper gold\"",
+     "fontSize": 56,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "note",
+     "icon": "fluent-emoji-flat:dollar-banknote",
+     "x": 1300,
+     "y": 290,
+     "width": 200,
+     "height": 200,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "metal",
+     "icon": "fluent-emoji-flat:coin",
+     "x": 1580,
+     "y": 290,
+     "width": 200,
+     "height": 200,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "x1",
+     "x": 1300,
+     "y": 290,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       200,
+       200
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 8,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "x2",
+     "x": 1500,
+     "y": 290,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -200,
+       200
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 8,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "x3",
+     "x": 1580,
+     "y": 290,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       200,
+       200
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 8,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "x4",
+     "x": 1780,
+     "y": 290,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -200,
+       200
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 8,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "n1",
+     "x": 1301,
+     "y": 520,
+     "text": "not paper",
+     "fontSize": 40,
+     "strokeColor": "#ff8787",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "n2",
+     "x": 1581,
+     "y": 520,
+     "text": "not metal",
+     "fontSize": 40,
+     "strokeColor": "#ff8787",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "book",
+     "x": 800,
+     "y": 650,
+     "width": 900,
+     "height": 350,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "line",
+     "id": "spine",
+     "x": 1250,
+     "y": 670,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       200
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "bk1",
+     "x": 904,
+     "y": 700,
+     "text": "SDR account",
+     "fontSize": 40,
+     "strokeColor": "#8ce99a",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "bk2",
+     "x": 1354,
+     "y": 700,
+     "text": "SDR account",
+     "fontSize": 40,
+     "strokeColor": "#8ce99a",
+     "step": 3
+    },
+    {
+     "type": "line",
+     "id": "r1",
+     "x": 850,
+     "y": 790,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       340,
+       0
+      ]
+     ],
+     "strokeColor": "#a5d8ff",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "line",
+     "id": "r2",
+     "x": 850,
+     "y": 850,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       340,
+       0
+      ]
+     ],
+     "strokeColor": "#a5d8ff",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "line",
+     "id": "r3",
+     "x": 1310,
+     "y": 790,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       340,
+       0
+      ]
+     ],
+     "strokeColor": "#a5d8ff",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "line",
+     "id": "r4",
+     "x": 1310,
+     "y": 850,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       340,
+       0
+      ]
+     ],
+     "strokeColor": "#a5d8ff",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "only",
+     "x": 948,
+     "y": 910,
+     "text": "only book-keeping entries",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "image",
+     "id": "led",
+     "icon": "fluent-emoji-flat:ledger",
+     "x": 470,
+     "y": 760,
+     "width": 220,
+     "height": 220,
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "IMF AND SDR",
+   "subtitle": "Watch, lend, and keep the books",
+   "say": [
+    "So the IMF keeps watch, and lends when a country runs short.",
+    "The reserve tranche is a member's own right to draw.",
+    "And the SDR is gold that lives only in the books."
+   ]
+  }
+ ]
+}
