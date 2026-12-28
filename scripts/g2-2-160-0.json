@@ -1,0 +1,1601 @@
+{
+ "id": "g2-2-160-0",
+ "topic": "Flagship Programmes – Infrastructure, Industry, Energy and Digital",
+ "title": "Infrastructure and Connectivity Programmes",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Indian Economy",
+   "title": "CONNECTING INDIA",
+   "subtitle": "Roads, ports, skies and planning",
+   "highlight": [],
+   "say": [
+    "A lorry on a highway, a village road, a small town flight.",
+    "Which government programme stands behind each one?"
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 ROADS",
+   "heading": "Golden Quadrilateral",
+   "say": [
+    "The Golden Quadrilateral is Phase One of the N H D P.",
+    "It is a network of four lane highways.",
+    "These highways join Delhi, Mumbai, Chennai and Kolkata.",
+    "It was launched under Prime Minister Atal Bihari Vajpayee, from 1999 to 2001."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "d",
+     "x": 740,
+     "y": 270,
+     "width": 300,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "label": {
+      "text": "Delhi",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "m",
+     "x": 120,
+     "y": 570,
+     "width": 300,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "label": {
+      "text": "Mumbai",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "k",
+     "x": 1360,
+     "y": 570,
+     "width": 300,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "label": {
+      "text": "Kolkata",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "c",
+     "x": 740,
+     "y": 870,
+     "width": 300,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "label": {
+      "text": "Chennai",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "p1",
+     "x": 182,
+     "y": 280,
+     "text": "NHDP Phase I",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "p2",
+     "x": 142,
+     "y": 350,
+     "text": "Golden Quadrilateral",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "truck",
+     "icon": "fluent-emoji-flat:delivery-truck",
+     "x": 790,
+     "y": 550,
+     "width": 200,
+     "height": 200,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "p3",
+     "x": 692,
+     "y": 760,
+     "text": "Four-lane highways",
+     "fontSize": 40,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 750,
+     "y": 370,
+     "width": 360,
+     "height": 210,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -360,
+       210
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "d"
+     },
+     "end": {
+      "id": "m"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 400,
+     "y": 680,
+     "width": 360,
+     "height": 210,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       360,
+       210
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "m"
+     },
+     "end": {
+      "id": "c"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a3",
+     "x": 1030,
+     "y": 890,
+     "width": 360,
+     "height": 210,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       360,
+       -210
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "c"
+     },
+     "end": {
+      "id": "k"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a4",
+     "x": 1390,
+     "y": 580,
+     "width": 360,
+     "height": 210,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -360,
+       -210
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "k"
+     },
+     "end": {
+      "id": "d"
+     }
+    },
+    {
+     "type": "text",
+     "id": "v1",
+     "x": 1427,
+     "y": 290,
+     "text": "PM Vajpayee",
+     "fontSize": 44,
+     "strokeColor": "#8ce99a",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "v2",
+     "x": 1428,
+     "y": 360,
+     "text": "1999 to 2001",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 ROADS",
+   "heading": "PM Gramin Sadak Yojana",
+   "say": [
+    "Highways join big cities, but villages need roads too.",
+    "The PM Gramin Sadak Yojana began in 2000.",
+    "It is the rural roads programme of the Vajpayee era."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "hw",
+     "x": 120,
+     "y": 330,
+     "width": 520,
+     "height": 160,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Big cities",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "city",
+     "icon": "fluent-emoji-flat:houses",
+     "x": 1400,
+     "y": 290,
+     "width": 240,
+     "height": 240,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "vl",
+     "x": 1414,
+     "y": 550,
+     "text": "Villages",
+     "fontSize": 48,
+     "strokeColor": "#8ce99a",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "r1",
+     "x": 640,
+     "y": 390,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       250,
+       20
+      ],
+      [
+       480,
+       -10
+      ],
+      [
+       740,
+       10
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "r2",
+     "x": 640,
+     "y": 440,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       250,
+       20
+      ],
+      [
+       480,
+       -10
+      ],
+      [
+       740,
+       10
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "y",
+     "x": 560,
+     "y": 640,
+     "width": 800,
+     "height": 170,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "PM Gramin Sadak Yojana",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "yr",
+     "x": 762,
+     "y": 850,
+     "text": "Started in 2000",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "tr",
+     "icon": "fluent-emoji-flat:tractor",
+     "x": 150,
+     "y": 640,
+     "width": 240,
+     "height": 240,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "rr",
+     "x": 157,
+     "y": 920,
+     "text": "Rural roads",
+     "fontSize": 44,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "vj",
+     "x": 1465,
+     "y": 700,
+     "text": "Vajpayee era",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 CORRIDORS AND PORTS",
+   "heading": "Bharatmala, 2017",
+   "say": [
+    "Bharatmala was started in 2017 for highways.",
+    "It covers economic corridors, border roads and coastal roads.",
+    "The bodies linked with it are the National Highways Authority of India.",
+    "The other is the Ministry of Road Transport and Highways."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "bm",
+     "x": 660,
+     "y": 270,
+     "width": 600,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Bharatmala 2017",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "tk",
+     "icon": "fluent-emoji-flat:delivery-truck",
+     "x": 250,
+     "y": 260,
+     "width": 180,
+     "height": 180,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "e",
+     "x": 120,
+     "y": 540,
+     "width": 480,
+     "height": 160,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Economic corridors",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "bo",
+     "x": 720,
+     "y": 540,
+     "width": 480,
+     "height": 160,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Border roads",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "co",
+     "x": 1320,
+     "y": 540,
+     "width": 480,
+     "height": 160,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Coastal roads",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 720,
+     "y": 425,
+     "width": 340,
+     "height": 105,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -340,
+       105
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "bm"
+     },
+     "end": {
+      "id": "e"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 960,
+     "y": 425,
+     "width": 0,
+     "height": 105,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       105
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "bm"
+     },
+     "end": {
+      "id": "bo"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a3",
+     "x": 1200,
+     "y": 425,
+     "width": 340,
+     "height": 105,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       340,
+       105
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "bm"
+     },
+     "end": {
+      "id": "co"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "n",
+     "x": 260,
+     "y": 820,
+     "width": 500,
+     "height": 160,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "NHAI",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "mo",
+     "x": 1160,
+     "y": 820,
+     "width": 500,
+     "height": 160,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "MoRTH",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "lk",
+     "x": 831,
+     "y": 880,
+     "text": "Linked bodies",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 CORRIDORS AND PORTS",
+   "heading": "Sagarmala, 2015",
+   "say": [
+    "Next, look towards the sea.",
+    "Sagarmala, from 2015, stands for port led development.",
+    "It is under the Ministry of Ports, Shipping and Waterways."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "w1",
+     "x": 100,
+     "y": 720,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       150,
+       -30
+      ],
+      [
+       300,
+       0
+      ],
+      [
+       450,
+       -30
+      ],
+      [
+       600,
+       0
+      ],
+      [
+       750,
+       -30
+      ],
+      [
+       900,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "w2",
+     "x": 160,
+     "y": 800,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       150,
+       -30
+      ],
+      [
+       300,
+       0
+      ],
+      [
+       450,
+       -30
+      ],
+      [
+       600,
+       0
+      ],
+      [
+       750,
+       -30
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "sh",
+     "icon": "fluent-emoji-flat:ship",
+     "x": 330,
+     "y": 410,
+     "width": 260,
+     "height": 260,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "an",
+     "icon": "fluent-emoji-flat:anchor",
+     "x": 1080,
+     "y": 610,
+     "width": 200,
+     "height": 200,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "sg",
+     "x": 1120,
+     "y": 290,
+     "width": 640,
+     "height": 170,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Sagarmala 2015",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "pl",
+     "x": 1198,
+     "y": 500,
+     "text": "Port-led development",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "mn",
+     "x": 460,
+     "y": 880,
+     "width": 1000,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Ministry of Ports, Shipping and Waterways",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 THE SKIES",
+   "heading": "UDAN: flying for the common person",
+   "say": [
+    "UDAN is the regional connectivity scheme for air travel.",
+    "The name stands for Ude Desh ka Aam Nagrik.",
+    "The scheme came in October 2016, and the first flight was in April 2017.",
+    "It aims at cost effective regional air links for common people."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "pl",
+     "icon": "fluent-emoji-flat:airplane",
+     "x": 150,
+     "y": 280,
+     "width": 240,
+     "height": 240,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "u",
+     "x": 500,
+     "y": 300,
+     "width": 520,
+     "height": 180,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "UDAN (RCS)",
+      "fontSize": 54,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "nm",
+     "x": 1176,
+     "y": 360,
+     "text": "Ude Desh ka Aam Nagrik",
+     "fontSize": 42,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "tl",
+     "x": 160,
+     "y": 700,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1600,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "o1",
+     "x": 380,
+     "y": 665,
+     "width": 70,
+     "height": 70,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#ffa94d",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "o2",
+     "x": 1280,
+     "y": 665,
+     "width": 70,
+     "height": 70,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#8ce99a",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "d1",
+     "x": 318,
+     "y": 590,
+     "text": "Oct 2016",
+     "fontSize": 44,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "s1",
+     "x": 352,
+     "y": 760,
+     "text": "Scheme",
+     "fontSize": 38,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "d2",
+     "x": 1194,
+     "y": 590,
+     "text": "April 2017",
+     "fontSize": 44,
+     "strokeColor": "#8ce99a",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "s2",
+     "x": 1190,
+     "y": 760,
+     "text": "First flight",
+     "fontSize": 38,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "g",
+     "x": 360,
+     "y": 870,
+     "width": 1200,
+     "height": 130,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Affordable regional flights for common people",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 THE SKIES",
+   "heading": "How UDAN keeps fares low",
+   "say": [
+    "UDAN uses capped fares and viability gap funding.",
+    "It comes under the Ministry of Civil Aviation.",
+    "Remember, capped fares do not mean free travel."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "f",
+     "x": 140,
+     "y": 300,
+     "width": 700,
+     "height": 200,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Capped fares",
+      "fontSize": 54,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "v",
+     "x": 1080,
+     "y": 300,
+     "width": 700,
+     "height": 200,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Viability gap funding",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "tk",
+     "icon": "fluent-emoji-flat:ticket",
+     "x": 390,
+     "y": 540,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "mb",
+     "icon": "fluent-emoji-flat:money-bag",
+     "x": 1330,
+     "y": 540,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "mc",
+     "x": 610,
+     "y": 580,
+     "width": 540,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Civil Aviation",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "mt",
+     "x": 765,
+     "y": 520,
+     "text": "Ministry of",
+     "fontSize": 38,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "nf",
+     "x": 460,
+     "y": 830,
+     "width": 1000,
+     "height": 160,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Capped fare, not free travel",
+      "fontSize": 50,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 THE SKIES",
+   "heading": "National Air Sports Policy 2022",
+   "say": [
+    "The skies are also for sport.",
+    "The National Air Sports Policy came in 2022, from the Ministry of Civil Aviation.",
+    "Its vision is to make India a top air sports nation by 2030."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "pa",
+     "icon": "fluent-emoji-flat:parachute",
+     "x": 180,
+     "y": 300,
+     "width": 260,
+     "height": 260,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "ba",
+     "icon": "fluent-emoji-flat:balloon",
+     "x": 1500,
+     "y": 300,
+     "width": 240,
+     "height": 240,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "p",
+     "x": 590,
+     "y": 300,
+     "width": 740,
+     "height": 190,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Air Sports Policy 2022",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "m",
+     "x": 674,
+     "y": 530,
+     "text": "Ministry of Civil Aviation",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a",
+     "x": 500,
+     "y": 780,
+     "width": 800,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       800,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "n",
+     "x": 241,
+     "y": 750,
+     "text": "2022",
+     "fontSize": 54,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "go",
+     "x": 1340,
+     "y": 670,
+     "width": 460,
+     "height": 230,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "label": {
+      "text": "By 2030",
+      "fontSize": 50,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "vi",
+     "x": 559,
+     "y": 850,
+     "text": "Vision: a top air-sports nation",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 THE BIG PLAN",
+   "heading": "PM Gati Shakti, October 2021",
+   "say": [
+    "Roads, ports and airports work better when planned together.",
+    "PM Gati Shakti was launched in October 2021.",
+    "It is a National Master Plan for multimodal connectivity.",
+    "It uses integrated planning based on a geographic information system."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "rd",
+     "x": 120,
+     "y": 290,
+     "width": 420,
+     "height": 150,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Roads",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "po",
+     "x": 750,
+     "y": 290,
+     "width": 420,
+     "height": 150,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Ports",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "ap",
+     "x": 1380,
+     "y": 290,
+     "width": 420,
+     "height": 150,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Airports",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "gs",
+     "x": 610,
+     "y": 580,
+     "width": 700,
+     "height": 210,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "label": {
+      "text": "PM Gati Shakti",
+      "fontSize": 54,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "dt",
+     "x": 190,
+     "y": 650,
+     "text": "Oct 2021",
+     "fontSize": 50,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 400,
+     "y": 445,
+     "width": 330,
+     "height": 150,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       330,
+       150
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "rd"
+     },
+     "end": {
+      "id": "gs"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 960,
+     "y": 445,
+     "width": 0,
+     "height": 130,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       130
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "po"
+     },
+     "end": {
+      "id": "gs"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a3",
+     "x": 1520,
+     "y": 445,
+     "width": 330,
+     "height": 150,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -330,
+       150
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "ap"
+     },
+     "end": {
+      "id": "gs"
+     }
+    },
+    {
+     "type": "text",
+     "id": "mp",
+     "x": 573,
+     "y": 830,
+     "text": "National Master Plan, multimodal",
+     "fontSize": 44,
+     "strokeColor": "#8ce99a",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "sa",
+     "icon": "fluent-emoji-flat:satellite",
+     "x": 1520,
+     "y": 640,
+     "width": 200,
+     "height": 200,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "gis",
+     "x": 609,
+     "y": 930,
+     "text": "GIS-based integrated planning",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 THE BIG PLAN",
+   "heading": "National Infrastructure Pipeline",
+   "say": [
+    "Building all this needs very large investment.",
+    "The National Infrastructure Pipeline is worth one hundred and eleven lakh crore rupees.",
+    "It covers the years 2020 to 2025."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "fa",
+     "icon": "fluent-emoji-flat:factory",
+     "x": 140,
+     "y": 320,
+     "width": 240,
+     "height": 240,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "mb",
+     "icon": "fluent-emoji-flat:money-with-wings",
+     "x": 1540,
+     "y": 320,
+     "width": 240,
+     "height": 240,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "pp",
+     "x": 260,
+     "y": 620,
+     "width": 1400,
+     "height": 180,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "National Infrastructure Pipeline",
+      "fontSize": 54,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "am",
+     "x": 663,
+     "y": 360,
+     "text": "₹111 lakh crore",
+     "fontSize": 72,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "tl",
+     "x": 460,
+     "y": 900,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1000,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "y1",
+     "x": 287,
+     "y": 875,
+     "text": "2020",
+     "fontSize": 48,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "y2",
+     "x": 1537,
+     "y": 875,
+     "text": "2025",
+     "fontSize": 48,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "STAY CONNECTED",
+   "subtitle": "Link each scheme to its year",
+   "say": [
+    "Think of the chain, from village road to highway, port and runway.",
+    "Each programme fills one gap, and Gati Shakti helps plan them together.",
+    "Which year and ministry can you now match with each name?"
+   ]
+  }
+ ]
+}
