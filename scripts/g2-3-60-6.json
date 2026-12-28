@@ -1,0 +1,1393 @@
+{
+ "id": "g2-3-60-6",
+ "topic": "Monetary Policy – Objectives, Instruments (crr, Slr, Repo, Reverse Repo, Msf, Omo, Laf), Transmission",
+ "title": "Lending-rate Benchmarks and Transmission",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Indian Economy",
+   "title": "LENDING RATES",
+   "subtitle": "Benchmarks and transmission",
+   "highlight": [],
+   "say": [
+    "The Reserve Bank raises one rate in Mumbai.",
+    "How does it reach the interest on your loan?"
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 WHO SETS WHAT",
+   "heading": "Three hands on interest rates",
+   "say": [
+    "The R B I or its Monetary Policy Committee fixes repo, reverse repo, S D F, M S F, Bank Rate, C R R and S L R.",
+    "Each bank sets its P L R or older B P L R, Base Rate, M C L R and the spread over E B L R.",
+    "The market decides the call money rate, TREPS, treasury bill and government security yields.",
+    "Remember, the Prime Lending Rate is set by each bank, not by the R B I."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "e1",
+     "x": 100,
+     "y": 270,
+     "width": 520,
+     "height": 110,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "RBI / MPC fixes",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "e4",
+     "icon": "fluent-emoji-flat:classical-building",
+     "x": 280,
+     "y": 400,
+     "width": 150,
+     "height": 150,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e7",
+     "x": 132,
+     "y": 590,
+     "text": "Repo, reverse repo\nSDF, MSF\nBank Rate\nCRR and SLR",
+     "fontSize": 46,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "e2",
+     "x": 700,
+     "y": 270,
+     "width": 520,
+     "height": 110,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Each bank sets",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "e5",
+     "icon": "fluent-emoji-flat:bank",
+     "x": 880,
+     "y": 400,
+     "width": 150,
+     "height": 150,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e8",
+     "x": 745,
+     "y": 590,
+     "text": "PLR, earlier BPLR\nBase Rate\nMCLR\nspread over EBLR",
+     "fontSize": 46,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "e3",
+     "x": 1300,
+     "y": 270,
+     "width": 520,
+     "height": 110,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Market decides",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "e6",
+     "icon": "fluent-emoji-flat:chart-increasing",
+     "x": 1480,
+     "y": 400,
+     "width": 150,
+     "height": 150,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e9",
+     "x": 1345,
+     "y": 590,
+     "text": "Call money (WACR)\nTREPS\nT-bill yields\nG-sec yields",
+     "fontSize": 46,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "e10",
+     "x": 520,
+     "y": 900,
+     "width": 880,
+     "height": 100,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "PLR: set by banks, not the RBI",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 FOUR BENCHMARKS",
+   "heading": "The road from PLR to EBLR",
+   "say": [
+    "The Prime Lending Rate came in 1994, set by each bank for its best borrowers.",
+    "On 1 July 2010, the Base Rate replaced B P L R as a floor rate for lending.",
+    "The Base Rate was built on the average cost of funds.",
+    "On 1 April 2016 came the M C L R, an internal benchmark.",
+    "From 1 October 2019, new floating retail and M S M E loans follow an external benchmark, the E B L R.",
+    "It may be the repo rate, a three or six month treasury bill, or an F B I L rate.",
+    "This external link passes changes on the fastest."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "e1",
+     "x": 100,
+     "y": 620,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1720,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 8,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "e2",
+     "x": 255,
+     "y": 595,
+     "width": 50,
+     "height": 50,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e3",
+     "x": 232,
+     "y": 520,
+     "text": "1994",
+     "fontSize": 44,
+     "strokeColor": "#74c0fc",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "e4",
+     "x": 110,
+     "y": 300,
+     "width": 340,
+     "height": 130,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "PLR",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "e5",
+     "x": 280,
+     "y": 435,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       75
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e18",
+     "x": 112,
+     "y": 690,
+     "text": "set by each bank\nfor best borrowers",
+     "fontSize": 34,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "e6",
+     "x": 695,
+     "y": 595,
+     "width": 50,
+     "height": 50,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e7",
+     "x": 587,
+     "y": 520,
+     "text": "1 July 2010",
+     "fontSize": 44,
+     "strokeColor": "#8ce99a",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "e8",
+     "x": 550,
+     "y": 300,
+     "width": 340,
+     "height": 130,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Base Rate",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "e9",
+     "x": 720,
+     "y": 435,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       75
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e19",
+     "x": 526,
+     "y": 690,
+     "text": "replaced BPLR\nfloor rate: no lending\nbelow it",
+     "fontSize": 32,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e20",
+     "x": 570,
+     "y": 850,
+     "text": "based on average\ncost of funds",
+     "fontSize": 34,
+     "strokeColor": "#8ce99a",
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "e10",
+     "x": 1135,
+     "y": 595,
+     "width": 50,
+     "height": 50,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "e11",
+     "x": 1015,
+     "y": 520,
+     "text": "1 April 2016",
+     "fontSize": 44,
+     "strokeColor": "#ffa94d",
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "e12",
+     "x": 990,
+     "y": 300,
+     "width": 340,
+     "height": 130,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "MCLR",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "e13",
+     "x": 1160,
+     "y": 435,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       75
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "e21",
+     "x": 992,
+     "y": 690,
+     "text": "internal benchmark",
+     "fontSize": 34,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    },
+    {
+     "type": "ellipse",
+     "id": "e14",
+     "x": 1575,
+     "y": 595,
+     "width": 50,
+     "height": 50,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "e15",
+     "x": 1479,
+     "y": 520,
+     "text": "1 Oct 2019",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 4
+    },
+    {
+     "type": "rectangle",
+     "id": "e16",
+     "x": 1430,
+     "y": 300,
+     "width": 340,
+     "height": 130,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 4,
+     "label": {
+      "text": "EBLR",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "e17",
+     "x": 1600,
+     "y": 435,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       75
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "e22",
+     "x": 1433,
+     "y": 690,
+     "text": "new floating retail\nand MSME loans",
+     "fontSize": 32,
+     "strokeColor": "#a5d8ff",
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "e23",
+     "x": 1433,
+     "y": 800,
+     "text": "repo, 3 or 6 month\nT-bill or FBIL rate",
+     "fontSize": 32,
+     "strokeColor": "#a5d8ff",
+     "step": 5
+    },
+    {
+     "type": "image",
+     "id": "e24",
+     "icon": "fluent-emoji-flat:bullseye",
+     "x": 1540,
+     "y": 890,
+     "width": 120,
+     "height": 120,
+     "step": 6
+    },
+    {
+     "type": "text",
+     "id": "e25",
+     "x": 1253,
+     "y": 930,
+     "text": "fastest",
+     "fontSize": 40,
+     "strokeColor": "#ffd43b",
+     "step": 6
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 FOUR BENCHMARKS",
+   "heading": "Base Rate and MCLR inside",
+   "say": [
+    "The base rate is the minimum rate for all loans.",
+    "There are few exceptions, such as D R I loans and staff loans.",
+    "The actual lending rate is the base rate plus borrower specific charges.",
+    "M C L R adds marginal cost of funds, C R R and S L R cost, operating cost and a tenor premium."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "e1",
+     "x": 191,
+     "y": 270,
+     "text": "Base Rate of interest",
+     "fontSize": 50,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "e2",
+     "x": 200,
+     "y": 370,
+     "width": 560,
+     "height": 110,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "minimum for all loans",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e3",
+     "x": 153,
+     "y": 500,
+     "text": "few exceptions: DRI and staff loans",
+     "fontSize": 34,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "e4",
+     "x": 130,
+     "y": 700,
+     "width": 280,
+     "height": 130,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Base Rate",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e5",
+     "x": 426,
+     "y": 740,
+     "text": "+",
+     "fontSize": 70,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "e6",
+     "x": 485,
+     "y": 700,
+     "width": 300,
+     "height": 130,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "borrower\ncharges",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e7",
+     "x": 184,
+     "y": 880,
+     "text": "= actual lending rate",
+     "fontSize": 46,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e8",
+     "x": 1132,
+     "y": 270,
+     "text": "MCLR is built from",
+     "fontSize": 50,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "e9",
+     "x": 1060,
+     "y": 370,
+     "width": 640,
+     "height": 120,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "marginal cost of funds",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e10",
+     "x": 1060,
+     "y": 520,
+     "width": 640,
+     "height": 120,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "cost of CRR and SLR",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e11",
+     "x": 1060,
+     "y": 670,
+     "width": 640,
+     "height": 120,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "operating cost",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e12",
+     "x": 1060,
+     "y": 820,
+     "width": 640,
+     "height": 120,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "tenor premium",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "e13",
+     "icon": "fluent-emoji-flat:coin",
+     "x": 1720,
+     "y": 520,
+     "width": 110,
+     "height": 110,
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 FOUR BENCHMARKS",
+   "heading": "Purpose and nearby facts",
+   "say": [
+    "M C L R was meant to make each bank's lending rate method transparent.",
+    "It aims at credit rates fair to both borrowers and banks.",
+    "It also aims at faster transmission.",
+    "A hike in C R R reduces the credit that banks can create.",
+    "The incremental C R R targeted only incremental deposits.",
+    "The M S F is an overnight rate, equal to the Bank Rate."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "e1",
+     "x": 346,
+     "y": 270,
+     "text": "Why MCLR?",
+     "fontSize": 54,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "e2",
+     "x": 150,
+     "y": 380,
+     "width": 660,
+     "height": 130,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "transparency in the method",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e3",
+     "x": 150,
+     "y": 560,
+     "width": 660,
+     "height": 130,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "fair to borrowers and banks",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "e5",
+     "icon": "fluent-emoji-flat:balance-scale",
+     "x": 410,
+     "y": 890,
+     "width": 120,
+     "height": 120,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "e4",
+     "x": 150,
+     "y": 740,
+     "width": 660,
+     "height": 130,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "faster transmission",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "e6",
+     "x": 940,
+     "y": 280,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       720
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "e7",
+     "x": 1197,
+     "y": 270,
+     "text": "Related facts",
+     "fontSize": 54,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    },
+    {
+     "type": "image",
+     "id": "e8",
+     "icon": "fluent-emoji-flat:locked",
+     "x": 1010,
+     "y": 380,
+     "width": 120,
+     "height": 120,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "e9",
+     "x": 1170,
+     "y": 420,
+     "text": "CRR hike: less credit creation",
+     "fontSize": 38,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "image",
+     "id": "e10",
+     "icon": "fluent-emoji-flat:money-bag",
+     "x": 1010,
+     "y": 590,
+     "width": 120,
+     "height": 120,
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "e11",
+     "x": 1170,
+     "y": 630,
+     "text": "I-CRR: incremental deposits",
+     "fontSize": 38,
+     "strokeColor": "#f1f3f5",
+     "step": 4
+    },
+    {
+     "type": "image",
+     "id": "e12",
+     "icon": "fluent-emoji-flat:crescent-moon",
+     "x": 1010,
+     "y": 800,
+     "width": 120,
+     "height": 120,
+     "step": 5
+    },
+    {
+     "type": "text",
+     "id": "e13",
+     "x": 1170,
+     "y": 810,
+     "text": "MSF: overnight rate,\nequal to Bank Rate",
+     "fontSize": 38,
+     "strokeColor": "#f1f3f5",
+     "step": 5
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 TRANSMISSION",
+   "heading": "From repo rate to prices",
+   "say": [
+    "Now follow a repo rate hike.",
+    "Money market rates go up.",
+    "Credit becomes costlier.",
+    "Demand falls.",
+    "So inflation cools.",
+    "Policy travels through the interest rate and credit channels.",
+    "It also works through the exchange rate, where a weaker rupee helps exports.",
+    "The last two channels are asset prices and expectations."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "e1",
+     "x": 90,
+     "y": 330,
+     "width": 300,
+     "height": 190,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Repo\nup",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e2",
+     "x": 450,
+     "y": 330,
+     "width": 300,
+     "height": 190,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Money market\nrates up",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e3",
+     "x": 390,
+     "y": 425,
+     "width": 60,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       60,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "e1"
+     },
+     "end": {
+      "id": "e2"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e4",
+     "x": 810,
+     "y": 330,
+     "width": 300,
+     "height": 190,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Costlier\ncredit",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e5",
+     "x": 750,
+     "y": 425,
+     "width": 60,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       60,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "e2"
+     },
+     "end": {
+      "id": "e4"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e6",
+     "x": 1170,
+     "y": 330,
+     "width": 300,
+     "height": 190,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "Lower\ndemand",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e7",
+     "x": 1110,
+     "y": 425,
+     "width": 60,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       60,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "e4"
+     },
+     "end": {
+      "id": "e6"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e8",
+     "x": 1530,
+     "y": 330,
+     "width": 300,
+     "height": 190,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 4,
+     "label": {
+      "text": "Inflation\ncools",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e9",
+     "x": 1470,
+     "y": 425,
+     "width": 60,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       60,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 4,
+     "start": {
+      "id": "e6"
+     },
+     "end": {
+      "id": "e8"
+     }
+    },
+    {
+     "type": "image",
+     "id": "e10",
+     "icon": "fluent-emoji-flat:thermometer",
+     "x": 1620,
+     "y": 540,
+     "width": 100,
+     "height": 100,
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "e11",
+     "x": 577,
+     "y": 640,
+     "text": "Five channels of transmission",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 5
+    },
+    {
+     "type": "image",
+     "id": "e12",
+     "icon": "fluent-emoji-flat:bank",
+     "x": 190,
+     "y": 710,
+     "width": 130,
+     "height": 130,
+     "step": 5
+    },
+    {
+     "type": "text",
+     "id": "e13",
+     "x": 112,
+     "y": 870,
+     "text": "interest rate",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 5
+    },
+    {
+     "type": "ellipse",
+     "id": "e14",
+     "x": 550,
+     "y": 710,
+     "width": 130,
+     "height": 130,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 5,
+     "label": {
+      "text": "2",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e15",
+     "x": 549,
+     "y": 870,
+     "text": "credit",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 5
+    },
+    {
+     "type": "image",
+     "id": "e16",
+     "icon": "fluent-emoji-flat:currency-exchange",
+     "x": 910,
+     "y": 710,
+     "width": 130,
+     "height": 130,
+     "step": 6
+    },
+    {
+     "type": "text",
+     "id": "e17",
+     "x": 832,
+     "y": 870,
+     "text": "exchange rate",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 6
+    },
+    {
+     "type": "text",
+     "id": "e22",
+     "x": 767,
+     "y": 950,
+     "text": "weaker rupee helps exports",
+     "fontSize": 34,
+     "strokeColor": "#a5d8ff",
+     "step": 6
+    },
+    {
+     "type": "ellipse",
+     "id": "e18",
+     "x": 1270,
+     "y": 710,
+     "width": 130,
+     "height": 130,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 7,
+     "label": {
+      "text": "4",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e19",
+     "x": 1214,
+     "y": 870,
+     "text": "asset price",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 7
+    },
+    {
+     "type": "ellipse",
+     "id": "e20",
+     "x": 1630,
+     "y": 710,
+     "width": 130,
+     "height": 130,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 7,
+     "label": {
+      "text": "5",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e21",
+     "x": 1563,
+     "y": 870,
+     "text": "expectations",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 7
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "FOLLOW THE RATE",
+   "subtitle": "PLR, Base Rate, MCLR, EBLR",
+   "say": [
+    "Keep the four benchmarks and their dates in order.",
+    "Then trace how one repo change reaches prices."
+   ]
+  }
+ ]
+}
