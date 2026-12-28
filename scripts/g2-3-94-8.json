@@ -1,0 +1,1273 @@
+{
+ "id": "g2-3-94-8",
+ "topic": "Agricultural Credit – Institutional Structure, Nabard, Kcc, Priority Sector Lending, Interest Subvention",
+ "title": "Priority Sector Lending",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Indian Economy",
+   "title": "PRIORITY SECTOR LENDING",
+   "subtitle": "Targets, coverage and shortfalls",
+   "highlight": [],
+   "say": [
+    "Some borrowers get a share of bank credit set aside for them.",
+    "This is called priority sector lending."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 OVERALL TARGETS",
+   "heading": "Start with 100 rupees",
+   "say": [
+    "Picture a domestic bank with 100 rupees of Adjusted Net Bank Credit, or ANBC.",
+    "Its overall priority sector target is 40 percent of ANBC.",
+    "So 40 of those 100 rupees are meant for priority sectors."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "bank",
+     "icon": "fluent-emoji-flat:bank",
+     "x": 120,
+     "y": 300,
+     "width": 240,
+     "height": 240,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t0",
+     "x": 130,
+     "y": 570,
+     "text": "Domestic bank",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "all",
+     "x": 500,
+     "y": 400,
+     "width": 1300,
+     "height": 170,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "100 rupees of ANBC",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t1",
+     "x": 500,
+     "y": 300,
+     "text": "Overall target: 40% of ANBC",
+     "fontSize": 52,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "p40",
+     "x": 500,
+     "y": 680,
+     "width": 520,
+     "height": 170,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "40 rupees",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "p60",
+     "x": 1020,
+     "y": 680,
+     "width": 780,
+     "height": 170,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "the other 60",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t2",
+     "x": 590,
+     "y": 890,
+     "text": "Priority sectors",
+     "fontSize": 44,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "br",
+     "x": 500,
+     "y": 620,
+     "points": [
+      [
+       0,
+       20
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       520,
+       0
+      ],
+      [
+       520,
+       20
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 OVERALL TARGETS",
+   "heading": "Rural and small finance banks",
+   "say": [
+    "Regional Rural Banks have a much higher overall target of 75 percent.",
+    "Small Finance Banks have an overall target of 60 percent from financial year 2025-26.",
+    "Compare that with 40 percent for domestic banks."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "base",
+     "x": 200,
+     "y": 880,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1520,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "rrb",
+     "x": 300,
+     "y": 355,
+     "width": 300,
+     "height": 525,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "75%",
+      "fontSize": 72,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "rl",
+     "x": 387,
+     "y": 910,
+     "text": "RRBs",
+     "fontSize": 44,
+     "strokeColor": "#8ce99a",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "sfb",
+     "x": 810,
+     "y": 460,
+     "width": 300,
+     "height": 420,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "60%",
+      "fontSize": 72,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "sl",
+     "x": 894,
+     "y": 910,
+     "text": "SFBs",
+     "fontSize": 44,
+     "strokeColor": "#74c0fc",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "fy",
+     "x": 815,
+     "y": 385,
+     "text": "from FY 2025-26",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "dom",
+     "x": 1320,
+     "y": 600,
+     "width": 300,
+     "height": 280,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "40%",
+      "fontSize": 72,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "dl",
+     "x": 1326,
+     "y": 910,
+     "text": "Domestic banks",
+     "fontSize": 40,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "vil",
+     "icon": "fluent-emoji-flat:house-with-garden",
+     "x": 1500,
+     "y": 270,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 FARM TARGETS",
+   "heading": "Targets for the farm side",
+   "say": [
+    "The page also sets targets linked to farming, again as a share of ANBC.",
+    "Agriculture has a target of 18 percent.",
+    "Small and marginal farmers have a target of 10 percent.",
+    "Non-corporate farmers have a target of 14 percent."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "sheaf",
+     "icon": "fluent-emoji-flat:sheaf-of-rice",
+     "x": 130,
+     "y": 290,
+     "width": 230,
+     "height": 230,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "h",
+     "x": 440,
+     "y": 380,
+     "text": "Farm targets, % of ANBC",
+     "fontSize": 56,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "a",
+     "x": 130,
+     "y": 590,
+     "width": 460,
+     "height": 340,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "label": {
+      "text": "18%",
+      "fontSize": 72,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "al",
+     "x": 245,
+     "y": 950,
+     "text": "Agriculture",
+     "fontSize": 44,
+     "strokeColor": "#8ce99a",
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "s",
+     "x": 730,
+     "y": 590,
+     "width": 460,
+     "height": 340,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "label": {
+      "text": "10%",
+      "fontSize": 72,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "sl",
+     "x": 705,
+     "y": 950,
+     "text": "Small and marginal farmers",
+     "fontSize": 40,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "n",
+     "x": 1330,
+     "y": 590,
+     "width": 460,
+     "height": 340,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "label": {
+      "text": "14%",
+      "fontSize": 72,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "nl",
+     "x": 1345,
+     "y": 950,
+     "text": "Non-corporate farmers",
+     "fontSize": 40,
+     "strokeColor": "#74c0fc",
+     "step": 3
+    },
+    {
+     "type": "image",
+     "id": "fm",
+     "icon": "fluent-emoji-flat:farmer",
+     "x": 1500,
+     "y": 290,
+     "width": 230,
+     "height": 230,
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 WHAT COUNTS",
+   "heading": "Who is covered",
+   "say": [
+    "Which loans count as priority sector lending?",
+    "Agriculture, micro and small enterprises, and weaker sections are covered.",
+    "Export credit, education and housing are covered too.",
+    "So are social infrastructure and renewable energy."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "hub",
+     "x": 710,
+     "y": 280,
+     "width": 500,
+     "height": 150,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "Priority sectors",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "a",
+     "x": 100,
+     "y": 560,
+     "width": 400,
+     "height": 120,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Agriculture",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b",
+     "x": 100,
+     "y": 710,
+     "width": 400,
+     "height": 120,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Micro, small firms",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "c",
+     "x": 100,
+     "y": 860,
+     "width": 400,
+     "height": 120,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Weaker sections",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "d",
+     "x": 760,
+     "y": 560,
+     "width": 400,
+     "height": 120,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Export credit",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e",
+     "x": 760,
+     "y": 710,
+     "width": 400,
+     "height": 120,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Education",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "f",
+     "x": 760,
+     "y": 860,
+     "width": 400,
+     "height": 120,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Housing",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "g",
+     "x": 1420,
+     "y": 560,
+     "width": 400,
+     "height": 120,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Social infra",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "h",
+     "x": 1420,
+     "y": 710,
+     "width": 400,
+     "height": 120,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Renewable energy",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "x1",
+     "x": 760,
+     "y": 400,
+     "width": 460,
+     "height": 160,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -460,
+       160
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "hub"
+     },
+     "end": {
+      "id": "a"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "x2",
+     "x": 960,
+     "y": 430,
+     "width": 0,
+     "height": 130,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       130
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "hub"
+     },
+     "end": {
+      "id": "d"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "x3",
+     "x": 1160,
+     "y": 400,
+     "width": 460,
+     "height": 160,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       460,
+       160
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "hub"
+     },
+     "end": {
+      "id": "g"
+     }
+    },
+    {
+     "type": "image",
+     "id": "sch",
+     "icon": "fluent-emoji-flat:school",
+     "x": 1220,
+     "y": 715,
+     "width": 150,
+     "height": 150,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "sun",
+     "icon": "fluent-emoji-flat:sun",
+     "x": 1540,
+     "y": 860,
+     "width": 140,
+     "height": 140,
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 WHAT COUNTS",
+   "heading": "One clear exclusion",
+   "say": [
+    "One thing on the page is clearly left out.",
+    "Luxury consumer goods are excluded from priority sector coverage."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "box",
+     "x": 140,
+     "y": 330,
+     "width": 760,
+     "height": 600,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "in",
+     "x": 320,
+     "y": 370,
+     "text": "Priority coverage",
+     "fontSize": 50,
+     "strokeColor": "#8ce99a",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "h",
+     "icon": "fluent-emoji-flat:house",
+     "x": 210,
+     "y": 500,
+     "width": 240,
+     "height": 240,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "s",
+     "icon": "fluent-emoji-flat:seedling",
+     "x": 580,
+     "y": 500,
+     "width": 240,
+     "height": 240,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "f",
+     "icon": "fluent-emoji-flat:factory",
+     "x": 415,
+     "y": 745,
+     "width": 180,
+     "height": 180,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "out",
+     "x": 1100,
+     "y": 330,
+     "width": 660,
+     "height": 600,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "gem",
+     "icon": "fluent-emoji-flat:gem-stone",
+     "x": 1300,
+     "y": 430,
+     "width": 260,
+     "height": 260,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "x1",
+     "x": 1270,
+     "y": 400,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       320,
+       320
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 8,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "x2",
+     "x": 1590,
+     "y": 400,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -320,
+       320
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 8,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "lx",
+     "x": 1220,
+     "y": 770,
+     "text": "Luxury consumer goods",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "ex",
+     "x": 1320,
+     "y": 840,
+     "text": "Excluded",
+     "fontSize": 52,
+     "strokeColor": "#ff8787",
+     "step": 1
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 MISSED TARGETS",
+   "heading": "When a bank falls short",
+   "say": [
+    "Now suppose a bank falls short of its target.",
+    "The shortfall amount is deposited in a fund with NABARD.",
+    "It is the Rural Infrastructure Development Fund, called RIDF."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "bk",
+     "icon": "fluent-emoji-flat:bank",
+     "x": 150,
+     "y": 420,
+     "width": 240,
+     "height": 240,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "short",
+     "x": 100,
+     "y": 720,
+     "width": 360,
+     "height": 150,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Short bank",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "go",
+     "x": 500,
+     "y": 790,
+     "width": 660,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       660,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "short"
+     },
+     "end": {
+      "id": "fund"
+     }
+    },
+    {
+     "type": "text",
+     "id": "sf",
+     "x": 660,
+     "y": 720,
+     "text": "Shortfall deposit",
+     "fontSize": 40,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "fund",
+     "x": 1180,
+     "y": 620,
+     "width": 620,
+     "height": 340,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "NABARD: RIDF",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "roof",
+     "x": 1150,
+     "y": 600,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       340,
+       -200
+      ],
+      [
+       680,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "full1",
+     "x": 1200,
+     "y": 980,
+     "text": "Rural Infrastructure Development Fund",
+     "fontSize": 30,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "cn",
+     "icon": "fluent-emoji-flat:coin",
+     "x": 760,
+     "y": 840,
+     "width": 150,
+     "height": 150,
+     "step": 1
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 MISSED TARGETS",
+   "heading": "Another route: PSLCs",
+   "say": [
+    "There is also a market tool called Priority Sector Lending Certificates, or PSLCs.",
+    "A bank that is short can buy these certificates.",
+    "Buying them lets the short bank meet its targets."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "cert",
+     "x": 710,
+     "y": 300,
+     "width": 500,
+     "height": 240,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "PSLC",
+      "fontSize": 72,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "c1",
+     "x": 750,
+     "y": 335,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       420,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "c2",
+     "x": 750,
+     "y": 505,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       420,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "short",
+     "x": 130,
+     "y": 620,
+     "width": 460,
+     "height": 240,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "label": {
+      "text": "Short bank",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "sell",
+     "x": 1330,
+     "y": 620,
+     "width": 460,
+     "height": 240,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "label": {
+      "text": "Seller",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "pay",
+     "x": 600,
+     "y": 760,
+     "width": 720,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       720,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "short"
+     },
+     "end": {
+      "id": "sell"
+     }
+    },
+    {
+     "type": "text",
+     "id": "pl",
+     "x": 870,
+     "y": 780,
+     "text": "buys",
+     "fontSize": 44,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "get",
+     "x": 710,
+     "y": 460,
+     "width": 310,
+     "height": 160,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -310,
+       160
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 1,
+     "end": {
+      "id": "short"
+     }
+    },
+    {
+     "type": "text",
+     "id": "ok",
+     "x": 170,
+     "y": 900,
+     "text": "Target met",
+     "fontSize": 52,
+     "strokeColor": "#8ce99a",
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "tick",
+     "x": 500,
+     "y": 900,
+     "points": [
+      [
+       0,
+       30
+      ],
+      [
+       30,
+       60
+      ],
+      [
+       100,
+       -10
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 8,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "hs",
+     "icon": "fluent-emoji-flat:handshake",
+     "x": 860,
+     "y": 570,
+     "width": 180,
+     "height": 180,
+     "step": 1
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "LEND WIDER",
+   "subtitle": "Targets that direct bank credit",
+   "say": [
+    "Remember 40 for domestic banks, 75 for Regional Rural Banks and 60 for small finance banks.",
+    "For farming, remember 18, 10 and 14.",
+    "A shortfall goes to RIDF, and certificates offer another way to meet targets."
+   ]
+  }
+ ]
+}
