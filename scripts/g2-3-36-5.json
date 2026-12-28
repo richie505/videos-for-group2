@@ -1,0 +1,1393 @@
+{
+ "id": "g2-3-36-5",
+ "topic": "Human Development Index – Components, Methodology, India's Rank and Trend",
+ "title": "MPI – Design and the Global MPI",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Indian Economy",
+   "title": "THE GLOBAL MPI",
+   "subtitle": "Poverty beyond income",
+   "highlight": [],
+   "say": [
+    "A family may earn a little, yet lack clean water, schooling and a toilet.",
+    "How do we count that kind of poverty?"
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 THE DESIGN",
+   "heading": "Who made the Global MPI?",
+   "say": [
+    "The Global Multidimensional Poverty Index was launched in 2010.",
+    "It came from OPHI at Oxford, together with UNDP.",
+    "It was presented in the Human Development Report of 2010.",
+    "It was proposed by Sabina Alkire and Maria Emma Santos."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "x": 160,
+     "y": 640,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1600,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 5,
+     "step": 0,
+     "id": "e1"
+    },
+    {
+     "type": "ellipse",
+     "x": 200,
+     "y": 600,
+     "width": 80,
+     "height": 80,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "id": "e2"
+    },
+    {
+     "type": "text",
+     "x": 170,
+     "y": 710,
+     "text": "2010",
+     "fontSize": 64,
+     "strokeColor": "#ffd43b",
+     "step": 0,
+     "id": "e3"
+    },
+    {
+     "type": "text",
+     "x": 141,
+     "y": 800,
+     "text": "Global MPI\nlaunched",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 0,
+     "id": "e4"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:calendar",
+     "x": 150,
+     "y": 370,
+     "width": 170,
+     "height": 170,
+     "step": 0,
+     "id": "e5"
+    },
+    {
+     "type": "rectangle",
+     "x": 560,
+     "y": 330,
+     "width": 520,
+     "height": 200,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "OPHI, Oxford\n+\nUNDP",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e6"
+    },
+    {
+     "type": "arrow",
+     "x": 820,
+     "y": 540,
+     "width": 0,
+     "height": 80,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       80
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "id": "e7"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:classical-building",
+     "x": 720,
+     "y": 690,
+     "width": 200,
+     "height": 200,
+     "step": 1,
+     "id": "e8"
+    },
+    {
+     "type": "rectangle",
+     "x": 1340,
+     "y": 330,
+     "width": 440,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Presented in\nHDR 2010",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e9"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:open-book",
+     "x": 1460,
+     "y": 490,
+     "width": 140,
+     "height": 140,
+     "step": 2,
+     "id": "e10"
+    },
+    {
+     "type": "rectangle",
+     "x": 1120,
+     "y": 720,
+     "width": 640,
+     "height": 220,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Proposed by\nSabina Alkire\nMaria Emma Santos",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e11"
+    },
+    {
+     "type": "arrow",
+     "x": 1440,
+     "y": 720,
+     "width": 0,
+     "height": -60,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -60
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3,
+     "id": "e12"
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 THE METHOD",
+   "heading": "How the number is built",
+   "say": [
+    "The method used is called the Alkire-Foster method.",
+    "It works on micro-data from household surveys.",
+    "It is not a one dollar a day measure of extreme poverty.",
+    "MPI equals the headcount ratio multiplied by intensity, not added to it."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "x": 120,
+     "y": 300,
+     "width": 440,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Alkire-Foster\nmethod",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e1"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:house",
+     "x": 240,
+     "y": 480,
+     "width": 200,
+     "height": 200,
+     "step": 1,
+     "id": "e2"
+    },
+    {
+     "type": "text",
+     "x": 173,
+     "y": 710,
+     "text": "household survey\nmicro-data",
+     "fontSize": 38,
+     "strokeColor": "#a5d8ff",
+     "step": 1,
+     "id": "e3"
+    },
+    {
+     "type": "arrow",
+     "x": 460,
+     "y": 580,
+     "width": 200,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       200,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "id": "e4"
+    },
+    {
+     "type": "rectangle",
+     "x": 680,
+     "y": 520,
+     "width": 320,
+     "height": 130,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "MPI",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e5"
+    },
+    {
+     "type": "rectangle",
+     "x": 1140,
+     "y": 300,
+     "width": 640,
+     "height": 130,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "not a 1 dollar a day\nmeasure",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e6"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:cross-mark",
+     "x": 1390,
+     "y": 460,
+     "width": 130,
+     "height": 130,
+     "step": 2,
+     "id": "e7"
+    },
+    {
+     "type": "rectangle",
+     "x": 620,
+     "y": 830,
+     "width": 380,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "H\nHeadcount ratio",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e8"
+    },
+    {
+     "type": "text",
+     "x": 1035,
+     "y": 855,
+     "text": "×",
+     "fontSize": 90,
+     "strokeColor": "#ffd43b",
+     "step": 3,
+     "id": "e9"
+    },
+    {
+     "type": "rectangle",
+     "x": 1120,
+     "y": 830,
+     "width": 380,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "A\nIntensity",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e10"
+    },
+    {
+     "type": "arrow",
+     "x": 840,
+     "y": 830,
+     "width": 0,
+     "height": -160,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -160
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3,
+     "id": "e11"
+    },
+    {
+     "type": "text",
+     "x": 1550,
+     "y": 850,
+     "text": "a product,\nnot a sum",
+     "fontSize": 40,
+     "strokeColor": "#ffd43b",
+     "step": 3,
+     "id": "e12"
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 THE INDICATORS",
+   "heading": "Ten indicators and their weights",
+   "say": [
+    "Ten indicators are grouped under three dimensions.",
+    "Health has nutrition and child mortality, each weighted one sixth.",
+    "Education has years of schooling and school attendance, each weighted one sixth.",
+    "Standard of living covers cooking fuel, sanitation and drinking water.",
+    "It also covers electricity, housing and assets, each weighted one eighteenth."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "x": 633,
+     "y": 265,
+     "text": "10 indicators, 3 dimensions",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 0,
+     "id": "e1"
+    },
+    {
+     "type": "rectangle",
+     "x": 100,
+     "y": 340,
+     "width": 540,
+     "height": 100,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Health",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e2"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:stethoscope",
+     "x": 310,
+     "y": 450,
+     "width": 120,
+     "height": 120,
+     "step": 1,
+     "id": "e3"
+    },
+    {
+     "type": "rectangle",
+     "x": 100,
+     "y": 590,
+     "width": 540,
+     "height": 80,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Nutrition",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e8"
+    },
+    {
+     "type": "rectangle",
+     "x": 100,
+     "y": 690,
+     "width": 540,
+     "height": 80,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Child mortality",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e9"
+    },
+    {
+     "type": "text",
+     "x": 205,
+     "y": 800,
+     "text": "1/6 weight each",
+     "fontSize": 40,
+     "strokeColor": "#8ce99a",
+     "step": 1,
+     "id": "e10"
+    },
+    {
+     "type": "rectangle",
+     "x": 690,
+     "y": 340,
+     "width": 540,
+     "height": 100,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Education",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e4"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:school",
+     "x": 900,
+     "y": 450,
+     "width": 120,
+     "height": 120,
+     "step": 2,
+     "id": "e5"
+    },
+    {
+     "type": "rectangle",
+     "x": 690,
+     "y": 590,
+     "width": 540,
+     "height": 80,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Years of schooling",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e11"
+    },
+    {
+     "type": "rectangle",
+     "x": 690,
+     "y": 690,
+     "width": 540,
+     "height": 80,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "School attendance",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e12"
+    },
+    {
+     "type": "text",
+     "x": 795,
+     "y": 800,
+     "text": "1/6 weight each",
+     "fontSize": 40,
+     "strokeColor": "#8ce99a",
+     "step": 2,
+     "id": "e13"
+    },
+    {
+     "type": "rectangle",
+     "x": 1280,
+     "y": 340,
+     "width": 540,
+     "height": 100,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Standard of living",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e6"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:house-with-garden",
+     "x": 1490,
+     "y": 450,
+     "width": 120,
+     "height": 120,
+     "step": 3,
+     "id": "e7"
+    },
+    {
+     "type": "rectangle",
+     "x": 1280,
+     "y": 590,
+     "width": 265,
+     "height": 75,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Cooking fuel",
+      "fontSize": 27,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e14"
+    },
+    {
+     "type": "rectangle",
+     "x": 1280,
+     "y": 680,
+     "width": 265,
+     "height": 75,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Sanitation",
+      "fontSize": 27,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e15"
+    },
+    {
+     "type": "rectangle",
+     "x": 1280,
+     "y": 770,
+     "width": 265,
+     "height": 75,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Drinking water",
+      "fontSize": 27,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e16"
+    },
+    {
+     "type": "rectangle",
+     "x": 1555,
+     "y": 590,
+     "width": 265,
+     "height": 75,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Electricity",
+      "fontSize": 27,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e17"
+    },
+    {
+     "type": "rectangle",
+     "x": 1555,
+     "y": 680,
+     "width": 265,
+     "height": 75,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Housing",
+      "fontSize": 27,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e18"
+    },
+    {
+     "type": "rectangle",
+     "x": 1555,
+     "y": 770,
+     "width": 265,
+     "height": 75,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Assets",
+      "fontSize": 27,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e19"
+    },
+    {
+     "type": "text",
+     "x": 1374,
+     "y": 880,
+     "text": "1/18 weight each",
+     "fontSize": 40,
+     "strokeColor": "#8ce99a",
+     "step": 4,
+     "id": "e20"
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 WHO IS POOR",
+   "heading": "The one-third cut-off",
+   "say": [
+    "A household is MPI poor if deprived in one-third or more of weighted indicators.",
+    "Such a household is counted as multidimensionally poor.",
+    "The index is best suited to show the intensity of poverty."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "x": 200,
+     "y": 880,
+     "width": 1000,
+     "height": 100,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "id": "e1"
+    },
+    {
+     "type": "rectangle",
+     "x": 200,
+     "y": 880,
+     "width": 333,
+     "height": 100,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "1/3",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e2"
+    },
+    {
+     "type": "text",
+     "x": 691,
+     "y": 800,
+     "text": "weighted indicators",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 0,
+     "id": "e3"
+    },
+    {
+     "type": "line",
+     "x": 533,
+     "y": 760,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       240
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 6,
+     "step": 0,
+     "id": "e4"
+    },
+    {
+     "type": "text",
+     "x": 448,
+     "y": 690,
+     "text": "cut-off",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 0,
+     "id": "e5"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:derelict-house",
+     "x": 170,
+     "y": 320,
+     "width": 220,
+     "height": 220,
+     "step": 0,
+     "id": "e6"
+    },
+    {
+     "type": "text",
+     "x": 478,
+     "y": 370,
+     "text": "deprived in at least\none-third",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 0,
+     "id": "e7"
+    },
+    {
+     "type": "rectangle",
+     "x": 400,
+     "y": 560,
+     "width": 400,
+     "height": 100,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "MPI-poor",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e8"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:magnifying-glass-tilted-left",
+     "x": 1430,
+     "y": 330,
+     "width": 240,
+     "height": 240,
+     "step": 2,
+     "id": "e9"
+    },
+    {
+     "type": "rectangle",
+     "x": 1260,
+     "y": 620,
+     "width": 560,
+     "height": 200,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Best suited to show\nthe intensity\nof poverty",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e10"
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "05 INDIA IN THE MPI",
+   "heading": "India in 2013 and 2018",
+   "say": [
+    "In the 2013 report, 53.7 per cent of Indians were multidimensionally poor.",
+    "The 2018 index said 271 million left poverty between 2005-06 and 2015-16.",
+    "It also found Bihar to be the poorest State."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "x": 120,
+     "y": 600,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1680,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 5,
+     "step": 0,
+     "id": "e1"
+    },
+    {
+     "type": "ellipse",
+     "x": 295,
+     "y": 565,
+     "width": 70,
+     "height": 70,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "id": "e2"
+    },
+    {
+     "type": "text",
+     "x": 224,
+     "y": 480,
+     "text": "HDR 2013",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 0,
+     "id": "e3"
+    },
+    {
+     "type": "text",
+     "x": 206,
+     "y": 680,
+     "text": "53.7%",
+     "fontSize": 90,
+     "strokeColor": "#ff8787",
+     "step": 0,
+     "id": "e6"
+    },
+    {
+     "type": "text",
+     "x": 152,
+     "y": 800,
+     "text": "multidimensionally\npoor",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 0,
+     "id": "e7"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:people-hugging",
+     "x": 250,
+     "y": 290,
+     "width": 160,
+     "height": 160,
+     "step": 0,
+     "id": "e15"
+    },
+    {
+     "type": "ellipse",
+     "x": 925,
+     "y": 565,
+     "width": 70,
+     "height": 70,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "id": "e4"
+    },
+    {
+     "type": "text",
+     "x": 854,
+     "y": 480,
+     "text": "MPI 2018",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 1,
+     "id": "e5"
+    },
+    {
+     "type": "text",
+     "x": 742,
+     "y": 680,
+     "text": "271 million",
+     "fontSize": 72,
+     "strokeColor": "#8ce99a",
+     "step": 1,
+     "id": "e8"
+    },
+    {
+     "type": "text",
+     "x": 821,
+     "y": 790,
+     "text": "out of poverty",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 1,
+     "id": "e9"
+    },
+    {
+     "type": "text",
+     "x": 782,
+     "y": 850,
+     "text": "2005-06 to 2015-16",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 1,
+     "id": "e10"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:chart-decreasing",
+     "x": 880,
+     "y": 270,
+     "width": 160,
+     "height": 160,
+     "step": 1,
+     "id": "e11"
+    },
+    {
+     "type": "rectangle",
+     "x": 1340,
+     "y": 720,
+     "width": 440,
+     "height": 180,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Poorest State:\nBihar",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e12"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:warning",
+     "x": 1490,
+     "y": 330,
+     "width": 140,
+     "height": 140,
+     "step": 2,
+     "id": "e13"
+    },
+    {
+     "type": "arrow",
+     "x": 1560,
+     "y": 720,
+     "width": 0,
+     "height": -100,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -100
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "id": "e14"
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "05 INDIA IN THE MPI",
+   "heading": "The 2022 and 2023 editions",
+   "say": [
+    "The 2022 index, by UNDP and OPHI, put India's MPI at 0.069.",
+    "The headcount for 2019-21 was 16.4 per cent.",
+    "About 415 million people left poverty from 2005-06 to 2019-21.",
+    "The same figure is also given as 414 million.",
+    "The 2023 index was released on 11 July 2023 by UNDP and OPHI.",
+    "It used the same India data, showing 415 million out in 15 years."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "x": 272,
+     "y": 265,
+     "text": "Global MPI 2022",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 0,
+     "id": "e1"
+    },
+    {
+     "type": "text",
+     "x": 250,
+     "y": 330,
+     "text": "UNDP + OPHI, data 2019-21",
+     "fontSize": 32,
+     "strokeColor": "#a5d8ff",
+     "step": 0,
+     "id": "e2"
+    },
+    {
+     "type": "rectangle",
+     "x": 140,
+     "y": 400,
+     "width": 320,
+     "height": 200,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "MPI\n0.069",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e3"
+    },
+    {
+     "type": "rectangle",
+     "x": 500,
+     "y": 400,
+     "width": 320,
+     "height": 200,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Headcount\n16.4%",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e4"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:chart-decreasing",
+     "x": 150,
+     "y": 660,
+     "width": 180,
+     "height": 180,
+     "step": 2,
+     "id": "e5"
+    },
+    {
+     "type": "text",
+     "x": 352,
+     "y": 670,
+     "text": "415 million",
+     "fontSize": 72,
+     "strokeColor": "#8ce99a",
+     "step": 2,
+     "id": "e6"
+    },
+    {
+     "type": "text",
+     "x": 451,
+     "y": 780,
+     "text": "left poverty",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 2,
+     "id": "e7"
+    },
+    {
+     "type": "text",
+     "x": 392,
+     "y": 840,
+     "text": "2005-06 to 2019-21",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 2,
+     "id": "e8"
+    },
+    {
+     "type": "text",
+     "x": 322,
+     "y": 910,
+     "text": "also given as 414 million",
+     "fontSize": 36,
+     "strokeColor": "#ffa94d",
+     "step": 3,
+     "id": "e9"
+    },
+    {
+     "type": "line",
+     "x": 960,
+     "y": 280,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       720
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 4,
+     "id": "e10"
+    },
+    {
+     "type": "text",
+     "x": 1202,
+     "y": 265,
+     "text": "Global MPI 2023",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 4,
+     "id": "e11"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:calendar",
+     "x": 1310,
+     "y": 350,
+     "width": 180,
+     "height": 180,
+     "step": 4,
+     "id": "e12"
+    },
+    {
+     "type": "text",
+     "x": 1169,
+     "y": 560,
+     "text": "released 11 July 2023",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 4,
+     "id": "e13"
+    },
+    {
+     "type": "text",
+     "x": 1242,
+     "y": 630,
+     "text": "by UNDP and OPHI",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 4,
+     "id": "e14"
+    },
+    {
+     "type": "rectangle",
+     "x": 1090,
+     "y": 740,
+     "width": 620,
+     "height": 200,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 5,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Same India data\n415 million out\nin 15 years",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e15"
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "BEYOND INCOME",
+   "subtitle": "Health, education, living standard",
+   "say": [
+    "Poverty is not only about money in the pocket.",
+    "The MPI asks what a family actually goes without.",
+    "Remember three dimensions, ten indicators, and H multiplied by A."
+   ]
+  }
+ ]
+}

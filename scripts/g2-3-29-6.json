@@ -1,0 +1,892 @@
+{
+ "id": "g2-3-29-6",
+ "topic": "Occupational Structure of India – Trends and Inter-state Variation",
+ "title": "Labour Indicators and Employment Status",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Indian Economy",
+   "title": "LABOUR INDICATORS",
+   "subtitle": "Rates and employment status",
+   "highlight": [],
+   "say": [
+    "How many people in a country actually have work?",
+    "To answer that, we need a few clear and simple measures."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 THREE RATES",
+   "heading": "Three key rates",
+   "say": [
+    "Start with the whole population.",
+    "LFPR is the percentage of population working, or seeking or available for work.",
+    "WPR is the percentage of population that is employed.",
+    "The unemployment rate is the percentage of the labour force that is unemployed."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "e1",
+     "x": 100,
+     "y": 260,
+     "width": 900,
+     "height": 750,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e2",
+     "x": 418,
+     "y": 300,
+     "text": "POPULATION",
+     "fontSize": 48,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "e3",
+     "x": 230,
+     "y": 400,
+     "width": 640,
+     "height": 560,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e4",
+     "x": 404,
+     "y": 450,
+     "text": "Labour force",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "e8",
+     "x": 1080,
+     "y": 290,
+     "width": 200,
+     "height": 170,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "LFPR",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e9",
+     "x": 1310,
+     "y": 355,
+     "text": "working or seeking / available",
+     "fontSize": 34,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "e5",
+     "x": 300,
+     "y": 560,
+     "width": 330,
+     "height": 300,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "label": {
+      "text": "Employed",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "e10",
+     "x": 1080,
+     "y": 520,
+     "width": 200,
+     "height": 170,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "WPR",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e11",
+     "x": 1310,
+     "y": 585,
+     "text": "employed, of population",
+     "fontSize": 34,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "e6",
+     "x": 640,
+     "y": 620,
+     "width": 200,
+     "height": 200,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "e7",
+     "x": 646,
+     "y": 840,
+     "text": "Unemployed",
+     "fontSize": 34,
+     "strokeColor": "#ff8787",
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "e12",
+     "x": 1080,
+     "y": 750,
+     "width": 200,
+     "height": 170,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "UR",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "e13",
+     "x": 1310,
+     "y": 815,
+     "text": "unemployed, of labour force",
+     "fontSize": 34,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 THREE RATES",
+   "heading": "Mind the base",
+   "say": [
+    "Two rates are measured against the whole population.",
+    "These are LFPR and WPR.",
+    "The unemployment rate uses a smaller base, the labour force."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "e1",
+     "icon": "fluent-emoji-flat:busts-in-silhouette",
+     "x": 370,
+     "y": 280,
+     "width": 240,
+     "height": 240,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "e2",
+     "x": 150,
+     "y": 560,
+     "width": 680,
+     "height": 170,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Base: population",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "e3",
+     "x": 170,
+     "y": 810,
+     "width": 300,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "LFPR",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "e4",
+     "x": 510,
+     "y": 810,
+     "width": 300,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "WPR",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "e5",
+     "x": 320,
+     "y": 805,
+     "width": 60,
+     "height": 70,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       60,
+       -70
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "e6",
+     "x": 660,
+     "y": 805,
+     "width": 60,
+     "height": 70,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -60,
+       -70
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "e7",
+     "x": 960,
+     "y": 290,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       700
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "e8",
+     "icon": "fluent-emoji-flat:briefcase",
+     "x": 1340,
+     "y": 280,
+     "width": 240,
+     "height": 240,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "e9",
+     "x": 1090,
+     "y": 560,
+     "width": 680,
+     "height": 170,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Base: labour force",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "e10",
+     "x": 1230,
+     "y": 810,
+     "width": 400,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Unemployment rate",
+      "fontSize": 32,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "e11",
+     "x": 1430,
+     "y": 805,
+     "width": 0,
+     "height": 70,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -70
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 EMPLOYMENT STATUS",
+   "heading": "Two reference periods",
+   "say": [
+    "Next, ask over what period a person is checked.",
+    "What is called usual status looks back over 365 days.",
+    "Current weekly status looks back over just 7 days.",
+    "The weekly status is used in monthly and quarterly bulletins."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "e1",
+     "icon": "fluent-emoji-flat:hourglass-not-done",
+     "x": 870,
+     "y": 270,
+     "width": 180,
+     "height": 180,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e2",
+     "x": 748,
+     "y": 480,
+     "text": "Reference period",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "e3",
+     "x": 120,
+     "y": 570,
+     "width": 1100,
+     "height": 160,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Usual status (ps+ss): 365 days",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "e4",
+     "icon": "fluent-emoji-flat:spiral-calendar",
+     "x": 120,
+     "y": 310,
+     "width": 200,
+     "height": 200,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "e5",
+     "x": 120,
+     "y": 760,
+     "width": 80,
+     "height": 80,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "e6",
+     "x": 212,
+     "y": 760,
+     "width": 80,
+     "height": 80,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "e7",
+     "x": 304,
+     "y": 760,
+     "width": 80,
+     "height": 80,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "e8",
+     "x": 396,
+     "y": 760,
+     "width": 80,
+     "height": 80,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "e9",
+     "x": 488,
+     "y": 760,
+     "width": 80,
+     "height": 80,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "e10",
+     "x": 580,
+     "y": 760,
+     "width": 80,
+     "height": 80,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "e11",
+     "x": 672,
+     "y": 760,
+     "width": 80,
+     "height": 80,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "e12",
+     "x": 764,
+     "y": 760,
+     "width": 80,
+     "height": 80,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "e13",
+     "x": 856,
+     "y": 760,
+     "width": 80,
+     "height": 80,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "e14",
+     "x": 948,
+     "y": 760,
+     "width": 80,
+     "height": 80,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "e15",
+     "x": 1040,
+     "y": 760,
+     "width": 80,
+     "height": 80,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "e16",
+     "x": 1132,
+     "y": 760,
+     "width": 80,
+     "height": 80,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "e17",
+     "x": 1330,
+     "y": 570,
+     "width": 490,
+     "height": 160,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "CWS: 7 days",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "e18",
+     "icon": "fluent-emoji-flat:tear-off-calendar",
+     "x": 1620,
+     "y": 310,
+     "width": 200,
+     "height": 200,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "e19",
+     "x": 1330,
+     "y": 760,
+     "width": 60,
+     "height": 80,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "e20",
+     "x": 1401,
+     "y": 760,
+     "width": 60,
+     "height": 80,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "e21",
+     "x": 1472,
+     "y": 760,
+     "width": 60,
+     "height": 80,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "e22",
+     "x": 1543,
+     "y": 760,
+     "width": 60,
+     "height": 80,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "e23",
+     "x": 1614,
+     "y": 760,
+     "width": 60,
+     "height": 80,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "e24",
+     "x": 1685,
+     "y": 760,
+     "width": 60,
+     "height": 80,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "e25",
+     "x": 1756,
+     "y": 760,
+     "width": 60,
+     "height": 80,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "e26",
+     "icon": "fluent-emoji-flat:newspaper",
+     "x": 1340,
+     "y": 880,
+     "width": 130,
+     "height": 130,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "e27",
+     "x": 1500,
+     "y": 915,
+     "text": "Bulletins",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "CHECK BASE",
+   "subtitle": "Rate, base and period",
+   "say": [
+    "Before you read any labour rate, check two things.",
+    "First, what is the base, population or labour force?",
+    "And second, what is the period, 365 days or 7 days?"
+   ]
+  }
+ ]
+}
