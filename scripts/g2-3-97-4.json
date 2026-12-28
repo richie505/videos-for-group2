@@ -1,0 +1,1870 @@
+{
+ "id": "g2-3-97-4",
+ "topic": "Minimum Support Price – Mechanism, Cacp, Crops, Procurement, Criticism; Pm-aasha",
+ "title": "Procurement at MSP and Its Price Effects",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Indian Economy",
+   "title": "BUYING AT MSP",
+   "subtitle": "Procurement and its price effects",
+   "highlight": [],
+   "say": [
+    "A farmer brings a harvest to sell at the Minimum Support Price.",
+    "Who buys it, how much, and what happens to prices?"
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 WHO BUYS WHAT",
+   "heading": "Different crops, different buyers",
+   "say": [
+    "Picture a farmer standing with a fresh harvest.",
+    "The Minimum Support Price is also called M S P.",
+    "The buyer at this price depends on the crop.",
+    "Let us follow four groups of crops."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "i1",
+     "icon": "fluent-emoji-flat:farmer",
+     "x": 160,
+     "y": 500,
+     "width": 260,
+     "height": 260,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "i2",
+     "icon": "fluent-emoji-flat:sheaf-of-rice",
+     "x": 190,
+     "y": 790,
+     "width": 180,
+     "height": 180,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "msp",
+     "x": 500,
+     "y": 540,
+     "width": 320,
+     "height": 180,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "MSP",
+      "fontSize": 64,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a3",
+     "x": 425,
+     "y": 630,
+     "width": 70,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       70,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "end": {
+      "id": "msp"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "w",
+     "x": 1180,
+     "y": 270,
+     "width": 620,
+     "height": 140,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Wheat and paddy",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "c",
+     "x": 1180,
+     "y": 460,
+     "width": 620,
+     "height": 140,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Coarse grains",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "p",
+     "x": 1180,
+     "y": 650,
+     "width": 620,
+     "height": 140,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Pulses, oilseeds, copra",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "k",
+     "x": 1180,
+     "y": 840,
+     "width": 620,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Cotton",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a4",
+     "x": 830,
+     "y": 570,
+     "width": 340,
+     "height": 230,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       340,
+       -230
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "msp"
+     },
+     "end": {
+      "id": "w"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a5",
+     "x": 830,
+     "y": 610,
+     "width": 340,
+     "height": 80,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       340,
+       -80
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "msp"
+     },
+     "end": {
+      "id": "c"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a6",
+     "x": 830,
+     "y": 650,
+     "width": 340,
+     "height": 70,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       340,
+       70
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "msp"
+     },
+     "end": {
+      "id": "p"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a7",
+     "x": 830,
+     "y": 690,
+     "width": 340,
+     "height": 220,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       340,
+       220
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "msp"
+     },
+     "end": {
+      "id": "k"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 WHO BUYS WHAT",
+   "heading": "Wheat and paddy",
+   "say": [
+    "For wheat and paddy, the Food Corporation of India buys.",
+    "State agencies buy them too.",
+    "Here, procurement is effectively open-ended."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "i8",
+     "icon": "fluent-emoji-flat:sheaf-of-rice",
+     "x": 100,
+     "y": 360,
+     "width": 240,
+     "height": 240,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "i9",
+     "icon": "fluent-emoji-flat:farmer",
+     "x": 100,
+     "y": 700,
+     "width": 240,
+     "height": 240,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "f",
+     "x": 720,
+     "y": 290,
+     "width": 520,
+     "height": 200,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Food Corporation",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t10",
+     "x": 892,
+     "y": 505,
+     "text": "of India",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "arrow",
+     "id": "a11",
+     "x": 370,
+     "y": 500,
+     "width": 340,
+     "height": 100,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       340,
+       -100
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 0,
+     "end": {
+      "id": "f"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "s",
+     "x": 720,
+     "y": 660,
+     "width": 520,
+     "height": 200,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "State agencies",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a12",
+     "x": 370,
+     "y": 760,
+     "width": 340,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       340,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "end": {
+      "id": "s"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "o",
+     "x": 1430,
+     "y": 380,
+     "width": 400,
+     "height": 400,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Open-ended",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a13",
+     "x": 1250,
+     "y": 400,
+     "width": 190,
+     "height": 90,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       190,
+       90
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "f"
+     },
+     "end": {
+      "id": "o"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a14",
+     "x": 1250,
+     "y": 750,
+     "width": 190,
+     "height": 80,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       190,
+       -80
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "s"
+     },
+     "end": {
+      "id": "o"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t15",
+     "x": 1509,
+     "y": 820,
+     "text": "effectively",
+     "fontSize": 40,
+     "strokeColor": "#8ce99a",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 WHO BUYS WHAT",
+   "heading": "Coarse grains",
+   "say": [
+    "Coarse grains follow a different route.",
+    "State agencies procure them.",
+    "But they first need prior approval from the Government of India."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "i16",
+     "icon": "fluent-emoji-flat:ear-of-corn",
+     "x": 120,
+     "y": 520,
+     "width": 260,
+     "height": 260,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t17",
+     "x": 92,
+     "y": 820,
+     "text": "Coarse grains",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "s",
+     "x": 1320,
+     "y": 520,
+     "width": 480,
+     "height": 240,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "State agencies",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i18",
+     "icon": "fluent-emoji-flat:delivery-truck",
+     "x": 1470,
+     "y": 790,
+     "width": 180,
+     "height": 180,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "i19",
+     "icon": "fluent-emoji-flat:bank",
+     "x": 800,
+     "y": 310,
+     "width": 220,
+     "height": 220,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "g",
+     "x": 640,
+     "y": 570,
+     "width": 540,
+     "height": 160,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Prior approval",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t20",
+     "x": 680,
+     "y": 760,
+     "text": "Government of India",
+     "fontSize": 44,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "a21",
+     "x": 420,
+     "y": 650,
+     "width": 200,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       200,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "end": {
+      "id": "g"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a22",
+     "x": 1190,
+     "y": 650,
+     "width": 120,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       120,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "g"
+     },
+     "end": {
+      "id": "s"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 WHO BUYS WHAT",
+   "heading": "Pulses, oilseeds and copra",
+   "say": [
+    "Pulses, oilseeds and copra come under the Price Support Scheme.",
+    "Here, procurement is capped.",
+    "The cap is twenty five percent of production."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "i23",
+     "icon": "fluent-emoji-flat:beans",
+     "x": 120,
+     "y": 300,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "i24",
+     "icon": "fluent-emoji-flat:sunflower",
+     "x": 120,
+     "y": 540,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "i25",
+     "icon": "fluent-emoji-flat:coconut",
+     "x": 120,
+     "y": 780,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "pss",
+     "x": 450,
+     "y": 560,
+     "width": 460,
+     "height": 180,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Price Support",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t26",
+     "x": 607,
+     "y": 760,
+     "text": "Scheme",
+     "fontSize": 44,
+     "strokeColor": "#8ce99a",
+     "step": 0
+    },
+    {
+     "type": "arrow",
+     "id": "a27",
+     "x": 340,
+     "y": 400,
+     "width": 190,
+     "height": 150,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       190,
+       150
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 0,
+     "end": {
+      "id": "pss"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a28",
+     "x": 340,
+     "y": 650,
+     "width": 100,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       100,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 0,
+     "end": {
+      "id": "pss"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a29",
+     "x": 340,
+     "y": 880,
+     "width": 190,
+     "height": 130,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       190,
+       -130
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 0,
+     "end": {
+      "id": "pss"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b30",
+     "x": 1200,
+     "y": 320,
+     "width": 380,
+     "height": 680,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t31",
+     "x": 1280,
+     "y": 260,
+     "text": "Production",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "l32",
+     "x": 1150,
+     "y": 815,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       480,
+       0
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 6,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t33",
+     "x": 1690,
+     "y": 790,
+     "text": "CAP",
+     "fontSize": 48,
+     "strokeColor": "#ff8787",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "b34",
+     "x": 1215,
+     "y": 825,
+     "width": 350,
+     "height": 165,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "25%",
+      "fontSize": 72,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 WHO BUYS WHAT",
+   "heading": "Cotton",
+   "say": [
+    "Cotton has its own buyer.",
+    "It is the Cotton Corporation of India."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "i35",
+     "icon": "fluent-emoji-flat:t-shirt",
+     "x": 220,
+     "y": 440,
+     "width": 300,
+     "height": 300,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "i36",
+     "icon": "fluent-emoji-flat:thread",
+     "x": 520,
+     "y": 620,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t37",
+     "x": 407,
+     "y": 880,
+     "text": "Cotton",
+     "fontSize": 56,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "arrow",
+     "id": "a38",
+     "x": 780,
+     "y": 620,
+     "width": 260,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       260,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "cci",
+     "x": 1060,
+     "y": 440,
+     "width": 740,
+     "height": 360,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Cotton Corporation",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t39",
+     "x": 1315,
+     "y": 840,
+     "text": "of India",
+     "fontSize": 52,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 THE LIMITS",
+   "heading": "Not unlimited",
+   "say": [
+    "Do not imagine an endless buying machine.",
+    "Procurement is not unlimited for all cereals, pulses and oilseeds."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "i40",
+     "icon": "fluent-emoji-flat:package",
+     "x": 330,
+     "y": 370,
+     "width": 260,
+     "height": 260,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "i41",
+     "icon": "fluent-emoji-flat:package",
+     "x": 190,
+     "y": 640,
+     "width": 260,
+     "height": 260,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "i42",
+     "icon": "fluent-emoji-flat:package",
+     "x": 470,
+     "y": 640,
+     "width": 260,
+     "height": 260,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l43",
+     "x": 180,
+     "y": 360,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       560,
+       560
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 12,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l44",
+     "x": 740,
+     "y": 360,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -560,
+       560
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 12,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "b45",
+     "x": 940,
+     "y": 300,
+     "width": 860,
+     "height": 160,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Not unlimited for all",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b46",
+     "x": 940,
+     "y": 560,
+     "width": 260,
+     "height": 220,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Cereals",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b47",
+     "x": 1240,
+     "y": 560,
+     "width": 260,
+     "height": 220,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Pulses",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b48",
+     "x": 1540,
+     "y": 560,
+     "width": 260,
+     "height": 220,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Oilseeds",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i49",
+     "icon": "fluent-emoji-flat:sheaf-of-rice",
+     "x": 980,
+     "y": 810,
+     "width": 180,
+     "height": 180,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "i50",
+     "icon": "fluent-emoji-flat:beans",
+     "x": 1280,
+     "y": 810,
+     "width": 180,
+     "height": 180,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "i51",
+     "icon": "fluent-emoji-flat:sunflower",
+     "x": 1580,
+     "y": 810,
+     "width": 180,
+     "height": 180,
+     "step": 1
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 THE LIMITS",
+   "heading": "MSP is a floor",
+   "say": [
+    "Also remember that M S P is a floor.",
+    "It supports the price from below.",
+    "Market prices can rise above it."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "b52",
+     "x": 200,
+     "y": 850,
+     "width": 1520,
+     "height": 150,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "MSP = the floor",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "l53",
+     "x": 400,
+     "y": 850,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -140
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 5,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "l54",
+     "x": 960,
+     "y": 850,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -140
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 5,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "l55",
+     "x": 1520,
+     "y": 850,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -140
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 5,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "b56",
+     "x": 330,
+     "y": 650,
+     "width": 1260,
+     "height": 60,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t57",
+     "x": 482,
+     "y": 760,
+     "text": "support from below",
+     "fontSize": 40,
+     "strokeColor": "#8ce99a",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a58",
+     "x": 330,
+     "y": 610,
+     "width": 1100,
+     "height": 300,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1100,
+       -300
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t59",
+     "x": 1460,
+     "y": 270,
+     "text": "Market price",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "i60",
+     "icon": "fluent-emoji-flat:money-bag",
+     "x": 1530,
+     "y": 380,
+     "width": 200,
+     "height": 200,
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 PRICES AND PAYMENT",
+   "heading": "Four forces on rice prices",
+   "say": [
+    "Now take the price of rice.",
+    "The first force is M S P.",
+    "The second is government trading.",
+    "The third is government stockpiling.",
+    "The fourth is consumer subsidies."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "r",
+     "x": 760,
+     "y": 510,
+     "width": 400,
+     "height": 260,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Rice price",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i61",
+     "icon": "fluent-emoji-flat:cooked-rice",
+     "x": 870,
+     "y": 800,
+     "width": 180,
+     "height": 180,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "m",
+     "x": 140,
+     "y": 290,
+     "width": 480,
+     "height": 180,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "MSP",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a62",
+     "x": 630,
+     "y": 420,
+     "width": 160,
+     "height": 130,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       160,
+       130
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "m"
+     },
+     "end": {
+      "id": "r"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "tr",
+     "x": 1300,
+     "y": 290,
+     "width": 520,
+     "height": 180,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Govt trading",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a63",
+     "x": 1290,
+     "y": 420,
+     "width": 160,
+     "height": 130,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -160,
+       130
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "tr"
+     },
+     "end": {
+      "id": "r"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "sp",
+     "x": 140,
+     "y": 800,
+     "width": 480,
+     "height": 180,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "Stockpiling",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a64",
+     "x": 630,
+     "y": 830,
+     "width": 160,
+     "height": 110,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       160,
+       -110
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "sp"
+     },
+     "end": {
+      "id": "r"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "cs",
+     "x": 1300,
+     "y": 800,
+     "width": 520,
+     "height": 180,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 4,
+     "label": {
+      "text": "Consumer subsidies",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a65",
+     "x": 1290,
+     "y": 830,
+     "width": 160,
+     "height": 110,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -160,
+       -110
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 4,
+     "start": {
+      "id": "cs"
+     },
+     "end": {
+      "id": "r"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 PRICES AND PAYMENT",
+   "heading": "Quick buying at kharif",
+   "say": [
+    "At kharif harvest time, States expedite procurement.",
+    "Expedite simply means they speed it up.",
+    "Farmers then get timely payment.",
+    "They also get protection from market fluctuations."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "i66",
+     "icon": "fluent-emoji-flat:sheaf-of-rice",
+     "x": 100,
+     "y": 420,
+     "width": 260,
+     "height": 260,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t67",
+     "x": 96,
+     "y": 720,
+     "text": "Kharif crop",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "st",
+     "x": 520,
+     "y": 450,
+     "width": 420,
+     "height": 200,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "States",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a68",
+     "x": 380,
+     "y": 550,
+     "width": 130,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       130,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 0,
+     "end": {
+      "id": "st"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i69",
+     "icon": "fluent-emoji-flat:delivery-truck",
+     "x": 640,
+     "y": 700,
+     "width": 220,
+     "height": 220,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t70",
+     "x": 616,
+     "y": 940,
+     "text": "speed it up",
+     "fontSize": 44,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "l71",
+     "x": 520,
+     "y": 780,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       90,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 5,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "l72",
+     "x": 500,
+     "y": 830,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       110,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 5,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "l73",
+     "x": 540,
+     "y": 880,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       70,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 5,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "tp",
+     "x": 1220,
+     "y": 280,
+     "width": 600,
+     "height": 220,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Timely payment",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i74",
+     "icon": "fluent-emoji-flat:money-bag",
+     "x": 1440,
+     "y": 520,
+     "width": 160,
+     "height": 160,
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "a75",
+     "x": 950,
+     "y": 510,
+     "width": 260,
+     "height": 110,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       260,
+       -110
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "st"
+     },
+     "end": {
+      "id": "tp"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "pr",
+     "x": 1220,
+     "y": 720,
+     "width": 600,
+     "height": 220,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "Protection",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t76",
+     "x": 1333,
+     "y": 960,
+     "text": "from price swings",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    },
+    {
+     "type": "arrow",
+     "id": "a77",
+     "x": 950,
+     "y": 600,
+     "width": 260,
+     "height": 200,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       260,
+       200
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "st"
+     },
+     "end": {
+      "id": "pr"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "KNOW THE BUYER",
+   "subtitle": "Crop, buyer, limit and price",
+   "say": [
+    "So, the support price is only one part of the story.",
+    "Always ask who buys the crop, and how much.",
+    "Then watch how that buying touches the market."
+   ]
+  }
+ ]
+}
