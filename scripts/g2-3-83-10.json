@@ -1,0 +1,1186 @@
+{
+ "id": "g2-3-83-10",
+ "topic": "Exchange Rate Systems and Rupee Movement; Currency Internationalisation",
+ "title": "NEER and REER",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Indian Economy",
+   "title": "NEER AND REER",
+   "subtitle": "Two indices that track the rupee",
+   "highlight": [],
+   "say": [
+    "Suppose the rupee rises against one currency but falls against another.",
+    "To judge it overall, we use two indices called NEER and REER."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 NEER",
+   "say": [
+    "NEER is a weighted average of the rupee's nominal exchange rates.",
+    "These are bilateral rates, each comparing the rupee with one other currency.",
+    "The currencies form a basket, and their weights are based on trade."
+   ],
+   "heading": "NEER: one average, many rates",
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "rupee",
+     "x": 140,
+     "y": 500,
+     "width": 360,
+     "height": 240,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "Rupee",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "neer",
+     "x": 760,
+     "y": 860,
+     "width": 440,
+     "height": 130,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "NEER average",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "c1",
+     "x": 1300,
+     "y": 280,
+     "width": 420,
+     "height": 120,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Currency A",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "c2",
+     "x": 1300,
+     "y": 480,
+     "width": 420,
+     "height": 120,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Currency B",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "c3",
+     "x": 1300,
+     "y": 680,
+     "width": 420,
+     "height": 120,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Currency C",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 510,
+     "y": 560,
+     "width": 780,
+     "height": 220,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       780,
+       -220
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "rupee"
+     },
+     "end": {
+      "id": "c1"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 515,
+     "y": 620,
+     "width": 775,
+     "height": 80,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       775,
+       -80
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "rupee"
+     },
+     "end": {
+      "id": "c2"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a3",
+     "x": 505,
+     "y": 680,
+     "width": 785,
+     "height": 60,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       785,
+       60
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "rupee"
+     },
+     "end": {
+      "id": "c3"
+     }
+    },
+    {
+     "type": "text",
+     "id": "bil",
+     "x": 710,
+     "y": 290,
+     "text": "bilateral rates",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "brace",
+     "x": 1760,
+     "y": 280,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       40,
+       0
+      ],
+      [
+       40,
+       520
+      ],
+      [
+       0,
+       520
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "bask",
+     "icon": "fluent-emoji-flat:basket",
+     "x": 1420,
+     "y": 840,
+     "width": 170,
+     "height": 170,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "bt",
+     "x": 1610,
+     "y": 875,
+     "text": "Basket",
+     "fontSize": 40,
+     "strokeColor": "#8ce99a",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "wt",
+     "x": 620,
+     "y": 770,
+     "text": "weighted by trade",
+     "fontSize": 40,
+     "strokeColor": "#8ce99a",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 NEER",
+   "say": [
+    "The Reserve Bank of India, or RBI, has two such indices.",
+    "One uses a basket of 40 currencies, and the other uses 6.",
+    "The base year is 2015-16, and the base value is 100."
+   ],
+   "heading": "RBI's NEER indices",
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "roof",
+     "x": 760,
+     "y": 270,
+     "width": 400,
+     "height": 100,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "RBI",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "l",
+     "x": 860,
+     "y": 385,
+     "width": 360,
+     "height": 125,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -360,
+       125
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 0,
+     "start": {
+      "id": "roof"
+     },
+     "end": {
+      "id": "b40"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "r",
+     "x": 1060,
+     "y": 385,
+     "width": 360,
+     "height": 125,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       360,
+       125
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 0,
+     "start": {
+      "id": "roof"
+     },
+     "end": {
+      "id": "b6"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "b40",
+     "x": 180,
+     "y": 520,
+     "width": 600,
+     "height": 260,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "label": {
+      "text": "40 currencies",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "b6",
+     "x": 1140,
+     "y": 520,
+     "width": 600,
+     "height": 260,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "label": {
+      "text": "6 currencies",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "base",
+     "x": 200,
+     "y": 900,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1520,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "by",
+     "x": 500,
+     "y": 935,
+     "text": "Base year 2015-16",
+     "fontSize": 48,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "bv",
+     "x": 1100,
+     "y": 935,
+     "text": "= 100",
+     "fontSize": 60,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 NEER",
+   "say": [
+    "Now watch the direction of the index.",
+    "A rise in NEER means the rupee has appreciated.",
+    "So the rupee is stronger in nominal terms against the basket."
+   ],
+   "heading": "When NEER goes up",
+   "elements": [
+    {
+     "type": "line",
+     "id": "axis",
+     "x": 200,
+     "y": 300,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       620
+      ],
+      [
+       900,
+       620
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "yl",
+     "x": 240,
+     "y": 290,
+     "text": "NEER index",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "base",
+     "x": 200,
+     "y": 760,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       900,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 2,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "b100",
+     "x": 1130,
+     "y": 735,
+     "text": "100",
+     "fontSize": 48,
+     "strokeColor": "#74c0fc",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "curve",
+     "x": 200,
+     "y": 760,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       200,
+       -60
+      ],
+      [
+       380,
+       -40
+      ],
+      [
+       580,
+       -220
+      ],
+      [
+       800,
+       -340
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 5,
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "up",
+     "x": 1300,
+     "y": 800,
+     "width": 0,
+     "height": 420,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -420
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "ap",
+     "x": 1370,
+     "y": 420,
+     "text": "Rupee",
+     "fontSize": 60,
+     "strokeColor": "#8ce99a",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "ap2",
+     "x": 1370,
+     "y": 510,
+     "text": "appreciates",
+     "fontSize": 60,
+     "strokeColor": "#8ce99a",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "chart",
+     "icon": "fluent-emoji-flat:chart-increasing",
+     "x": 1400,
+     "y": 640,
+     "width": 200,
+     "height": 200,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "nom",
+     "x": 1330,
+     "y": 880,
+     "text": "stronger, nominally",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 REER",
+   "say": [
+    "REER begins with NEER and then adjusts it for inflation.",
+    "The adjustment uses relative inflation differentials, meaning the gaps between inflation rates.",
+    "This makes REER the better measure of competitiveness."
+   ],
+   "heading": "REER: NEER adjusted for inflation",
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "neer",
+     "x": 120,
+     "y": 420,
+     "width": 420,
+     "height": 180,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "NEER",
+      "fontSize": 60,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "plus",
+     "x": 620,
+     "y": 470,
+     "text": "+",
+     "fontSize": 72,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "reer",
+     "x": 1360,
+     "y": 420,
+     "width": 440,
+     "height": 180,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "REER",
+      "fontSize": 60,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "go",
+     "x": 1180,
+     "y": 510,
+     "width": 170,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       170,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 0,
+     "end": {
+      "id": "reer"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "inf",
+     "x": 730,
+     "y": 390,
+     "width": 440,
+     "height": 240,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "Inflation",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "g1",
+     "x": 700,
+     "y": 700,
+     "text": "India's inflation",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "g2",
+     "x": 700,
+     "y": 780,
+     "text": "Others' inflation",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "br",
+     "x": 1115,
+     "y": 700,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       30,
+       0
+      ],
+      [
+       30,
+       120
+      ],
+      [
+       0,
+       120
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "gap",
+     "x": 1170,
+     "y": 740,
+     "text": "the gap",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "scale",
+     "icon": "fluent-emoji-flat:balance-scale",
+     "x": 1480,
+     "y": 660,
+     "width": 210,
+     "height": 210,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "best",
+     "x": 1180,
+     "y": 920,
+     "text": "Better competitiveness gauge",
+     "fontSize": 36,
+     "strokeColor": "#8ce99a",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 REER",
+   "say": [
+    "With REER, a rise is read as a warning.",
+    "A higher REER means a loss of competitiveness.",
+    "It points to an overvalued rupee."
+   ],
+   "heading": "When REER goes up",
+   "elements": [
+    {
+     "type": "line",
+     "id": "axis",
+     "x": 200,
+     "y": 300,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       620
+      ],
+      [
+       760,
+       620
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "yl",
+     "x": 240,
+     "y": 290,
+     "text": "REER index",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "curve",
+     "x": 200,
+     "y": 800,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       180,
+       -50
+      ],
+      [
+       340,
+       -30
+      ],
+      [
+       520,
+       -230
+      ],
+      [
+       700,
+       -390
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 5,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "loss",
+     "x": 1100,
+     "y": 340,
+     "width": 640,
+     "height": 170,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Less competitive",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "d",
+     "x": 1420,
+     "y": 530,
+     "width": 0,
+     "height": 160,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       160
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "loss"
+     },
+     "end": {
+      "id": "over"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "over",
+     "x": 1100,
+     "y": 710,
+     "width": 640,
+     "height": 220,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "label": {
+      "text": "Overvalued rupee",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "warn",
+     "icon": "fluent-emoji-flat:warning",
+     "x": 960,
+     "y": 370,
+     "width": 120,
+     "height": 120,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "rise",
+     "x": 380,
+     "y": 420,
+     "text": "Rise",
+     "fontSize": 52,
+     "strokeColor": "#ff8787",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "lbl",
+     "x": 400,
+     "y": 940,
+     "text": "higher = warning",
+     "fontSize": 40,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 REER",
+   "say": [
+    "Let us place the two indices side by side.",
+    "NEER is nominal, and its rise means the rupee has appreciated.",
+    "REER is adjusted for inflation, and its rise means lost competitiveness."
+   ],
+   "heading": "Side by side",
+   "elements": [
+    {
+     "type": "line",
+     "id": "mid",
+     "x": 960,
+     "y": 280,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       710
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "hn",
+     "x": 240,
+     "y": 290,
+     "width": 480,
+     "height": 140,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "NEER",
+      "fontSize": 60,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "hr",
+     "x": 1200,
+     "y": 290,
+     "width": 480,
+     "height": 140,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "REER",
+      "fontSize": 60,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "m1",
+     "icon": "fluent-emoji-flat:money-bag",
+     "x": 150,
+     "y": 650,
+     "width": 130,
+     "height": 130,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "m2",
+     "icon": "fluent-emoji-flat:shopping-cart",
+     "x": 1110,
+     "y": 650,
+     "width": 130,
+     "height": 130,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "n1",
+     "x": 300,
+     "y": 500,
+     "text": "Nominal rates",
+     "fontSize": 52,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "nu",
+     "x": 480,
+     "y": 740,
+     "width": 0,
+     "height": 130,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -130
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "n2",
+     "x": 180,
+     "y": 790,
+     "width": 600,
+     "height": 150,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Rupee appreciates",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "r1",
+     "x": 1190,
+     "y": 500,
+     "text": "Inflation adjusted",
+     "fontSize": 52,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "ru",
+     "x": 1440,
+     "y": 740,
+     "width": 0,
+     "height": 130,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -130
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "r2",
+     "x": 1140,
+     "y": 790,
+     "width": 600,
+     "height": 150,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Less competitive",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "LOOK DEEPER",
+   "subtitle": "NEER is nominal, REER is real",
+   "say": [
+    "A stronger number is not always better news.",
+    "So ask which index is rising, and whether inflation has been counted."
+   ]
+  }
+ ]
+}
