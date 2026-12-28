@@ -1,0 +1,2513 @@
+{
+ "id": "g2-3-21-0",
+ "topic": "Malnutrition and Food Security – Indicators, Poshan Abhiyaan, Fortification, Pm Poshan",
+ "title": "Malnutrition – Terms, Indicators and Burden",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Food Security",
+   "title": "MALNUTRITION IN INDIA",
+   "subtitle": "Terms, indicators and burden",
+   "highlight": [],
+   "say": [
+    "In one national survey, about two out of every three young children were anaemic.",
+    "Today we study malnutrition, its terms, its causes and its burden."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 KEY TERMS",
+   "heading": "Two sides of malnutrition",
+   "say": [
+    "Malnutrition has two sides, too little nutrition and too much.",
+    "Undernutrition includes protein-energy malnutrition and a lack of micronutrients.",
+    "It also includes stunting and wasting.",
+    "Overnutrition means being overweight or obese.",
+    "When both exist in one population, we call it the double burden of malnutrition."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "m",
+     "x": 710,
+     "y": 260,
+     "width": 500,
+     "height": 100,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Malnutrition",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e1",
+     "x": 710,
+     "y": 330,
+     "width": 260,
+     "height": 90,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -260,
+       90
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 0,
+     "start": {
+      "id": "m"
+     },
+     "end": {
+      "id": "u"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e2",
+     "x": 1210,
+     "y": 330,
+     "width": 260,
+     "height": 90,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       260,
+       90
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 0,
+     "start": {
+      "id": "m"
+     },
+     "end": {
+      "id": "o"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "u",
+     "x": 100,
+     "y": 430,
+     "width": 700,
+     "height": 100,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Undernutrition",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "e3",
+     "icon": "fluent-emoji-flat:bowl-with-spoon",
+     "x": 130,
+     "y": 570,
+     "width": 170,
+     "height": 170,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e4",
+     "x": 382,
+     "y": 570,
+     "text": "Protein-energy malnutrition",
+     "fontSize": 32,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e5",
+     "x": 409,
+     "y": 640,
+     "text": "Micronutrient deficiency",
+     "fontSize": 32,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e6",
+     "x": 444,
+     "y": 710,
+     "text": "Stunting and wasting",
+     "fontSize": 32,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "o",
+     "x": 1120,
+     "y": 430,
+     "width": 700,
+     "height": 100,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Overnutrition",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "e7",
+     "icon": "fluent-emoji-flat:hamburger",
+     "x": 1190,
+     "y": 575,
+     "width": 170,
+     "height": 170,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "e8",
+     "x": 1402,
+     "y": 630,
+     "text": "Overweight, obesity",
+     "fontSize": 34,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "line",
+     "id": "e9",
+     "x": 450,
+     "y": 790,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       50
+      ],
+      [
+       1020,
+       50
+      ],
+      [
+       1020,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 4
+    },
+    {
+     "type": "line",
+     "id": "e10",
+     "x": 960,
+     "y": 840,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       35
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 4
+    },
+    {
+     "type": "rectangle",
+     "id": "e11",
+     "x": 520,
+     "y": 885,
+     "width": 880,
+     "height": 120,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Double burden of malnutrition",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 KEY TERMS",
+   "heading": "Three ways to measure a child",
+   "say": [
+    "Three indicators tell us how a child is growing.",
+    "Stunting means low height for age, and it shows chronic undernutrition.",
+    "Wasting means low weight for height, and it is acute.",
+    "Underweight means low weight for age, which is a composite measure."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "e12",
+     "x": 120,
+     "y": 780,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1680,
+       0
+      ]
+     ],
+     "strokeColor": "#a5d8ff",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "e13",
+     "icon": "fluent-emoji-flat:straight-ruler",
+     "x": 100,
+     "y": 270,
+     "width": 130,
+     "height": 130,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e14",
+     "x": 682,
+     "y": 300,
+     "text": "Three growth indicators",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "e15",
+     "x": 325,
+     "y": 520,
+     "width": 70,
+     "height": 70,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "e16",
+     "x": 360,
+     "y": 590,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       104
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "e17",
+     "x": 305,
+     "y": 628,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       55,
+       -20
+      ],
+      [
+       110,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "e18",
+     "x": 305,
+     "y": 780,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       55,
+       -85
+      ],
+      [
+       110,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "e19",
+     "x": 200,
+     "y": 400,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       380
+      ]
+     ],
+     "strokeColor": "#a5d8ff",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "e20",
+     "x": 200,
+     "y": 400,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       40,
+       0
+      ]
+     ],
+     "strokeColor": "#a5d8ff",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e21",
+     "x": 254,
+     "y": 810,
+     "text": "Stunting",
+     "fontSize": 48,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e22",
+     "x": 202,
+     "y": 885,
+     "text": "Low height for age",
+     "fontSize": 32,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e23",
+     "x": 291,
+     "y": 945,
+     "text": "Chronic",
+     "fontSize": 36,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "e24",
+     "x": 925,
+     "y": 420,
+     "width": 70,
+     "height": 70,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "e25",
+     "x": 960,
+     "y": 490,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       159
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "e26",
+     "x": 930,
+     "y": 548,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       30,
+       -20
+      ],
+      [
+       60,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "e27",
+     "x": 930,
+     "y": 780,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       30,
+       -130
+      ],
+      [
+       60,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e28",
+     "x": 868,
+     "y": 810,
+     "text": "Wasting",
+     "fontSize": 48,
+     "strokeColor": "#74c0fc",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e29",
+     "x": 775,
+     "y": 885,
+     "text": "Low weight for height",
+     "fontSize": 32,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e30",
+     "x": 910,
+     "y": 945,
+     "text": "Acute",
+     "fontSize": 36,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "e31",
+     "x": 1525,
+     "y": 480,
+     "width": 70,
+     "height": 70,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3
+    },
+    {
+     "type": "line",
+     "id": "e32",
+     "x": 1560,
+     "y": 550,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       126
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 4,
+     "step": 3
+    },
+    {
+     "type": "line",
+     "id": "e33",
+     "x": 1518,
+     "y": 596,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       42,
+       -20
+      ],
+      [
+       84,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 4,
+     "step": 3
+    },
+    {
+     "type": "line",
+     "id": "e34",
+     "x": 1518,
+     "y": 780,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       42,
+       -103
+      ],
+      [
+       84,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 4,
+     "step": 3
+    },
+    {
+     "type": "image",
+     "id": "e35",
+     "icon": "fluent-emoji-flat:balance-scale",
+     "x": 1650,
+     "y": 600,
+     "width": 140,
+     "height": 140,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "e36",
+     "x": 1415,
+     "y": 810,
+     "text": "Underweight",
+     "fontSize": 48,
+     "strokeColor": "#8ce99a",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "e37",
+     "x": 1402,
+     "y": 885,
+     "text": "Low weight for age",
+     "fontSize": 32,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "e38",
+     "x": 1471,
+     "y": 945,
+     "text": "Composite",
+     "fontSize": 36,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 CAUSES",
+   "heading": "Many causes, not diet alone",
+   "say": [
+    "Malnutrition has many causes, and diet is not the only one.",
+    "Inadequate diet and disease or infection are both causes.",
+    "Poverty and food insecurity cause it too, so all of these matter.",
+    "The biggest factor is poor dietary habits together with food insecurity."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "c",
+     "x": 710,
+     "y": 500,
+     "width": 500,
+     "height": 200,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "Malnutrition",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e39",
+     "x": 802,
+     "y": 280,
+     "text": "Multi-causal",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "a",
+     "x": 110,
+     "y": 330,
+     "width": 480,
+     "height": 130,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Inadequate diet",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b",
+     "x": 1330,
+     "y": 330,
+     "width": 480,
+     "height": 130,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Disease, infection",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e40",
+     "x": 590,
+     "y": 420,
+     "width": 190,
+     "height": 110,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       190,
+       110
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "a"
+     },
+     "end": {
+      "id": "c"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e41",
+     "x": 1330,
+     "y": 420,
+     "width": 190,
+     "height": 110,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -190,
+       110
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "b"
+     },
+     "end": {
+      "id": "c"
+     }
+    },
+    {
+     "type": "image",
+     "id": "e44",
+     "icon": "fluent-emoji-flat:microbe",
+     "x": 1500,
+     "y": 500,
+     "width": 140,
+     "height": 140,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "d",
+     "x": 110,
+     "y": 720,
+     "width": 480,
+     "height": 130,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Poverty",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "f",
+     "x": 1330,
+     "y": 720,
+     "width": 480,
+     "height": 130,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Food insecurity",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e42",
+     "x": 590,
+     "y": 760,
+     "width": 190,
+     "height": 100,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       190,
+       -100
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "d"
+     },
+     "end": {
+      "id": "c"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e43",
+     "x": 1330,
+     "y": 760,
+     "width": 190,
+     "height": 100,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -190,
+       -100
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "f"
+     },
+     "end": {
+      "id": "c"
+     }
+    },
+    {
+     "type": "image",
+     "id": "e45",
+     "icon": "fluent-emoji-flat:money-bag",
+     "x": 280,
+     "y": 540,
+     "width": 140,
+     "height": 140,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "e46",
+     "x": 360,
+     "y": 900,
+     "width": 1200,
+     "height": 110,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Biggest: poor diet habits, food insecurity",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 CAUSES",
+   "heading": "Dirty water, lost nutrients",
+   "say": [
+    "Open defecation and unsafe water make things worse.",
+    "They spread disease in the community.",
+    "Disease then makes the body lose nutrients."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "e47",
+     "icon": "fluent-emoji-flat:toilet",
+     "x": 220,
+     "y": 330,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "e48",
+     "icon": "fluent-emoji-flat:droplet",
+     "x": 220,
+     "y": 670,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e49",
+     "x": 163,
+     "y": 560,
+     "text": "Open defecation",
+     "fontSize": 38,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e50",
+     "x": 195,
+     "y": 900,
+     "text": "Unsafe water",
+     "fontSize": 38,
+     "strokeColor": "#74c0fc",
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "d",
+     "x": 770,
+     "y": 500,
+     "width": 400,
+     "height": 240,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "label": {
+      "text": "Disease",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e51",
+     "x": 540,
+     "y": 440,
+     "width": 240,
+     "height": 120,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       240,
+       120
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "end": {
+      "id": "d"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e52",
+     "x": 540,
+     "y": 780,
+     "width": 240,
+     "height": 120,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       240,
+       -120
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "end": {
+      "id": "d"
+     }
+    },
+    {
+     "type": "image",
+     "id": "e53",
+     "icon": "fluent-emoji-flat:microbe",
+     "x": 890,
+     "y": 290,
+     "width": 170,
+     "height": 170,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "l",
+     "x": 1400,
+     "y": 520,
+     "width": 420,
+     "height": 200,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Nutrient loss",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e54",
+     "x": 1175,
+     "y": 620,
+     "width": 215,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       215,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "d"
+     },
+     "end": {
+      "id": "l"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e55",
+     "x": 1470,
+     "y": 780,
+     "text": "Through disease",
+     "fontSize": 34,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 CAUSES",
+   "heading": "Rich and poor, both affected",
+   "say": [
+    "Both rich and poor people can be malnourished.",
+    "The rich may eat the wrong kind of diet.",
+    "The poor may simply eat a poor diet."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "e56",
+     "x": 960,
+     "y": 300,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       520
+      ]
+     ],
+     "strokeColor": "#a5d8ff",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "e57",
+     "x": 460,
+     "y": 880,
+     "width": 1000,
+     "height": 120,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Malnutrition can reach anyone",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e58",
+     "x": 180,
+     "y": 300,
+     "width": 600,
+     "height": 110,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "The rich",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "e59",
+     "x": 280,
+     "y": 450,
+     "width": 400,
+     "height": 270,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "e60",
+     "icon": "fluent-emoji-flat:hamburger",
+     "x": 320,
+     "y": 515,
+     "width": 140,
+     "height": 140,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "e61",
+     "icon": "fluent-emoji-flat:french-fries",
+     "x": 490,
+     "y": 515,
+     "width": 140,
+     "height": 140,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e62",
+     "x": 353,
+     "y": 760,
+     "text": "Wrong diet",
+     "fontSize": 46,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "e63",
+     "x": 1140,
+     "y": 300,
+     "width": 600,
+     "height": 110,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "The poor",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "e64",
+     "x": 1240,
+     "y": 450,
+     "width": 400,
+     "height": 270,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "e65",
+     "icon": "fluent-emoji-flat:cooked-rice",
+     "x": 1370,
+     "y": 515,
+     "width": 140,
+     "height": 140,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e66",
+     "x": 1326,
+     "y": 760,
+     "text": "Poor diet",
+     "fontSize": 46,
+     "strokeColor": "#74c0fc",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 THE BURDEN",
+   "heading": "How big is the hunger burden?",
+   "say": [
+    "Around 2012, one estimate put undernourished Indians at about 245 million.",
+    "The SOFI report of 2025 put undernourishment at 12.0 percent of the population.",
+    "NSSO surveys ask households about seasonal or chronic hunger, meaning no two square meals.",
+    "Households reporting such hunger have decreased steadily since the 1980s."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "e67",
+     "x": 100,
+     "y": 280,
+     "width": 760,
+     "height": 280,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "e68",
+     "x": 331,
+     "y": 305,
+     "text": "About 2012",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e69",
+     "x": 262,
+     "y": 370,
+     "text": "245 million",
+     "fontSize": 72,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e70",
+     "x": 274,
+     "y": 480,
+     "text": "undernourished Indians",
+     "fontSize": 34,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "e71",
+     "x": 1060,
+     "y": 280,
+     "width": 760,
+     "height": 280,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "e72",
+     "x": 1351,
+     "y": 305,
+     "text": "SOFI 2025",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e73",
+     "x": 1341,
+     "y": 370,
+     "text": "12.0%",
+     "fontSize": 72,
+     "strokeColor": "#74c0fc",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e74",
+     "x": 1281,
+     "y": 480,
+     "text": "of the population",
+     "fontSize": 34,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "e75",
+     "icon": "fluent-emoji-flat:bowl-with-spoon",
+     "x": 160,
+     "y": 650,
+     "width": 200,
+     "height": 200,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e76",
+     "x": 252,
+     "y": 880,
+     "text": "NSSO: two square meals?",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e77",
+     "x": 237,
+     "y": 945,
+     "text": "Seasonal or chronic hunger",
+     "fontSize": 34,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "e78",
+     "x": 1000,
+     "y": 620,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       320
+      ],
+      [
+       800,
+       320
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "line",
+     "id": "e79",
+     "x": 1040,
+     "y": 650,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       180,
+       70
+      ],
+      [
+       360,
+       130
+      ],
+      [
+       540,
+       200
+      ],
+      [
+       720,
+       250
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 6,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "e80",
+     "x": 1244,
+     "y": 645,
+     "text": "Falling steadily",
+     "fontSize": 40,
+     "strokeColor": "#8ce99a",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "e81",
+     "x": 1053,
+     "y": 965,
+     "text": "1980s",
+     "fontSize": 34,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "e82",
+     "x": 1683,
+     "y": 965,
+     "text": "Later",
+     "fontSize": 34,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 THE BURDEN",
+   "heading": "Rural and urban India",
+   "say": [
+    "Undernutrition is higher in rural India than in urban India.",
+    "In NFHS 5, stunting in rural areas was 37.3 percent.",
+    "In urban areas it was 30.1 percent, so cities still face the problem."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "e83",
+     "x": 150,
+     "y": 500,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       130,
+       -100
+      ],
+      [
+       260,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "e84",
+     "x": 180,
+     "y": 500,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       150
+      ],
+      [
+       200,
+       150
+      ],
+      [
+       200,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "e85",
+     "x": 430,
+     "y": 500,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       130,
+       -100
+      ],
+      [
+       260,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "e86",
+     "x": 460,
+     "y": 500,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       150
+      ],
+      [
+       200,
+       150
+      ],
+      [
+       200,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e87",
+     "x": 263,
+     "y": 690,
+     "text": "Rural: higher",
+     "fontSize": 44,
+     "strokeColor": "#8ce99a",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "e88",
+     "icon": "fluent-emoji-flat:cityscape",
+     "x": 1390,
+     "y": 370,
+     "width": 260,
+     "height": 260,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e89",
+     "x": 1278,
+     "y": 690,
+     "text": "Urban: still a problem",
+     "fontSize": 40,
+     "strokeColor": "#74c0fc",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "e90",
+     "x": 700,
+     "y": 940,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       520,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "e91",
+     "x": 760,
+     "y": 492,
+     "width": 170,
+     "height": 448,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "e92",
+     "x": 779,
+     "y": 430,
+     "text": "37.3%",
+     "fontSize": 48,
+     "strokeColor": "#8ce99a",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e93",
+     "x": 798,
+     "y": 965,
+     "text": "Rural",
+     "fontSize": 34,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e97",
+     "x": 766,
+     "y": 290,
+     "text": "Stunting, NFHS-5",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "e94",
+     "x": 990,
+     "y": 579,
+     "width": 170,
+     "height": 361,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "e95",
+     "x": 1009,
+     "y": 515,
+     "text": "30.1%",
+     "fontSize": 48,
+     "strokeColor": "#74c0fc",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e96",
+     "x": 1028,
+     "y": 965,
+     "text": "Urban",
+     "fontSize": 34,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 THE BURDEN",
+   "heading": "Children under five: two surveys",
+   "say": [
+    "Now compare children under five in NFHS 5 and NFHS 6 of 2026.",
+    "Stunting fell from 35.5 percent to 29.3 percent.",
+    "Severe wasting fell from 7.7 percent to 5.2 percent.",
+    "Underweight barely moved, going from 32.1 percent to 31.8 percent."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "e98",
+     "x": 520,
+     "y": 270,
+     "width": 40,
+     "height": 40,
+     "strokeColor": "#a5d8ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "e99",
+     "x": 601,
+     "y": 272,
+     "text": "NFHS-5",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "e100",
+     "x": 1110,
+     "y": 270,
+     "width": 40,
+     "height": 40,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "e101",
+     "x": 1161,
+     "y": 272,
+     "text": "NFHS-6 (2026)",
+     "fontSize": 36,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "e102",
+     "x": 140,
+     "y": 860,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1640,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "e103",
+     "icon": "fluent-emoji-flat:child",
+     "x": 100,
+     "y": 270,
+     "width": 150,
+     "height": 150,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "e104",
+     "x": 270,
+     "y": 399,
+     "width": 130,
+     "height": 461,
+     "strokeColor": "#a5d8ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e105",
+     "x": 440,
+     "y": 480,
+     "width": 130,
+     "height": 380,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "e106",
+     "x": 270,
+     "y": 344,
+     "text": "35.5%",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e107",
+     "x": 470,
+     "y": 425,
+     "text": "29.3%",
+     "fontSize": 36,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e108",
+     "x": 328,
+     "y": 890,
+     "text": "Stunting",
+     "fontSize": 42,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "e109",
+     "x": 810,
+     "y": 760,
+     "width": 130,
+     "height": 100,
+     "strokeColor": "#a5d8ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e110",
+     "x": 980,
+     "y": 793,
+     "width": 130,
+     "height": 67,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "e111",
+     "x": 820,
+     "y": 705,
+     "text": "7.7%",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e112",
+     "x": 1020,
+     "y": 738,
+     "text": "5.2%",
+     "fontSize": 36,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e113",
+     "x": 798,
+     "y": 890,
+     "text": "Severe wasting",
+     "fontSize": 42,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "e114",
+     "x": 1350,
+     "y": 443,
+     "width": 130,
+     "height": 417,
+     "strokeColor": "#a5d8ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e115",
+     "x": 1520,
+     "y": 447,
+     "width": 130,
+     "height": 413,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "e116",
+     "x": 1350,
+     "y": 388,
+     "text": "32.1%",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "e117",
+     "x": 1550,
+     "y": 392,
+     "text": "31.8%",
+     "fontSize": 36,
+     "strokeColor": "#ffa94d",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "e118",
+     "x": 1373,
+     "y": 890,
+     "text": "Underweight",
+     "fontSize": 42,
+     "strokeColor": "#ffa94d",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "e119",
+     "x": 1388,
+     "y": 955,
+     "text": "Barely moved",
+     "fontSize": 34,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 THE BURDEN",
+   "heading": "Anaemia: a serious burden",
+   "say": [
+    "Anaemia is another serious part of this burden.",
+    "In NFHS 5, about 67 percent of children under five were anaemic.",
+    "About 57 percent of women were anaemic too.",
+    "The main reason is iron deficiency.",
+    "It is a leading cause of maternal mortality, and it is rising in Andhra Pradesh."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "e120",
+     "icon": "fluent-emoji-flat:drop-of-blood",
+     "x": 850,
+     "y": 300,
+     "width": 220,
+     "height": 220,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e121",
+     "x": 852,
+     "y": 550,
+     "text": "Anaemia",
+     "fontSize": 56,
+     "strokeColor": "#ff8787",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "e122",
+     "x": 130,
+     "y": 320,
+     "width": 480,
+     "height": 330,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "e123",
+     "x": 311,
+     "y": 360,
+     "text": "67%",
+     "fontSize": 72,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e124",
+     "x": 212,
+     "y": 480,
+     "text": "Children under 5",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "e125",
+     "icon": "fluent-emoji-flat:child",
+     "x": 310,
+     "y": 530,
+     "width": 110,
+     "height": 110,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "e126",
+     "x": 1310,
+     "y": 320,
+     "width": 480,
+     "height": 330,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "e127",
+     "x": 1491,
+     "y": 360,
+     "text": "57%",
+     "fontSize": 72,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e128",
+     "x": 1500,
+     "y": 480,
+     "text": "Women",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "e129",
+     "icon": "fluent-emoji-flat:pregnant-woman",
+     "x": 1490,
+     "y": 530,
+     "width": 110,
+     "height": 110,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "i",
+     "x": 690,
+     "y": 680,
+     "width": 540,
+     "height": 110,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Mainly lack of iron",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "mm",
+     "x": 330,
+     "y": 880,
+     "width": 560,
+     "height": 120,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Maternal mortality",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "ap",
+     "x": 1030,
+     "y": 880,
+     "width": 560,
+     "height": 120,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Rising in AP",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e130",
+     "x": 830,
+     "y": 795,
+     "width": 190,
+     "height": 80,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -190,
+       80
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 4,
+     "start": {
+      "id": "i"
+     },
+     "end": {
+      "id": "mm"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e131",
+     "x": 1090,
+     "y": 795,
+     "width": 190,
+     "height": 80,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       190,
+       80
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 4,
+     "start": {
+      "id": "i"
+     },
+     "end": {
+      "id": "ap"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 THE BURDEN",
+   "heading": "Andhra Pradesh in NFHS-5",
+   "say": [
+    "In Andhra Pradesh, NFHS 5 found stunting at 31.2 percent.",
+    "Wasting in the state was 16.1 percent.",
+    "Underweight children made up 29.6 percent."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "e132",
+     "icon": "fluent-emoji-flat:child",
+     "x": 890,
+     "y": 265,
+     "width": 140,
+     "height": 140,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "e133",
+     "x": 140,
+     "y": 420,
+     "width": 440,
+     "height": 440,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e134",
+     "x": 261,
+     "y": 590,
+     "text": "31.2%",
+     "fontSize": 72,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e135",
+     "x": 263,
+     "y": 910,
+     "text": "Stunting",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "e136",
+     "x": 740,
+     "y": 420,
+     "width": 440,
+     "height": 440,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e137",
+     "x": 861,
+     "y": 590,
+     "text": "16.1%",
+     "fontSize": 72,
+     "strokeColor": "#74c0fc",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e138",
+     "x": 875,
+     "y": 910,
+     "text": "Wasting",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "e139",
+     "x": 1340,
+     "y": 420,
+     "width": 440,
+     "height": 440,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e140",
+     "x": 1461,
+     "y": 590,
+     "text": "29.6%",
+     "fontSize": 72,
+     "strokeColor": "#8ce99a",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e141",
+     "x": 1427,
+     "y": 910,
+     "text": "Underweight",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "stat",
+   "chapter": "03 THE BURDEN",
+   "value": "60",
+   "unit": "percent",
+   "label": "Malnourished children in Madhya Pradesh",
+   "note": "MoSPI 2011: called the Ethiopia of India",
+   "view": "india",
+   "highlight": [
+    "Madhya Pradesh"
+   ],
+   "say": [
+    "MoSPI data of 2011 showed Madhya Pradesh with the highest share of malnourished children.",
+    "That share was about 60 percent.",
+    "So the state was called the Ethiopia of India."
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "NOURISH ALL",
+   "subtitle": "Many causes need many answers",
+   "say": [
+    "Remember three words: stunting, wasting and underweight.",
+    "Malnutrition is not about diet alone, and it can touch rich and poor.",
+    "So the answer must look beyond the plate."
+   ]
+  }
+ ]
+}
