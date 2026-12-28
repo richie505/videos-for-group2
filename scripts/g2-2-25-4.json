@@ -1,0 +1,2498 @@
+{
+ "id": "g2-2-25-4",
+ "topic": "Public Policy – Meaning, Types, Policy Cycle (formulation, Implementation, Evaluation), Policy Instruments",
+ "title": "Policy Models, Thinkers and Types",
+ "scenes": [
+  {
+   "kind": "title",
+   "say": [
+    "How does a government decide what to do?",
+    "Let us meet the models, the thinkers and the types of policy."
+   ],
+   "kicker": "Public Policy",
+   "title": "MODELS, THINKERS, TYPES",
+   "subtitle": "How policies are made and classified",
+   "highlight": []
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 DECISION MODELS",
+   "heading": "Two policies, two ways of working",
+   "say": [
+    "A farm family gains from PM-KISAN.",
+    "A food business must follow safety standards.",
+    "Both are public policy.",
+    "Yet they work very differently, and thinkers help us see why."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "i1",
+     "icon": "fluent-emoji-flat:farmer",
+     "x": 190,
+     "y": 300,
+     "width": 240,
+     "height": 240,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "r2",
+     "x": 110,
+     "y": 590,
+     "width": 400,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "PM-KISAN",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i3",
+     "icon": "fluent-emoji-flat:convenience-store",
+     "x": 1490,
+     "y": 300,
+     "width": 240,
+     "height": 240,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "r4",
+     "x": 1410,
+     "y": 590,
+     "width": 400,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Food safety",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "pp",
+     "x": 750,
+     "y": 330,
+     "width": 420,
+     "height": 260,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "label": {
+      "text": "Public\npolicy",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a5",
+     "x": 750,
+     "y": 500,
+     "width": -230,
+     "height": 120,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -230,
+       120
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "pp"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a6",
+     "x": 1170,
+     "y": 500,
+     "width": 230,
+     "height": 120,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       230,
+       120
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "pp"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r7",
+     "x": 410,
+     "y": 850,
+     "width": 1100,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Why do they work so differently?",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 DECISION MODELS",
+   "heading": "Herbert Simon",
+   "say": [
+    "Herbert Simon gave us the idea of bounded rationality.",
+    "It means that the reason of a decision maker has limits.",
+    "He linked this with the word satisficing.",
+    "He also called the principles of administration myths and proverbs."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "t1",
+     "x": 120,
+     "y": 280,
+     "text": "Herbert Simon",
+     "fontSize": 64,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "i2",
+     "icon": "fluent-emoji-flat:brain",
+     "x": 180,
+     "y": 400,
+     "width": 240,
+     "height": 240,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "r3",
+     "x": 100,
+     "y": 690,
+     "width": 560,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Bounded\nrationality",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "e4",
+     "x": 760,
+     "y": 360,
+     "width": 420,
+     "height": 420,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t5",
+     "x": 825,
+     "y": 540,
+     "text": "Limited mind",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "r6",
+     "x": 1300,
+     "y": 400,
+     "width": 500,
+     "height": 160,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Satisficing",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a7",
+     "x": 1190,
+     "y": 520,
+     "width": 100,
+     "height": -30,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       100,
+       -30
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t8",
+     "x": 1240,
+     "y": 650,
+     "text": "Principles of administration",
+     "fontSize": 30,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "r9",
+     "x": 1300,
+     "y": 720,
+     "width": 500,
+     "height": 170,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Myths and\nproverbs",
+      "fontSize": 50,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 DECISION MODELS",
+   "heading": "Incrementalism",
+   "say": [
+    "Next comes Charles Lindblom.",
+    "His model is incrementalism, where policy changes in small steps.",
+    "He described it as the science of muddling through.",
+    "This phrase dates from nineteen fifty nine."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "t1",
+     "x": 120,
+     "y": 280,
+     "text": "Charles Lindblom",
+     "fontSize": 60,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l2",
+     "x": 140,
+     "y": 900,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       220,
+       0
+      ],
+      [
+       220,
+       -90
+      ],
+      [
+       440,
+       -90
+      ],
+      [
+       440,
+       -180
+      ],
+      [
+       660,
+       -180
+      ],
+      [
+       660,
+       -270
+      ],
+      [
+       880,
+       -270
+      ],
+      [
+       880,
+       -360
+      ],
+      [
+       1100,
+       -360
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 5,
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "e3",
+     "x": 210,
+     "y": 800,
+     "width": 80,
+     "height": 80,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "label": {
+      "text": "1",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "e4",
+     "x": 430,
+     "y": 710,
+     "width": 80,
+     "height": 80,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "label": {
+      "text": "2",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "e5",
+     "x": 650,
+     "y": 620,
+     "width": 80,
+     "height": 80,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "label": {
+      "text": "3",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "e6",
+     "x": 870,
+     "y": 530,
+     "width": 80,
+     "height": 80,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "label": {
+      "text": "4",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "e7",
+     "x": 1090,
+     "y": 440,
+     "width": 80,
+     "height": 80,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "label": {
+      "text": "5",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r8",
+     "x": 1320,
+     "y": 330,
+     "width": 480,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Incrementalism",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t9",
+     "x": 1330,
+     "y": 570,
+     "text": "Science of",
+     "fontSize": 56,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t10",
+     "x": 1330,
+     "y": 650,
+     "text": "muddling through",
+     "fontSize": 48,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "r11",
+     "x": 1380,
+     "y": 790,
+     "width": 340,
+     "height": 130,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "1959",
+      "fontSize": 64,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t12",
+     "x": 360,
+     "y": 940,
+     "text": "Small steps, one after another",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 DECISION MODELS",
+   "heading": "Two more models",
+   "say": [
+    "Another model is called mixed scanning.",
+    "Its proponent is Amitai Etzioni.",
+    "Then there is the optimal model.",
+    "It is linked with Yehezkel Dror."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "l1",
+     "x": 960,
+     "y": 290,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       710
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "i2",
+     "icon": "fluent-emoji-flat:magnifying-glass-tilted-left",
+     "x": 380,
+     "y": 300,
+     "width": 240,
+     "height": 240,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "r3",
+     "x": 200,
+     "y": 590,
+     "width": 600,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Mixed scanning",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t4",
+     "x": 269,
+     "y": 800,
+     "text": "Amitai Etzioni",
+     "fontSize": 60,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "i5",
+     "icon": "fluent-emoji-flat:bullseye",
+     "x": 1300,
+     "y": 300,
+     "width": 240,
+     "height": 240,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "r6",
+     "x": 1120,
+     "y": 590,
+     "width": 600,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Optimal model",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t7",
+     "x": 1206,
+     "y": 800,
+     "text": "Yehezkel Dror",
+     "fontSize": 60,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    },
+    {
+     "type": "line",
+     "id": "l8",
+     "x": 260,
+     "y": 900,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       480,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 5,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "l9",
+     "x": 1180,
+     "y": 900,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       480,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 5,
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 POWER AND SYSTEMS",
+   "heading": "Elite theory",
+   "say": [
+    "Elite theory looks at the few who hold power at the top.",
+    "The idea is known by the phrase power elite.",
+    "C. Wright Mills is one name here.",
+    "Dye, writing with Zeigler, is another."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "l1",
+     "x": 480,
+     "y": 300,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -380,
+       660
+      ],
+      [
+       380,
+       660
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 5,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l2",
+     "x": 330,
+     "y": 560,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       300,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "i3",
+     "icon": "fluent-emoji-flat:crown",
+     "x": 430,
+     "y": 420,
+     "width": 100,
+     "height": 100,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t4",
+     "x": 330,
+     "y": 720,
+     "text": "Everyone else",
+     "fontSize": 42,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "r5",
+     "x": 980,
+     "y": 310,
+     "width": 780,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Elite theory",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r6",
+     "x": 980,
+     "y": 500,
+     "width": 780,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "\"Power elite\"",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r7",
+     "x": 980,
+     "y": 690,
+     "width": 780,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "C. Wright Mills",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r8",
+     "x": 980,
+     "y": 860,
+     "width": 780,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Dye with Zeigler",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 POWER AND SYSTEMS",
+   "heading": "Group theory",
+   "say": [
+    "Group theory turns our attention to groups.",
+    "Here, groups are central to how we read policy.",
+    "Arthur Bentley is one of its proponents.",
+    "David Truman is the other."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "c",
+     "x": 730,
+     "y": 480,
+     "width": 460,
+     "height": 300,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "Group\ntheory",
+      "fontSize": 54,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "g0",
+     "x": 150,
+     "y": 290,
+     "width": 320,
+     "height": 180,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "label": {
+      "text": "Group",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "g1",
+     "x": 1450,
+     "y": 290,
+     "width": 320,
+     "height": 180,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "label": {
+      "text": "Group",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "g2",
+     "x": 150,
+     "y": 800,
+     "width": 320,
+     "height": 180,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "label": {
+      "text": "Group",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "g3",
+     "x": 1450,
+     "y": 800,
+     "width": 320,
+     "height": 180,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "label": {
+      "text": "Group",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 470,
+     "y": 420,
+     "width": 280,
+     "height": 130,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       280,
+       130
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "g0"
+     },
+     "end": {
+      "id": "c"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1450,
+     "y": 420,
+     "width": -280,
+     "height": 130,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -280,
+       130
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "g1"
+     },
+     "end": {
+      "id": "c"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a3",
+     "x": 470,
+     "y": 850,
+     "width": 280,
+     "height": -130,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       280,
+       -130
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "g2"
+     },
+     "end": {
+      "id": "c"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a4",
+     "x": 1450,
+     "y": 850,
+     "width": -280,
+     "height": -130,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -280,
+       -130
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "g3"
+     },
+     "end": {
+      "id": "c"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r5",
+     "x": 640,
+     "y": 280,
+     "width": 640,
+     "height": 120,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Arthur Bentley",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r6",
+     "x": 640,
+     "y": 860,
+     "width": 640,
+     "height": 120,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "David Truman",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 POWER AND SYSTEMS",
+   "heading": "The systems model",
+   "say": [
+    "David Easton gave the systems model.",
+    "First come the inputs.",
+    "Then conversion happens.",
+    "This gives outputs.",
+    "Finally, feedback flows back as a fresh input."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "t1",
+     "x": 120,
+     "y": 270,
+     "text": "David Easton: systems model",
+     "fontSize": 52,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "in",
+     "x": 100,
+     "y": 500,
+     "width": 400,
+     "height": 200,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Inputs",
+      "fontSize": 54,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "cv",
+     "x": 760,
+     "y": 450,
+     "width": 400,
+     "height": 300,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Conversion",
+      "fontSize": 50,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "out",
+     "x": 1420,
+     "y": 500,
+     "width": 400,
+     "height": 200,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Outputs",
+      "fontSize": 54,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i2",
+     "icon": "fluent-emoji-flat:gear",
+     "x": 1150,
+     "y": 290,
+     "width": 120,
+     "height": 120,
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "a3",
+     "x": 510,
+     "y": 600,
+     "width": 240,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       240,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "in"
+     },
+     "end": {
+      "id": "cv"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a4",
+     "x": 1170,
+     "y": 600,
+     "width": 240,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       240,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "cv"
+     },
+     "end": {
+      "id": "out"
+     }
+    },
+    {
+     "type": "line",
+     "id": "l5",
+     "x": 1620,
+     "y": 710,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       190
+      ],
+      [
+       -1320,
+       190
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 5,
+     "step": 4
+    },
+    {
+     "type": "arrow",
+     "id": "a6",
+     "x": 300,
+     "y": 900,
+     "width": 0,
+     "height": -188,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -188
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "t7",
+     "x": 837,
+     "y": 930,
+     "text": "Feedback",
+     "fontSize": 56,
+     "strokeColor": "#ff8787",
+     "step": 4
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 LOWI'S TYPES",
+   "heading": "Who pays, who gains",
+   "say": [
+    "Lowi sorts policies into four types, by what they do.",
+    "The first type is distributive.",
+    "It gives benefits to specific groups, while all bear the costs.",
+    "PM-KISAN and farm input subsidies are Indian examples.",
+    "Redistributive policy transfers from one group to another.",
+    "Land reforms and progressive income tax show this."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "t1",
+     "x": 120,
+     "y": 270,
+     "text": "Lowi's policy types",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l2",
+     "x": 960,
+     "y": 360,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       640
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "r3",
+     "x": 160,
+     "y": 370,
+     "width": 640,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Distributive",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "all",
+     "x": 120,
+     "y": 590,
+     "width": 280,
+     "height": 160,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "label": {
+      "text": "All pay",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "some",
+     "x": 560,
+     "y": 590,
+     "width": 320,
+     "height": 160,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "label": {
+      "text": "Some gain",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a4",
+     "x": 410,
+     "y": 670,
+     "width": 140,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       140,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "all"
+     },
+     "end": {
+      "id": "some"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t5",
+     "x": 374,
+     "y": 820,
+     "text": "PM-KISAN",
+     "fontSize": 48,
+     "strokeColor": "#ffa94d",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "t6",
+     "x": 238,
+     "y": 900,
+     "text": "Farm input subsidies",
+     "fontSize": 44,
+     "strokeColor": "#ffa94d",
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "r7",
+     "x": 1120,
+     "y": 370,
+     "width": 640,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Redistributive",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "one",
+     "x": 1040,
+     "y": 590,
+     "width": 300,
+     "height": 160,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "label": {
+      "text": "One group",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "two",
+     "x": 1520,
+     "y": 590,
+     "width": 300,
+     "height": 160,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "label": {
+      "text": "Another",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a8",
+     "x": 1350,
+     "y": 670,
+     "width": 160,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       160,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 4,
+     "start": {
+      "id": "one"
+     },
+     "end": {
+      "id": "two"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t9",
+     "x": 1272,
+     "y": 820,
+     "text": "Land reforms",
+     "fontSize": 48,
+     "strokeColor": "#ffa94d",
+     "step": 5
+    },
+    {
+     "type": "text",
+     "id": "t10",
+     "x": 1164,
+     "y": 900,
+     "text": "Progressive income tax",
+     "fontSize": 44,
+     "strokeColor": "#ffa94d",
+     "step": 5
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 LOWI'S TYPES",
+   "heading": "Rules and institutions",
+   "say": [
+    "The third type is regulatory.",
+    "It limits the behaviour of individuals or firms.",
+    "Licensing and food-safety standards are examples.",
+    "The fourth type is constitutive.",
+    "It creates or reorganises institutions.",
+    "NITI Aayog and delimitation are examples here."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "r1",
+     "x": 160,
+     "y": 290,
+     "width": 640,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Regulatory",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "l2",
+     "x": 200,
+     "y": 560,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       200
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 5,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "l3",
+     "x": 300,
+     "y": 560,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       200
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 5,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "l4",
+     "x": 400,
+     "y": 560,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       200
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 5,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "l5",
+     "x": 500,
+     "y": 560,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       200
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 5,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "l6",
+     "x": 600,
+     "y": 560,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       200
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 5,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "l7",
+     "x": 700,
+     "y": 560,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       200
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 5,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "l8",
+     "x": 800,
+     "y": 560,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       200
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 5,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "l9",
+     "x": 170,
+     "y": 610,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       660,
+       0
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 5,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "l10",
+     "x": 170,
+     "y": 710,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       660,
+       0
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 5,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t11",
+     "x": 281,
+     "y": 480,
+     "text": "Limits on behaviour",
+     "fontSize": 42,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t12",
+     "x": 381,
+     "y": 820,
+     "text": "Licensing",
+     "fontSize": 48,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t13",
+     "x": 223,
+     "y": 900,
+     "text": "Food-safety standards",
+     "fontSize": 48,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "l14",
+     "x": 960,
+     "y": 290,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       710
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "r15",
+     "x": 1120,
+     "y": 290,
+     "width": 640,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Constitutive",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i16",
+     "icon": "fluent-emoji-flat:classical-building",
+     "x": 1320,
+     "y": 450,
+     "width": 240,
+     "height": 240,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "t17",
+     "x": 1186,
+     "y": 720,
+     "text": "Creates or reorganises",
+     "fontSize": 42,
+     "strokeColor": "#a5d8ff",
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "t18",
+     "x": 1301,
+     "y": 780,
+     "text": "institutions",
+     "fontSize": 42,
+     "strokeColor": "#a5d8ff",
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "t19",
+     "x": 1297,
+     "y": 880,
+     "text": "NITI Aayog",
+     "fontSize": 52,
+     "strokeColor": "#ffa94d",
+     "step": 5
+    },
+    {
+     "type": "text",
+     "id": "t20",
+     "x": 1268,
+     "y": 950,
+     "text": "Delimitation",
+     "fontSize": 52,
+     "strokeColor": "#ffa94d",
+     "step": 5
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 LOWI'S TYPES",
+   "heading": "Match the name to the idea",
+   "say": [
+    "Simon, Lindblom, Etzioni and Dror shaped four of these policy models.",
+    "Mills and Dye, Bentley and Truman, and Easton give us elite theory, group theory and the systems model.",
+    "And Lowi gives us the four types of policy."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "p0",
+     "x": 90,
+     "y": 290,
+     "width": 330,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Simon",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b0",
+     "x": 500,
+     "y": 290,
+     "width": 450,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Bounded rationality",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 425,
+     "y": 350,
+     "width": 67,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       67,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 0,
+     "start": {
+      "id": "p0"
+     },
+     "end": {
+      "id": "b0"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "p1",
+     "x": 90,
+     "y": 475,
+     "width": 330,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Lindblom",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b1",
+     "x": 500,
+     "y": 475,
+     "width": 450,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Incrementalism",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 425,
+     "y": 535,
+     "width": 67,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       67,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 0,
+     "start": {
+      "id": "p1"
+     },
+     "end": {
+      "id": "b1"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "p2",
+     "x": 90,
+     "y": 660,
+     "width": 330,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Etzioni",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b2",
+     "x": 500,
+     "y": 660,
+     "width": 450,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Mixed scanning",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a3",
+     "x": 425,
+     "y": 720,
+     "width": 67,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       67,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 0,
+     "start": {
+      "id": "p2"
+     },
+     "end": {
+      "id": "b2"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "p3",
+     "x": 90,
+     "y": 845,
+     "width": 330,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Dror",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b3",
+     "x": 500,
+     "y": 845,
+     "width": 450,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Optimal model",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a4",
+     "x": 425,
+     "y": 905,
+     "width": 67,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       67,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 0,
+     "start": {
+      "id": "p3"
+     },
+     "end": {
+      "id": "b3"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "c0",
+     "x": 1010,
+     "y": 290,
+     "width": 390,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Mills, Dye",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "d0",
+     "x": 1480,
+     "y": 290,
+     "width": 360,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Elite theory",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a5",
+     "x": 1405,
+     "y": 350,
+     "width": 67,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       67,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "c0"
+     },
+     "end": {
+      "id": "d0"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "c1",
+     "x": 1010,
+     "y": 475,
+     "width": 390,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Bentley, Truman",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "d1",
+     "x": 1480,
+     "y": 475,
+     "width": 360,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Group theory",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a6",
+     "x": 1405,
+     "y": 535,
+     "width": 67,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       67,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "c1"
+     },
+     "end": {
+      "id": "d1"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "c2",
+     "x": 1010,
+     "y": 660,
+     "width": 390,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Easton",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "d2",
+     "x": 1480,
+     "y": 660,
+     "width": 360,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Systems model",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a7",
+     "x": 1405,
+     "y": 720,
+     "width": 67,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       67,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "c2"
+     },
+     "end": {
+      "id": "d2"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r8",
+     "x": 1010,
+     "y": 845,
+     "width": 830,
+     "height": 120,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Lowi: four policy types",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "say": [
+    "Think of any policy you see around you.",
+    "Ask who decides, who gains and what it changes.",
+    "The right name will then come to mind."
+   ],
+   "title": "THINK POLICY",
+   "subtitle": "Match each idea to its thinker"
+  }
+ ]
+}
