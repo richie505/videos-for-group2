@@ -1,0 +1,822 @@
+{
+ "id": "g2-2-22-14",
+ "topic": "Crimes Against Women – Trafficking, Honour Crimes, Acid Attacks; Criminal Law Amendments 2013 and 2018",
+ "title": "Drug Abuse",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Indian Society",
+   "title": "DRUG ABUSE IN INDIA",
+   "subtitle": "Location, campaign and drug tolerance",
+   "highlight": [],
+   "say": [
+    "Why does someone with an addiction need bigger and bigger doses?",
+    "Let us understand drug abuse, and India's campaign against it."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 LOCATION",
+   "heading": "Where India sits",
+   "say": [
+    "The first fact about drug abuse is India's location.",
+    "On one side lies the region called the Golden Crescent.",
+    "On the other side lies the region called the Golden Triangle.",
+    "So India lies between the Golden Crescent and the Golden Triangle."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "india",
+     "x": 745,
+     "y": 480,
+     "width": 430,
+     "height": 330,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "INDIA",
+      "fontSize": 64,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "pin",
+     "icon": "fluent-emoji-flat:round-pushpin",
+     "x": 880,
+     "y": 285,
+     "width": 160,
+     "height": 160,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "crescent",
+     "x": 90,
+     "y": 500,
+     "width": 480,
+     "height": 290,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "c1",
+     "x": 222,
+     "y": 590,
+     "text": "Golden",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "c2",
+     "x": 208,
+     "y": 650,
+     "text": "Crescent",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "moon",
+     "icon": "fluent-emoji-flat:crescent-moon",
+     "x": 250,
+     "y": 290,
+     "width": 170,
+     "height": 170,
+     "step": 1
+    },
+    {
+     "type": "diamond",
+     "id": "triangle",
+     "x": 1350,
+     "y": 480,
+     "width": 480,
+     "height": 330,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t1",
+     "x": 1504,
+     "y": 590,
+     "text": "Golden",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t2",
+     "x": 1475,
+     "y": 650,
+     "text": "Triangle",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "tri",
+     "icon": "fluent-emoji-flat:triangular-ruler",
+     "x": 1505,
+     "y": 285,
+     "width": 160,
+     "height": 160,
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 575,
+     "y": 645,
+     "width": 165,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       165,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "crescent"
+     },
+     "end": {
+      "id": "india"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1345,
+     "y": 645,
+     "width": 165,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -165,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "triangle"
+     },
+     "end": {
+      "id": "india"
+     }
+    },
+    {
+     "type": "text",
+     "id": "between",
+     "x": 645,
+     "y": 900,
+     "text": "India is in between",
+     "fontSize": 60,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 THE CAMPAIGN",
+   "heading": "Nasha Mukt Bharat Abhiyaan",
+   "say": [
+    "India's campaign here is the Nasha Mukt Bharat Abhiyaan.",
+    "It belongs to the Ministry of Social Justice and Empowerment.",
+    "It was launched on the fifteenth of August, 2020."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "camp",
+     "x": 610,
+     "y": 290,
+     "width": 700,
+     "height": 200,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "n1",
+     "x": 746,
+     "y": 325,
+     "text": "Nasha Mukt Bharat",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "n2",
+     "x": 832,
+     "y": 405,
+     "text": "Abhiyaan",
+     "fontSize": 52,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "stop",
+     "icon": "fluent-emoji-flat:prohibited",
+     "x": 300,
+     "y": 285,
+     "width": 210,
+     "height": 210,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "horn",
+     "icon": "fluent-emoji-flat:megaphone",
+     "x": 1420,
+     "y": 285,
+     "width": 210,
+     "height": 210,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "bld",
+     "icon": "fluent-emoji-flat:classical-building",
+     "x": 300,
+     "y": 610,
+     "width": 230,
+     "height": 230,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "m0",
+     "x": 205,
+     "y": 880,
+     "text": "Ministry of Social Justice",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "m1",
+     "x": 256,
+     "y": 940,
+     "text": "and Empowerment",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "am",
+     "x": 470,
+     "y": 610,
+     "width": 230,
+     "height": 105,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       230,
+       -105
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "end": {
+      "id": "camp"
+     }
+    },
+    {
+     "type": "image",
+     "id": "cal",
+     "icon": "fluent-emoji-flat:calendar",
+     "x": 1390,
+     "y": 610,
+     "width": 230,
+     "height": 230,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "d1",
+     "x": 1322,
+     "y": 880,
+     "text": "15 August 2020",
+     "fontSize": 52,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "d2",
+     "x": 1420,
+     "y": 950,
+     "text": "Launch date",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "ad",
+     "x": 1450,
+     "y": 610,
+     "width": 230,
+     "height": 105,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -230,
+       -105
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "end": {
+      "id": "camp"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 THE CAMPAIGN",
+   "heading": "Reach, agency and app",
+   "say": [
+    "The campaign first covered two hundred and seventy two districts.",
+    "Now it covers all districts.",
+    "It is implemented by the N I S D.",
+    "The campaign also has an app, called N M B A 2.0."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "d272",
+     "x": 120,
+     "y": 300,
+     "width": 500,
+     "height": 300,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "num",
+     "x": 253,
+     "y": 370,
+     "text": "272",
+     "fontSize": 110,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "numl",
+     "x": 208,
+     "y": 515,
+     "text": "first districts",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "all",
+     "x": 900,
+     "y": 265,
+     "width": 700,
+     "height": 370,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "All districts",
+      "fontSize": 60,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "g",
+     "x": 630,
+     "y": 450,
+     "width": 260,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       260,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "d272"
+     },
+     "end": {
+      "id": "all"
+     }
+    },
+    {
+     "type": "text",
+     "id": "now",
+     "x": 725,
+     "y": 390,
+     "text": "now",
+     "fontSize": 44,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "nisd",
+     "x": 180,
+     "y": 760,
+     "width": 560,
+     "height": 170,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "NISD",
+      "fontSize": 68,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "off",
+     "icon": "fluent-emoji-flat:office-building",
+     "x": 790,
+     "y": 755,
+     "width": 180,
+     "height": 180,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "impl",
+     "x": 340,
+     "y": 690,
+     "text": "Implemented by",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "mob",
+     "icon": "fluent-emoji-flat:mobile-phone",
+     "x": 1150,
+     "y": 730,
+     "width": 230,
+     "height": 230,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "app",
+     "x": 1420,
+     "y": 800,
+     "text": "NMBA 2.0",
+     "fontSize": 60,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "appl",
+     "x": 1420,
+     "y": 885,
+     "text": "campaign app",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 TOLERANCE",
+   "heading": "Drug tolerance",
+   "say": [
+    "Now comes a key idea, called drug tolerance.",
+    "It begins when a drug is used again and again.",
+    "With repeated use, the body responds less to the drug.",
+    "So the person with an addiction needs larger doses.",
+    "The larger dose is only to get the same effect."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "syr",
+     "icon": "fluent-emoji-flat:syringe",
+     "x": 110,
+     "y": 270,
+     "width": 190,
+     "height": 190,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "tol",
+     "x": 340,
+     "y": 330,
+     "text": "Tolerance builds step by step",
+     "fontSize": 52,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "r1",
+     "x": 130,
+     "y": 800,
+     "width": 420,
+     "height": 190,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Repeated use",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "p1",
+     "icon": "fluent-emoji-flat:pill",
+     "x": 280,
+     "y": 640,
+     "width": 130,
+     "height": 130,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "r2",
+     "x": 750,
+     "y": 670,
+     "width": 420,
+     "height": 190,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Body responds less",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 560,
+     "y": 850,
+     "width": 180,
+     "height": 80,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       180,
+       -80
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "r1"
+     },
+     "end": {
+      "id": "r2"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r3",
+     "x": 1370,
+     "y": 520,
+     "width": 420,
+     "height": 190,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "Larger dose",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1180,
+     "y": 720,
+     "width": 180,
+     "height": 80,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       180,
+       -80
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "r2"
+     },
+     "end": {
+      "id": "r3"
+     }
+    },
+    {
+     "type": "image",
+     "id": "p2",
+     "icon": "fluent-emoji-flat:pill",
+     "x": 1440,
+     "y": 360,
+     "width": 130,
+     "height": 130,
+     "step": 3
+    },
+    {
+     "type": "image",
+     "id": "p3",
+     "icon": "fluent-emoji-flat:pill",
+     "x": 1600,
+     "y": 360,
+     "width": 130,
+     "height": 130,
+     "step": 3
+    },
+    {
+     "type": "ellipse",
+     "id": "same",
+     "x": 1280,
+     "y": 830,
+     "width": 560,
+     "height": 180,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 4,
+     "label": {
+      "text": "Same effect",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a3",
+     "x": 1580,
+     "y": 720,
+     "width": 0,
+     "height": 100,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       100
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 4,
+     "start": {
+      "id": "r3"
+     },
+     "end": {
+      "id": "same"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "STAY AWARE",
+   "subtitle": "Location, campaign, tolerance",
+   "say": [
+    "Remember India's place between the Golden Crescent and the Golden Triangle.",
+    "Remember the campaign, launched in 2020 and now covering all districts.",
+    "And remember tolerance, where the same effect demands a larger dose."
+   ]
+  }
+ ]
+}
