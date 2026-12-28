@@ -1,0 +1,1543 @@
+{
+ "id": "g2-3-24-0",
+ "topic": "National Income Concepts – Gdp, Gnp, Ndp, Nnp, Factor Cost vs Market Price, Gva, Deflator",
+ "title": "National Income – Meaning, NNP at Factor Cost and Formulas",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Indian Economy",
+   "title": "NATIONAL INCOME",
+   "subtitle": "Meaning, standard measure, formulas",
+   "highlight": [],
+   "say": [
+    "A nurse is paid to work in a charity hospital.",
+    "Does her work count in national income, and how do we measure that income?"
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 THE MEANING",
+   "heading": "What is national income?",
+   "say": [
+    "National income is the money value of all final goods and services.",
+    "They are produced by the normal residents of a country during a year.",
+    "Only final goods are counted, so there is no double counting.",
+    "From the income side, it is the sum of factor incomes of normal residents.",
+    "These are wages, rent, interest and profit.",
+    "It is not government income, the budget, or public sector profits."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "e1",
+     "icon": "fluent-emoji-flat:package",
+     "x": 110,
+     "y": 300,
+     "width": 170,
+     "height": 170,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "e2",
+     "icon": "fluent-emoji-flat:briefcase",
+     "x": 300,
+     "y": 300,
+     "width": 170,
+     "height": 170,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e3",
+     "x": 112,
+     "y": 500,
+     "text": "final goods and services",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "arrow",
+     "id": "e4",
+     "x": 490,
+     "y": 390,
+     "width": 130,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       130,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "e5",
+     "icon": "fluent-emoji-flat:money-bag",
+     "x": 650,
+     "y": 300,
+     "width": 170,
+     "height": 170,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e6",
+     "x": 626,
+     "y": 500,
+     "text": "money value",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "e7",
+     "x": 930,
+     "y": 290,
+     "width": 420,
+     "height": 200,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Normal\nresidents",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "e8",
+     "x": 1410,
+     "y": 290,
+     "width": 400,
+     "height": 200,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "During\na year",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "e9",
+     "x": 100,
+     "y": 590,
+     "width": 720,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Only final goods: no double counting",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e10",
+     "x": 262,
+     "y": 790,
+     "text": "National income",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "e11",
+     "x": 207,
+     "y": 860,
+     "text": "= sum of factor incomes",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "e12",
+     "x": 900,
+     "y": 780,
+     "width": 210,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Wages",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 4
+    },
+    {
+     "type": "rectangle",
+     "id": "e13",
+     "x": 1135,
+     "y": 780,
+     "width": 210,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Rent",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 4
+    },
+    {
+     "type": "rectangle",
+     "id": "e14",
+     "x": 1370,
+     "y": 780,
+     "width": 210,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Interest",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 4
+    },
+    {
+     "type": "rectangle",
+     "id": "e15",
+     "x": 1605,
+     "y": 780,
+     "width": 210,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Profit",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 4
+    },
+    {
+     "type": "arrow",
+     "id": "e16",
+     "x": 890,
+     "y": 850,
+     "width": 150,
+     "height": 30,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -150,
+       30
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 4
+    },
+    {
+     "type": "rectangle",
+     "id": "e17",
+     "x": 930,
+     "y": 570,
+     "width": 880,
+     "height": 160,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Not government income, budget or PSU profits",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 5
+    },
+    {
+     "type": "line",
+     "id": "e18",
+     "x": 945,
+     "y": 585,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       850,
+       130
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 4,
+     "step": 5
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 HOW IT ARISES",
+   "heading": "Source, flow and identity",
+   "say": [
+    "It comes only from productive activity, not from any money-making activity.",
+    "National income is a flow, measured over a period of time.",
+    "National wealth is different, as it is a stock at a point of time.",
+    "Output is distributed as factor incomes.",
+    "So national product and national income are synonymous.",
+    "Production by labour and capital automatically generates income."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "e1",
+     "x": 100,
+     "y": 290,
+     "width": 860,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Only productive activity creates it",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "e2",
+     "x": 1010,
+     "y": 290,
+     "width": 810,
+     "height": 150,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Not just any money-making",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "e3",
+     "x": 120,
+     "y": 570,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       300,
+       0
+      ],
+      [
+       300,
+       70
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 10,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "e4",
+     "icon": "fluent-emoji-flat:droplet",
+     "x": 390,
+     "y": 650,
+     "width": 70,
+     "height": 70,
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "e5",
+     "x": 150,
+     "y": 730,
+     "width": 520,
+     "height": 100,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Flow: over a period",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "e6",
+     "x": 1190,
+     "y": 540,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       180
+      ],
+      [
+       300,
+       180
+      ],
+      [
+       300,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 6,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "e7",
+     "icon": "fluent-emoji-flat:coin",
+     "x": 1230,
+     "y": 620,
+     "width": 90,
+     "height": 90,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "e8",
+     "icon": "fluent-emoji-flat:coin",
+     "x": 1360,
+     "y": 620,
+     "width": 90,
+     "height": 90,
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "e9",
+     "x": 1110,
+     "y": 750,
+     "width": 470,
+     "height": 90,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Stock: at a point",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e10",
+     "x": 1596,
+     "y": 580,
+     "text": "National\nwealth",
+     "fontSize": 38,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e11",
+     "x": 726,
+     "y": 600,
+     "text": "National\nincome",
+     "fontSize": 38,
+     "strokeColor": "#74c0fc",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "e12",
+     "x": 100,
+     "y": 880,
+     "width": 340,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Output",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 3
+    },
+    {
+     "type": "arrow",
+     "id": "e13",
+     "x": 450,
+     "y": 945,
+     "width": 190,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       190,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "e14",
+     "x": 650,
+     "y": 880,
+     "width": 420,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Factor incomes",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "e15",
+     "x": 1251,
+     "y": 890,
+     "text": "Product = Income",
+     "fontSize": 52,
+     "strokeColor": "#ffd43b",
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "e16",
+     "x": 1218,
+     "y": 960,
+     "text": "labour + capital make income",
+     "fontSize": 34,
+     "strokeColor": "#a5d8ff",
+     "step": 5
+    },
+    {
+     "type": "arrow",
+     "id": "e17",
+     "x": 1080,
+     "y": 945,
+     "width": 60,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       60,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 5
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 ECONOMIC ACTIVITY",
+   "heading": "Paid work or own use?",
+   "say": [
+    "An economic activity is done for income or payment.",
+    "For example, a nurse is paid to work in a charity hospital.",
+    "A non-economic activity is done for love or for self-use.",
+    "Examples are tuition to one's own child, or medicine for one's family.",
+    "Repairing one's own table is another such activity."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "e1",
+     "x": 960,
+     "y": 280,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       730
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "e2",
+     "x": 150,
+     "y": 290,
+     "width": 700,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Economic: for pay",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "e3",
+     "icon": "fluent-emoji-flat:hospital",
+     "x": 200,
+     "y": 480,
+     "width": 260,
+     "height": 260,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "e4",
+     "icon": "fluent-emoji-flat:health-worker",
+     "x": 540,
+     "y": 480,
+     "width": 260,
+     "height": 260,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e5",
+     "x": 192,
+     "y": 800,
+     "text": "Paid nurse, charity hospital",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "e6",
+     "icon": "fluent-emoji-flat:coin",
+     "x": 440,
+     "y": 880,
+     "width": 120,
+     "height": 120,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "e7",
+     "x": 1070,
+     "y": 290,
+     "width": 700,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Non-economic: love, self-use",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "e8",
+     "icon": "fluent-emoji-flat:books",
+     "x": 1100,
+     "y": 480,
+     "width": 200,
+     "height": 200,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "e9",
+     "x": 1111,
+     "y": 710,
+     "text": "own child\ntuition",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "image",
+     "id": "e10",
+     "icon": "fluent-emoji-flat:pill",
+     "x": 1360,
+     "y": 480,
+     "width": 200,
+     "height": 200,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "e11",
+     "x": 1381,
+     "y": 710,
+     "text": "family\nmedicine",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "image",
+     "id": "e12",
+     "icon": "fluent-emoji-flat:hammer-and-wrench",
+     "x": 1620,
+     "y": 480,
+     "width": 200,
+     "height": 200,
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "e13",
+     "x": 1631,
+     "y": 710,
+     "text": "own table\nrepair",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 4
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 THE STANDARD",
+   "heading": "The standard measure",
+   "say": [
+    "The standard measure of national income is Net National Product at factor cost.",
+    "It is not GDP or GNP at market prices, and it is not NDP.",
+    "Net National Product at factor cost is simply called National Income.",
+    "National product at factor cost equals product at market price, minus indirect taxes, plus subsidies."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "e1",
+     "icon": "fluent-emoji-flat:trophy",
+     "x": 130,
+     "y": 330,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "e2",
+     "x": 400,
+     "y": 320,
+     "width": 1020,
+     "height": 220,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "NNP at factor cost",
+      "fontSize": 64,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "e3",
+     "x": 1500,
+     "y": 290,
+     "width": 320,
+     "height": 90,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "GDP at MP",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "e4",
+     "x": 1500,
+     "y": 400,
+     "width": 320,
+     "height": 90,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "GNP at MP",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "e5",
+     "x": 1500,
+     "y": 510,
+     "width": 320,
+     "height": 90,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "NDP",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e6",
+     "x": 1561,
+     "y": 620,
+     "text": "not these",
+     "fontSize": 40,
+     "strokeColor": "#ff8787",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e7",
+     "x": 611,
+     "y": 570,
+     "text": "= National Income",
+     "fontSize": 64,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "e8",
+     "x": 100,
+     "y": 780,
+     "width": 440,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Product at\nmarket price",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "e9",
+     "x": 571,
+     "y": 825,
+     "text": "−",
+     "fontSize": 70,
+     "strokeColor": "#ffa94d",
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "e10",
+     "x": 640,
+     "y": 780,
+     "width": 360,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Indirect\ntaxes",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "e11",
+     "x": 1031,
+     "y": 825,
+     "text": "+",
+     "fontSize": 70,
+     "strokeColor": "#ffa94d",
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "e12",
+     "x": 1100,
+     "y": 780,
+     "width": 300,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Subsidies",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "e13",
+     "x": 1431,
+     "y": 825,
+     "text": "=",
+     "fontSize": 70,
+     "strokeColor": "#ffa94d",
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "e14",
+     "x": 1500,
+     "y": 780,
+     "width": 320,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Product at\nfactor cost",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "e15",
+     "x": 264,
+     "y": 950,
+     "text": "MP means market price, FC factor cost",
+     "fontSize": 32,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "05 THE FORMULAS",
+   "heading": "Three routes to National Income",
+   "say": [
+    "There are three useful routes to reach it.",
+    "From NNP at market price, subtract indirect taxes net of subsidies.",
+    "From GNP at market price, subtract depreciation and indirect taxes, then add subsidies.",
+    "From NDP at factor cost, add net factor income from abroad."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "e1",
+     "x": 1330,
+     "y": 500,
+     "width": 480,
+     "height": 260,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "National\nIncome",
+      "fontSize": 54,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "e2",
+     "x": 100,
+     "y": 290,
+     "width": 330,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "NNP (MP)",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e3",
+     "x": 470,
+     "y": 335,
+     "text": "− (indirect taxes − subsidies)",
+     "fontSize": 38,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "e4",
+     "x": 1180,
+     "y": 360,
+     "width": 240,
+     "height": 180,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       240,
+       180
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "e5",
+     "x": 100,
+     "y": 570,
+     "width": 330,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "GNP (MP)",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e6",
+     "x": 470,
+     "y": 590,
+     "text": "− depreciation\n− indirect taxes + subsidies",
+     "fontSize": 38,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "e7",
+     "x": 1180,
+     "y": 640,
+     "width": 145,
+     "height": 10,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       145,
+       -10
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "e8",
+     "x": 100,
+     "y": 850,
+     "width": 330,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "NDP (FC)",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "e9",
+     "x": 470,
+     "y": 895,
+     "text": "+ net factor income from abroad",
+     "fontSize": 38,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "arrow",
+     "id": "e10",
+     "x": 1180,
+     "y": 920,
+     "width": 240,
+     "height": 195,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       240,
+       -195
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "06 WORKED EXAMPLE",
+   "heading": "Climb down from GDP to NI",
+   "say": [
+    "Take GDP at market price as one hundred and ten.",
+    "Add net factor income from abroad of ten, giving GNP of one hundred and twenty.",
+    "Subtract depreciation of fifteen, giving NNP at market price of one hundred and five.",
+    "Subtract net indirect taxes of five.",
+    "National income is one hundred."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "e1",
+     "x": 100,
+     "y": 300,
+     "width": 380,
+     "height": 260,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e2",
+     "x": 193,
+     "y": 330,
+     "text": "GDP (MP)",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e3",
+     "x": 208,
+     "y": 410,
+     "text": "110",
+     "fontSize": 100,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "e4",
+     "x": 540,
+     "y": 400,
+     "width": 380,
+     "height": 260,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e5",
+     "x": 694,
+     "y": 430,
+     "text": "GNP",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e6",
+     "x": 648,
+     "y": 510,
+     "text": "120",
+     "fontSize": 100,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e13",
+     "x": 611,
+     "y": 720,
+     "text": "+ NFIA 10",
+     "fontSize": 40,
+     "strokeColor": "#8ce99a",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "e14",
+     "x": 460,
+     "y": 570,
+     "width": 200,
+     "height": 140,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       200,
+       140
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "e7",
+     "x": 980,
+     "y": 500,
+     "width": 380,
+     "height": 260,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e8",
+     "x": 1073,
+     "y": 530,
+     "text": "NNP (MP)",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e9",
+     "x": 1088,
+     "y": 610,
+     "text": "105",
+     "fontSize": 100,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e15",
+     "x": 963,
+     "y": 820,
+     "text": "− depreciation 15",
+     "fontSize": 40,
+     "strokeColor": "#ff8787",
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "e16",
+     "x": 900,
+     "y": 680,
+     "width": 200,
+     "height": 130,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       200,
+       130
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e17",
+     "x": 1340,
+     "y": 930,
+     "text": "− net indirect tax 5",
+     "fontSize": 40,
+     "strokeColor": "#ff8787",
+     "step": 3
+    },
+    {
+     "type": "arrow",
+     "id": "e18",
+     "x": 1310,
+     "y": 790,
+     "width": 200,
+     "height": 130,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       200,
+       130
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "e10",
+     "x": 1420,
+     "y": 620,
+     "width": 380,
+     "height": 260,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "e11",
+     "x": 1586,
+     "y": 650,
+     "text": "NI",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "e12",
+     "x": 1528,
+     "y": 730,
+     "text": "100",
+     "fontSize": 100,
+     "strokeColor": "#ffd43b",
+     "step": 4
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "NATIONAL INCOME",
+   "subtitle": "It is NNP at factor cost",
+   "say": [
+    "Count only final output, earned by normal residents, in one year.",
+    "Then remember that NNP at factor cost is National Income."
+   ]
+  }
+ ]
+}
