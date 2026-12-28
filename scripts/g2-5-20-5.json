@@ -1,0 +1,1203 @@
+{
+ "id": "g2-5-20-5",
+ "topic": "Propulsion and Future Vehicles - Cryogenic, Semi-cryogenic, Rlv, Scramjet",
+ "title": "Electric Propulsion and POEM",
+ "scenes": [
+  {
+   "kind": "title",
+   "say": [
+    "Picture a rocket stage that is spent, yet still useful in orbit.",
+    "Today we study electric propulsion, POEM, and a green thruster."
+   ],
+   "kicker": "Science and Technology",
+   "title": "ELECTRIC THRUST AND POEM",
+   "subtitle": "Plasma thruster, POEM and RUDRA",
+   "highlight": []
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 PLASMA THRUSTER",
+   "say": [
+    "First, meet the 300 millinewton Stationary Plasma Thruster.",
+    "It is a Hall type thruster.",
+    "The gas it uses is xenon.",
+    "It has completed a life test of 1,000 hours."
+   ],
+   "heading": "A Hall-type plasma thruster",
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "body",
+     "x": 560,
+     "y": 370,
+     "width": 340,
+     "height": 400,
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid"
+    },
+    {
+     "type": "ellipse",
+     "id": "face",
+     "x": 820,
+     "y": 370,
+     "width": 160,
+     "height": 400,
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid"
+    },
+    {
+     "type": "ellipse",
+     "id": "core",
+     "x": 870,
+     "y": 500,
+     "width": 60,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid"
+    },
+    {
+     "type": "text",
+     "id": "name",
+     "x": 420,
+     "y": 270,
+     "text": "300 mN Stationary Plasma Thruster",
+     "fontSize": 48,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "p1",
+     "x": 1000,
+     "y": 450,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       300,
+       -60
+      ],
+      [
+       560,
+       -90
+      ]
+     ],
+     "strokeColor": "#a5d8ff",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "p2",
+     "x": 1010,
+     "y": 570,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       300,
+       0
+      ],
+      [
+       620,
+       0
+      ]
+     ],
+     "strokeColor": "#a5d8ff",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "p3",
+     "x": 1000,
+     "y": 690,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       300,
+       60
+      ],
+      [
+       560,
+       90
+      ]
+     ],
+     "strokeColor": "#a5d8ff",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "hall",
+     "x": 560,
+     "y": 840,
+     "width": 420,
+     "height": 110,
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "label": {
+      "text": "Hall-type",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 730,
+     "y": 838,
+     "width": 0,
+     "height": 64,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -64
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "hall"
+     },
+     "end": {
+      "id": "body"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "tank",
+     "x": 100,
+     "y": 450,
+     "width": 280,
+     "height": 240,
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "label": {
+      "text": "Xenon",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 385,
+     "y": 570,
+     "width": 170,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       170,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "tank"
+     },
+     "end": {
+      "id": "body"
+     }
+    },
+    {
+     "type": "image",
+     "id": "hg",
+     "icon": "fluent-emoji-flat:hourglass-not-done",
+     "x": 1180,
+     "y": 800,
+     "width": 160,
+     "height": 160,
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "life",
+     "x": 1370,
+     "y": 830,
+     "width": 450,
+     "height": 130,
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "label": {
+      "text": "1,000-hour test",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 PLASMA THRUSTER",
+   "say": [
+    "This thruster is meant for communication satellites.",
+    "It is not meant for boosters.",
+    "So link this thruster with satellites, not with boosters."
+   ],
+   "heading": "Where does it belong?",
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "halo",
+     "x": 180,
+     "y": 330,
+     "width": 520,
+     "height": 460,
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid"
+    },
+    {
+     "type": "image",
+     "id": "sat",
+     "icon": "fluent-emoji-flat:satellite",
+     "x": 315,
+     "y": 435,
+     "width": 250,
+     "height": 250,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "satl",
+     "x": 215,
+     "y": 830,
+     "text": "Communication satellites",
+     "fontSize": 42,
+     "strokeColor": "#8ce99a",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "tick",
+     "x": 760,
+     "y": 420,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       35,
+       45
+      ],
+      [
+       110,
+       -60
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 8,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "div",
+     "x": 960,
+     "y": 300,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       560
+      ]
+     ],
+     "strokeColor": "#a5d8ff",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "halo2",
+     "x": 1220,
+     "y": 330,
+     "width": 520,
+     "height": 460,
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid"
+    },
+    {
+     "type": "image",
+     "id": "rk",
+     "icon": "fluent-emoji-flat:rocket",
+     "x": 1355,
+     "y": 435,
+     "width": 250,
+     "height": 250,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "x1",
+     "x": 1330,
+     "y": 410,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       300,
+       300
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 10,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "x2",
+     "x": 1630,
+     "y": 410,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -300,
+       300
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 10,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "bl",
+     "x": 1350,
+     "y": 830,
+     "text": "Not boosters",
+     "fontSize": 44,
+     "strokeColor": "#ff8787",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "key",
+     "x": 460,
+     "y": 900,
+     "width": 1000,
+     "height": 100,
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "label": {
+      "text": "Plasma thruster = satellites",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 POEM",
+   "say": [
+    "Next is POEM, the PSLV Orbital Experimental Module.",
+    "It uses the spent PS4 stage of the PSLV.",
+    "That stage becomes a platform in orbit.",
+    "It hosts payloads from start-ups.",
+    "It also hosts academic payloads."
+   ],
+   "heading": "A spent stage gets a second job",
+   "elements": [
+    {
+     "type": "text",
+     "id": "poem",
+     "x": 100,
+     "y": 270,
+     "text": "POEM",
+     "fontSize": 72,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "full",
+     "x": 100,
+     "y": 370,
+     "text": "PSLV Orbital Experimental Module",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "nose",
+     "x": 180,
+     "y": 560,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       90,
+       -110
+      ],
+      [
+       180,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "ps4",
+     "x": 180,
+     "y": 560,
+     "width": 180,
+     "height": 110,
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "label": {
+      "text": "PS4",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "low",
+     "x": 180,
+     "y": 680,
+     "width": 180,
+     "height": 300,
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid"
+    },
+    {
+     "type": "text",
+     "id": "spent",
+     "x": 420,
+     "y": 595,
+     "text": "Spent stage",
+     "fontSize": 36,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "go",
+     "x": 660,
+     "y": 615,
+     "width": 200,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       200,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "orbit",
+     "x": 880,
+     "y": 450,
+     "width": 760,
+     "height": 330,
+     "strokeColor": "#a5d8ff",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "plat",
+     "x": 1090,
+     "y": 560,
+     "width": 340,
+     "height": 110,
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "label": {
+      "text": "PS4 platform",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "start",
+     "x": 900,
+     "y": 860,
+     "width": 360,
+     "height": 120,
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "label": {
+      "text": "Start-up payload",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "s1",
+     "x": 1080,
+     "y": 855,
+     "width": 100,
+     "height": 180,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       100,
+       -180
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "start"
+     },
+     "end": {
+      "id": "plat"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "acad",
+     "x": 1420,
+     "y": 860,
+     "width": 400,
+     "height": 120,
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "label": {
+      "text": "Academic payload",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "s2",
+     "x": 1600,
+     "y": 855,
+     "width": 240,
+     "height": 180,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -240,
+       -180
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 4,
+     "start": {
+      "id": "acad"
+     },
+     "end": {
+      "id": "plat"
+     }
+    },
+    {
+     "type": "image",
+     "id": "uni",
+     "icon": "fluent-emoji-flat:student",
+     "x": 1660,
+     "y": 300,
+     "width": 160,
+     "height": 160,
+     "step": 4
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 GREEN THRUSTER",
+   "say": [
+    "Our third item is the RUDRA 0.3 HPGP thruster.",
+    "It comes from Bellatrix Aerospace.",
+    "It is a green monopropellant thruster."
+   ],
+   "heading": "RUDRA, a green thruster",
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "noz",
+     "x": 620,
+     "y": 470,
+     "width": 420,
+     "height": 240,
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "label": {
+      "text": "RUDRA 0.3",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "bell",
+     "x": 1040,
+     "y": 540,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       240,
+       -110
+      ],
+      [
+       240,
+       270
+      ],
+      [
+       0,
+       100
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 5,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "j1",
+     "x": 1310,
+     "y": 520,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       260,
+       -50
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "j2",
+     "x": 1310,
+     "y": 590,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       300,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "j3",
+     "x": 1310,
+     "y": 660,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       260,
+       50
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "hp",
+     "x": 760,
+     "y": 740,
+     "text": "HPGP",
+     "fontSize": 48,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "bel",
+     "x": 600,
+     "y": 860,
+     "width": 720,
+     "height": 120,
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "label": {
+      "text": "Bellatrix Aerospace",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "mono",
+     "x": 80,
+     "y": 450,
+     "width": 360,
+     "height": 280,
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "label": {
+      "text": "Green",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "m1",
+     "x": 445,
+     "y": 590,
+     "width": 170,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       170,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "mono"
+     },
+     "end": {
+      "id": "noz"
+     }
+    },
+    {
+     "type": "text",
+     "id": "mt",
+     "x": 620,
+     "y": 330,
+     "text": "Green monopropellant",
+     "fontSize": 52,
+     "strokeColor": "#8ce99a",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "lf",
+     "icon": "fluent-emoji-flat:leaf-fluttering-in-wind",
+     "x": 180,
+     "y": 260,
+     "width": 170,
+     "height": 170,
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 GREEN THRUSTER",
+   "say": [
+    "This thruster has flown in space.",
+    "It flew on POEM 3.",
+    "POEM 3 belonged to the PSLV C58 mission.",
+    "The date was 1 January 2024."
+   ],
+   "heading": "Flight on POEM-3",
+   "elements": [
+    {
+     "type": "line",
+     "id": "road",
+     "x": 120,
+     "y": 720,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       560,
+       0
+      ],
+      [
+       1120,
+       0
+      ],
+      [
+       1680,
+       0
+      ]
+     ],
+     "strokeColor": "#a5d8ff",
+     "strokeWidth": 6,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "r1",
+     "x": 130,
+     "y": 430,
+     "width": 420,
+     "height": 150,
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "label": {
+      "text": "RUDRA 0.3",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "d1",
+     "x": 310,
+     "y": 690,
+     "width": 60,
+     "height": 60,
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid"
+    },
+    {
+     "type": "image",
+     "id": "sat2",
+     "icon": "fluent-emoji-flat:satellite-antenna",
+     "x": 250,
+     "y": 800,
+     "width": 170,
+     "height": 170,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "r2",
+     "x": 750,
+     "y": 430,
+     "width": 420,
+     "height": 150,
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "label": {
+      "text": "POEM-3",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "d2",
+     "x": 930,
+     "y": 690,
+     "width": 60,
+     "height": 60,
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid"
+    },
+    {
+     "type": "arrow",
+     "id": "n1",
+     "x": 560,
+     "y": 505,
+     "width": 180,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       180,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "r1"
+     },
+     "end": {
+      "id": "r2"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r3",
+     "x": 1370,
+     "y": 430,
+     "width": 420,
+     "height": 150,
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "label": {
+      "text": "PSLV-C58",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "d3",
+     "x": 1550,
+     "y": 690,
+     "width": 60,
+     "height": 60,
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid"
+    },
+    {
+     "type": "arrow",
+     "id": "n2",
+     "x": 1180,
+     "y": 505,
+     "width": 180,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       180,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "r2"
+     },
+     "end": {
+      "id": "r3"
+     }
+    },
+    {
+     "type": "image",
+     "id": "cal",
+     "icon": "fluent-emoji-flat:calendar",
+     "x": 1080,
+     "y": 800,
+     "width": 170,
+     "height": 170,
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "date",
+     "x": 1320,
+     "y": 830,
+     "width": 500,
+     "height": 120,
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "label": {
+      "text": "1 January 2024",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "say": [
+    "Remember the xenon plasma thruster, built for communication satellites.",
+    "Remember POEM, which puts a spent PS4 stage to work in orbit.",
+    "And remember RUDRA, the green thruster from Bellatrix that flew on POEM 3."
+   ],
+   "title": "STILL WORKING",
+   "subtitle": "Xenon, POEM and RUDRA"
+  }
+ ]
+}
