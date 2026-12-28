@@ -1,0 +1,1076 @@
+{
+ "id": "g2-3-95-8",
+ "topic": "Institutional Credit to Agriculture in Andhra Pradesh – Banks, Nabard and Shgs",
+ "title": "Cooperative Credit Structure – Three Tiers in AP",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Andhra Pradesh Economy",
+   "title": "COOPERATIVE CREDIT IN AP",
+   "subtitle": "Three tiers, from village to state",
+   "highlight": [
+    "Andhra Pradesh"
+   ],
+   "say": [
+    "Think of a farmer in a village who needs credit for the next crop.",
+    "In Andhra Pradesh, cooperative credit reaches the village through a chain of linked institutions."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 THREE TIERS",
+   "heading": "Short-term credit: three tiers",
+   "elements": [
+    {
+     "type": "text",
+     "id": "t3",
+     "x": 100,
+     "y": 270,
+     "text": "3 tiers",
+     "fontSize": 72,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t3b",
+     "x": 100,
+     "y": 370,
+     "text": "short-term credit",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "base",
+     "x": 230,
+     "y": 1000,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1460,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "pacs",
+     "x": 360,
+     "y": 800,
+     "width": 1200,
+     "height": 190,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "PACS - village",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "h1",
+     "icon": "fluent-emoji-flat:house-with-garden",
+     "x": 180,
+     "y": 820,
+     "width": 150,
+     "height": 150,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "f1",
+     "icon": "fluent-emoji-flat:farmer",
+     "x": 1590,
+     "y": 820,
+     "width": 150,
+     "height": 150,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "dccb",
+     "x": 560,
+     "y": 560,
+     "width": 800,
+     "height": 170,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "DCCB - district",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 960,
+     "y": 798,
+     "width": 0,
+     "height": 64,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -64
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "pacs"
+     },
+     "end": {
+      "id": "dccb"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "apex",
+     "x": 710,
+     "y": 320,
+     "width": 500,
+     "height": 170,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "State Bank - apex",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 960,
+     "y": 558,
+     "width": 0,
+     "height": 64,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -64
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "dccb"
+     },
+     "end": {
+      "id": "apex"
+     }
+    },
+    {
+     "type": "image",
+     "id": "bk",
+     "icon": "fluent-emoji-flat:bank",
+     "x": 500,
+     "y": 310,
+     "width": 170,
+     "height": 170,
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "apc",
+     "x": 1300,
+     "y": 330,
+     "text": "APCOB",
+     "fontSize": 72,
+     "strokeColor": "#ffa94d",
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "apc2",
+     "x": 1300,
+     "y": 430,
+     "text": "AP State Cooperative Bank",
+     "fontSize": 34,
+     "strokeColor": "#a5d8ff",
+     "step": 4
+    },
+    {
+     "type": "rectangle",
+     "id": "br",
+     "x": 1430,
+     "y": 540,
+     "width": 340,
+     "height": 130,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 5,
+     "label": {
+      "text": "18 branches",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a3",
+     "x": 1470,
+     "y": 485,
+     "width": 100,
+     "height": 50,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       100,
+       50
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 5
+    }
+   ],
+   "say": [
+    "Short-term cooperative credit has a three-tiered structure.",
+    "At the bottom, in the village, are the PACS.",
+    "Above them, at the district level, stands the D C C B.",
+    "At the apex, or top, is the State Cooperative Bank.",
+    "In Andhra Pradesh, this is APCOB, the Andhra Pradesh State Cooperative Bank.",
+    "APCOB has eighteen branches."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 DISTRICT LINK",
+   "heading": "DCCB: the district unit of PACS",
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "d",
+     "x": 760,
+     "y": 460,
+     "width": 440,
+     "height": 200,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "DCCB",
+      "fontSize": 72,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "p0",
+     "x": 520,
+     "y": 870,
+     "width": 260,
+     "height": 120,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "PACS",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "p1",
+     "x": 850,
+     "y": 870,
+     "width": 260,
+     "height": 120,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "PACS",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "p2",
+     "x": 1180,
+     "y": 870,
+     "width": 260,
+     "height": 120,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "PACS",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "l0",
+     "x": 650,
+     "y": 868,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       230,
+       -226
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l1",
+     "x": 980,
+     "y": 868,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -206
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l2",
+     "x": 1310,
+     "y": 868,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -230,
+       -226
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "u",
+     "x": 660,
+     "y": 420,
+     "width": 640,
+     "height": 280,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "transparent",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "ut",
+     "x": 800,
+     "y": 350,
+     "text": "district unit",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "fin",
+     "x": 140,
+     "y": 800,
+     "text": "Finances",
+     "fontSize": 48,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "af",
+     "x": 320,
+     "y": 775,
+     "width": 420,
+     "height": 150,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       420,
+       -150
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "sup",
+     "x": 1560,
+     "y": 800,
+     "text": "Supervises",
+     "fontSize": 48,
+     "strokeColor": "#ff8787",
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "as",
+     "x": 1600,
+     "y": 775,
+     "width": 280,
+     "height": 150,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -280,
+       -150
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "e",
+     "x": 100,
+     "y": 270,
+     "width": 360,
+     "height": 100,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "Entry fee",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "sc",
+     "x": 100,
+     "y": 410,
+     "width": 360,
+     "height": 100,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "Share capital",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "fe",
+     "x": 465,
+     "y": 330,
+     "width": 190,
+     "height": 110,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       190,
+       110
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "arrow",
+     "id": "fs",
+     "x": 465,
+     "y": 470,
+     "width": 190,
+     "height": 50,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       190,
+       50
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "dp",
+     "x": 100,
+     "y": 550,
+     "width": 360,
+     "height": 100,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 4,
+     "label": {
+      "text": "Deposits",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "ln",
+     "x": 1440,
+     "y": 500,
+     "width": 340,
+     "height": 100,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 4,
+     "label": {
+      "text": "Loans",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "fd",
+     "x": 465,
+     "y": 600,
+     "width": 190,
+     "height": 30,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       190,
+       -30
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 4
+    },
+    {
+     "type": "arrow",
+     "id": "fl",
+     "x": 1435,
+     "y": 550,
+     "width": 125,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -125,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 4
+    },
+    {
+     "type": "rectangle",
+     "id": "apc",
+     "x": 1420,
+     "y": 270,
+     "width": 380,
+     "height": 110,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 5,
+     "label": {
+      "text": "APCOB / NABARD",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "fa",
+     "x": 1610,
+     "y": 385,
+     "width": 0,
+     "height": 108,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       108
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 5,
+     "start": {
+      "id": "apc"
+     },
+     "end": {
+      "id": "ln"
+     }
+    }
+   ],
+   "say": [
+    "The D C C B is a federation of the PACS of a district.",
+    "It is their integrated, or joined, unit at the district level.",
+    "It finances these societies and also supervises them.",
+    "Its funds come from entry fees and share capital.",
+    "They also come from deposits and loans.",
+    "The loans include borrowings from APCOB and from NABARD."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 LONG-TERM CREDIT",
+   "heading": "Long-term credit and AP's integration",
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "st",
+     "x": 100,
+     "y": 610,
+     "width": 360,
+     "height": 110,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Short-term",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "lt",
+     "x": 100,
+     "y": 800,
+     "width": 360,
+     "height": 110,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Long-term",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "ar",
+     "x": 100,
+     "y": 290,
+     "width": 360,
+     "height": 130,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "ARDBs",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "n1",
+     "x": 490,
+     "y": 285,
+     "text": "Land Development Banks",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "n2",
+     "x": 490,
+     "y": 340,
+     "text": "Cooperative and Rural Development Banks",
+     "fontSize": 30,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "m1",
+     "x": 465,
+     "y": 665,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       170,
+       0
+      ],
+      [
+       300,
+       95
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 5,
+     "step": 3
+    },
+    {
+     "type": "line",
+     "id": "m2",
+     "x": 465,
+     "y": 855,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       170,
+       0
+      ],
+      [
+       300,
+       -95
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 5,
+     "step": 3
+    },
+    {
+     "type": "arrow",
+     "id": "m3",
+     "x": 765,
+     "y": 760,
+     "width": 200,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       200,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "y86",
+     "x": 640,
+     "y": 890,
+     "text": "from 1986",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "sw",
+     "x": 975,
+     "y": 700,
+     "width": 380,
+     "height": 120,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 4,
+     "label": {
+      "text": "Single Window",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "y87",
+     "x": 990,
+     "y": 850,
+     "text": "1987 - Mohan Kanda",
+     "fontSize": 36,
+     "strokeColor": "#ffd43b",
+     "step": 4
+    },
+    {
+     "type": "image",
+     "id": "um",
+     "icon": "fluent-emoji-flat:umbrella",
+     "x": 1065,
+     "y": 450,
+     "width": 200,
+     "height": 200,
+     "step": 5
+    },
+    {
+     "type": "text",
+     "id": "um2",
+     "x": 900,
+     "y": 395,
+     "text": "one cooperative umbrella",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 5
+    },
+    {
+     "type": "image",
+     "id": "pb",
+     "icon": "fluent-emoji-flat:bank",
+     "x": 1560,
+     "y": 560,
+     "width": 200,
+     "height": 200,
+     "step": 6
+    },
+    {
+     "type": "line",
+     "id": "x1",
+     "x": 1545,
+     "y": 545,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       230,
+       230
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 9,
+     "step": 6
+    },
+    {
+     "type": "line",
+     "id": "x2",
+     "x": 1775,
+     "y": 545,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -230,
+       230
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 9,
+     "step": 6
+    },
+    {
+     "type": "text",
+     "id": "pa",
+     "x": 1430,
+     "y": 810,
+     "text": "Primary agricultural",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 6
+    },
+    {
+     "type": "text",
+     "id": "pa2",
+     "x": 1460,
+     "y": 865,
+     "text": "development banks",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 6
+    },
+    {
+     "type": "text",
+     "id": "pa3",
+     "x": 1490,
+     "y": 940,
+     "text": "Abolished 1987",
+     "fontSize": 44,
+     "strokeColor": "#ff8787",
+     "step": 6
+    }
+   ],
+   "say": [
+    "Now, what about long-term credit?",
+    "Across the country, it is given by banks called A R D Bs.",
+    "These are Land Development Banks, or Cooperative and Rural Development Banks.",
+    "Andhra Pradesh integrated short-term and long-term credit from 1986.",
+    "In 1987 came the Single Window system, on Mohan Kanda's recommendations.",
+    "It put both kinds of credit under one cooperative umbrella.",
+    "In 1987, the primary agricultural development banks were also abolished."
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "THREE TIERS",
+   "subtitle": "Village, district, state",
+   "say": [
+    "Remember the ladder: PACS in the village, D C C B in the district, APCOB at the top.",
+    "The D C C B holds the district's PACS together.",
+    "And in Andhra Pradesh, short and long-term credit came under one cooperative umbrella."
+   ]
+  }
+ ]
+}
