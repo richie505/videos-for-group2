@@ -1,0 +1,1997 @@
+{
+ "id": "g2-3-64-3",
+ "topic": "Banking in India – Nationalisation, Structure, Priority Sector, Small Finance and Payments Banks",
+ "title": "Banking Operations, Instruments and Customer Rules",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Indian Economy",
+   "title": "HOW BANKS OPERATE",
+   "subtitle": "Balance sheet, instruments and rules",
+   "highlight": [],
+   "say": [
+    "You put your money in a bank.",
+    "For that bank, is it something it owns, or something it owes?"
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 BALANCE SHEET",
+   "heading": "Liabilities of a commercial bank",
+   "say": [
+    "A commercial bank's balance sheet has two sides, liabilities and assets.",
+    "On the liabilities side, first come capital and reserves.",
+    "Next are deposits, in current, savings and term accounts.",
+    "Deposits are owed to customers, so your money is the bank's liability.",
+    "The bank also has borrowings from the Reserve Bank of India and others."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "bk",
+     "icon": "fluent-emoji-flat:bank",
+     "x": 1340,
+     "y": 560,
+     "width": 240,
+     "height": 240,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "hl",
+     "x": 430,
+     "y": 280,
+     "width": 620,
+     "height": 130,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "LIABILITIES",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "ha",
+     "x": 1150,
+     "y": 280,
+     "width": 620,
+     "height": 130,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "ASSETS",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "div",
+     "x": 1100,
+     "y": 270,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       730
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "cap",
+     "x": 430,
+     "y": 470,
+     "width": 620,
+     "height": 130,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Capital and reserves",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "dep",
+     "x": 430,
+     "y": 640,
+     "width": 620,
+     "height": 170,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Deposits\ncurrent, savings, term",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "p",
+     "icon": "fluent-emoji-flat:older-person",
+     "x": 150,
+     "y": 620,
+     "width": 190,
+     "height": 190,
+     "step": 3
+    },
+    {
+     "type": "arrow",
+     "id": "a3",
+     "x": 355,
+     "y": 720,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       65,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3,
+     "width": 65,
+     "height": 0
+    },
+    {
+     "type": "text",
+     "id": "own",
+     "x": 142,
+     "y": 850,
+     "text": "Owed to you",
+     "fontSize": 34,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "bor",
+     "x": 430,
+     "y": 860,
+     "width": 620,
+     "height": 130,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Borrowings: RBI, others",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 BALANCE SHEET",
+   "heading": "Assets of a commercial bank",
+   "say": [
+    "Now the assets side, starting with cash in hand and balances with the Reserve Bank.",
+    "Then come investments, which are the S L R securities.",
+    "Loans and advances are also assets, for example credit to farmers.",
+    "Money at call and short notice is counted here too.",
+    "Finally, the bank's fixed assets are on this side."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "cash",
+     "x": 100,
+     "y": 270,
+     "width": 760,
+     "height": 180,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Cash in hand\nbalances with RBI",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "m",
+     "icon": "fluent-emoji-flat:money-bag",
+     "x": 890,
+     "y": 290,
+     "width": 150,
+     "height": 150,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "inv",
+     "x": 1100,
+     "y": 270,
+     "width": 720,
+     "height": 180,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Investments\nSLR securities",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "loan",
+     "x": 100,
+     "y": 520,
+     "width": 760,
+     "height": 180,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Loans and advances",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "fa",
+     "x": 870,
+     "y": 610,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       220,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "width": 220,
+     "height": 0
+    },
+    {
+     "type": "image",
+     "id": "fm",
+     "icon": "fluent-emoji-flat:farmer",
+     "x": 1110,
+     "y": 510,
+     "width": 200,
+     "height": 200,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "fl",
+     "x": 1340,
+     "y": 585,
+     "text": "credit to farmers",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "call",
+     "x": 100,
+     "y": 780,
+     "width": 760,
+     "height": 190,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Money at call\nand short notice",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "cl",
+     "icon": "fluent-emoji-flat:spiral-calendar",
+     "x": 890,
+     "y": 800,
+     "width": 150,
+     "height": 150,
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "fix",
+     "x": 1100,
+     "y": 780,
+     "width": 720,
+     "height": 190,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Fixed assets",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 BALANCE SHEET",
+   "heading": "Agency work or own function?",
+   "say": [
+    "Some work a commercial bank does as an agent of others.",
+    "Accepting income tax payments for the government is such an agency function.",
+    "Taking deposits is one of the bank's own functions.",
+    "Investment and overdrafts are also its own functions, not agency work."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "ag",
+     "x": 100,
+     "y": 270,
+     "width": 760,
+     "height": 120,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "AGENCY FUNCTION",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "own",
+     "x": 1060,
+     "y": 270,
+     "width": 760,
+     "height": 120,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "OWN FUNCTIONS",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "p",
+     "icon": "fluent-emoji-flat:older-person",
+     "x": 100,
+     "y": 520,
+     "width": 190,
+     "height": 190,
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 300,
+     "y": 620,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       120,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "width": 120,
+     "height": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "bk",
+     "x": 430,
+     "y": 540,
+     "width": 200,
+     "height": 160,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Bank",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 640,
+     "y": 620,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       110,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "width": 110,
+     "height": 0
+    },
+    {
+     "type": "image",
+     "id": "gv",
+     "icon": "fluent-emoji-flat:classical-building",
+     "x": 760,
+     "y": 520,
+     "width": 190,
+     "height": 190,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "l1",
+     "x": 120,
+     "y": 740,
+     "text": "Taxpayer",
+     "fontSize": 34,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "l2",
+     "x": 762,
+     "y": 740,
+     "text": "Government",
+     "fontSize": 34,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "l3",
+     "x": 322,
+     "y": 850,
+     "text": "Income tax payment",
+     "fontSize": 42,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "d",
+     "x": 1060,
+     "y": 450,
+     "width": 760,
+     "height": 140,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Deposits",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "i",
+     "x": 1060,
+     "y": 640,
+     "width": 760,
+     "height": 140,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Investment",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "o",
+     "x": 1060,
+     "y": 830,
+     "width": 760,
+     "height": 140,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Overdrafts",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 INSTRUMENTS",
+   "heading": "Pay order, draft and cheque life",
+   "say": [
+    "A banker's cheque is the same thing as a pay order.",
+    "It is payable locally, while a demand draft is payable at another centre.",
+    "A cheque is valid for three months from its date of issue.",
+    "This rule applies since the first of April 2012.",
+    "Earlier, a cheque stayed valid for six months."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "po",
+     "x": 100,
+     "y": 280,
+     "width": 620,
+     "height": 130,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Banker's cheque = Pay Order",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "loc",
+     "x": 253,
+     "y": 440,
+     "text": "payable locally",
+     "fontSize": 38,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "dd",
+     "x": 1200,
+     "y": 280,
+     "width": 620,
+     "height": 130,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Demand draft",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "oth",
+     "x": 1249,
+     "y": 440,
+     "text": "payable at another centre",
+     "fontSize": 38,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "vs",
+     "x": 929,
+     "y": 320,
+     "text": "vs",
+     "fontSize": 56,
+     "strokeColor": "#74c0fc",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "sep",
+     "x": 100,
+     "y": 530,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1720,
+       0
+      ]
+     ],
+     "strokeColor": "#a5d8ff",
+     "strokeWidth": 2,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "cal",
+     "icon": "fluent-emoji-flat:tear-off-calendar",
+     "x": 100,
+     "y": 600,
+     "width": 170,
+     "height": 170,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "iss",
+     "x": 311,
+     "y": 620,
+     "text": "Date of issue",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "v",
+     "x": 340,
+     "y": 690,
+     "width": 760,
+     "height": 120,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Valid for 3 months",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "s",
+     "x": 1222,
+     "y": 720,
+     "text": "since 1 April 2012",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "old",
+     "x": 340,
+     "y": 860,
+     "width": 1480,
+     "height": 120,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Earlier: valid for 6 months",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 INSTRUMENTS",
+   "heading": "The clearing house",
+   "say": [
+    "Banks receive cheques drawn on each other every day.",
+    "A clearing house is the place where bankers meet to settle these mutual claims and accounts.",
+    "The Reserve Bank of India provides this clearing facility."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "a",
+     "x": 100,
+     "y": 300,
+     "width": 420,
+     "height": 180,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Bank A",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b",
+     "x": 1400,
+     "y": 300,
+     "width": 420,
+     "height": 180,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Bank B",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "ab",
+     "x": 540,
+     "y": 340,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       840,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 0,
+     "width": 840,
+     "height": 0
+    },
+    {
+     "type": "arrow",
+     "id": "ba",
+     "x": 1380,
+     "y": 440,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -840,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 0,
+     "width": -840,
+     "height": 0
+    },
+    {
+     "type": "text",
+     "id": "ch",
+     "x": 752,
+     "y": 370,
+     "text": "cheques on each other",
+     "fontSize": 36,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "cl",
+     "x": 660,
+     "y": 590,
+     "width": 600,
+     "height": 220,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "label": {
+      "text": "Clearing house\nsettle claims",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "ac",
+     "x": 330,
+     "y": 500,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       350,
+       160
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "width": 350,
+     "height": 160
+    },
+    {
+     "type": "arrow",
+     "id": "bc",
+     "x": 1590,
+     "y": 500,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -350,
+       160
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "width": -350,
+     "height": 160
+    },
+    {
+     "type": "image",
+     "id": "hs",
+     "icon": "fluent-emoji-flat:handshake",
+     "x": 330,
+     "y": 700,
+     "width": 180,
+     "height": 180,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "rbi",
+     "x": 660,
+     "y": 890,
+     "width": 600,
+     "height": 110,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Facility from RBI",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "rc",
+     "x": 960,
+     "y": 880,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -55
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 2,
+     "width": 0,
+     "height": -55
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 INSTRUMENTS",
+   "heading": "Para-banking and e-banking",
+   "say": [
+    "Para-banking includes credit cards, insurance, factoring and mutual fund distribution.",
+    "In e-banking, the letter e stands for electronic.",
+    "It means banking services through the internet and mobiles.",
+    "It also covers services through A T Ms and cards."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "ph",
+     "x": 100,
+     "y": 270,
+     "width": 760,
+     "height": 120,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "PARA-BANKING",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "p1",
+     "x": 100,
+     "y": 430,
+     "width": 760,
+     "height": 120,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Credit cards",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "p2",
+     "x": 100,
+     "y": 575,
+     "width": 760,
+     "height": 120,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Insurance",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "p3",
+     "x": 100,
+     "y": 720,
+     "width": 760,
+     "height": 120,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Factoring",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "p4",
+     "x": 100,
+     "y": 865,
+     "width": 760,
+     "height": 120,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Mutual fund distribution",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "sep",
+     "x": 960,
+     "y": 270,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       730
+      ]
+     ],
+     "strokeColor": "#a5d8ff",
+     "strokeWidth": 2,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "eh",
+     "x": 1060,
+     "y": 270,
+     "width": 760,
+     "height": 120,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "e = electronic",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "lp",
+     "icon": "fluent-emoji-flat:laptop",
+     "x": 1140,
+     "y": 470,
+     "width": 220,
+     "height": 220,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t1",
+     "x": 1162,
+     "y": 720,
+     "text": "Internet",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "mb",
+     "icon": "fluent-emoji-flat:mobile-phone",
+     "x": 1520,
+     "y": 470,
+     "width": 220,
+     "height": 220,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t2",
+     "x": 1553,
+     "y": 720,
+     "text": "Mobiles",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "atm",
+     "x": 1070,
+     "y": 840,
+     "width": 340,
+     "height": 140,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "ATMs",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "cd",
+     "x": 1480,
+     "y": 840,
+     "width": 340,
+     "height": 140,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Cards",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 INSTRUMENTS",
+   "heading": "What is collateral?",
+   "say": [
+    "When you borrow, the lender wants security for repayment.",
+    "Collateral is an asset that the borrower pledges to the lender.",
+    "It stands as security for repayment of the loan."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "p",
+     "icon": "fluent-emoji-flat:older-person",
+     "x": 150,
+     "y": 400,
+     "width": 240,
+     "height": 240,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "bw",
+     "x": 178,
+     "y": 670,
+     "text": "Borrower",
+     "fontSize": 42,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "bk",
+     "icon": "fluent-emoji-flat:bank",
+     "x": 1530,
+     "y": 400,
+     "width": 240,
+     "height": 240,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "ld",
+     "x": 1581,
+     "y": 670,
+     "text": "Lender",
+     "fontSize": 42,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "arrow",
+     "id": "loan",
+     "x": 1500,
+     "y": 440,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -1070,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 0,
+     "width": -1070,
+     "height": 0
+    },
+    {
+     "type": "text",
+     "id": "lt",
+     "x": 912,
+     "y": 370,
+     "text": "loan",
+     "fontSize": 44,
+     "strokeColor": "#8ce99a",
+     "step": 0
+    },
+    {
+     "type": "arrow",
+     "id": "pl",
+     "x": 430,
+     "y": 590,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1070,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "width": 1070,
+     "height": 0
+    },
+    {
+     "type": "text",
+     "id": "pt",
+     "x": 766,
+     "y": 615,
+     "text": "pledges an asset",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "hs",
+     "icon": "fluent-emoji-flat:house",
+     "x": 850,
+     "y": 690,
+     "width": 200,
+     "height": 200,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "col",
+     "x": 360,
+     "y": 900,
+     "width": 1200,
+     "height": 120,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Collateral = security for repayment",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 RULES AND SUPPORT",
+   "heading": "Banking Ombudsman",
+   "say": [
+    "If a customer has a banking complaint, there is the Banking Ombudsman.",
+    "It started on the fourteenth of June, 1995.",
+    "It began under Section 35A of the Banking Regulation Act, 1949.",
+    "Today it works under the Integrated Ombudsman Scheme, 2021."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "p",
+     "icon": "fluent-emoji-flat:older-person",
+     "x": 130,
+     "y": 290,
+     "width": 210,
+     "height": 210,
+     "step": 0
+    },
+    {
+     "type": "arrow",
+     "id": "a0",
+     "x": 360,
+     "y": 390,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       340,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 0,
+     "width": 340,
+     "height": 0
+    },
+    {
+     "type": "text",
+     "id": "cm",
+     "x": 436,
+     "y": 320,
+     "text": "complaint",
+     "fontSize": 38,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "om",
+     "x": 720,
+     "y": 280,
+     "width": 620,
+     "height": 220,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Banking\nOmbudsman",
+      "fontSize": 50,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "sc",
+     "icon": "fluent-emoji-flat:balance-scale",
+     "x": 1440,
+     "y": 280,
+     "width": 220,
+     "height": 220,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "road",
+     "x": 150,
+     "y": 720,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1650,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "d1",
+     "x": 250,
+     "y": 690,
+     "width": 60,
+     "height": 60,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "y1",
+     "x": 175,
+     "y": 610,
+     "text": "14 June 1995",
+     "fontSize": 50,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "s1",
+     "x": 156,
+     "y": 800,
+     "text": "Section 35A, BR Act 1949",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "d2",
+     "x": 1430,
+     "y": 690,
+     "width": 60,
+     "height": 60,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "y2",
+     "x": 1419,
+     "y": 610,
+     "text": "Now",
+     "fontSize": 50,
+     "strokeColor": "#8ce99a",
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "io",
+     "x": 1100,
+     "y": 800,
+     "width": 720,
+     "height": 180,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Integrated Ombudsman\nScheme, 2021",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 RULES AND SUPPORT",
+   "heading": "Green banking",
+   "say": [
+    "Green banking is banking that considers environmental factors.",
+    "A bank applies this in its own internal processes.",
+    "It also applies it in its products and services."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "g",
+     "x": 660,
+     "y": 300,
+     "width": 600,
+     "height": 260,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "GREEN BANKING\nenvironment matters",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "s",
+     "icon": "fluent-emoji-flat:seedling",
+     "x": 250,
+     "y": 320,
+     "width": 220,
+     "height": 220,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "h",
+     "icon": "fluent-emoji-flat:herb",
+     "x": 1450,
+     "y": 320,
+     "width": 220,
+     "height": 220,
+     "step": 0
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 790,
+     "y": 570,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -290,
+       160
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 1,
+     "width": -290,
+     "height": 160
+    },
+    {
+     "type": "rectangle",
+     "id": "in",
+     "x": 150,
+     "y": 750,
+     "width": 700,
+     "height": 220,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Internal processes",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1130,
+     "y": 570,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       290,
+       160
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 2,
+     "width": 290,
+     "height": 160
+    },
+    {
+     "type": "rectangle",
+     "id": "pr",
+     "x": 1070,
+     "y": 750,
+     "width": 700,
+     "height": 220,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Products and services",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 RULES AND SUPPORT",
+   "heading": "NABARD and RIDF",
+   "say": [
+    "NABARD is the apex refinancing body, so it refinances lenders.",
+    "However, it is not a source of direct finance.",
+    "Regional Rural Banks, the State Bank of India and other commercial banks lend directly.",
+    "RIDF means the Rural Infrastructure Development Fund.",
+    "It was set up in 1995-96 in NABARD, which is its nodal agency."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "nb",
+     "x": 100,
+     "y": 300,
+     "width": 520,
+     "height": 180,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "NABARD\napex refinance",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "lb",
+     "x": 760,
+     "y": 300,
+     "width": 520,
+     "height": 180,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Lenders",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "r1",
+     "x": 635,
+     "y": 390,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       110,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 0,
+     "width": 110,
+     "height": 0
+    },
+    {
+     "type": "text",
+     "id": "nd",
+     "x": 164,
+     "y": 510,
+     "text": "no direct finance",
+     "fontSize": 42,
+     "strokeColor": "#ff8787",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "fm",
+     "icon": "fluent-emoji-flat:farmer",
+     "x": 1600,
+     "y": 300,
+     "width": 200,
+     "height": 200,
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "r2",
+     "x": 1295,
+     "y": 390,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       290,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 2,
+     "width": 290,
+     "height": 0
+    },
+    {
+     "type": "text",
+     "id": "dl",
+     "x": 1377,
+     "y": 320,
+     "text": "direct",
+     "fontSize": 38,
+     "strokeColor": "#8ce99a",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "ls",
+     "x": 778,
+     "y": 510,
+     "text": "RRBs, SBI, other banks",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "sep",
+     "x": 100,
+     "y": 610,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1720,
+       0
+      ]
+     ],
+     "strokeColor": "#a5d8ff",
+     "strokeWidth": 2,
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "rf",
+     "x": 100,
+     "y": 690,
+     "width": 800,
+     "height": 240,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "RIDF\nRural Infrastructure\nDevelopment Fund",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "r3",
+     "x": 920,
+     "y": 810,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       260,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 4,
+     "width": 260,
+     "height": 0
+    },
+    {
+     "type": "text",
+     "id": "yr",
+     "x": 965,
+     "y": 730,
+     "text": "1995-96",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 4
+    },
+    {
+     "type": "rectangle",
+     "id": "nb2",
+     "x": 1200,
+     "y": 690,
+     "width": 620,
+     "height": 240,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "NABARD\nnodal agency",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "KNOW BOTH SIDES",
+   "subtitle": "Deposits are owed, loans are assets",
+   "say": [
+    "So a bank's books show what it owes and what it holds.",
+    "Behind the cheques and loans are clear rules, and a place to complain.",
+    "The next time you deposit money, remember which side it sits on."
+   ]
+  }
+ ]
+}
