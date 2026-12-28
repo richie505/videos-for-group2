@@ -1,0 +1,1993 @@
+{
+ "id": "g2-3-57-6",
+ "topic": "Money Supply – M0 to M4, High-powered Money, Money Multiplier, Velocity",
+ "title": "High-powered Money (Reserve Money, M0)",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Indian Economy",
+   "title": "HIGH-POWERED MONEY",
+   "subtitle": "Reserve money, also called M0",
+   "highlight": [],
+   "say": [
+    "Behind every bank loan in India lies a special kind of money.",
+    "It is called high-powered money."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 THE BASE",
+   "heading": "One money, many names",
+   "say": [
+    "This one idea goes by several names.",
+    "You may see it as reserve money or monetary base.",
+    "It is also called base money or central bank money.",
+    "All of these mean the same thing, M zero."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "m0",
+     "x": 710,
+     "y": 495,
+     "width": 500,
+     "height": 270,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "High-powered money",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "coin",
+     "icon": "fluent-emoji-flat:coin",
+     "x": 890,
+     "y": 270,
+     "width": 140,
+     "height": 140,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "n1",
+     "x": 100,
+     "y": 330,
+     "width": 460,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Reserve money",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "n2",
+     "x": 1360,
+     "y": 330,
+     "width": 460,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Monetary base",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "n3",
+     "x": 100,
+     "y": 800,
+     "width": 460,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Base money",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "n4",
+     "x": 1360,
+     "y": 800,
+     "width": 460,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Central bank money",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 570,
+     "y": 430,
+     "width": 190,
+     "height": 110,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       190,
+       110
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "end": {
+      "id": "m0"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1350,
+     "y": 430,
+     "width": 190,
+     "height": 110,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -190,
+       110
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "end": {
+      "id": "m0"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a3",
+     "x": 570,
+     "y": 830,
+     "width": 190,
+     "height": 110,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       190,
+       -110
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "end": {
+      "id": "m0"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a4",
+     "x": 1350,
+     "y": 830,
+     "width": 190,
+     "height": 110,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -190,
+       -110
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "end": {
+      "id": "m0"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "eq",
+     "x": 760,
+     "y": 860,
+     "width": 400,
+     "height": 140,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "= M0",
+      "fontSize": 64,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a5",
+     "x": 960,
+     "y": 775,
+     "width": 0,
+     "height": 75,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       75
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "m0"
+     },
+     "end": {
+      "id": "eq"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 THE BASE",
+   "heading": "Why it matters",
+   "say": [
+    "The page calls it the most important indicator.",
+    "The reason is that it is the basis of credit creation.",
+    "Think of it as the foundation on which bank credit is built."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "star",
+     "icon": "fluent-emoji-flat:star",
+     "x": 160,
+     "y": 300,
+     "width": 180,
+     "height": 180,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "imp1",
+     "x": 400,
+     "y": 330,
+     "text": "The \"most important",
+     "fontSize": 56,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "imp2",
+     "x": 400,
+     "y": 410,
+     "text": "indicator\"",
+     "fontSize": 56,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "base",
+     "x": 260,
+     "y": 840,
+     "width": 1400,
+     "height": 150,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "High-powered money (M0)",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "c1",
+     "x": 460,
+     "y": 700,
+     "width": 1000,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Basis of credit creation",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "c2",
+     "x": 620,
+     "y": 570,
+     "width": 680,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Bank credit",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "c3",
+     "x": 760,
+     "y": 450,
+     "width": 400,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "More credit",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "up",
+     "x": 1780,
+     "y": 900,
+     "width": 0,
+     "height": 520,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -520
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 THE FORMULA",
+   "heading": "H = three parts added",
+   "say": [
+    "High-powered money is written as H.",
+    "First, take the currency held by the public.",
+    "Second, add the cash reserves of banks, with themselves and with the RBI.",
+    "Third, add the other deposits held with the RBI."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "h",
+     "x": 90,
+     "y": 480,
+     "width": 280,
+     "height": 280,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "H",
+      "fontSize": 72,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "eq",
+     "x": 420,
+     "y": 585,
+     "text": "=",
+     "fontSize": 72,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "p1",
+     "x": 520,
+     "y": 450,
+     "width": 370,
+     "height": 340,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "image",
+     "id": "w",
+     "icon": "fluent-emoji-flat:purse",
+     "x": 615,
+     "y": 480,
+     "width": 180,
+     "height": 180,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "p1a",
+     "x": 576,
+     "y": 685,
+     "text": "Currency with",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "p1b",
+     "x": 606,
+     "y": 730,
+     "text": "the public",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "plus1",
+     "x": 925,
+     "y": 585,
+     "text": "+",
+     "fontSize": 72,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "p2",
+     "x": 1000,
+     "y": 450,
+     "width": 370,
+     "height": 340,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "image",
+     "id": "bk",
+     "icon": "fluent-emoji-flat:bank",
+     "x": 1095,
+     "y": 480,
+     "width": 180,
+     "height": 180,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "p2a",
+     "x": 1056,
+     "y": 685,
+     "text": "Cash reserves",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "p2b",
+     "x": 1106,
+     "y": 730,
+     "text": "of banks",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "p2c",
+     "x": 1036,
+     "y": 830,
+     "text": "with themselves",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "p2d",
+     "x": 1066,
+     "y": 880,
+     "text": "and with RBI",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "plus2",
+     "x": 1405,
+     "y": 585,
+     "text": "+",
+     "fontSize": 72,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "p3",
+     "x": 1480,
+     "y": 450,
+     "width": 360,
+     "height": 340,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "image",
+     "id": "bx",
+     "icon": "fluent-emoji-flat:card-file-box",
+     "x": 1570,
+     "y": 480,
+     "width": 180,
+     "height": 180,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "p3a",
+     "x": 1521,
+     "y": 685,
+     "text": "Other deposits",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "p3b",
+     "x": 1581,
+     "y": 730,
+     "text": "with RBI",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 THE FORMULA",
+   "heading": "What H leaves out",
+   "say": [
+    "Some things are kept out of this formula.",
+    "Time deposits are not counted.",
+    "Post-office deposits are also left out.",
+    "So is foreign exchange held by individual persons."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "out",
+     "x": 731,
+     "y": 940,
+     "text": "Not counted in H",
+     "fontSize": 52,
+     "strokeColor": "#ff8787",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "card0",
+     "x": 120,
+     "y": 340,
+     "width": 480,
+     "height": 560,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "image",
+     "id": "ic0",
+     "icon": "fluent-emoji-flat:hourglass-not-done",
+     "x": 230,
+     "y": 390,
+     "width": 260,
+     "height": 260,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "x0a",
+     "x": 210,
+     "y": 375,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       300,
+       290
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 8,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "x0b",
+     "x": 510,
+     "y": 375,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -300,
+       290
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 8,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "l0a",
+     "x": 307,
+     "y": 720,
+     "text": "Time",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "l0b",
+     "x": 254,
+     "y": 790,
+     "text": "deposits",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "card1",
+     "x": 720,
+     "y": 340,
+     "width": 480,
+     "height": 560,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "image",
+     "id": "ic1",
+     "icon": "fluent-emoji-flat:post-office",
+     "x": 830,
+     "y": 390,
+     "width": 260,
+     "height": 260,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "x1a",
+     "x": 810,
+     "y": 375,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       300,
+       290
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 8,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "x1b",
+     "x": 1110,
+     "y": 375,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -300,
+       290
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 8,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "l1a",
+     "x": 815,
+     "y": 720,
+     "text": "Post-office",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "l1b",
+     "x": 854,
+     "y": 790,
+     "text": "deposits",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "card2",
+     "x": 1320,
+     "y": 340,
+     "width": 480,
+     "height": 560,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "image",
+     "id": "ic2",
+     "icon": "fluent-emoji-flat:dollar-banknote",
+     "x": 1430,
+     "y": 390,
+     "width": 260,
+     "height": 260,
+     "step": 3
+    },
+    {
+     "type": "line",
+     "id": "x2a",
+     "x": 1410,
+     "y": 375,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       300,
+       290
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 8,
+     "step": 3
+    },
+    {
+     "type": "line",
+     "id": "x2b",
+     "x": 1710,
+     "y": 375,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -300,
+       290
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 8,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "l2a",
+     "x": 1428,
+     "y": 720,
+     "text": "Forex held",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "l2b",
+     "x": 1428,
+     "y": 790,
+     "text": "by persons",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 THE ISSUERS",
+   "heading": "Who issues it?",
+   "say": [
+    "Who issues this money? There are two issuers.",
+    "The Reserve Bank of India issues the currency notes.",
+    "The Government issues one-rupee notes and coins.",
+    "The Government's share is only about two percent."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "iss",
+     "x": 710,
+     "y": 270,
+     "width": 500,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "Two issuers",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "rbi",
+     "x": 140,
+     "y": 540,
+     "width": 640,
+     "height": 170,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "RBI",
+      "fontSize": 64,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "gov",
+     "x": 1140,
+     "y": 540,
+     "width": 640,
+     "height": 170,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Government",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 720,
+     "y": 390,
+     "width": 260,
+     "height": 140,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -260,
+       140
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "iss"
+     },
+     "end": {
+      "id": "rbi"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1200,
+     "y": 390,
+     "width": 260,
+     "height": 140,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       260,
+       140
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "iss"
+     },
+     "end": {
+      "id": "gov"
+     }
+    },
+    {
+     "type": "image",
+     "id": "note",
+     "icon": "fluent-emoji-flat:dollar-banknote",
+     "x": 360,
+     "y": 740,
+     "width": 200,
+     "height": 200,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t1",
+     "x": 291,
+     "y": 955,
+     "text": "Currency notes",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "coin",
+     "icon": "fluent-emoji-flat:coin",
+     "x": 1240,
+     "y": 740,
+     "width": 200,
+     "height": 200,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t2",
+     "x": 1098,
+     "y": 955,
+     "text": "One-rupee notes, coins",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "pct",
+     "x": 1590,
+     "y": 770,
+     "width": 240,
+     "height": 170,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "label": {
+      "text": "about 2%",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 THE ISSUERS",
+   "heading": "Currency in circulation",
+   "say": [
+    "A related term is currency in circulation.",
+    "It includes notes, rupee coins and small coins.",
+    "It covers what the public holds and the cash banks have in hand."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "ring",
+     "x": 660,
+     "y": 270,
+     "width": 600,
+     "height": 170,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "Currency in circulation",
+      "fontSize": 32,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "n",
+     "x": 180,
+     "y": 520,
+     "width": 440,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Notes",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r",
+     "x": 740,
+     "y": 520,
+     "width": 440,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Rupee coins",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "s",
+     "x": 1300,
+     "y": 520,
+     "width": 440,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Small coins",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 760,
+     "y": 430,
+     "width": 300,
+     "height": 80,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -300,
+       80
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "ring"
+     },
+     "end": {
+      "id": "n"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 960,
+     "y": 445,
+     "width": 0,
+     "height": 70,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       70
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "ring"
+     },
+     "end": {
+      "id": "r"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a3",
+     "x": 1160,
+     "y": 430,
+     "width": 300,
+     "height": 80,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       300,
+       80
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "ring"
+     },
+     "end": {
+      "id": "s"
+     }
+    },
+    {
+     "type": "text",
+     "id": "hb",
+     "x": 810,
+     "y": 715,
+     "text": "held by",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "pub",
+     "x": 280,
+     "y": 810,
+     "width": 560,
+     "height": 170,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "The public",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "bnk",
+     "x": 1080,
+     "y": 810,
+     "width": 560,
+     "height": 170,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Banks: cash in hand",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "pi",
+     "icon": "fluent-emoji-flat:purse",
+     "x": 100,
+     "y": 830,
+     "width": 140,
+     "height": 140,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "bi",
+     "icon": "fluent-emoji-flat:bank",
+     "x": 1680,
+     "y": 830,
+     "width": 140,
+     "height": 140,
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 TWO SIDES",
+   "heading": "The uses side",
+   "say": [
+    "Now look at high-powered money from two sides.",
+    "The uses side shows where this money is held.",
+    "It adds currency with the public and banks' cash in hand.",
+    "It also adds bankers' deposits with the RBI, which are legal reserves.",
+    "Finally, it includes other deposits with the RBI."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "h",
+     "x": 760,
+     "y": 270,
+     "width": 400,
+     "height": 150,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "H = M0",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "u",
+     "x": 90,
+     "y": 600,
+     "width": 380,
+     "height": 170,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "USES side",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "au",
+     "x": 750,
+     "y": 370,
+     "width": 440,
+     "height": 220,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -440,
+       220
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "h"
+     },
+     "end": {
+      "id": "u"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "u1",
+     "x": 680,
+     "y": 460,
+     "width": 1100,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Currency with the public",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "u2",
+     "x": 680,
+     "y": 600,
+     "width": 1100,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Banks' cash in hand",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "u3",
+     "x": 680,
+     "y": 740,
+     "width": 1100,
+     "height": 110,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Bankers' deposits with RBI (legal reserves)",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "u4",
+     "x": 680,
+     "y": 880,
+     "width": 1100,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Other deposits with RBI",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "sp",
+     "x": 580,
+     "y": 515,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       420
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "s0",
+     "x": 480,
+     "y": 685,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       100,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "s1",
+     "x": 580,
+     "y": 515,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       90,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "s2",
+     "x": 580,
+     "y": 655,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       90,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "s3",
+     "x": 580,
+     "y": 795,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       90,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "line",
+     "id": "s4",
+     "x": 580,
+     "y": 935,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       90,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 4
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 TWO SIDES",
+   "heading": "The sources side",
+   "say": [
+    "The sources side shows where the money comes from.",
+    "First is net RBI credit to the Government.",
+    "Next is RBI credit to banks and the commercial sector.",
+    "Then come the net foreign exchange assets of the RBI.",
+    "We also add the Government's currency liabilities.",
+    "From this total, we subtract the RBI's net non-monetary liabilities."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "src",
+     "x": 90,
+     "y": 300,
+     "width": 380,
+     "height": 130,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "SOURCES side",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "q1",
+     "x": 620,
+     "y": 270,
+     "width": 1200,
+     "height": 105,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "+ Net RBI credit to Government",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "q2",
+     "x": 620,
+     "y": 400,
+     "width": 1200,
+     "height": 105,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "+ RBI credit to banks and commercial sector",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "q3",
+     "x": 620,
+     "y": 530,
+     "width": 1200,
+     "height": 105,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "+ Net forex assets of RBI",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "q4",
+     "x": 620,
+     "y": 660,
+     "width": 1200,
+     "height": 105,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "+ Government's currency liabilities",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "q5",
+     "x": 620,
+     "y": 790,
+     "width": 1200,
+     "height": 105,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 5,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "- RBI's net non-monetary liabilities",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "tot",
+     "x": 620,
+     "y": 925,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1200,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 4,
+     "step": 5
+    },
+    {
+     "type": "text",
+     "id": "res",
+     "x": 956,
+     "y": 950,
+     "text": "= High-powered money",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 5
+    },
+    {
+     "type": "image",
+     "id": "bk",
+     "icon": "fluent-emoji-flat:bank",
+     "x": 170,
+     "y": 520,
+     "width": 220,
+     "height": 220,
+     "step": 0
+    },
+    {
+     "type": "arrow",
+     "id": "dn",
+     "x": 280,
+     "y": 450,
+     "width": 0,
+     "height": 55,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       55
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 0
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 TWO SIDES",
+   "heading": "Do not mix these up",
+   "say": [
+    "One last point is worth fixing in memory.",
+    "High-powered money is M zero.",
+    "M two is something else, it is narrow money."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "bulb",
+     "icon": "fluent-emoji-flat:light-bulb",
+     "x": 870,
+     "y": 270,
+     "width": 180,
+     "height": 180,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "l",
+     "x": 140,
+     "y": 540,
+     "width": 660,
+     "height": 300,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "l1",
+     "x": 430,
+     "y": 585,
+     "text": "M0",
+     "fontSize": 72,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "l2",
+     "x": 252,
+     "y": 720,
+     "text": "High-powered money",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "vs",
+     "x": 881,
+     "y": 660,
+     "text": "is not",
+     "fontSize": 48,
+     "strokeColor": "#ff8787",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "r",
+     "x": 1120,
+     "y": 540,
+     "width": 660,
+     "height": 300,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "r1",
+     "x": 1410,
+     "y": 585,
+     "text": "M2",
+     "fontSize": 72,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "r2",
+     "x": 1305,
+     "y": 720,
+     "text": "Narrow money",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "THE BASE",
+   "subtitle": "H is M0, the base of credit",
+   "say": [
+    "So remember the base beneath the banking system.",
+    "Know its names, its formula, its issuers and its two sides.",
+    "Once the base is clear, credit creation is easier to follow."
+   ]
+  }
+ ]
+}
