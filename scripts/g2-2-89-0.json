@@ -1,0 +1,1717 @@
+{
+ "id": "g2-2-89-0",
+ "topic": "Parliamentary Devices – Question Hour, Zero Hour, Motions (adjournment, No-confidence, Censure, Calling Attention)",
+ "title": "Zero Hour and Question Hour – Timing, Nature, Duration",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Indian Polity",
+   "title": "QUESTION HOUR VS ZERO HOUR",
+   "subtitle": "Timing, nature and duration",
+   "highlight": [],
+   "say": [
+    "At twelve noon in the Lok Sabha, formal questions give way to urgent matters.",
+    "So what really separates Question Hour from Zero Hour?"
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 QUESTION HOUR",
+   "heading": "Why Question Hour matters",
+   "say": [
+    "Question Hour aims at the accountability of the Council of Ministers.",
+    "Questions are addressed to Ministers, who must answer them.",
+    "It is also a time of maximum attendance.",
+    "Interpellation means the formal right of members to question the Executive."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "mem",
+     "x": 100,
+     "y": 420,
+     "width": 440,
+     "height": 240,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Members",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "min",
+     "x": 1380,
+     "y": 420,
+     "width": 440,
+     "height": 240,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Ministers",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "acc",
+     "x": 640,
+     "y": 270,
+     "text": "Accountability of Ministers",
+     "fontSize": 48,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "q",
+     "icon": "fluent-emoji-flat:red-question-mark",
+     "x": 880,
+     "y": 370,
+     "width": 150,
+     "height": 150,
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 550,
+     "y": 540,
+     "width": 820,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       820,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "mem"
+     },
+     "end": {
+      "id": "min"
+     }
+    },
+    {
+     "type": "text",
+     "id": "must",
+     "x": 790,
+     "y": 570,
+     "text": "Must answer",
+     "fontSize": 48,
+     "strokeColor": "#8ce99a",
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "h0",
+     "x": 120,
+     "y": 710,
+     "width": 64,
+     "height": 64,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "h1",
+     "x": 225,
+     "y": 710,
+     "width": 64,
+     "height": 64,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "h2",
+     "x": 330,
+     "y": 710,
+     "width": 64,
+     "height": 64,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "h3",
+     "x": 435,
+     "y": 710,
+     "width": 64,
+     "height": 64,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "s0",
+     "x": 112,
+     "y": 840,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       10,
+       -45
+      ],
+      [
+       40,
+       -60
+      ],
+      [
+       70,
+       -45
+      ],
+      [
+       80,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "s1",
+     "x": 217,
+     "y": 840,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       10,
+       -45
+      ],
+      [
+       40,
+       -60
+      ],
+      [
+       70,
+       -45
+      ],
+      [
+       80,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "s2",
+     "x": 322,
+     "y": 840,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       10,
+       -45
+      ],
+      [
+       40,
+       -60
+      ],
+      [
+       70,
+       -45
+      ],
+      [
+       80,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "s3",
+     "x": 427,
+     "y": 840,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       10,
+       -45
+      ],
+      [
+       40,
+       -60
+      ],
+      [
+       70,
+       -45
+      ],
+      [
+       80,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "att",
+     "x": 150,
+     "y": 880,
+     "text": "Maximum attendance",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "int",
+     "x": 760,
+     "y": 780,
+     "width": 1060,
+     "height": 200,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Interpellation: right to question",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 QUESTION HOUR",
+   "heading": "A formal device",
+   "say": [
+    "Question Hour is formal and finds its place in the Rules of Procedure.",
+    "It is a traditional device of the Westminster system.",
+    "An ordinary question needs a notice of fifteen clear days.",
+    "Ministers must answer, and the duration is fixed at one hour."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "book",
+     "icon": "fluent-emoji-flat:scroll",
+     "x": 200,
+     "y": 290,
+     "width": 220,
+     "height": 220,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "rules",
+     "x": 100,
+     "y": 540,
+     "width": 420,
+     "height": 160,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Rules of Procedure",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "formal",
+     "x": 230,
+     "y": 730,
+     "text": "Formal",
+     "fontSize": 52,
+     "strokeColor": "#8ce99a",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "bld",
+     "icon": "fluent-emoji-flat:classical-building",
+     "x": 850,
+     "y": 290,
+     "width": 220,
+     "height": 220,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "west",
+     "x": 750,
+     "y": 540,
+     "width": 420,
+     "height": 160,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Westminster",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "trad",
+     "x": 850,
+     "y": 730,
+     "text": "Traditional",
+     "fontSize": 52,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "cal",
+     "icon": "fluent-emoji-flat:spiral-calendar",
+     "x": 1500,
+     "y": 290,
+     "width": 220,
+     "height": 220,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "notice",
+     "x": 1400,
+     "y": 540,
+     "width": 420,
+     "height": 160,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "15 clear days",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "nl",
+     "x": 1545,
+     "y": 730,
+     "text": "Notice",
+     "fontSize": 52,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "ans",
+     "x": 100,
+     "y": 860,
+     "width": 800,
+     "height": 130,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Ministers must answer",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "one",
+     "x": 1020,
+     "y": 860,
+     "width": 800,
+     "height": 130,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Duration: one hour",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 TIMINGS",
+   "heading": "Lok Sabha: the order of the day",
+   "say": [
+    "In the Lok Sabha, Question Hour runs from eleven to twelve noon.",
+    "It is the first hour of every sitting.",
+    "Zero Hour starts at twelve noon, immediately after Question Hour.",
+    "It goes on till the regular agenda of the day is taken up."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "t11",
+     "x": 130,
+     "y": 380,
+     "text": "11 AM",
+     "fontSize": 56,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t12",
+     "x": 790,
+     "y": 380,
+     "text": "12 Noon",
+     "fontSize": 56,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "qh",
+     "x": 200,
+     "y": 480,
+     "width": 680,
+     "height": 220,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Question Hour",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "tk1",
+     "x": 200,
+     "y": 450,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       300
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "clk",
+     "icon": "fluent-emoji-flat:alarm-clock",
+     "x": 440,
+     "y": 760,
+     "width": 170,
+     "height": 170,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "first",
+     "x": 370,
+     "y": 950,
+     "text": "First hour of the sitting",
+     "fontSize": 40,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "zh",
+     "x": 880,
+     "y": 480,
+     "width": 500,
+     "height": 220,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Zero Hour",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "tk2",
+     "x": 880,
+     "y": 450,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       300
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "after",
+     "x": 950,
+     "y": 750,
+     "text": "Right after it",
+     "fontSize": 44,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "ag",
+     "x": 1460,
+     "y": 480,
+     "width": 360,
+     "height": 220,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Agenda",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 1385,
+     "y": 590,
+     "width": 70,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       70,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "zh"
+     },
+     "end": {
+      "id": "ag"
+     }
+    },
+    {
+     "type": "text",
+     "id": "till",
+     "x": 1420,
+     "y": 750,
+     "text": "Regular business",
+     "fontSize": 40,
+     "strokeColor": "#8ce99a",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 TIMINGS",
+   "heading": "Rajya Sabha: the order flips",
+   "say": [
+    "The Rajya Sabha has followed a different order since twenty fourteen.",
+    "Its day begins with Zero Hour at eleven in the morning.",
+    "Question Hour follows from twelve noon to one in the afternoon."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "sun",
+     "icon": "fluent-emoji-flat:sunrise",
+     "x": 120,
+     "y": 290,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "since",
+     "x": 700,
+     "y": 320,
+     "text": "Since 2014",
+     "fontSize": 72,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "road",
+     "x": 100,
+     "y": 800,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1720,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 5,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "zh",
+     "x": 220,
+     "y": 540,
+     "width": 660,
+     "height": 220,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Zero Hour",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t11",
+     "x": 160,
+     "y": 830,
+     "text": "11 AM",
+     "fontSize": 52,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "beg",
+     "x": 350,
+     "y": 910,
+     "text": "The day begins here",
+     "fontSize": 44,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "qh",
+     "x": 1040,
+     "y": 540,
+     "width": 660,
+     "height": 220,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Question Hour",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t12",
+     "x": 970,
+     "y": 830,
+     "text": "12 Noon",
+     "fontSize": 52,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t1",
+     "x": 1640,
+     "y": 830,
+     "text": "1 PM",
+     "fontSize": 52,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 890,
+     "y": 650,
+     "width": 140,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       140,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "zh"
+     },
+     "end": {
+      "id": "qh"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 ZERO HOUR",
+   "heading": "What is Zero Hour?",
+   "say": [
+    "Zero Hour is the time gap between Question Hour and the regular agenda.",
+    "It is the time immediately following Question Hour.",
+    "Members use it to raise matters of urgent public importance.",
+    "In the words quoted, members are free to raise any matter that they think is important."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "qh",
+     "x": 100,
+     "y": 300,
+     "width": 480,
+     "height": 180,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Question Hour",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "ag",
+     "x": 1340,
+     "y": 300,
+     "width": 480,
+     "height": 180,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Agenda",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "diamond",
+     "id": "gap",
+     "x": 790,
+     "y": 270,
+     "width": 340,
+     "height": 240,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "Gap",
+      "fontSize": 30,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 590,
+     "y": 390,
+     "width": 190,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       190,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "qh"
+     },
+     "end": {
+      "id": "gap"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1140,
+     "y": 390,
+     "width": 190,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       190,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "gap"
+     },
+     "end": {
+      "id": "ag"
+     }
+    },
+    {
+     "type": "text",
+     "id": "imm",
+     "x": 430,
+     "y": 530,
+     "text": "Immediately after",
+     "fontSize": 40,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "meg",
+     "icon": "fluent-emoji-flat:megaphone",
+     "x": 130,
+     "y": 650,
+     "width": 220,
+     "height": 220,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "urg",
+     "x": 420,
+     "y": 680,
+     "width": 620,
+     "height": 180,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Urgent public matters",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "hand",
+     "icon": "fluent-emoji-flat:raised-hand",
+     "x": 1180,
+     "y": 590,
+     "width": 180,
+     "height": 180,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "q1",
+     "x": 1100,
+     "y": 800,
+     "text": "\"Free to raise any matter",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "q2",
+     "x": 1100,
+     "y": 870,
+     "text": "they think is important\"",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 ZERO HOUR",
+   "heading": "An informal device",
+   "say": [
+    "Zero Hour is informal, outside both the Rules of Procedure and the Constitution.",
+    "So it is not formally prescribed in the Rules.",
+    "Calling Attention, Half-an-hour and Short-duration discussions, however, are in the Rules."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "book",
+     "x": 100,
+     "y": 300,
+     "width": 900,
+     "height": 680,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "bt",
+     "x": 340,
+     "y": 330,
+     "text": "Rules of Procedure",
+     "fontSize": 48,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "sep",
+     "x": 130,
+     "y": 420,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       840,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "zh",
+     "x": 1300,
+     "y": 320,
+     "width": 440,
+     "height": 240,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "Zero Hour",
+      "fontSize": 50,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "out",
+     "x": 1290,
+     "y": 600,
+     "text": "Outside the Rules",
+     "fontSize": 44,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "con",
+     "x": 1210,
+     "y": 670,
+     "text": "and the Constitution",
+     "fontSize": 44,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "diamond",
+     "id": "np",
+     "x": 1340,
+     "y": 760,
+     "width": 360,
+     "height": 220,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "label": {
+      "text": "Informal",
+      "fontSize": 30,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "c1",
+     "x": 170,
+     "y": 480,
+     "width": 760,
+     "height": 130,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Calling Attention",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "c2",
+     "x": 170,
+     "y": 650,
+     "width": 760,
+     "height": 130,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Half-an-hour discussion",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "c3",
+     "x": 170,
+     "y": 820,
+     "width": 760,
+     "height": 130,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Short-duration discussion",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 ZERO HOUR",
+   "heading": "Notice, reply and duration",
+   "say": [
+    "Zero Hour needs no advance notice like a question.",
+    "A member informs the Presiding Officer on the same day.",
+    "In the Lok Sabha, these notices are balloted on the day.",
+    "Ministers are not bound to reply.",
+    "Its duration is not fixed; it lasts until the agenda is taken up.",
+    "In practice, that is about an hour."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "mem",
+     "x": 100,
+     "y": 330,
+     "width": 360,
+     "height": 170,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Member",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "na",
+     "x": 100,
+     "y": 530,
+     "text": "No advance notice",
+     "fontSize": 40,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "po",
+     "x": 780,
+     "y": 330,
+     "width": 480,
+     "height": 170,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Presiding Officer",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 470,
+     "y": 415,
+     "width": 300,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       300,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "mem"
+     },
+     "end": {
+      "id": "po"
+     }
+    },
+    {
+     "type": "image",
+     "id": "env",
+     "icon": "fluent-emoji-flat:incoming-envelope",
+     "x": 545,
+     "y": 260,
+     "width": 130,
+     "height": 130,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "same",
+     "x": 530,
+     "y": 450,
+     "text": "Same day",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "bal",
+     "x": 1420,
+     "y": 330,
+     "width": 400,
+     "height": 170,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "LS: balloted",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1270,
+     "y": 415,
+     "width": 140,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       140,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "po"
+     },
+     "end": {
+      "id": "bal"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "rep",
+     "x": 100,
+     "y": 660,
+     "width": 700,
+     "height": 150,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Reply not compulsory",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "hg",
+     "icon": "fluent-emoji-flat:hourglass-not-done",
+     "x": 930,
+     "y": 610,
+     "width": 220,
+     "height": 220,
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "nf",
+     "x": 1220,
+     "y": 650,
+     "text": "Not fixed",
+     "fontSize": 60,
+     "strokeColor": "#ffd43b",
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "un",
+     "x": 1220,
+     "y": 750,
+     "text": "Till agenda is taken up",
+     "fontSize": 42,
+     "strokeColor": "#f1f3f5",
+     "step": 4
+    },
+    {
+     "type": "rectangle",
+     "id": "hr",
+     "x": 460,
+     "y": 880,
+     "width": 1000,
+     "height": 120,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 5,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "In practice: about an hour",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 ORIGINS",
+   "heading": "Indian or British?",
+   "say": [
+    "Zero Hour is an Indian innovation, not borrowed from the United Kingdom.",
+    "It has been in use since nineteen sixty two.",
+    "Calling Attention, from nineteen fifty four, is also an Indian contribution.",
+    "But the cut motion, adjournment motion and guillotine are British devices."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "in",
+     "x": 300,
+     "y": 270,
+     "text": "Indian",
+     "fontSize": 64,
+     "strokeColor": "#8ce99a",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "div",
+     "x": 960,
+     "y": 270,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       740
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "zh",
+     "x": 150,
+     "y": 400,
+     "width": 620,
+     "height": 200,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Zero Hour",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "nb",
+     "x": 230,
+     "y": 630,
+     "text": "Not borrowed from UK",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "y1",
+     "x": 200,
+     "y": 720,
+     "width": 520,
+     "height": 200,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "label": {
+      "text": "Since 1962",
+      "fontSize": 50,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "ca",
+     "x": 140,
+     "y": 940,
+     "width": 660,
+     "height": 75,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Calling Attention, 1954",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "br",
+     "x": 1270,
+     "y": 270,
+     "text": "British",
+     "fontSize": 64,
+     "strokeColor": "#ff8787",
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "cm",
+     "x": 1100,
+     "y": 400,
+     "width": 620,
+     "height": 150,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Cut motion",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "am",
+     "x": 1100,
+     "y": 600,
+     "width": 620,
+     "height": 150,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Adjournment motion",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "gu",
+     "x": 1100,
+     "y": 800,
+     "width": 620,
+     "height": 150,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Guillotine",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "TWO HOURS",
+   "subtitle": "Formal questions, urgent matters",
+   "say": [
+    "Question Hour holds the Ministers to account through formal rules.",
+    "Zero Hour, an Indian innovation, lets members speak up on urgent matters.",
+    "Remember which one must be answered, and which need not be."
+   ]
+  }
+ ]
+}
