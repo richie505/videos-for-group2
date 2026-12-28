@@ -1,0 +1,997 @@
+{
+ "id": "g2-3-11-7",
+ "topic": "Urban Development – Urbanisation Trends, Challenges (housing, Slums, Transport, Waste, Finance)",
+ "title": "UN-Habitat and Urban Forums",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Urban Development",
+   "title": "UN-HABITAT AND CITIES",
+   "subtitle": "Urban forums, goals and World Cities Day",
+   "highlight": [],
+   "say": [
+    "In 1976, a meeting called Habitat I was held in Vancouver.",
+    "What did the world set up for its cities after that?"
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 UN-HABITAT",
+   "heading": "Birth of UN-Habitat",
+   "say": [
+    "UN-Habitat was set up in 1978, after Habitat I in Vancouver.",
+    "Its headquarters is in Nairobi.",
+    "It publishes the World Cities Report."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "i1",
+     "icon": "fluent-emoji-flat:globe-showing-americas",
+     "x": 240,
+     "y": 300,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "hab",
+     "x": 100,
+     "y": 540,
+     "width": 480,
+     "height": 220,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Habitat I",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t1",
+     "x": 197,
+     "y": 790,
+     "text": "Vancouver, 1976",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "un",
+     "x": 740,
+     "y": 540,
+     "width": 440,
+     "height": 220,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "UN-Habitat",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t2",
+     "x": 872,
+     "y": 480,
+     "text": "Set up 1978",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 595,
+     "y": 650,
+     "width": 130,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       130,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "start": {
+      "id": "hab"
+     },
+     "end": {
+      "id": "un"
+     },
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "i2",
+     "icon": "fluent-emoji-flat:office-building",
+     "x": 1440,
+     "y": 280,
+     "width": 200,
+     "height": 200,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "hq",
+     "x": 1340,
+     "y": 520,
+     "width": 440,
+     "height": 160,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "HQ: Nairobi",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1195,
+     "y": 620,
+     "width": 130,
+     "height": 20,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       130,
+       -20
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "start": {
+      "id": "un"
+     },
+     "end": {
+      "id": "hq"
+     },
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "i3",
+     "icon": "fluent-emoji-flat:books",
+     "x": 1400,
+     "y": 790,
+     "width": 190,
+     "height": 190,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "rep",
+     "x": 620,
+     "y": 880,
+     "width": 680,
+     "height": 130,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "World Cities Report",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "a3",
+     "x": 960,
+     "y": 835,
+     "width": 0,
+     "height": 35,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       35
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "start": {
+      "id": "un"
+     },
+     "end": {
+      "id": "rep"
+     },
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 UN-HABITAT",
+   "heading": "The goal it serves",
+   "say": [
+    "Now look at Sustainable Development Goal eleven.",
+    "It is called Sustainable Cities and Communities.",
+    "This goal is the mandate of UN-Habitat."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "sdg",
+     "x": 700,
+     "y": 300,
+     "width": 520,
+     "height": 260,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "SDG 11",
+      "fontSize": 72,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "i1",
+     "icon": "fluent-emoji-flat:cityscape",
+     "x": 180,
+     "y": 310,
+     "width": 240,
+     "height": 240,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "i2",
+     "icon": "fluent-emoji-flat:houses",
+     "x": 1500,
+     "y": 310,
+     "width": 240,
+     "height": 240,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "cities",
+     "x": 180,
+     "y": 620,
+     "width": 660,
+     "height": 150,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Sustainable Cities",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "comm",
+     "x": 1080,
+     "y": 620,
+     "width": 660,
+     "height": 150,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Communities",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 760,
+     "y": 520,
+     "width": 200,
+     "height": 85,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -200,
+       85
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "start": {
+      "id": "sdg"
+     },
+     "end": {
+      "id": "cities"
+     },
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1160,
+     "y": 520,
+     "width": 200,
+     "height": 85,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       200,
+       85
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "start": {
+      "id": "sdg"
+     },
+     "end": {
+      "id": "comm"
+     },
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "un",
+     "x": 660,
+     "y": 870,
+     "width": 600,
+     "height": 140,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "UN-Habitat mandate",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "a3",
+     "x": 960,
+     "y": 855,
+     "width": 0,
+     "height": 280,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -280
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "start": {
+      "id": "un"
+     },
+     "end": {
+      "id": "sdg"
+     },
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 WORLD CITIES DAY",
+   "heading": "World Cities Day",
+   "say": [
+    "World Cities Day falls on the thirty first of October.",
+    "Its general theme is Better City, Better Life.",
+    "In 2019, the sub-theme was Changing the World, Innovations and Better Life for Future Generations."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "i1",
+     "icon": "fluent-emoji-flat:calendar",
+     "x": 150,
+     "y": 300,
+     "width": 230,
+     "height": 230,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "day",
+     "x": 480,
+     "y": 320,
+     "width": 520,
+     "height": 190,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "31 October",
+      "fontSize": 60,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t1",
+     "x": 1080,
+     "y": 385,
+     "text": "World Cities Day",
+     "fontSize": 48,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "theme",
+     "x": 360,
+     "y": 580,
+     "width": 1200,
+     "height": 150,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Better City, Better Life",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t2",
+     "x": 100,
+     "y": 635,
+     "text": "Theme",
+     "fontSize": 44,
+     "strokeColor": "#8ce99a",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "i2",
+     "icon": "fluent-emoji-flat:cityscape-at-dusk",
+     "x": 1610,
+     "y": 555,
+     "width": 200,
+     "height": 200,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "sub",
+     "x": 360,
+     "y": 800,
+     "width": 1200,
+     "height": 210,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Changing the World: Innovations and\nBetter Life for Future Generations",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t3",
+     "x": 100,
+     "y": 880,
+     "text": "2019",
+     "fontSize": 56,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "i3",
+     "icon": "fluent-emoji-flat:seedling",
+     "x": 1610,
+     "y": 810,
+     "width": 190,
+     "height": 190,
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 INDIA'S ROLE",
+   "heading": "India at the Council",
+   "say": [
+    "India also has a place in the UN-Habitat story.",
+    "In May 2017, in Nairobi, India was elected President of its Governing Council.",
+    "M. Venkaiah Naidu presided over the twenty sixth session."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "ind",
+     "x": 120,
+     "y": 520,
+     "width": 420,
+     "height": 230,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "India",
+      "fontSize": 60,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "i1",
+     "icon": "fluent-emoji-flat:globe-showing-asia-australia",
+     "x": 210,
+     "y": 280,
+     "width": 220,
+     "height": 220,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "gc",
+     "x": 800,
+     "y": 520,
+     "width": 700,
+     "height": 230,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Governing Council",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 555,
+     "y": 635,
+     "width": 230,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       230,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "start": {
+      "id": "ind"
+     },
+     "end": {
+      "id": "gc"
+     },
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t1",
+     "x": 574,
+     "y": 575,
+     "text": "President",
+     "fontSize": 36,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t2",
+     "x": 920,
+     "y": 780,
+     "text": "May 2017, Nairobi",
+     "fontSize": 46,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "i2",
+     "icon": "fluent-emoji-flat:classical-building",
+     "x": 1040,
+     "y": 270,
+     "width": 220,
+     "height": 220,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "nv",
+     "x": 520,
+     "y": 880,
+     "width": 800,
+     "height": 130,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "M. Venkaiah Naidu",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t3",
+     "x": 1360,
+     "y": 925,
+     "text": "26th session",
+     "fontSize": 48,
+     "strokeColor": "#8ce99a",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "i3",
+     "icon": "fluent-emoji-flat:trophy",
+     "x": 1600,
+     "y": 520,
+     "width": 200,
+     "height": 200,
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 QUICK RECALL",
+   "heading": "The road so far",
+   "say": [
+    "Let us line up the story as a road.",
+    "First, Habitat I met in Vancouver in 1976.",
+    "Then UN-Habitat came in 1978.",
+    "Finally, in 2017, India became President of the Governing Council."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "road",
+     "x": 100,
+     "y": 930,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       420,
+       -20
+      ],
+      [
+       860,
+       20
+      ],
+      [
+       1300,
+       -20
+      ],
+      [
+       1720,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t0",
+     "x": 690,
+     "y": 280,
+     "text": "Three key years",
+     "fontSize": 56,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "y1",
+     "x": 180,
+     "y": 560,
+     "width": 360,
+     "height": 190,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "1976",
+      "fontSize": 60,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "i1",
+     "icon": "fluent-emoji-flat:globe-showing-americas",
+     "x": 260,
+     "y": 340,
+     "width": 200,
+     "height": 200,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t1",
+     "x": 175,
+     "y": 800,
+     "text": "Habitat I, Vancouver",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "y2",
+     "x": 780,
+     "y": 560,
+     "width": 360,
+     "height": 190,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "1978",
+      "fontSize": 60,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "i2",
+     "icon": "fluent-emoji-flat:office-building",
+     "x": 860,
+     "y": 390,
+     "width": 150,
+     "height": 150,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t2",
+     "x": 850,
+     "y": 800,
+     "text": "UN-Habitat",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "y3",
+     "x": 1380,
+     "y": 560,
+     "width": 360,
+     "height": 190,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "2017",
+      "fontSize": 60,
+      "strokeColor": "#f1f3f5"
+     },
+     "step": 3
+    },
+    {
+     "type": "image",
+     "id": "i3",
+     "icon": "fluent-emoji-flat:handshake",
+     "x": 1460,
+     "y": 340,
+     "width": 200,
+     "height": 200,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "t3",
+     "x": 1390,
+     "y": 800,
+     "text": "India is President",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 555,
+     "y": 655,
+     "width": 210,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       210,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "start": {
+      "id": "y1"
+     },
+     "end": {
+      "id": "y2"
+     },
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1155,
+     "y": 655,
+     "width": 210,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       210,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "start": {
+      "id": "y2"
+     },
+     "end": {
+      "id": "y3"
+     },
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "BETTER CITIES",
+   "subtitle": "Nairobi, SDG 11 and 31 October",
+   "say": [
+    "One body, one goal and one day all look towards better cities.",
+    "Remember Nairobi, Goal eleven and the thirty first of October.",
+    "Then ask yourself what a better city life means to you."
+   ]
+  }
+ ]
+}
