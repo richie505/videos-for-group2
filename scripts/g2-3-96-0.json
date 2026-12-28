@@ -1,0 +1,1722 @@
+{
+ "id": "g2-3-96-0",
+ "topic": "Agricultural Marketing – Apmc, E-nam, Contract Farming, Model Acts, Fpos, Warehousing",
+ "title": "Grading and Standardisation – AGMARK",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Agricultural Marketing",
+   "title": "GRADING AND AGMARK",
+   "subtitle": "Quality marks and the laws behind them",
+   "highlight": [],
+   "say": [
+    "When you buy farm produce, how do you know its quality?",
+    "This lesson is about grading, standardisation and the AGMARK."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 THE AGMARK",
+   "heading": "A mark of quality",
+   "say": [
+    "Think of a sack of grain or a packet of spice.",
+    "A buyer cannot always judge its quality just by looking.",
+    "AGMARK is a quality certification mark.",
+    "It is meant for agricultural goods."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "rice",
+     "icon": "fluent-emoji-flat:sheaf-of-rice",
+     "x": 140,
+     "y": 360,
+     "width": 250,
+     "height": 250,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "pack",
+     "icon": "fluent-emoji-flat:package",
+     "x": 420,
+     "y": 440,
+     "width": 230,
+     "height": 230,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t1",
+     "x": 210,
+     "y": 720,
+     "text": "Farm produce",
+     "fontSize": 48,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "lens",
+     "icon": "fluent-emoji-flat:balance-scale",
+     "x": 300,
+     "y": 800,
+     "width": 180,
+     "height": 180,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t2",
+     "x": 530,
+     "y": 865,
+     "text": "Quality?",
+     "fontSize": 56,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 700,
+     "y": 560,
+     "width": 200,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       200,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "end": {
+      "id": "seal"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "seal",
+     "x": 920,
+     "y": 330,
+     "width": 500,
+     "height": 460,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "seal2",
+     "x": 960,
+     "y": 370,
+     "width": 420,
+     "height": 380,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "label": {
+      "text": "AGMARK",
+      "fontSize": 72,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "rib1",
+     "x": 1060,
+     "y": 765,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -60,
+       190
+      ],
+      [
+       -10,
+       145
+      ],
+      [
+       50,
+       205
+      ],
+      [
+       90,
+       10
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "rib2",
+     "x": 1210,
+     "y": 780,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       40,
+       195
+      ],
+      [
+       100,
+       135
+      ],
+      [
+       150,
+       180
+      ],
+      [
+       105,
+       -10
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "c1",
+     "x": 1480,
+     "y": 440,
+     "text": "Quality",
+     "fontSize": 60,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "c2",
+     "x": 1480,
+     "y": 520,
+     "text": "certification",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "c3",
+     "x": 1480,
+     "y": 580,
+     "text": "mark",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "c4",
+     "x": 1480,
+     "y": 720,
+     "text": "For agricultural",
+     "fontSize": 40,
+     "strokeColor": "#8ce99a",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "c5",
+     "x": 1480,
+     "y": 775,
+     "text": "goods",
+     "fontSize": 40,
+     "strokeColor": "#8ce99a",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 THE AGMARK",
+   "heading": "Who issues it",
+   "say": [
+    "Under the Ministry of Agriculture works an office for marketing and inspection.",
+    "It is the Directorate of Marketing and Inspection, or D M I.",
+    "This Directorate issues the AGMARK.",
+    "Its apex laboratory is the Central Agmark Laboratory.",
+    "Remember the city. This laboratory is in Nagpur."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "gov",
+     "icon": "fluent-emoji-flat:classical-building",
+     "x": 130,
+     "y": 270,
+     "width": 190,
+     "height": 190,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "min",
+     "x": 360,
+     "y": 300,
+     "width": 700,
+     "height": 130,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Ministry of Agriculture",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 710,
+     "y": 440,
+     "width": 0,
+     "height": 130,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       130
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "min"
+     },
+     "end": {
+      "id": "dmi"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "dmi",
+     "x": 360,
+     "y": 580,
+     "width": 700,
+     "height": 170,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Directorate of Marketing\nand Inspection (DMI)",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1070,
+     "y": 665,
+     "width": 300,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       300,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "dmi"
+     },
+     "end": {
+      "id": "mark"
+     }
+    },
+    {
+     "type": "text",
+     "id": "iss",
+     "x": 1160,
+     "y": 605,
+     "text": "issues",
+     "fontSize": 38,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "mark",
+     "x": 1380,
+     "y": 560,
+     "width": 400,
+     "height": 220,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "label": {
+      "text": "AGMARK",
+      "fontSize": 54,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a3",
+     "x": 710,
+     "y": 760,
+     "width": 0,
+     "height": 100,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       100
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "dmi"
+     },
+     "end": {
+      "id": "lab"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "lab",
+     "x": 360,
+     "y": 870,
+     "width": 700,
+     "height": 130,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Central Agmark Laboratory",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "micro",
+     "icon": "fluent-emoji-flat:microscope",
+     "x": 140,
+     "y": 840,
+     "width": 180,
+     "height": 180,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "apex",
+     "x": 750,
+     "y": 790,
+     "text": "apex lab",
+     "fontSize": 36,
+     "strokeColor": "#8ce99a",
+     "step": 3
+    },
+    {
+     "type": "arrow",
+     "id": "a4",
+     "x": 1070,
+     "y": 935,
+     "width": 280,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       280,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 4,
+     "start": {
+      "id": "lab"
+     },
+     "end": {
+      "id": "nag"
+     }
+    },
+    {
+     "type": "diamond",
+     "id": "nag",
+     "x": 1360,
+     "y": 840,
+     "width": 440,
+     "height": 180,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "label": {
+      "text": "NAGPUR",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 ONE REGULATOR",
+   "heading": "One Nation, One Regulator",
+   "say": [
+    "Now think of one product that needs two separate certificates.",
+    "One came under B I S, and the other under AGMARK.",
+    "This dual certification has been ended.",
+    "The idea is called One Nation, One Regulator."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "t0",
+     "x": 260,
+     "y": 290,
+     "text": "Earlier: two certificates",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "s1",
+     "icon": "fluent-emoji-flat:scroll",
+     "x": 170,
+     "y": 420,
+     "width": 250,
+     "height": 250,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "s2",
+     "icon": "fluent-emoji-flat:label",
+     "x": 540,
+     "y": 420,
+     "width": 250,
+     "height": 250,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "b",
+     "x": 250,
+     "y": 720,
+     "text": "BIS",
+     "fontSize": 56,
+     "strokeColor": "#74c0fc",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "g",
+     "x": 580,
+     "y": 720,
+     "text": "AGMARK",
+     "fontSize": 48,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "x1",
+     "x": 150,
+     "y": 400,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       660,
+       290
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 10,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "x2",
+     "x": 810,
+     "y": 400,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -660,
+       290
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 10,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "end",
+     "x": 170,
+     "y": 840,
+     "text": "Dual certification ended",
+     "fontSize": 48,
+     "strokeColor": "#ff8787",
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 900,
+     "y": 545,
+     "width": 170,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       170,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "ellipse",
+     "id": "one",
+     "x": 1100,
+     "y": 330,
+     "width": 700,
+     "height": 440,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "o1",
+     "x": 1285,
+     "y": 455,
+     "text": "ONE NATION",
+     "fontSize": 60,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "o2",
+     "x": 1245,
+     "y": 565,
+     "text": "ONE REGULATOR",
+     "fontSize": 54,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    },
+    {
+     "type": "image",
+     "id": "chk",
+     "icon": "fluent-emoji-flat:balance-scale",
+     "x": 1350,
+     "y": 810,
+     "width": 200,
+     "height": 200,
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 ONE REGULATOR",
+   "heading": "The BIS Standard Mark",
+   "say": [
+    "There is one more mark to remember, the B I S Standard Mark.",
+    "For some goods, this mark is compulsory.",
+    "It is mandatory for automotive tyres.",
+    "It is also mandatory for automotive tubes."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "bis",
+     "x": 660,
+     "y": 290,
+     "width": 600,
+     "height": 170,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "BIS Standard Mark",
+      "fontSize": 50,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "m",
+     "x": 790,
+     "y": 540,
+     "text": "MANDATORY",
+     "fontSize": 64,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 700,
+     "y": 480,
+     "width": 240,
+     "height": 110,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -240,
+       110
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "bis"
+     },
+     "end": {
+      "id": "ty"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "ty",
+     "x": 180,
+     "y": 610,
+     "width": 380,
+     "height": 380,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "hub",
+     "x": 280,
+     "y": 710,
+     "width": 180,
+     "height": 180,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "cap",
+     "x": 340,
+     "y": 770,
+     "width": 60,
+     "height": 60,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "tyl",
+     "x": 600,
+     "y": 850,
+     "text": "Tyres",
+     "fontSize": 56,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1220,
+     "y": 480,
+     "width": 240,
+     "height": 110,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       240,
+       110
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "bis"
+     },
+     "end": {
+      "id": "tu"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "tu",
+     "x": 1360,
+     "y": 610,
+     "width": 380,
+     "height": 380,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3
+    },
+    {
+     "type": "ellipse",
+     "id": "tuh",
+     "x": 1420,
+     "y": 670,
+     "width": 260,
+     "height": 260,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3
+    },
+    {
+     "type": "line",
+     "id": "valve",
+     "x": 1742,
+     "y": 800,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       60,
+       0
+      ],
+      [
+       60,
+       -22
+      ],
+      [
+       60,
+       22
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 6,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "tul",
+     "x": 1180,
+     "y": 850,
+     "text": "Tubes",
+     "fontSize": 56,
+     "strokeColor": "#ffa94d",
+     "step": 3
+    },
+    {
+     "type": "image",
+     "id": "car",
+     "icon": "fluent-emoji-flat:automobile",
+     "x": 850,
+     "y": 700,
+     "width": 220,
+     "height": 220,
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 LAWS TO REMEMBER",
+   "heading": "Four laws on a timeline",
+   "say": [
+    "In 1937 came the AGMARK law, the Agricultural Produce Grading and Marking Act.",
+    "In 1954 came the Prevention of Food Adulteration Act.",
+    "The Essential Commodities Act followed in 1955.",
+    "In 2006 came the Food Safety and Standards Act."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "road0",
+     "x": 100,
+     "y": 640,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       170,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 6,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "road1",
+     "x": 390,
+     "y": 640,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       310,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 6,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "road2",
+     "x": 820,
+     "y": 640,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       310,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 6,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "road3",
+     "x": 1250,
+     "y": 640,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       310,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 6,
+     "step": 3
+    },
+    {
+     "type": "line",
+     "id": "road4",
+     "x": 1680,
+     "y": 640,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       150,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 6,
+     "step": 3
+    },
+    {
+     "type": "ellipse",
+     "id": "da",
+     "x": 230,
+     "y": 590,
+     "width": 100,
+     "height": 100,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "sa",
+     "x": 280,
+     "y": 580,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -60
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "ra",
+     "x": 90,
+     "y": 330,
+     "width": 380,
+     "height": 190,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "ya",
+     "x": 205,
+     "y": 350,
+     "text": "1937",
+     "fontSize": 60,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "l0a",
+     "x": 104,
+     "y": 425,
+     "text": "Agricultural Produce",
+     "fontSize": 32,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "l1a",
+     "x": 122,
+     "y": 469,
+     "text": "(Grading, Marking)",
+     "fontSize": 32,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "db",
+     "x": 660,
+     "y": 590,
+     "width": 100,
+     "height": 100,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "sb",
+     "x": 710,
+     "y": 700,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       50
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "rb",
+     "x": 520,
+     "y": 760,
+     "width": 380,
+     "height": 190,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "yb",
+     "x": 635,
+     "y": 780,
+     "text": "1954",
+     "fontSize": 60,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "l0b",
+     "x": 552,
+     "y": 855,
+     "text": "Prevention of Food",
+     "fontSize": 32,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "l1b",
+     "x": 569,
+     "y": 899,
+     "text": "Adulteration Act",
+     "fontSize": 32,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "dc",
+     "x": 1090,
+     "y": 590,
+     "width": 100,
+     "height": 100,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "sc",
+     "x": 1140,
+     "y": 580,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -60
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "rc",
+     "x": 950,
+     "y": 330,
+     "width": 380,
+     "height": 190,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "yc",
+     "x": 1065,
+     "y": 350,
+     "text": "1955",
+     "fontSize": 60,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "l0c",
+     "x": 1061,
+     "y": 425,
+     "text": "Essential",
+     "fontSize": 32,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "l1c",
+     "x": 1008,
+     "y": 469,
+     "text": "Commodities Act",
+     "fontSize": 32,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "dd",
+     "x": 1520,
+     "y": 590,
+     "width": 100,
+     "height": 100,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3
+    },
+    {
+     "type": "line",
+     "id": "sd",
+     "x": 1570,
+     "y": 700,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       50
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 4,
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "rd",
+     "x": 1380,
+     "y": 760,
+     "width": 380,
+     "height": 190,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "yd",
+     "x": 1495,
+     "y": 780,
+     "text": "2006",
+     "fontSize": 60,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "l0d",
+     "x": 1438,
+     "y": 855,
+     "text": "Food Safety and",
+     "fontSize": 32,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "l1d",
+     "x": 1456,
+     "y": 899,
+     "text": "Standards Act",
+     "fontSize": 32,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "ag",
+     "x": 170,
+     "y": 820,
+     "text": "AGMARK law",
+     "fontSize": 42,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 LAWS TO REMEMBER",
+   "heading": "The 2006 law and FSSAI",
+   "say": [
+    "The 2006 law has one more point for the exam.",
+    "The Food Safety and Standards Act set up F S S A I.",
+    "So link the year 2006 with this body."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "scr",
+     "icon": "fluent-emoji-flat:scroll",
+     "x": 330,
+     "y": 330,
+     "width": 220,
+     "height": 220,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "act",
+     "x": 140,
+     "y": 590,
+     "width": 620,
+     "height": 200,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Food Safety and\nStandards Act",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 780,
+     "y": 690,
+     "width": 340,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       340,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "act"
+     },
+     "end": {
+      "id": "fs"
+     }
+    },
+    {
+     "type": "text",
+     "id": "su",
+     "x": 870,
+     "y": 625,
+     "text": "set up",
+     "fontSize": 40,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "bld",
+     "icon": "fluent-emoji-flat:classical-building",
+     "x": 1350,
+     "y": 310,
+     "width": 230,
+     "height": 230,
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "fs",
+     "x": 1140,
+     "y": 560,
+     "width": 620,
+     "height": 270,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "label": {
+      "text": "FSSAI",
+      "fontSize": 72,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "diamond",
+     "id": "yr",
+     "x": 760,
+     "y": 830,
+     "width": 400,
+     "height": 170,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "label": {
+      "text": "2006",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 760,
+     "y": 915,
+     "width": 300,
+     "height": 110,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -300,
+       -110
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "yr"
+     },
+     "end": {
+      "id": "act"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 LAWS TO REMEMBER",
+   "heading": "Quick recall",
+   "say": [
+    "AGMARK certifies the quality of agricultural goods.",
+    "The D M I issues it, and its apex lab is in Nagpur.",
+    "Dual certification under B I S and AGMARK has ended.",
+    "The B I S mark remains mandatory for automotive tyres and tubes."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "q1",
+     "x": 120,
+     "y": 290,
+     "width": 800,
+     "height": 330,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "image",
+     "id": "i1",
+     "icon": "fluent-emoji-flat:sheaf-of-rice",
+     "x": 150,
+     "y": 360,
+     "width": 180,
+     "height": 180,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "a1",
+     "x": 370,
+     "y": 370,
+     "text": "AGMARK",
+     "fontSize": 60,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "a2",
+     "x": 370,
+     "y": 470,
+     "text": "Quality of farm goods",
+     "fontSize": 38,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "q2",
+     "x": 1000,
+     "y": 290,
+     "width": 800,
+     "height": 330,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "image",
+     "id": "i2",
+     "icon": "fluent-emoji-flat:microscope",
+     "x": 1030,
+     "y": 360,
+     "width": 180,
+     "height": 180,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "b1",
+     "x": 1250,
+     "y": 370,
+     "text": "Issued by DMI",
+     "fontSize": 54,
+     "strokeColor": "#8ce99a",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "b2",
+     "x": 1250,
+     "y": 470,
+     "text": "Apex lab: Nagpur",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "q3",
+     "x": 120,
+     "y": 670,
+     "width": 800,
+     "height": 330,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "image",
+     "id": "i3",
+     "icon": "fluent-emoji-flat:balance-scale",
+     "x": 150,
+     "y": 740,
+     "width": 180,
+     "height": 180,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "c1",
+     "x": 370,
+     "y": 750,
+     "text": "One Regulator",
+     "fontSize": 54,
+     "strokeColor": "#ff8787",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "c2",
+     "x": 370,
+     "y": 850,
+     "text": "No dual certification",
+     "fontSize": 38,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "q4",
+     "x": 1000,
+     "y": 670,
+     "width": 800,
+     "height": 330,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "image",
+     "id": "i4",
+     "icon": "fluent-emoji-flat:automobile",
+     "x": 1030,
+     "y": 740,
+     "width": 180,
+     "height": 180,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "d1",
+     "x": 1250,
+     "y": 750,
+     "text": "BIS mark",
+     "fontSize": 60,
+     "strokeColor": "#74c0fc",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "d2",
+     "x": 1250,
+     "y": 850,
+     "text": "Tyres and tubes",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "WELL MARKED",
+   "subtitle": "AGMARK, Nagpur and four years",
+   "say": [
+    "A small mark on a packet carries a promise of quality.",
+    "Revise the four years: 1937, 1954, 1955 and 2006."
+   ]
+  }
+ ]
+}
