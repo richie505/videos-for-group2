@@ -1,0 +1,1775 @@
+{
+ "id": "g2-5-10-7",
+ "topic": "Space Policy and Commercialisation – Indian Space Policy 2023, In-space, Nsil, Private Launch Sector",
+ "title": "Space Debris and Re-entry",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Space Technology",
+   "title": "SPACE DEBRIS",
+   "subtitle": "Dead objects, ASAT tests and Kessler",
+   "highlight": [],
+   "say": [
+    "Even a tiny flake of paint in orbit counts as space debris.",
+    "Let us see what debris is, where it comes from, and why it matters."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 WHAT IS DEBRIS",
+   "heading": "What counts as space debris?",
+   "say": [
+    "Space debris means all non-functional man-made objects in space.",
+    "It includes small fragments too, not only large objects.",
+    "These objects may be in orbit, or they may be re-entering."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "s1",
+     "x": 110,
+     "y": 330,
+     "width": 400,
+     "height": 170,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Man-made object",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t2",
+     "x": 277,
+     "y": 530,
+     "text": "and",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "s3",
+     "x": 110,
+     "y": 610,
+     "width": 400,
+     "height": 170,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Non-functional",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t4",
+     "x": 125,
+     "y": 830,
+     "text": "= space debris",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "i5",
+     "icon": "fluent-emoji-flat:globe-showing-asia-australia",
+     "x": 1010,
+     "y": 500,
+     "width": 260,
+     "height": 260,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "s6",
+     "x": 740,
+     "y": 335,
+     "width": 800,
+     "height": 590,
+     "strokeColor": "#a5d8ff",
+     "backgroundColor": "transparent",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "i7",
+     "icon": "fluent-emoji-flat:satellite",
+     "x": 790,
+     "y": 390,
+     "width": 150,
+     "height": 150,
+     "step": 1
+    },
+    {
+     "type": "diamond",
+     "id": "s8",
+     "x": 1430,
+     "y": 440,
+     "width": 70,
+     "height": 70,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "diamond",
+     "id": "s9",
+     "x": 1490,
+     "y": 700,
+     "width": 44,
+     "height": 44,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "diamond",
+     "id": "s10",
+     "x": 800,
+     "y": 770,
+     "width": 54,
+     "height": 54,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "diamond",
+     "id": "s11",
+     "x": 1330,
+     "y": 860,
+     "width": 36,
+     "height": 36,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t12",
+     "x": 1601,
+     "y": 560,
+     "text": "Fragments",
+     "fontSize": 40,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t13",
+     "x": 1052,
+     "y": 260,
+     "text": "In orbit",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "a14",
+     "x": 1700,
+     "y": 790,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -150,
+       -30
+      ],
+      [
+       -400,
+       -110
+      ]
+     ],
+     "width": 400,
+     "height": 110,
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "diamond",
+     "id": "s15",
+     "x": 1710,
+     "y": 770,
+     "width": 48,
+     "height": 48,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t16",
+     "x": 1579,
+     "y": 860,
+     "text": "Re-entering",
+     "fontSize": 40,
+     "strokeColor": "#ff8787",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 WHAT IS DEBRIS",
+   "heading": "Debris comes in many forms",
+   "say": [
+    "Examples are defunct satellites and spent rocket stages.",
+    "Fragments from collisions and explosions are also debris.",
+    "Even paint flakes are on this list."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "s17",
+     "x": 100,
+     "y": 330,
+     "width": 400,
+     "height": 600,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "s18",
+     "x": 540,
+     "y": 330,
+     "width": 400,
+     "height": 600,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "image",
+     "id": "i21",
+     "icon": "fluent-emoji-flat:satellite",
+     "x": 180,
+     "y": 420,
+     "width": 240,
+     "height": 240,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t22",
+     "x": 215,
+     "y": 730,
+     "text": "Defunct",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t23",
+     "x": 179,
+     "y": 800,
+     "text": "satellites",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "i24",
+     "icon": "fluent-emoji-flat:rocket",
+     "x": 620,
+     "y": 420,
+     "width": 240,
+     "height": 240,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t25",
+     "x": 595,
+     "y": 730,
+     "text": "Spent rocket",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t26",
+     "x": 667,
+     "y": 800,
+     "text": "stages",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "s19",
+     "x": 980,
+     "y": 330,
+     "width": 400,
+     "height": 600,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "image",
+     "id": "i27",
+     "icon": "fluent-emoji-flat:collision",
+     "x": 1060,
+     "y": 420,
+     "width": 240,
+     "height": 240,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t28",
+     "x": 1037,
+     "y": 730,
+     "text": "Collision and",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t29",
+     "x": 1081,
+     "y": 800,
+     "text": "explosion",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t30",
+     "x": 1081,
+     "y": 860,
+     "text": "fragments",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "s20",
+     "x": 1420,
+     "y": 330,
+     "width": 400,
+     "height": 600,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "diamond",
+     "id": "s31",
+     "x": 1520,
+     "y": 450,
+     "width": 60,
+     "height": 60,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2
+    },
+    {
+     "type": "diamond",
+     "id": "s32",
+     "x": 1660,
+     "y": 410,
+     "width": 44,
+     "height": 44,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2
+    },
+    {
+     "type": "diamond",
+     "id": "s33",
+     "x": 1590,
+     "y": 540,
+     "width": 74,
+     "height": 74,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2
+    },
+    {
+     "type": "diamond",
+     "id": "s34",
+     "x": 1720,
+     "y": 580,
+     "width": 50,
+     "height": 50,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2
+    },
+    {
+     "type": "diamond",
+     "id": "s35",
+     "x": 1500,
+     "y": 630,
+     "width": 40,
+     "height": 40,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2
+    },
+    {
+     "type": "diamond",
+     "id": "s36",
+     "x": 1650,
+     "y": 660,
+     "width": 56,
+     "height": 56,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t37",
+     "x": 1475,
+     "y": 760,
+     "text": "Paint flakes",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 SOURCES OF DEBRIS",
+   "heading": "The main source",
+   "say": [
+    "So what is the main source of debris?",
+    "It is fragmentation, which means objects breaking into many pieces.",
+    "This happens through collisions and through explosions in orbit."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "t38",
+     "x": 524,
+     "y": 270,
+     "text": "Where does most debris come from?",
+     "fontSize": 48,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "s39",
+     "x": 720,
+     "y": 520,
+     "width": 480,
+     "height": 260,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "FRAGMENTATION",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t40",
+     "x": 608,
+     "y": 820,
+     "text": "Main source: objects breaking up",
+     "fontSize": 40,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a45",
+     "x": 1215,
+     "y": 650,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       170,
+       0
+      ]
+     ],
+     "width": 170,
+     "height": 0,
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "diamond",
+     "id": "s46",
+     "x": 1440,
+     "y": 420,
+     "width": 80,
+     "height": 80,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "diamond",
+     "id": "s47",
+     "x": 1620,
+     "y": 380,
+     "width": 46,
+     "height": 46,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "diamond",
+     "id": "s48",
+     "x": 1720,
+     "y": 520,
+     "width": 66,
+     "height": 66,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "diamond",
+     "id": "s49",
+     "x": 1500,
+     "y": 600,
+     "width": 54,
+     "height": 54,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "diamond",
+     "id": "s50",
+     "x": 1650,
+     "y": 680,
+     "width": 90,
+     "height": 90,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "diamond",
+     "id": "s51",
+     "x": 1430,
+     "y": 780,
+     "width": 48,
+     "height": 48,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "diamond",
+     "id": "s52",
+     "x": 1580,
+     "y": 860,
+     "width": 62,
+     "height": 62,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "diamond",
+     "id": "s53",
+     "x": 1760,
+     "y": 820,
+     "width": 40,
+     "height": 40,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "s41",
+     "x": 110,
+     "y": 390,
+     "width": 420,
+     "height": 170,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Collisions",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "s42",
+     "x": 110,
+     "y": 750,
+     "width": 420,
+     "height": 170,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "In-orbit explosions",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a43",
+     "x": 540,
+     "y": 475,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       170,
+       130
+      ]
+     ],
+     "width": 170,
+     "height": 130,
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "a44",
+     "x": 540,
+     "y": 835,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       170,
+       -130
+      ]
+     ],
+     "width": 170,
+     "height": 130,
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 SOURCES OF DEBRIS",
+   "heading": "ASAT tests add debris",
+   "say": [
+    "Anti-satellite tests, called A-Sat tests, also add to the debris.",
+    "China carried out such a test in 2007.",
+    "India's test, in 2019, was called Mission Shakti."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "s54",
+     "x": 660,
+     "y": 270,
+     "width": 600,
+     "height": 140,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Anti-satellite tests",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t55",
+     "x": 778,
+     "y": 440,
+     "text": "add more debris",
+     "fontSize": 44,
+     "strokeColor": "#ff8787",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l56",
+     "x": 150,
+     "y": 760,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1620,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 6,
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "s57",
+     "x": 455,
+     "y": 735,
+     "width": 50,
+     "height": 50,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t58",
+     "x": 410,
+     "y": 820,
+     "text": "2007",
+     "fontSize": 64,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "s59",
+     "x": 280,
+     "y": 530,
+     "width": 400,
+     "height": 150,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "China",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "l60",
+     "x": 480,
+     "y": 680,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       55
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "i65",
+     "icon": "fluent-emoji-flat:collision",
+     "x": 860,
+     "y": 540,
+     "width": 180,
+     "height": 180,
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "s61",
+     "x": 1415,
+     "y": 735,
+     "width": 50,
+     "height": 50,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t62",
+     "x": 1370,
+     "y": 820,
+     "text": "2019",
+     "fontSize": 64,
+     "strokeColor": "#8ce99a",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "s63",
+     "x": 1190,
+     "y": 530,
+     "width": 500,
+     "height": 150,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "India: Mission Shakti",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "l64",
+     "x": 1440,
+     "y": 680,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       55
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 SOURCES OF DEBRIS",
+   "heading": "Mission Shakti, 2019",
+   "say": [
+    "DRDO conducted Mission Shakti on 27 March 2019.",
+    "The target was a satellite called Microsat-R.",
+    "It was at a height of about 300 kilometres."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "l66",
+     "x": 100,
+     "y": 960,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       250,
+       -55
+      ],
+      [
+       520,
+       -80
+      ],
+      [
+       800,
+       -60
+      ],
+      [
+       1000,
+       -20
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 5,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t67",
+     "x": 270,
+     "y": 940,
+     "text": "Earth",
+     "fontSize": 44,
+     "strokeColor": "#8ce99a",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "s68",
+     "x": 110,
+     "y": 300,
+     "width": 620,
+     "height": 190,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "DRDO: Mission Shakti",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t69",
+     "x": 234,
+     "y": 530,
+     "text": "27 March 2019",
+     "fontSize": 52,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "arrow",
+     "id": "a70",
+     "x": 760,
+     "y": 860,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       150,
+       -170
+      ],
+      [
+       330,
+       -330
+      ]
+     ],
+     "width": 330,
+     "height": 330,
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "i71",
+     "icon": "fluent-emoji-flat:rocket",
+     "x": 640,
+     "y": 610,
+     "width": 150,
+     "height": 150,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "i72",
+     "icon": "fluent-emoji-flat:satellite",
+     "x": 1110,
+     "y": 340,
+     "width": 200,
+     "height": 200,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t73",
+     "x": 992,
+     "y": 270,
+     "text": "Target: Microsat-R",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "l74",
+     "x": 1500,
+     "y": 440,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       100,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "l75",
+     "x": 1550,
+     "y": 440,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       500
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "l76",
+     "x": 1500,
+     "y": 940,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       100,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t77",
+     "x": 1660,
+     "y": 640,
+     "text": "About",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t78",
+     "x": 1628,
+     "y": 710,
+     "text": "300 km",
+     "fontSize": 56,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 KESSLER SYNDROME",
+   "heading": "A chain of collisions",
+   "say": [
+    "In 1978, Donald Kessler of NASA described a dangerous chain.",
+    "It is known as the Kessler Syndrome.",
+    "It starts with a high density of debris in orbit.",
+    "A dense orbit leads to more collisions.",
+    "Each collision then creates still more fragments.",
+    "Those fragments cause further collisions, again and again."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "s79",
+     "x": 110,
+     "y": 290,
+     "width": 520,
+     "height": 150,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Donald Kessler",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t80",
+     "x": 238,
+     "y": 470,
+     "text": "NASA, 1978",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t81",
+     "x": 141,
+     "y": 560,
+     "text": "Kessler Syndrome",
+     "fontSize": 52,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "s82",
+     "x": 900,
+     "y": 290,
+     "width": 560,
+     "height": 190,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Debris gets dense",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "diamond",
+     "id": "s89",
+     "x": 1520,
+     "y": 300,
+     "width": 44,
+     "height": 44,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2
+    },
+    {
+     "type": "diamond",
+     "id": "s90",
+     "x": 1590,
+     "y": 370,
+     "width": 44,
+     "height": 44,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2
+    },
+    {
+     "type": "diamond",
+     "id": "s91",
+     "x": 1680,
+     "y": 310,
+     "width": 44,
+     "height": 44,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2
+    },
+    {
+     "type": "diamond",
+     "id": "s92",
+     "x": 1730,
+     "y": 410,
+     "width": 44,
+     "height": 44,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2
+    },
+    {
+     "type": "diamond",
+     "id": "s93",
+     "x": 1640,
+     "y": 450,
+     "width": 44,
+     "height": 44,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2
+    },
+    {
+     "type": "diamond",
+     "id": "s94",
+     "x": 1760,
+     "y": 300,
+     "width": 44,
+     "height": 44,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "s83",
+     "x": 1330,
+     "y": 740,
+     "width": 480,
+     "height": 190,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "More collisions",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a84",
+     "x": 1380,
+     "y": 495,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       180,
+       230
+      ]
+     ],
+     "width": 180,
+     "height": 230,
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "image",
+     "id": "i95",
+     "icon": "fluent-emoji-flat:collision",
+     "x": 160,
+     "y": 720,
+     "width": 220,
+     "height": 220,
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "s85",
+     "x": 610,
+     "y": 740,
+     "width": 480,
+     "height": 190,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "More fragments",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a86",
+     "x": 1315,
+     "y": 835,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -210,
+       0
+      ]
+     ],
+     "width": 210,
+     "height": 0,
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 4
+    },
+    {
+     "type": "arrow",
+     "id": "a87",
+     "x": 860,
+     "y": 725,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       60,
+       -200
+      ],
+      [
+       180,
+       -270
+      ]
+     ],
+     "width": 180,
+     "height": 270,
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 5
+    },
+    {
+     "type": "text",
+     "id": "t88",
+     "x": 1098,
+     "y": 610,
+     "text": "Repeats",
+     "fontSize": 48,
+     "strokeColor": "#8ce99a",
+     "step": 5
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 KESSLER SYNDROME",
+   "heading": "Why it matters",
+   "say": [
+    "This self-sustaining cascade is the heart of the danger.",
+    "It can make whole orbits unusable."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "s96",
+     "x": 110,
+     "y": 300,
+     "width": 700,
+     "height": 160,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Self-sustaining cascade",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t97",
+     "x": 207,
+     "y": 510,
+     "text": "It keeps feeding itself",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "i98",
+     "icon": "fluent-emoji-flat:globe-showing-asia-australia",
+     "x": 1150,
+     "y": 500,
+     "width": 280,
+     "height": 280,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "s99",
+     "x": 860,
+     "y": 330,
+     "width": 860,
+     "height": 620,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "transparent",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "diamond",
+     "id": "s100",
+     "x": 1250,
+     "y": 305,
+     "width": 50,
+     "height": 50,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "diamond",
+     "id": "s101",
+     "x": 1520,
+     "y": 370,
+     "width": 70,
+     "height": 70,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "diamond",
+     "id": "s102",
+     "x": 1690,
+     "y": 560,
+     "width": 56,
+     "height": 56,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "diamond",
+     "id": "s103",
+     "x": 1660,
+     "y": 770,
+     "width": 44,
+     "height": 44,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "diamond",
+     "id": "s104",
+     "x": 1450,
+     "y": 905,
+     "width": 66,
+     "height": 66,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "diamond",
+     "id": "s105",
+     "x": 1110,
+     "y": 900,
+     "width": 48,
+     "height": 48,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "diamond",
+     "id": "s106",
+     "x": 880,
+     "y": 740,
+     "width": 62,
+     "height": 62,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "diamond",
+     "id": "s107",
+     "x": 850,
+     "y": 520,
+     "width": 46,
+     "height": 46,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "diamond",
+     "id": "s108",
+     "x": 980,
+     "y": 385,
+     "width": 54,
+     "height": 54,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "i109",
+     "icon": "fluent-emoji-flat:satellite",
+     "x": 180,
+     "y": 640,
+     "width": 240,
+     "height": 240,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "l110",
+     "x": 170,
+     "y": 630,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       260,
+       260
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 9,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "l111",
+     "x": 430,
+     "y": 630,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -260,
+       260
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 9,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t112",
+     "x": 85,
+     "y": 940,
+     "text": "Orbits can become unusable",
+     "fontSize": 44,
+     "strokeColor": "#ff8787",
+     "step": 1
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "CLEAN ORBITS",
+   "subtitle": "Fewer fragments, safer space",
+   "say": [
+    "Remember the simple idea behind it all.",
+    "Objects break apart, and the pieces can create even more pieces.",
+    "That is why even small debris deserves serious thought."
+   ]
+  }
+ ]
+}
