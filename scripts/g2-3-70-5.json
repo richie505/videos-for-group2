@@ -1,0 +1,958 @@
+{
+ "id": "g2-3-70-5",
+ "topic": "Public Expenditure – Revenue and Capital, Developmental and Non-developmental, Trends; Subsidies",
+ "title": "Expenditure Reform Bodies",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Public Expenditure",
+   "title": "EXPENDITURE REFORM BODIES",
+   "subtitle": "One commission, one date, one chair",
+   "highlight": [],
+   "say": [
+    "When public spending needs reform, which body should you remember?",
+    "Let us learn its name, its date and its chair."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 THE BODY",
+   "heading": "The body to remember",
+   "say": [
+    "Picture government spending as a large bag of money.",
+    "Now picture a body whose name is about reforming that spending.",
+    "It is called the Expenditure Reforms Commission."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "bag",
+     "icon": "fluent-emoji-flat:money-bag",
+     "x": 180,
+     "y": 400,
+     "width": 260,
+     "height": 260,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t1",
+     "x": 150,
+     "y": 700,
+     "text": "Government spending",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 500,
+     "y": 530,
+     "width": 300,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       300,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "mag",
+     "icon": "fluent-emoji-flat:magnifying-glass-tilted-left",
+     "x": 540,
+     "y": 290,
+     "width": 200,
+     "height": 200,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "hall",
+     "x": 860,
+     "y": 400,
+     "width": 880,
+     "height": 280,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "line",
+     "id": "roof",
+     "x": 840,
+     "y": 390,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       460,
+       -110
+      ],
+      [
+       920,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t2",
+     "x": 1090,
+     "y": 450,
+     "text": "Reforming spending",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t3",
+     "x": 950,
+     "y": 550,
+     "text": "Expenditure Reforms Commission",
+     "fontSize": 46,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "g",
+     "x": 120,
+     "y": 850,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1660,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t4",
+     "x": 690,
+     "y": 900,
+     "text": "The name to remember",
+     "fontSize": 48,
+     "strokeColor": "#8ce99a",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 THE BODY",
+   "heading": "Read the name in three parts",
+   "say": [
+    "Break the name into three simple parts.",
+    "Expenditure tells you the subject is spending.",
+    "Reforms tells you the aim is change.",
+    "Commission tells you it is a formal body."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "p1",
+     "x": 140,
+     "y": 330,
+     "width": 480,
+     "height": 180,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Expenditure",
+      "fontSize": 54,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "p2",
+     "x": 720,
+     "y": 330,
+     "width": 480,
+     "height": 180,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Reforms",
+      "fontSize": 54,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "p3",
+     "x": 1300,
+     "y": 330,
+     "width": 480,
+     "height": 180,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Commission",
+      "fontSize": 54,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 380,
+     "y": 530,
+     "width": 0,
+     "height": 130,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       130
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "p1"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i1",
+     "icon": "fluent-emoji-flat:coin",
+     "x": 280,
+     "y": 690,
+     "width": 200,
+     "height": 200,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t1",
+     "x": 250,
+     "y": 940,
+     "text": "Spending",
+     "fontSize": 50,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 960,
+     "y": 530,
+     "width": 0,
+     "height": 130,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       130
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "p2"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i2",
+     "icon": "fluent-emoji-flat:building-construction",
+     "x": 860,
+     "y": 690,
+     "width": 200,
+     "height": 200,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t2",
+     "x": 870,
+     "y": 940,
+     "text": "Change",
+     "fontSize": 50,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "a3",
+     "x": 1540,
+     "y": 530,
+     "width": 0,
+     "height": 130,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       130
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "p3"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i3",
+     "icon": "fluent-emoji-flat:classical-building",
+     "x": 1440,
+     "y": 690,
+     "width": 200,
+     "height": 200,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "t3",
+     "x": 1390,
+     "y": 940,
+     "text": "Formal body",
+     "fontSize": 50,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 DATE AND CHAIR",
+   "heading": "The date",
+   "say": [
+    "Now comes the date linked with this commission.",
+    "It is the twenty-eighth of February, in the year two thousand.",
+    "Think of it as the last part of February, at the start of a new century."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "cal",
+     "icon": "fluent-emoji-flat:tear-off-calendar",
+     "x": 170,
+     "y": 320,
+     "width": 260,
+     "height": 260,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t0",
+     "x": 520,
+     "y": 420,
+     "text": "Expenditure Reforms Commission",
+     "fontSize": 48,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "road",
+     "x": 140,
+     "y": 800,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1640,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "dot",
+     "x": 930,
+     "y": 770,
+     "width": 60,
+     "height": 60,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "d",
+     "x": 660,
+     "y": 550,
+     "width": 600,
+     "height": 140,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "28 Feb 2000",
+      "fontSize": 64,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "st",
+     "x": 960,
+     "y": 700,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       65
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t1",
+     "x": 250,
+     "y": 870,
+     "text": "Late February",
+     "fontSize": 48,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t2",
+     "x": 1180,
+     "y": 870,
+     "text": "Start of a new century",
+     "fontSize": 48,
+     "strokeColor": "#8ce99a",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 DATE AND CHAIR",
+   "heading": "The person in the chair",
+   "say": [
+    "Every commission needs someone to head it.",
+    "The chair of this commission was K.P. Geethakrishnan.",
+    "So picture him at the head of the table."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "tab",
+     "x": 560,
+     "y": 640,
+     "width": 800,
+     "height": 220,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "Commission table",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "m1",
+     "x": 260,
+     "y": 690,
+     "width": 150,
+     "height": 130,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "m2",
+     "x": 1510,
+     "y": 690,
+     "width": 150,
+     "height": 130,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "m3",
+     "x": 660,
+     "y": 890,
+     "width": 150,
+     "height": 120,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "m4",
+     "x": 1110,
+     "y": 890,
+     "width": 150,
+     "height": 120,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "name",
+     "x": 600,
+     "y": 290,
+     "width": 720,
+     "height": 130,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "K.P. Geethakrishnan",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "seat",
+     "x": 1480,
+     "y": 300,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       170
+      ],
+      [
+       130,
+       170
+      ],
+      [
+       130,
+       280
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "leg",
+     "x": 1480,
+     "y": 470,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       110
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t1",
+     "x": 1500,
+     "y": 620,
+     "text": "Chair",
+     "fontSize": 50,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "memo",
+     "icon": "fluent-emoji-flat:memo",
+     "x": 300,
+     "y": 300,
+     "width": 180,
+     "height": 180,
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 960,
+     "y": 440,
+     "width": 0,
+     "height": 180,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       180
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "name"
+     },
+     "end": {
+      "id": "tab"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 PUT IT TOGETHER",
+   "heading": "One row, three facts",
+   "say": [
+    "Put the three facts in one line.",
+    "The body is the Expenditure Reforms Commission.",
+    "The date is the twenty-eighth of February, two thousand.",
+    "And the chair is K.P. Geethakrishnan."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "l",
+     "x": 140,
+     "y": 520,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1640,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "c1",
+     "icon": "fluent-emoji-flat:classical-building",
+     "x": 300,
+     "y": 280,
+     "width": 200,
+     "height": 200,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "b1",
+     "x": 140,
+     "y": 600,
+     "width": 520,
+     "height": 300,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "h1",
+     "x": 340,
+     "y": 640,
+     "text": "Body",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "x1",
+     "x": 230,
+     "y": 720,
+     "text": "Expenditure",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "y1",
+     "x": 180,
+     "y": 800,
+     "text": "Reforms Commission",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "c2",
+     "icon": "fluent-emoji-flat:calendar",
+     "x": 860,
+     "y": 280,
+     "width": 200,
+     "height": 200,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "b2",
+     "x": 700,
+     "y": 600,
+     "width": 520,
+     "height": 300,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "h2",
+     "x": 910,
+     "y": 640,
+     "text": "Date",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "x2",
+     "x": 805,
+     "y": 750,
+     "text": "28 Feb 2000",
+     "fontSize": 54,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 665,
+     "y": 750,
+     "width": 30,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       30,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "c3",
+     "icon": "fluent-emoji-flat:memo",
+     "x": 1420,
+     "y": 280,
+     "width": 200,
+     "height": 200,
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "b3",
+     "x": 1260,
+     "y": 600,
+     "width": 520,
+     "height": 300,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "h3",
+     "x": 1470,
+     "y": 640,
+     "text": "Chair",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "x3",
+     "x": 1460,
+     "y": 720,
+     "text": "K.P.",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "y3",
+     "x": 1310,
+     "y": 800,
+     "text": "Geethakrishnan",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1225,
+     "y": 750,
+     "width": 30,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       30,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "RECALL IT",
+   "subtitle": "Body, date and chair",
+   "say": [
+    "Before you move on, close your eyes and ask three questions.",
+    "Which body, on what date, and under which chair?",
+    "If all three answers come easily, this page is yours."
+   ]
+  }
+ ]
+}
