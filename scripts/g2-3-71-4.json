@@ -1,0 +1,1111 @@
+{
+ "id": "g2-3-71-4",
+ "topic": "Public Debt - Internal and External, Debt-gdp Ratio, Sustainability, State Debt and Off-budget Borrowing",
+ "title": "State Debt",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Indian Economy",
+   "title": "STATE DEBT",
+   "subtitle": "Borrowing rules and Andhra Pradesh",
+   "highlight": [
+    "Andhra Pradesh"
+   ],
+   "say": [
+    "When a State spends more than it earns, it has to borrow.",
+    "So who can it borrow from, and how much does Andhra Pradesh owe?"
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 BORROWING RULES",
+   "heading": "Where can a State borrow?",
+   "say": [
+    "Article 293 lets a State borrow only within India.",
+    "It borrows on the security of its Consolidated Fund.",
+    "It does so through securities called S D Ls."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "zone",
+     "x": 120,
+     "y": 290,
+     "width": 1160,
+     "height": 700,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "in",
+     "x": 560,
+     "y": 320,
+     "text": "INSIDE INDIA",
+     "fontSize": 48,
+     "strokeColor": "#8ce99a",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "art",
+     "x": 200,
+     "y": 400,
+     "text": "Article 293",
+     "fontSize": 56,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "state",
+     "x": 200,
+     "y": 520,
+     "width": 330,
+     "height": 160,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "State",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "lend",
+     "x": 880,
+     "y": 520,
+     "width": 320,
+     "height": 160,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Lenders",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 540,
+     "y": 600,
+     "width": 330,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       330,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 0,
+     "start": {
+      "id": "state"
+     },
+     "end": {
+      "id": "lend"
+     }
+    },
+    {
+     "type": "text",
+     "id": "bt",
+     "x": 630,
+     "y": 540,
+     "text": "borrows",
+     "fontSize": 40,
+     "strokeColor": "#8ce99a",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "globe",
+     "icon": "fluent-emoji-flat:globe-showing-asia-australia",
+     "x": 1500,
+     "y": 420,
+     "width": 240,
+     "height": 240,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "x1",
+     "x": 1480,
+     "y": 400,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       280,
+       280
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 8,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "x2",
+     "x": 1760,
+     "y": 400,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -280,
+       280
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 8,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "out",
+     "x": 1420,
+     "y": 710,
+     "text": "Outside India",
+     "fontSize": 44,
+     "strokeColor": "#ff8787",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "fund",
+     "x": 200,
+     "y": 790,
+     "width": 460,
+     "height": 150,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Consolidated Fund",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 365,
+     "y": 785,
+     "width": 0,
+     "height": -95,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -95
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "fund"
+     },
+     "end": {
+      "id": "state"
+     }
+    },
+    {
+     "type": "text",
+     "id": "sec",
+     "x": 690,
+     "y": 845,
+     "text": "the security",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "bag",
+     "icon": "fluent-emoji-flat:money-bag",
+     "x": 1050,
+     "y": 780,
+     "width": 160,
+     "height": 160,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "scroll",
+     "icon": "fluent-emoji-flat:scroll",
+     "x": 1430,
+     "y": 790,
+     "width": 160,
+     "height": 160,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "sdlb",
+     "x": 1360,
+     "y": 940,
+     "width": 420,
+     "height": 70,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "via SDLs",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 BORROWING RULES",
+   "heading": "The Centre and the States",
+   "say": [
+    "The Centre may lend to States, under Article 293, clause two.",
+    "Now suppose a State still owes money to the Centre.",
+    "Then it needs the Centre's consent to borrow."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "cimg",
+     "icon": "fluent-emoji-flat:classical-building",
+     "x": 250,
+     "y": 270,
+     "width": 220,
+     "height": 220,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "centre",
+     "x": 160,
+     "y": 520,
+     "width": 400,
+     "height": 180,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Centre",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "simg",
+     "icon": "fluent-emoji-flat:office-building",
+     "x": 1450,
+     "y": 270,
+     "width": 220,
+     "height": 220,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "st",
+     "x": 1360,
+     "y": 520,
+     "width": 400,
+     "height": 180,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "State",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "l1",
+     "x": 575,
+     "y": 565,
+     "width": 770,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       770,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 0,
+     "start": {
+      "id": "centre"
+     },
+     "end": {
+      "id": "st"
+     }
+    },
+    {
+     "type": "text",
+     "id": "ml",
+     "x": 870,
+     "y": 495,
+     "text": "may lend",
+     "fontSize": 40,
+     "strokeColor": "#8ce99a",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "cl",
+     "x": 790,
+     "y": 400,
+     "text": "Article 293(2)",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "arrow",
+     "id": "l2",
+     "x": 1345,
+     "y": 665,
+     "width": -770,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -770,
+       0
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "st"
+     },
+     "end": {
+      "id": "centre"
+     }
+    },
+    {
+     "type": "text",
+     "id": "so",
+     "x": 870,
+     "y": 690,
+     "text": "still owes",
+     "fontSize": 40,
+     "strokeColor": "#ff8787",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "ask",
+     "x": 1260,
+     "y": 830,
+     "width": 580,
+     "height": 150,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "To borrow again",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "yes",
+     "x": 100,
+     "y": 830,
+     "width": 600,
+     "height": 150,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Centre's consent",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "l3",
+     "x": 1245,
+     "y": 905,
+     "width": -530,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -530,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "ask"
+     },
+     "end": {
+      "id": "yes"
+     }
+    },
+    {
+     "type": "text",
+     "id": "nd",
+     "x": 920,
+     "y": 845,
+     "text": "needs",
+     "fontSize": 40,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 TWO KEY RATIOS",
+   "heading": "How heavy is the debt?",
+   "say": [
+    "Two key ratios help us judge a State's debt.",
+    "The first compares debt with G S D P, the gross state domestic product.",
+    "The second compares interest payments with revenue receipts."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "p1",
+     "x": 100,
+     "y": 270,
+     "width": 820,
+     "height": 720,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "p2",
+     "x": 1000,
+     "y": 270,
+     "width": 820,
+     "height": 720,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "image",
+     "id": "mag",
+     "icon": "fluent-emoji-flat:magnifying-glass-tilted-left",
+     "x": 410,
+     "y": 420,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "chart",
+     "icon": "fluent-emoji-flat:bar-chart",
+     "x": 1310,
+     "y": 420,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "r1",
+     "x": 390,
+     "y": 310,
+     "text": "Ratio one",
+     "fontSize": 48,
+     "strokeColor": "#74c0fc",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "r2",
+     "x": 1290,
+     "y": 310,
+     "text": "Ratio two",
+     "fontSize": 48,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "n1",
+     "x": 260,
+     "y": 660,
+     "width": 500,
+     "height": 100,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Debt",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "f1",
+     "x": 210,
+     "y": 790,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       600,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 6,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "d1",
+     "x": 260,
+     "y": 820,
+     "width": 500,
+     "height": 100,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "GSDP",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "n2",
+     "x": 1160,
+     "y": 660,
+     "width": 500,
+     "height": 100,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Interest",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "f2",
+     "x": 1110,
+     "y": 790,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       600,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 6,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "d2",
+     "x": 1160,
+     "y": 820,
+     "width": 500,
+     "height": 100,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Revenue receipts",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 ANDHRA PRADESH",
+   "heading": "Andhra Pradesh's debt ratio",
+   "say": [
+    "In 2023-24, Andhra Pradesh's debt was 34.6 per cent of G S D P.",
+    "In the 2025-26 revised estimates, it is 36.04 per cent.",
+    "That debt is 6,35,177 crore rupees."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "lab",
+     "x": 120,
+     "y": 270,
+     "text": "Andhra Pradesh: debt as % of GSDP",
+     "fontSize": 48,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "base",
+     "x": 300,
+     "y": 900,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1320,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 5,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "b1",
+     "x": 460,
+     "y": 500,
+     "width": 300,
+     "height": 400,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "v1",
+     "x": 535,
+     "y": 420,
+     "text": "34.6%",
+     "fontSize": 60,
+     "strokeColor": "#74c0fc",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "y1",
+     "x": 520,
+     "y": 930,
+     "text": "2023-24",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "b2",
+     "x": 1100,
+     "y": 484,
+     "width": 300,
+     "height": 416,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "v2",
+     "x": 1160,
+     "y": 400,
+     "text": "36.04%",
+     "fontSize": 60,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "y2",
+     "x": 1100,
+     "y": 930,
+     "text": "2025-26 RE",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "rupee",
+     "icon": "fluent-emoji-flat:money-bag",
+     "x": 1560,
+     "y": 500,
+     "width": 200,
+     "height": 200,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "amt",
+     "x": 1440,
+     "y": 740,
+     "text": "₹6,35,177 cr",
+     "fontSize": 52,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 ANDHRA PRADESH",
+   "heading": "What makes up the debt?",
+   "say": [
+    "Within this 2025-26 debt, market borrowing is the largest part.",
+    "It stands at 4,83,093 crore rupees.",
+    "In the 2026-27 budget estimates, the debt crosses 7 lakh crore rupees."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "tot",
+     "x": 120,
+     "y": 270,
+     "text": "2025-26 RE total: ₹6,35,177 crore",
+     "fontSize": 48,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "mk",
+     "x": 120,
+     "y": 360,
+     "width": 1277,
+     "height": 170,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Market borrowing",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "ot",
+     "x": 1397,
+     "y": 360,
+     "width": 403,
+     "height": 170,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Others",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "mv",
+     "x": 560,
+     "y": 560,
+     "text": "₹4,83,093 crore",
+     "fontSize": 52,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "big",
+     "x": 150,
+     "y": 560,
+     "text": "Largest",
+     "fontSize": 48,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "road1",
+     "x": 120,
+     "y": 900,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1680,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 5,
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "m1",
+     "x": 260,
+     "y": 875,
+     "width": 50,
+     "height": 50,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "m1a",
+     "x": 150,
+     "y": 800,
+     "text": "2025-26 RE",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "m1b",
+     "x": 150,
+     "y": 950,
+     "text": "₹6,35,177 cr",
+     "fontSize": 44,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "m2",
+     "x": 1460,
+     "y": 875,
+     "width": 50,
+     "height": 50,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "m2a",
+     "x": 1350,
+     "y": 950,
+     "text": "BE 2026-27",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "flag",
+     "icon": "fluent-emoji-flat:triangular-flag",
+     "x": 1665,
+     "y": 690,
+     "width": 170,
+     "height": 170,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "m2b",
+     "x": 1180,
+     "y": 730,
+     "text": "Over ₹7 lakh cr",
+     "fontSize": 48,
+     "strokeColor": "#ff8787",
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "go",
+     "x": 420,
+     "y": 840,
+     "width": 700,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       700,
+       0
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "BORROW WISELY",
+   "subtitle": "Watch the rules and the ratios",
+   "say": [
+    "A State can borrow, but only within limits set by the Constitution.",
+    "Remember Article 293, the two ratios, and where Andhra Pradesh stands.",
+    "Debt is easier to judge when we compare it with what a State produces."
+   ]
+  }
+ ]
+}
