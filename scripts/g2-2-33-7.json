@@ -1,0 +1,1756 @@
+{
+ "id": "g2-2-33-7",
+ "topic": "Flagship Social Sector Programmes and Social Security – Health, Education, Nutrition, Housing, Pensions, Pds",
+ "title": "Food Security and PDS",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Social Security",
+   "title": "FOOD SECURITY AND PDS",
+   "subtitle": "From wartime rations to a legal right",
+   "highlight": [],
+   "say": [
+    "How did a wartime ration become a legal right to food?",
+    "This is the story of India's Public Distribution System."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 THE IDEA AND ORIGINS",
+   "heading": "What is food security?",
+   "say": [
+    "The Food and Agriculture Organization defines food security clearly.",
+    "All people must have physical and economic access to food.",
+    "That food must be sufficient, safe and nutritious."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "hub",
+     "x": 690,
+     "y": 540,
+     "width": 540,
+     "height": 220,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "Food security\n(FAO)",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i1",
+     "icon": "fluent-emoji-flat:cooked-rice",
+     "x": 875,
+     "y": 290,
+     "width": 170,
+     "height": 170,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "phys",
+     "x": 100,
+     "y": 340,
+     "width": 440,
+     "height": 150,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Physical access",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "econ",
+     "x": 1380,
+     "y": 340,
+     "width": 440,
+     "height": 150,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Economic access",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "l2",
+     "x": 550,
+     "y": 460,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       170,
+       100
+      ]
+     ],
+     "width": 170,
+     "height": 100,
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "phys"
+     },
+     "end": {
+      "id": "hub"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "l3",
+     "x": 1370,
+     "y": 460,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -170,
+       100
+      ]
+     ],
+     "width": 170,
+     "height": 100,
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "econ"
+     },
+     "end": {
+      "id": "hub"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t4",
+     "x": 775,
+     "y": 800,
+     "text": "for all people",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "s5",
+     "x": 250,
+     "y": 885,
+     "width": 420,
+     "height": 120,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Sufficient",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "s6",
+     "x": 750,
+     "y": 885,
+     "width": 420,
+     "height": 120,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Safe",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "s7",
+     "x": 1250,
+     "y": 885,
+     "width": 420,
+     "height": 120,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Nutritious",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 THE IDEA AND ORIGINS",
+   "heading": "From war rations to supply",
+   "say": [
+    "Rationing began in wartime, in the nineteen forties, around the Bengal Famine of 1943.",
+    "In that period, the country depended on imports.",
+    "In 1965 came the Food Corporation of India and the Agricultural Prices Commission.",
+    "The focus then was on the supply side."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "s8",
+     "x": 110,
+     "y": 290,
+     "width": 700,
+     "height": 110,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "1940s: Wartime rationing",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i9",
+     "icon": "fluent-emoji-flat:ship",
+     "x": 340,
+     "y": 610,
+     "width": 230,
+     "height": 230,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t10",
+     "x": 242,
+     "y": 430,
+     "text": "Bengal Famine 1943",
+     "fontSize": 44,
+     "strokeColor": "#ff8787",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t11",
+     "x": 249,
+     "y": 890,
+     "text": "Import-dependent",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "l12",
+     "x": 960,
+     "y": 290,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       710
+      ]
+     ],
+     "width": 0,
+     "height": 710,
+     "strokeColor": "#a5d8ff",
+     "strokeWidth": 2,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "s13",
+     "x": 1110,
+     "y": 290,
+     "width": 700,
+     "height": 110,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "1965: Supply side",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "s14",
+     "x": 1100,
+     "y": 470,
+     "width": 340,
+     "height": 170,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Food Corporation\nof India",
+      "fontSize": 30,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "s15",
+     "x": 1480,
+     "y": 470,
+     "width": 340,
+     "height": 170,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Agricultural Prices\nCommission",
+      "fontSize": 28,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i16",
+     "icon": "fluent-emoji-flat:sheaf-of-rice",
+     "x": 1345,
+     "y": 710,
+     "width": 220,
+     "height": 220,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "t17",
+     "x": 1295,
+     "y": 950,
+     "text": "Focus on supply",
+     "fontSize": 40,
+     "strokeColor": "#8ce99a",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 TARGETING THE NEEDY",
+   "heading": "Targeting begins",
+   "say": [
+    "In June 1992, the Revamped Public Distribution System arrived.",
+    "It was the first targeting, aimed at hilly, tribal and remote areas.",
+    "In June 1997, it became the Targeted Public Distribution System.",
+    "Now the targeting was of families below the poverty line."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "s18",
+     "x": 110,
+     "y": 290,
+     "width": 780,
+     "height": 130,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "June 1992: Revamped PDS",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i19",
+     "icon": "fluent-emoji-flat:hut",
+     "x": 160,
+     "y": 480,
+     "width": 180,
+     "height": 180,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "i20",
+     "icon": "fluent-emoji-flat:house",
+     "x": 570,
+     "y": 480,
+     "width": 180,
+     "height": 180,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "l21",
+     "x": 100,
+     "y": 850,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       170,
+       -90
+      ],
+      [
+       290,
+       -40
+      ],
+      [
+       460,
+       -150
+      ],
+      [
+       600,
+       -50
+      ],
+      [
+       800,
+       0
+      ]
+     ],
+     "width": 800,
+     "height": 150,
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t22",
+     "x": 174,
+     "y": 890,
+     "text": "Hilly, tribal, remote areas",
+     "fontSize": 44,
+     "strokeColor": "#8ce99a",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "l23",
+     "x": 960,
+     "y": 290,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       710
+      ]
+     ],
+     "width": 0,
+     "height": 710,
+     "strokeColor": "#a5d8ff",
+     "strokeWidth": 2,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "s24",
+     "x": 1040,
+     "y": 290,
+     "width": 780,
+     "height": 130,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "June 1997: Targeted PDS",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "l25",
+     "x": 1130,
+     "y": 480,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       600,
+       0
+      ],
+      [
+       380,
+       230
+      ],
+      [
+       380,
+       320
+      ],
+      [
+       220,
+       320
+      ],
+      [
+       220,
+       230
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "width": 600,
+     "height": 320,
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "t26",
+     "x": 1272,
+     "y": 520,
+     "text": "BPL targeting",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    },
+    {
+     "type": "arrow",
+     "id": "l27",
+     "x": 1430,
+     "y": 820,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       80
+      ]
+     ],
+     "width": 0,
+     "height": 80,
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "t28",
+     "x": 1133,
+     "y": 930,
+     "text": "Below poverty line families",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 TARGETING THE NEEDY",
+   "heading": "Two schemes for the neediest",
+   "say": [
+    "In 2000, two special schemes were started for target groups.",
+    "Antyodaya Anna Yojana, of December 2000, serves the poorest of the poor.",
+    "Each such household gets 35 kilograms of food grain a month.",
+    "Annapurna, of 2000 to 2001, serves destitute elderly persons."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "s29",
+     "x": 560,
+     "y": 270,
+     "width": 800,
+     "height": 110,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Year 2000: two special schemes",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "aay",
+     "x": 110,
+     "y": 480,
+     "width": 760,
+     "height": 150,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Antyodaya Anna Yojana\nDecember 2000",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t30",
+     "x": 160,
+     "y": 660,
+     "text": "Poorest of the poor households",
+     "fontSize": 40,
+     "strokeColor": "#8ce99a",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "i31",
+     "icon": "fluent-emoji-flat:house-with-garden",
+     "x": 180,
+     "y": 770,
+     "width": 200,
+     "height": 200,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "s32",
+     "x": 440,
+     "y": 790,
+     "width": 420,
+     "height": 180,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "35 kg per\nhousehold a month",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "s33",
+     "x": 1050,
+     "y": 480,
+     "width": 760,
+     "height": 150,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Annapurna\n2000-01",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t34",
+     "x": 1243,
+     "y": 660,
+     "text": "Destitute elderly",
+     "fontSize": 40,
+     "strokeColor": "#74c0fc",
+     "step": 3
+    },
+    {
+     "type": "image",
+     "id": "i35",
+     "icon": "fluent-emoji-flat:old-woman",
+     "x": 1330,
+     "y": 770,
+     "width": 200,
+     "height": 200,
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 TARGETING THE NEEDY",
+   "heading": "Who gets Annapurna?",
+   "say": [
+    "Annapurna is for elderly people eligible for the Indira Gandhi National Old Age Pension Scheme.",
+    "They must be those who are not drawing that pension.",
+    "Each of them gets 10 kilograms of free grain every month."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "elig",
+     "x": 100,
+     "y": 440,
+     "width": 480,
+     "height": 300,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Elderly, eligible\nfor IGNOAPS\nold age pension",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i36",
+     "icon": "fluent-emoji-flat:older-person",
+     "x": 255,
+     "y": 260,
+     "width": 160,
+     "height": 160,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "notd",
+     "x": 720,
+     "y": 500,
+     "width": 420,
+     "height": 180,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "But not drawing\nthe pension",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "l37",
+     "x": 590,
+     "y": 590,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       120,
+       0
+      ]
+     ],
+     "width": 120,
+     "height": 0,
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "elig"
+     },
+     "end": {
+      "id": "notd"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "ann",
+     "x": 1320,
+     "y": 470,
+     "width": 500,
+     "height": 240,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Annapurna\n10 kg free grain\na month",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "l38",
+     "x": 1150,
+     "y": 590,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       160,
+       0
+      ]
+     ],
+     "width": 160,
+     "height": 0,
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "notd"
+     },
+     "end": {
+      "id": "ann"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i39",
+     "icon": "fluent-emoji-flat:sheaf-of-rice",
+     "x": 1470,
+     "y": 760,
+     "width": 200,
+     "height": 200,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t40",
+     "x": 325,
+     "y": 880,
+     "text": "A safety net for those left out",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 RIGHT TO FOOD",
+   "heading": "What the law guarantees",
+   "say": [
+    "The National Food Security Act of 2013 made food a legal right.",
+    "Priority households get 5 kilograms per person every month.",
+    "Antyodaya households get 35 kilograms per household.",
+    "The Act also gives a maternity benefit of six thousand rupees."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "s41",
+     "x": 460,
+     "y": 265,
+     "width": 1000,
+     "height": 120,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "National Food Security Act, 2013",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t42",
+     "x": 683,
+     "y": 420,
+     "text": "A legal right to food",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "s43",
+     "x": 100,
+     "y": 540,
+     "width": 520,
+     "height": 130,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Priority households",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t44",
+     "x": 146,
+     "y": 710,
+     "text": "5 kg per person",
+     "fontSize": 52,
+     "strokeColor": "#74c0fc",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t45",
+     "x": 239,
+     "y": 790,
+     "text": "every month",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "s46",
+     "x": 700,
+     "y": 540,
+     "width": 520,
+     "height": 130,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Antyodaya (AAY)",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t47",
+     "x": 709,
+     "y": 710,
+     "text": "35 kg per household",
+     "fontSize": 48,
+     "strokeColor": "#8ce99a",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "s48",
+     "x": 1300,
+     "y": 540,
+     "width": 520,
+     "height": 130,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Maternity benefit",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t49",
+     "x": 1441,
+     "y": 710,
+     "text": "₹6,000",
+     "fontSize": 72,
+     "strokeColor": "#ffa94d",
+     "step": 3
+    },
+    {
+     "type": "image",
+     "id": "i50",
+     "icon": "fluent-emoji-flat:cooked-rice",
+     "x": 280,
+     "y": 870,
+     "width": 150,
+     "height": 150,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "i51",
+     "icon": "fluent-emoji-flat:houses",
+     "x": 885,
+     "y": 870,
+     "width": 150,
+     "height": 150,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "i52",
+     "icon": "fluent-emoji-flat:baby",
+     "x": 1485,
+     "y": 870,
+     "width": 150,
+     "height": 150,
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "stat",
+   "chapter": "03 RIGHT TO FOOD",
+   "value": "79.8",
+   "unit": "crore",
+   "label": "people covered",
+   "note": "Coverage under the National Food Security Act",
+   "view": "india",
+   "highlight": [],
+   "say": [
+    "The coverage of the Act is huge.",
+    "It reaches 79.8 crore people."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 RIGHT TO FOOD",
+   "heading": "Portability and free grain",
+   "say": [
+    "In 2019 came One Nation One Ration Card.",
+    "It brought ration portability.",
+    "Pradhan Mantri Garib Kalyan Anna Yojana began in 2020, during COVID-19.",
+    "It now gives free grain under the Act for five years from 1 January 2024."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "s53",
+     "x": 110,
+     "y": 285,
+     "width": 760,
+     "height": 150,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "2019: One Nation\nOne Ration Card",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i54",
+     "icon": "fluent-emoji-flat:identification-card",
+     "x": 390,
+     "y": 500,
+     "width": 200,
+     "height": 200,
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "l55",
+     "x": 160,
+     "y": 790,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       660,
+       0
+      ]
+     ],
+     "width": 660,
+     "height": 0,
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t56",
+     "x": 259,
+     "y": 720,
+     "text": "Ration moves with you",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t57",
+     "x": 232,
+     "y": 850,
+     "text": "Ration portability",
+     "fontSize": 52,
+     "strokeColor": "#74c0fc",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "l58",
+     "x": 960,
+     "y": 285,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       715
+      ]
+     ],
+     "width": 0,
+     "height": 715,
+     "strokeColor": "#a5d8ff",
+     "strokeWidth": 2,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "s59",
+     "x": 1050,
+     "y": 285,
+     "width": 760,
+     "height": 150,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "PMGKAY: began 2020\nCOVID-19",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i60",
+     "icon": "fluent-emoji-flat:microbe",
+     "x": 1340,
+     "y": 480,
+     "width": 180,
+     "height": 180,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t61",
+     "x": 1201,
+     "y": 720,
+     "text": "Free NFSA grains",
+     "fontSize": 52,
+     "strokeColor": "#8ce99a",
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "s62",
+     "x": 1100,
+     "y": 830,
+     "width": 660,
+     "height": 150,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "5 years from\n1 January 2024",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 RIGHT TO FOOD",
+   "heading": "The journey of the PDS",
+   "say": [
+    "Look back at the road: wartime rationing, then supply building in 1965.",
+    "Targeting followed in 1992 and sharpened in 1997.",
+    "Special schemes came in 2000, and a legal right in 2013.",
+    "Portability arrived in 2019."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "l63",
+     "x": 100,
+     "y": 640,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       430,
+       -30
+      ],
+      [
+       860,
+       30
+      ],
+      [
+       1290,
+       -30
+      ],
+      [
+       1720,
+       0
+      ]
+     ],
+     "width": 1720,
+     "height": 60,
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 6,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "s64",
+     "x": 225,
+     "y": 615,
+     "width": 50,
+     "height": 50,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#ff8787",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "s65",
+     "x": 110,
+     "y": 350,
+     "width": 280,
+     "height": 150,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "1940s\nRationing",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "l66",
+     "x": 250,
+     "y": 510,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       95
+      ]
+     ],
+     "width": 0,
+     "height": 95,
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "s67",
+     "x": 460,
+     "y": 615,
+     "width": 50,
+     "height": 50,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#8ce99a",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "s68",
+     "x": 345,
+     "y": 790,
+     "width": 280,
+     "height": 150,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "1965\nSupply side",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "l69",
+     "x": 485,
+     "y": 680,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       95
+      ]
+     ],
+     "width": 0,
+     "height": 95,
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "s70",
+     "x": 695,
+     "y": 615,
+     "width": 50,
+     "height": 50,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#74c0fc",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "s71",
+     "x": 580,
+     "y": 350,
+     "width": 280,
+     "height": 150,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "1992\nRevamped",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "l72",
+     "x": 720,
+     "y": 510,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       95
+      ]
+     ],
+     "width": 0,
+     "height": 95,
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "s73",
+     "x": 935,
+     "y": 615,
+     "width": 50,
+     "height": 50,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#ffa94d",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "s74",
+     "x": 820,
+     "y": 790,
+     "width": 280,
+     "height": 150,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "1997\nTargeted",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "l75",
+     "x": 960,
+     "y": 680,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       95
+      ]
+     ],
+     "width": 0,
+     "height": 95,
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "s76",
+     "x": 1175,
+     "y": 615,
+     "width": 50,
+     "height": 50,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#ffd43b",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "s77",
+     "x": 1060,
+     "y": 350,
+     "width": 280,
+     "height": 150,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "2000\nAAY, Annapurna",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "l78",
+     "x": 1200,
+     "y": 510,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       95
+      ]
+     ],
+     "width": 0,
+     "height": 95,
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "s79",
+     "x": 1410,
+     "y": 615,
+     "width": 50,
+     "height": 50,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#8ce99a",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "s80",
+     "x": 1295,
+     "y": 790,
+     "width": 280,
+     "height": 150,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "2013\nLegal right",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "l81",
+     "x": 1435,
+     "y": 680,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       95
+      ]
+     ],
+     "width": 0,
+     "height": 95,
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "s82",
+     "x": 1645,
+     "y": 615,
+     "width": 50,
+     "height": 50,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#74c0fc",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "s83",
+     "x": 1530,
+     "y": 350,
+     "width": 280,
+     "height": 150,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "2019\nPortability",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "l84",
+     "x": 1670,
+     "y": 510,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       95
+      ]
+     ],
+     "width": 0,
+     "height": 95,
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "FOOD SECURITY",
+   "subtitle": "From rations to rights",
+   "say": [
+    "Think of how the aim has moved over the years.",
+    "First it was supply, then targeting, then a legal right.",
+    "Food security means that nobody is left without safe, nutritious food."
+   ]
+  }
+ ]
+}
