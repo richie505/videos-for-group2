@@ -1,0 +1,2047 @@
+{
+ "id": "g2-2-26-0",
+ "topic": "Actors in Policy-making – Executive, Legislature, Judiciary, Bureaucracy, Media, Civil Society, Think Tanks",
+ "title": "Media and Civil Society",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Indian Polity",
+   "title": "MEDIA AND CIVIL SOCIETY",
+   "subtitle": "Two voices that shape public policy",
+   "highlight": [],
+   "say": [
+    "One newspaper praises a leader, while another finds fault with the same leader.",
+    "Today we study how media and civil society influence policy making."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 MEDIA",
+   "heading": "How mass media shapes an image",
+   "say": [
+    "Mass media shapes the image of political personalities.",
+    "It does this because of each outlet's ideology.",
+    "It also depends on how that outlet treats the news.",
+    "So the same leader can appear very differently to different audiences."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "ldr",
+     "x": 80,
+     "y": 500,
+     "width": 360,
+     "height": 200,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Political\nleader",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "mm",
+     "x": 780,
+     "y": 500,
+     "width": 380,
+     "height": 200,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Mass media",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 455,
+     "y": 600,
+     "width": 310,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       310,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 0,
+     "start": {
+      "id": "ldr"
+     },
+     "end": {
+      "id": "mm"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i2",
+     "icon": "fluent-emoji-flat:newspaper",
+     "x": 890,
+     "y": 290,
+     "width": 160,
+     "height": 160,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "ideo",
+     "x": 690,
+     "y": 800,
+     "width": 260,
+     "height": 130,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Ideology",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a3",
+     "x": 825,
+     "y": 790,
+     "width": 70,
+     "height": 80,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       70,
+       -80
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "ideo"
+     },
+     "end": {
+      "id": "mm"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "trt",
+     "x": 1000,
+     "y": 800,
+     "width": 340,
+     "height": 130,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Treatment\nof news",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a4",
+     "x": 1150,
+     "y": 790,
+     "width": 70,
+     "height": 80,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -70,
+       -80
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "trt"
+     },
+     "end": {
+      "id": "mm"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "ia",
+     "x": 1470,
+     "y": 300,
+     "width": 360,
+     "height": 180,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "label": {
+      "text": "Image A",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "ib",
+     "x": 1470,
+     "y": 760,
+     "width": 360,
+     "height": 180,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "label": {
+      "text": "Image B",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a5",
+     "x": 1175,
+     "y": 560,
+     "width": 295,
+     "height": 150,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       295,
+       -150
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "mm"
+     },
+     "end": {
+      "id": "ia"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a6",
+     "x": 1175,
+     "y": 650,
+     "width": 295,
+     "height": 170,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       295,
+       170
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "mm"
+     },
+     "end": {
+      "id": "ib"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 MEDIA",
+   "heading": "Free press and new media",
+   "say": [
+    "A free press is necessary for a vibrant democracy.",
+    "New media is a different idea from press freedom.",
+    "New media allows participatory communication.",
+    "That communication is two way, so people can reply and not only listen."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "i7",
+     "icon": "fluent-emoji-flat:newspaper",
+     "x": 340,
+     "y": 270,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "fp",
+     "x": 160,
+     "y": 520,
+     "width": 560,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Free press",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a8",
+     "x": 440,
+     "y": 675,
+     "width": 0,
+     "height": 120,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       120
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 0,
+     "start": {
+      "id": "fp"
+     },
+     "end": {
+      "id": "dem"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "dem",
+     "x": 160,
+     "y": 810,
+     "width": 560,
+     "height": 160,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Vibrant democracy",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "l9",
+     "x": 900,
+     "y": 280,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       700
+      ]
+     ],
+     "strokeColor": "#a5d8ff",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "i10",
+     "icon": "fluent-emoji-flat:mobile-phone",
+     "x": 1280,
+     "y": 270,
+     "width": 200,
+     "height": 200,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t11",
+     "x": 1520,
+     "y": 340,
+     "text": "New media",
+     "fontSize": 48,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "snd",
+     "x": 1000,
+     "y": 580,
+     "width": 300,
+     "height": 160,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Sender",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "ppl",
+     "x": 1540,
+     "y": 580,
+     "width": 300,
+     "height": 160,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "People",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a12",
+     "x": 1315,
+     "y": 615,
+     "width": 210,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       210,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "snd"
+     },
+     "end": {
+      "id": "ppl"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t13",
+     "x": 1311,
+     "y": 510,
+     "text": "participate",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "a14",
+     "x": 1525,
+     "y": 705,
+     "width": 210,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -210,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "ppl"
+     },
+     "end": {
+      "id": "snd"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t15",
+     "x": 1370,
+     "y": 740,
+     "text": "reply",
+     "fontSize": 36,
+     "strokeColor": "#8ce99a",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "t16",
+     "x": 1142,
+     "y": 860,
+     "text": "Two way communication",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 MEDIA",
+   "heading": "Government communication bodies",
+   "say": [
+    "The Press Information Bureau is called the PIB.",
+    "It handles briefings, accreditation and social media.",
+    "The Prime Minister's Communication Wing is a separate body from the PIB.",
+    "That wing looks after publicity for the Prime Minister's Office and the Cabinet."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "pib",
+     "x": 160,
+     "y": 280,
+     "width": 620,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "PIB",
+      "fontSize": 60,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i17",
+     "icon": "fluent-emoji-flat:megaphone",
+     "x": 820,
+     "y": 280,
+     "width": 150,
+     "height": 150,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "s18",
+     "x": 160,
+     "y": 560,
+     "width": 620,
+     "height": 110,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Briefings",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "s19",
+     "x": 160,
+     "y": 710,
+     "width": 620,
+     "height": 110,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Accreditation",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "s20",
+     "x": 160,
+     "y": 860,
+     "width": 620,
+     "height": 110,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Social media",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "l21",
+     "x": 1030,
+     "y": 270,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       710
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t22",
+     "x": 1050,
+     "y": 975,
+     "text": "separate",
+     "fontSize": 32,
+     "strokeColor": "#ff8787",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "pmw",
+     "x": 1180,
+     "y": 280,
+     "width": 660,
+     "height": 150,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "PM's Communication Wing",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a23",
+     "x": 1510,
+     "y": 445,
+     "width": 0,
+     "height": 150,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       150
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "pmw"
+     },
+     "end": {
+      "id": "pub"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "pub",
+     "x": 1180,
+     "y": 610,
+     "width": 660,
+     "height": 150,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "PMO and Cabinet publicity",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i24",
+     "icon": "fluent-emoji-flat:classical-building",
+     "x": 1410,
+     "y": 790,
+     "width": 200,
+     "height": 200,
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 MEDIA",
+   "heading": "Prasar Bharati",
+   "say": [
+    "Prasar Bharati is India's autonomous public broadcaster.",
+    "It covers Doordarshan and All India Radio.",
+    "Its law is the Prasar Bharati Act of 1990.",
+    "Prasar Bharati came into being on 23 November 1997."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "pb",
+     "x": 660,
+     "y": 280,
+     "width": 600,
+     "height": 170,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Prasar Bharati",
+      "fontSize": 50,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t25",
+     "x": 672,
+     "y": 470,
+     "text": "Autonomous public broadcaster",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "i26",
+     "icon": "fluent-emoji-flat:satellite-antenna",
+     "x": 250,
+     "y": 280,
+     "width": 180,
+     "height": 180,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "dd",
+     "x": 160,
+     "y": 590,
+     "width": 520,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Doordarshan",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "air",
+     "x": 1240,
+     "y": 590,
+     "width": 520,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "All India Radio",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a27",
+     "x": 645,
+     "y": 420,
+     "width": 205,
+     "height": 155,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -205,
+       155
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "pb"
+     },
+     "end": {
+      "id": "dd"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a28",
+     "x": 1275,
+     "y": 420,
+     "width": 205,
+     "height": 155,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       205,
+       155
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "pb"
+     },
+     "end": {
+      "id": "air"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i29",
+     "icon": "fluent-emoji-flat:television",
+     "x": 260,
+     "y": 730,
+     "width": 160,
+     "height": 160,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "i30",
+     "icon": "fluent-emoji-flat:radio",
+     "x": 1420,
+     "y": 730,
+     "width": 160,
+     "height": 160,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "l31",
+     "x": 160,
+     "y": 955,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1600,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "s32",
+     "x": 540,
+     "y": 905,
+     "width": 100,
+     "height": 100,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t33",
+     "x": 481,
+     "y": 815,
+     "text": "Act: 1990",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "s34",
+     "x": 1280,
+     "y": 905,
+     "width": 100,
+     "height": 100,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "t35",
+     "x": 903,
+     "y": 825,
+     "text": "Born: 23 Nov 1997",
+     "fontSize": 42,
+     "strokeColor": "#8ce99a",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 CIVIL SOCIETY",
+   "heading": "Campaigns that became laws",
+   "say": [
+    "Civil society campaigns have also led to important laws.",
+    "The MKSS, linked with Aruna Roy in Rajasthan, campaigned for information.",
+    "That campaign is linked to the Right to Information Act of 2005.",
+    "The Right to Work campaign and the NAC are linked to MGNREGA of 2005."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "t36",
+     "x": 334,
+     "y": 270,
+     "text": "Campaign",
+     "fontSize": 48,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t37",
+     "x": 1460,
+     "y": 270,
+     "text": "Law",
+     "fontSize": 48,
+     "strokeColor": "#8ce99a",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "i38",
+     "icon": "fluent-emoji-flat:megaphone",
+     "x": 890,
+     "y": 255,
+     "width": 105,
+     "height": 105,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "mk",
+     "x": 120,
+     "y": 430,
+     "width": 640,
+     "height": 220,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "MKSS\nAruna Roy, Rajasthan",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "rti",
+     "x": 1180,
+     "y": 430,
+     "width": 640,
+     "height": 220,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "RTI Act 2005",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a39",
+     "x": 775,
+     "y": 540,
+     "width": 390,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       390,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "mk"
+     },
+     "end": {
+      "id": "rti"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i40",
+     "icon": "fluent-emoji-flat:scroll",
+     "x": 905,
+     "y": 370,
+     "width": 130,
+     "height": 130,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "rw",
+     "x": 120,
+     "y": 750,
+     "width": 640,
+     "height": 220,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Right to Work\nand NAC",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "mg",
+     "x": 1180,
+     "y": 750,
+     "width": 640,
+     "height": 220,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "MGNREGA 2005",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a41",
+     "x": 775,
+     "y": 860,
+     "width": 390,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       390,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "rw"
+     },
+     "end": {
+      "id": "mg"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i42",
+     "icon": "fluent-emoji-flat:hammer-and-pick",
+     "x": 905,
+     "y": 690,
+     "width": 130,
+     "height": 130,
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 CIVIL SOCIETY",
+   "heading": "The road to a food law",
+   "say": [
+    "The Right to Food campaign is linked to a public interest litigation.",
+    "PUCL filed that petition in 2001.",
+    "It is linked to the NFSA of 2013, called the Right to Food Act.",
+    "This Act followed the Right to Education Act of 2009."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "i43",
+     "icon": "fluent-emoji-flat:sheaf-of-rice",
+     "x": 130,
+     "y": 290,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t44",
+     "x": 380,
+     "y": 360,
+     "text": "Right to Food campaign",
+     "fontSize": 52,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l45",
+     "x": 100,
+     "y": 800,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1720,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 5,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "s46",
+     "x": 150,
+     "y": 560,
+     "width": 420,
+     "height": 160,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "PUCL PIL\n2001",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "s47",
+     "x": 310,
+     "y": 750,
+     "width": 100,
+     "height": 100,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "s48",
+     "x": 1330,
+     "y": 540,
+     "width": 500,
+     "height": 180,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "NFSA 2013\nRight to Food Act",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "s49",
+     "x": 1530,
+     "y": 750,
+     "width": 100,
+     "height": 100,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "i50",
+     "icon": "fluent-emoji-flat:cooked-rice",
+     "x": 1480,
+     "y": 310,
+     "width": 200,
+     "height": 200,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "s51",
+     "x": 780,
+     "y": 560,
+     "width": 400,
+     "height": 160,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "RTE Act\n2009",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "s52",
+     "x": 930,
+     "y": 750,
+     "width": 100,
+     "height": 100,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "t53",
+     "x": 742,
+     "y": 900,
+     "text": "came before the food law",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 TERMS TO KNOW",
+   "heading": "Watching government advertising",
+   "say": [
+    "In 2015, the Supreme Court gave its Common Cause judgment.",
+    "After it, the B.B. Tandon Committee was set up in 2016.",
+    "Its task was to monitor and regulate the content of government advertising."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "i54",
+     "icon": "fluent-emoji-flat:balance-scale",
+     "x": 250,
+     "y": 300,
+     "width": 220,
+     "height": 220,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "sc",
+     "x": 100,
+     "y": 600,
+     "width": 520,
+     "height": 220,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Supreme Court\nCommon Cause 2015",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a55",
+     "x": 635,
+     "y": 710,
+     "width": 160,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       160,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "sc"
+     },
+     "end": {
+      "id": "bt"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "bt",
+     "x": 810,
+     "y": 600,
+     "width": 500,
+     "height": 220,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "B.B. Tandon\nCommittee 2016",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a56",
+     "x": 1325,
+     "y": 710,
+     "width": 140,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       140,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "bt"
+     },
+     "end": {
+      "id": "ad"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "ad",
+     "x": 1480,
+     "y": 600,
+     "width": 360,
+     "height": 220,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Government\nadvertising",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i57",
+     "icon": "fluent-emoji-flat:magnifying-glass-tilted-left",
+     "x": 1560,
+     "y": 340,
+     "width": 200,
+     "height": 200,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t58",
+     "x": 672,
+     "y": 900,
+     "text": "Monitor and regulate the content",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 TERMS TO KNOW",
+   "heading": "Inside a seminar",
+   "say": [
+    "A seminar has an organiser, a chairman, speakers and participants.",
+    "Sometimes a speaker talks from the floor instead of the dais.",
+    "This puts the speaker on the audience's level.",
+    "In this way, it signals equality."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "s59",
+     "x": 80,
+     "y": 290,
+     "width": 400,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Organiser",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "s60",
+     "x": 520,
+     "y": 290,
+     "width": 400,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Chairman",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "s61",
+     "x": 960,
+     "y": 290,
+     "width": 400,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Speakers",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "s62",
+     "x": 1400,
+     "y": 290,
+     "width": 420,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Participants",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "s63",
+     "x": 120,
+     "y": 640,
+     "width": 480,
+     "height": 120,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Dais",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "l64",
+     "x": 100,
+     "y": 930,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1720,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 5,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "i65",
+     "icon": "fluent-emoji-flat:studio-microphone",
+     "x": 800,
+     "y": 690,
+     "width": 210,
+     "height": 210,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t66",
+     "x": 707,
+     "y": 610,
+     "text": "Speaker on the floor",
+     "fontSize": 36,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "i67",
+     "icon": "fluent-emoji-flat:busts-in-silhouette",
+     "x": 1350,
+     "y": 690,
+     "width": 220,
+     "height": 220,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t68",
+     "x": 1380,
+     "y": 610,
+     "text": "Audience",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "l69",
+     "x": 1040,
+     "y": 800,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       270,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 5,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t70",
+     "x": 1081,
+     "y": 740,
+     "text": "same level",
+     "fontSize": 34,
+     "strokeColor": "#8ce99a",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t71",
+     "x": 678,
+     "y": 455,
+     "text": "Signals equality",
+     "fontSize": 64,
+     "strokeColor": "#8ce99a",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 TERMS TO KNOW",
+   "heading": "Two terms from news reporting",
+   "say": [
+    "Embedded reporters are news reporters attached to military or security forces.",
+    "Anchor story is a term from newspapers, or print media.",
+    "It means the main feature placed at the bottom of the front page."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "t72",
+     "x": 140,
+     "y": 280,
+     "text": "Embedded reporters",
+     "fontSize": 48,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "i73",
+     "icon": "fluent-emoji-flat:camera-with-flash",
+     "x": 170,
+     "y": 450,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "i74",
+     "icon": "fluent-emoji-flat:shield",
+     "x": 550,
+     "y": 450,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l75",
+     "x": 390,
+     "y": 550,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       140,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 5,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t76",
+     "x": 190,
+     "y": 690,
+     "text": "Reporter",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t77",
+     "x": 590,
+     "y": 690,
+     "text": "Forces",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t78",
+     "x": 239,
+     "y": 820,
+     "text": "attached to military\nor security forces",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l79",
+     "x": 940,
+     "y": 270,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       710
+      ]
+     ],
+     "strokeColor": "#a5d8ff",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "s80",
+     "x": 1180,
+     "y": 270,
+     "width": 520,
+     "height": 720,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "t81",
+     "x": 1308,
+     "y": 300,
+     "text": "FRONT PAGE",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "l82",
+     "x": 1220,
+     "y": 390,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       440,
+       0
+      ]
+     ],
+     "strokeColor": "#a5d8ff",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "l83",
+     "x": 1220,
+     "y": 460,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       440,
+       0
+      ]
+     ],
+     "strokeColor": "#a5d8ff",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "l84",
+     "x": 1220,
+     "y": 530,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       440,
+       0
+      ]
+     ],
+     "strokeColor": "#a5d8ff",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "l85",
+     "x": 1220,
+     "y": 600,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       440,
+       0
+      ]
+     ],
+     "strokeColor": "#a5d8ff",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "s86",
+     "x": 1220,
+     "y": 740,
+     "width": 440,
+     "height": 200,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Anchor story\nmain feature",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t87",
+     "x": 1301,
+     "y": 665,
+     "text": "bottom of page",
+     "fontSize": 36,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "WHO SPEAKS?",
+   "subtitle": "Media informs, citizens press for laws",
+   "say": [
+    "Media carries messages and shapes how we see our leaders.",
+    "Civil society campaigns show that citizens can help bring new laws.",
+    "The next time you read the news, ask who is shaping the picture."
+   ]
+  }
+ ]
+}
