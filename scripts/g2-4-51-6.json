@@ -1,0 +1,2264 @@
+{
+ "id": "g2-4-51-6",
+ "topic": "India – Agriculture: Major Food Crops (rice, Wheat, Maize, Pulses), Cropping Seasons and Regions",
+ "title": "Cropping Systems",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Indian Geography",
+   "title": "CROPPING SYSTEMS",
+   "subtitle": "How one field is put to work",
+   "highlight": [],
+   "say": [
+    "Picture one field that grows paddy, and later wheat, in the same year.",
+    "The way a farmer arranges crops like this is called a cropping system."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 CROPS ON ONE FIELD",
+   "heading": "One crop after another",
+   "say": [
+    "The first idea is double cropping, or multiple cropping.",
+    "Two crops are grown in succession on the same land in a year, like paddy then wheat.",
+    "Sequential cropping also grows crops one after another on the same field within a year.",
+    "So there is no competition between crops standing together."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "e1",
+     "x": 110,
+     "y": 270,
+     "text": "Double / multiple cropping",
+     "fontSize": 46,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "e2",
+     "x": 110,
+     "y": 400,
+     "width": 330,
+     "height": 190,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Paddy",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e3",
+     "x": 720,
+     "y": 400,
+     "width": 330,
+     "height": 190,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Wheat",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e4",
+     "x": 450,
+     "y": 495,
+     "width": 260,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       260,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "e2"
+     },
+     "end": {
+      "id": "e3"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e5",
+     "x": 505,
+     "y": 440,
+     "text": "then",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "e6",
+     "icon": "fluent-emoji-flat:sheaf-of-rice",
+     "x": 195,
+     "y": 620,
+     "width": 160,
+     "height": 160,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e7",
+     "x": 110,
+     "y": 820,
+     "text": "same land, one year, different times",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "e8",
+     "x": 1150,
+     "y": 280,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       700
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e9",
+     "x": 1240,
+     "y": 270,
+     "text": "Sequential cropping",
+     "fontSize": 46,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "e10",
+     "x": 1240,
+     "y": 380,
+     "width": 520,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Crop one",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e11",
+     "x": 1500,
+     "y": 515,
+     "width": 0,
+     "height": 90,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       90
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "e12",
+     "x": 1240,
+     "y": 620,
+     "width": 520,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Next crop",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e13",
+     "x": 1240,
+     "y": 800,
+     "text": "same field, within a year",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e14",
+     "x": 1240,
+     "y": 890,
+     "text": "no intercrop competition",
+     "fontSize": 40,
+     "strokeColor": "#8ce99a",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 CROPS ON ONE FIELD",
+   "heading": "Mixed or in rows?",
+   "say": [
+    "In mixed cropping, two or more crops grow together at the same time on the same land.",
+    "Their seeds are mixed, and there is no row pattern.",
+    "Intercropping also grows crops together, but in definite rows.",
+    "An example is tur grown with jowar or with maize."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "e1",
+     "x": 110,
+     "y": 265,
+     "text": "Mixed cropping",
+     "fontSize": 50,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "e2",
+     "x": 110,
+     "y": 350,
+     "width": 720,
+     "height": 450,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "e3",
+     "icon": "fluent-emoji-flat:herb",
+     "x": 160,
+     "y": 390,
+     "width": 110,
+     "height": 110,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "e4",
+     "icon": "fluent-emoji-flat:sheaf-of-rice",
+     "x": 340,
+     "y": 430,
+     "width": 110,
+     "height": 110,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "e5",
+     "icon": "fluent-emoji-flat:herb",
+     "x": 540,
+     "y": 380,
+     "width": 110,
+     "height": 110,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "e6",
+     "icon": "fluent-emoji-flat:sheaf-of-rice",
+     "x": 690,
+     "y": 470,
+     "width": 110,
+     "height": 110,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "e7",
+     "icon": "fluent-emoji-flat:sheaf-of-rice",
+     "x": 210,
+     "y": 560,
+     "width": 110,
+     "height": 110,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "e8",
+     "icon": "fluent-emoji-flat:herb",
+     "x": 420,
+     "y": 610,
+     "width": 110,
+     "height": 110,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "e9",
+     "icon": "fluent-emoji-flat:sheaf-of-rice",
+     "x": 590,
+     "y": 590,
+     "width": 110,
+     "height": 110,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e10",
+     "x": 110,
+     "y": 840,
+     "text": "two or more crops at the same time",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e11",
+     "x": 110,
+     "y": 920,
+     "text": "seeds mixed, no row pattern",
+     "fontSize": 40,
+     "strokeColor": "#ff8787",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "e12",
+     "x": 960,
+     "y": 280,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       700
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e13",
+     "x": 1090,
+     "y": 265,
+     "text": "Intercropping",
+     "fontSize": 50,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "e14",
+     "x": 1090,
+     "y": 350,
+     "width": 720,
+     "height": 450,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "e15",
+     "icon": "fluent-emoji-flat:herb",
+     "x": 1140,
+     "y": 380,
+     "width": 110,
+     "height": 110,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "e16",
+     "icon": "fluent-emoji-flat:herb",
+     "x": 1140,
+     "y": 520,
+     "width": 110,
+     "height": 110,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "e17",
+     "icon": "fluent-emoji-flat:herb",
+     "x": 1140,
+     "y": 660,
+     "width": 110,
+     "height": 110,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "e18",
+     "icon": "fluent-emoji-flat:ear-of-corn",
+     "x": 1310,
+     "y": 380,
+     "width": 110,
+     "height": 110,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "e19",
+     "icon": "fluent-emoji-flat:ear-of-corn",
+     "x": 1310,
+     "y": 520,
+     "width": 110,
+     "height": 110,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "e20",
+     "icon": "fluent-emoji-flat:ear-of-corn",
+     "x": 1310,
+     "y": 660,
+     "width": 110,
+     "height": 110,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "e21",
+     "icon": "fluent-emoji-flat:herb",
+     "x": 1480,
+     "y": 380,
+     "width": 110,
+     "height": 110,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "e22",
+     "icon": "fluent-emoji-flat:herb",
+     "x": 1480,
+     "y": 520,
+     "width": 110,
+     "height": 110,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "e23",
+     "icon": "fluent-emoji-flat:herb",
+     "x": 1480,
+     "y": 660,
+     "width": 110,
+     "height": 110,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "e24",
+     "icon": "fluent-emoji-flat:ear-of-corn",
+     "x": 1650,
+     "y": 380,
+     "width": 110,
+     "height": 110,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "e25",
+     "icon": "fluent-emoji-flat:ear-of-corn",
+     "x": 1650,
+     "y": 520,
+     "width": 110,
+     "height": 110,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "e26",
+     "icon": "fluent-emoji-flat:ear-of-corn",
+     "x": 1650,
+     "y": 660,
+     "width": 110,
+     "height": 110,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e27",
+     "x": 1090,
+     "y": 840,
+     "text": "crops together in definite rows",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e28",
+     "x": 1090,
+     "y": 920,
+     "text": "tur with jowar or maize",
+     "fontSize": 40,
+     "strokeColor": "#8ce99a",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 CROPS ON ONE FIELD",
+   "heading": "Parallel cropping",
+   "say": [
+    "Parallel cropping pairs crops that have different growth habits.",
+    "Such crops do not compete with each other.",
+    "Wheat with mustard is one example.",
+    "Maize with green gram is another."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "e1",
+     "x": 160,
+     "y": 330,
+     "width": 620,
+     "height": 130,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Parallel cropping",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e2",
+     "x": 900,
+     "y": 350,
+     "text": "crops of different growth habits",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e3",
+     "x": 900,
+     "y": 410,
+     "text": "no competition between them",
+     "fontSize": 40,
+     "strokeColor": "#8ce99a",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "e4",
+     "x": 160,
+     "y": 860,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       740,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "e5",
+     "x": 1020,
+     "y": 860,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       740,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "e6",
+     "icon": "fluent-emoji-flat:sheaf-of-rice",
+     "x": 300,
+     "y": 580,
+     "width": 250,
+     "height": 250,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "e7",
+     "icon": "fluent-emoji-flat:herb",
+     "x": 620,
+     "y": 690,
+     "width": 160,
+     "height": 160,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e8",
+     "x": 330,
+     "y": 890,
+     "text": "wheat + mustard",
+     "fontSize": 46,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "e9",
+     "icon": "fluent-emoji-flat:ear-of-corn",
+     "x": 1170,
+     "y": 580,
+     "width": 250,
+     "height": 250,
+     "step": 3
+    },
+    {
+     "type": "image",
+     "id": "e10",
+     "icon": "fluent-emoji-flat:seedling",
+     "x": 1490,
+     "y": 690,
+     "width": 160,
+     "height": 160,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "e11",
+     "x": 1140,
+     "y": 890,
+     "text": "maize + green gram",
+     "fontSize": 46,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    },
+    {
+     "type": "line",
+     "id": "e12",
+     "x": 960,
+     "y": 540,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       430
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 CROPS ON ONE FIELD",
+   "heading": "Rotation and mixed farming",
+   "say": [
+    "Crop rotation follows a planned sequence of crops.",
+    "In a pulse and cereal rotation, the pulse leaves fixed nitrogen in the soil.",
+    "Mixed farming means growing crops and also rearing animals."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "e1",
+     "x": 110,
+     "y": 265,
+     "text": "Crop rotation",
+     "fontSize": 50,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "e2",
+     "x": 330,
+     "y": 370,
+     "width": 340,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Pulse",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "e3",
+     "x": 330,
+     "y": 750,
+     "width": 340,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Cereal",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e4",
+     "x": 360,
+     "y": 510,
+     "width": 0,
+     "height": 250,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       250
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 0,
+     "start": {
+      "id": "e2"
+     },
+     "end": {
+      "id": "e3"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e5",
+     "x": 640,
+     "y": 750,
+     "width": 0,
+     "height": -240,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -240
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 0,
+     "start": {
+      "id": "e3"
+     },
+     "end": {
+      "id": "e2"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e6",
+     "x": 400,
+     "y": 610,
+     "text": "planned",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e7",
+     "x": 110,
+     "y": 940,
+     "text": "pulse leaves fixed nitrogen for cereal",
+     "fontSize": 36,
+     "strokeColor": "#8ce99a",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "e8",
+     "x": 960,
+     "y": 280,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       700
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e9",
+     "x": 1090,
+     "y": 265,
+     "text": "Mixed farming",
+     "fontSize": 50,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "e10",
+     "x": 1090,
+     "y": 400,
+     "width": 300,
+     "height": 340,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "e11",
+     "icon": "fluent-emoji-flat:sheaf-of-rice",
+     "x": 1150,
+     "y": 480,
+     "width": 180,
+     "height": 180,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e12",
+     "x": 1180,
+     "y": 770,
+     "text": "crops",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e13",
+     "x": 1425,
+     "y": 530,
+     "text": "+",
+     "fontSize": 80,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "e14",
+     "x": 1510,
+     "y": 400,
+     "width": 300,
+     "height": 340,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "e15",
+     "icon": "fluent-emoji-flat:cow",
+     "x": 1560,
+     "y": 420,
+     "width": 180,
+     "height": 180,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "e16",
+     "icon": "fluent-emoji-flat:chicken",
+     "x": 1580,
+     "y": 600,
+     "width": 130,
+     "height": 130,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e17",
+     "x": 1570,
+     "y": 770,
+     "text": "animals",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e18",
+     "x": 1200,
+     "y": 880,
+     "text": "farm and livestock together",
+     "fontSize": 36,
+     "strokeColor": "#8ce99a",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 PATTERNS AND SOIL",
+   "heading": "Where rice and wheat lead",
+   "say": [
+    "By area, rice and wheat form the major cropping system.",
+    "It belongs to the Indo-Gangetic plains and is also the largest pattern in Uttar Pradesh.",
+    "For eastern Uttar Pradesh, the best cycle is paddy, then maize, then wheat."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "e1",
+     "x": 110,
+     "y": 270,
+     "text": "Rice and wheat",
+     "fontSize": 54,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "e2",
+     "x": 110,
+     "y": 380,
+     "width": 330,
+     "height": 180,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Rice",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e3",
+     "x": 600,
+     "y": 380,
+     "width": 330,
+     "height": 180,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Wheat",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e4",
+     "x": 450,
+     "y": 470,
+     "width": 140,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       140,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 0,
+     "start": {
+      "id": "e2"
+     },
+     "end": {
+      "id": "e3"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e5",
+     "x": 110,
+     "y": 600,
+     "text": "major system by area",
+     "fontSize": 42,
+     "strokeColor": "#8ce99a",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e6",
+     "x": 1100,
+     "y": 370,
+     "text": "Indo-Gangetic plains",
+     "fontSize": 46,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "e7",
+     "x": 1060,
+     "y": 470,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       180,
+       40
+      ],
+      [
+       380,
+       20
+      ],
+      [
+       560,
+       90
+      ],
+      [
+       760,
+       80
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "e8",
+     "x": 1060,
+     "y": 540,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       200,
+       50
+      ],
+      [
+       390,
+       30
+      ],
+      [
+       580,
+       100
+      ],
+      [
+       760,
+       90
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 2,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e9",
+     "x": 1100,
+     "y": 690,
+     "text": "Uttar Pradesh: largest pattern",
+     "fontSize": 40,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "e10",
+     "x": 110,
+     "y": 800,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1700,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 2,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e11",
+     "x": 110,
+     "y": 850,
+     "text": "Eastern UP, best cycle",
+     "fontSize": 42,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "e12",
+     "x": 750,
+     "y": 830,
+     "width": 260,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Paddy",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e13",
+     "x": 1120,
+     "y": 830,
+     "width": 260,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Maize",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e14",
+     "x": 1490,
+     "y": 830,
+     "width": 260,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Wheat",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e15",
+     "x": 1020,
+     "y": 890,
+     "width": 90,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       90,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "e12"
+     },
+     "end": {
+      "id": "e13"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e16",
+     "x": 1390,
+     "y": 890,
+     "width": 90,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       90,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "e13"
+     },
+     "end": {
+      "id": "e14"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 PATTERNS AND SOIL",
+   "heading": "Keeping the soil fertile",
+   "say": [
+    "Rotation, mixed cropping and fallowing protect soil fertility.",
+    "Monocropping, which means growing a single crop, does not protect it."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "e1",
+     "x": 110,
+     "y": 270,
+     "text": "Protects soil fertility",
+     "fontSize": 48,
+     "strokeColor": "#8ce99a",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "e2",
+     "x": 110,
+     "y": 380,
+     "width": 380,
+     "height": 160,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Rotation",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e3",
+     "x": 550,
+     "y": 380,
+     "width": 520,
+     "height": 160,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Mixed cropping",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e4",
+     "x": 1130,
+     "y": 380,
+     "width": 420,
+     "height": 160,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Fallowing",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "e5",
+     "icon": "fluent-emoji-flat:seedling",
+     "x": 1620,
+     "y": 380,
+     "width": 160,
+     "height": 160,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "e6",
+     "x": 110,
+     "y": 620,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1700,
+       0
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e7",
+     "x": 110,
+     "y": 680,
+     "text": "Does not protect it",
+     "fontSize": 48,
+     "strokeColor": "#ff8787",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "e8",
+     "x": 110,
+     "y": 780,
+     "width": 520,
+     "height": 170,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Monocropping",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "e9",
+     "icon": "fluent-emoji-flat:sheaf-of-rice",
+     "x": 760,
+     "y": 790,
+     "width": 150,
+     "height": 150,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "e10",
+     "icon": "fluent-emoji-flat:sheaf-of-rice",
+     "x": 960,
+     "y": 790,
+     "width": 150,
+     "height": 150,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "e11",
+     "icon": "fluent-emoji-flat:sheaf-of-rice",
+     "x": 1160,
+     "y": 790,
+     "width": 150,
+     "height": 150,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "e12",
+     "icon": "fluent-emoji-flat:sheaf-of-rice",
+     "x": 1360,
+     "y": 790,
+     "width": 150,
+     "height": 150,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "e13",
+     "icon": "fluent-emoji-flat:warning",
+     "x": 1620,
+     "y": 780,
+     "width": 160,
+     "height": 160,
+     "step": 1
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 ANDHRA PRADESH",
+   "heading": "Andhra Pradesh is changing",
+   "say": [
+    "In Andhra Pradesh, cropping intensity rose from 1.21 in 2023-24 to 1.88 in 2024-25.",
+    "The state is also diversifying into fruits, vegetables, spices and oil palm."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "e1",
+     "x": 110,
+     "y": 270,
+     "text": "Cropping intensity",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "e2",
+     "x": 160,
+     "y": 880,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       800,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "e3",
+     "x": 250,
+     "y": 660,
+     "width": 220,
+     "height": 220,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "1.21",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e4",
+     "x": 620,
+     "y": 540,
+     "width": 220,
+     "height": 340,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "1.88",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e5",
+     "x": 270,
+     "y": 910,
+     "text": "2023-24",
+     "fontSize": 38,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e6",
+     "x": 640,
+     "y": 910,
+     "text": "2024-25",
+     "fontSize": 38,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "arrow",
+     "id": "e7",
+     "x": 380,
+     "y": 620,
+     "width": 210,
+     "height": -120,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       210,
+       -120
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "e8",
+     "x": 1040,
+     "y": 280,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       700
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e9",
+     "x": 1140,
+     "y": 270,
+     "text": "Diversification towards",
+     "fontSize": 46,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "e10",
+     "icon": "fluent-emoji-flat:tomato",
+     "x": 1200,
+     "y": 380,
+     "width": 180,
+     "height": 180,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e11",
+     "x": 1200,
+     "y": 590,
+     "text": "vegetables",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "e12",
+     "icon": "fluent-emoji-flat:banana",
+     "x": 1550,
+     "y": 380,
+     "width": 180,
+     "height": 180,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e13",
+     "x": 1550,
+     "y": 590,
+     "text": "fruits",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "e14",
+     "icon": "fluent-emoji-flat:hot-pepper",
+     "x": 1200,
+     "y": 680,
+     "width": 180,
+     "height": 180,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e15",
+     "x": 1200,
+     "y": 890,
+     "text": "spices",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "e16",
+     "icon": "fluent-emoji-flat:palm-tree",
+     "x": 1550,
+     "y": 680,
+     "width": 180,
+     "height": 180,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e17",
+     "x": 1550,
+     "y": 890,
+     "text": "oil palm",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 ANDHRA PRADESH",
+   "heading": "Practice and crop in the state",
+   "say": [
+    "For monocropping in the state, the crop to remember is rice.",
+    "For mixed cropping, it is sorghum.",
+    "For crop rotation, it is cotton.",
+    "For intercropping, it is sugarcane."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "e1",
+     "x": 200,
+     "y": 270,
+     "width": 620,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Monocropping",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e2",
+     "x": 1100,
+     "y": 270,
+     "width": 620,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Rice",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e3",
+     "x": 835,
+     "y": 340,
+     "width": 250,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       250,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 0,
+     "start": {
+      "id": "e1"
+     },
+     "end": {
+      "id": "e2"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e4",
+     "x": 200,
+     "y": 460,
+     "width": 620,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Mixed cropping",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e5",
+     "x": 1100,
+     "y": 460,
+     "width": 620,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Sorghum",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e6",
+     "x": 835,
+     "y": 530,
+     "width": 250,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       250,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "e4"
+     },
+     "end": {
+      "id": "e5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e7",
+     "x": 200,
+     "y": 650,
+     "width": 620,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Crop rotation",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e8",
+     "x": 1100,
+     "y": 650,
+     "width": 620,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Cotton",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e9",
+     "x": 835,
+     "y": 720,
+     "width": 250,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       250,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "e7"
+     },
+     "end": {
+      "id": "e8"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e10",
+     "x": 200,
+     "y": 840,
+     "width": 620,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "Intercropping",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e11",
+     "x": 1100,
+     "y": 840,
+     "width": 620,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "Sugarcane",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e12",
+     "x": 835,
+     "y": 910,
+     "width": 250,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       250,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "e10"
+     },
+     "end": {
+      "id": "e11"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 ONE ENTERPRISE OR MANY",
+   "heading": "Diversified or specialised",
+   "say": [
+    "Diversified farming has several enterprises, and none gives 50 per cent of total receipts.",
+    "So the failure of one or two of them does not cause a total loss.",
+    "In specialised farming, a single enterprise gives 50 per cent or more of total receipts."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "e1",
+     "x": 110,
+     "y": 265,
+     "text": "Diversified farming",
+     "fontSize": 50,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "e2",
+     "icon": "fluent-emoji-flat:sheaf-of-rice",
+     "x": 110,
+     "y": 370,
+     "width": 160,
+     "height": 160,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "e3",
+     "icon": "fluent-emoji-flat:cow",
+     "x": 300,
+     "y": 370,
+     "width": 160,
+     "height": 160,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "e4",
+     "icon": "fluent-emoji-flat:chicken",
+     "x": 490,
+     "y": 370,
+     "width": 160,
+     "height": 160,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "e5",
+     "icon": "fluent-emoji-flat:tomato",
+     "x": 680,
+     "y": 370,
+     "width": 160,
+     "height": 160,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e6",
+     "x": 110,
+     "y": 570,
+     "text": "several enterprises",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e7",
+     "x": 110,
+     "y": 640,
+     "text": "none gives 50% of receipts",
+     "fontSize": 40,
+     "strokeColor": "#8ce99a",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "e8",
+     "x": 110,
+     "y": 760,
+     "width": 780,
+     "height": 170,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Loss of one or two: not total",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "e9",
+     "x": 960,
+     "y": 280,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       700
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e10",
+     "x": 1090,
+     "y": 265,
+     "text": "Specialised farming",
+     "fontSize": 50,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "e11",
+     "icon": "fluent-emoji-flat:sheaf-of-rice",
+     "x": 1300,
+     "y": 370,
+     "width": 260,
+     "height": 260,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e12",
+     "x": 1090,
+     "y": 680,
+     "text": "one enterprise",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "e13",
+     "x": 1090,
+     "y": 760,
+     "width": 720,
+     "height": 170,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "50% or more of receipts",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "PLAN THE FIELD",
+   "subtitle": "Time, rows, rotation and mix",
+   "say": [
+    "A cropping system decides when crops grow, how they stand together and what follows what.",
+    "Think of one farm near you, and ask which of these it follows."
+   ]
+  }
+ ]
+}
