@@ -1,0 +1,1778 @@
+{
+ "id": "g2-3-65-3",
+ "topic": "Banking Sector Reforms – Narasimham Committees, Basel Norms, Bank Mergers, Privatisation Debate",
+ "title": "Basel Accords and the BIS",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Banking Sector Reforms",
+   "title": "BASEL ACCORDS AND THE BIS",
+   "subtitle": "Three accords on the capital of banks",
+   "highlight": [],
+   "say": [
+    "How much capital should a bank keep for the risks it takes?",
+    "The Basel accords are the international answer to this question."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 THE FRAMER",
+   "heading": "Who frames the accords?",
+   "say": [
+    "The framer is the Basel Committee on Banking Supervision.",
+    "This committee works under the Bank for International Settlements.",
+    "That bank is located in Basel, in Switzerland."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "com",
+     "x": 560,
+     "y": 760,
+     "width": 800,
+     "height": 200,
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "com1",
+     "x": 722,
+     "y": 800,
+     "text": "Basel Committee on",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "com2",
+     "x": 709,
+     "y": 875,
+     "text": "Banking Supervision",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "glass",
+     "icon": "fluent-emoji-flat:magnifying-glass-tilted-left",
+     "x": 260,
+     "y": 760,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "frames",
+     "x": 1468,
+     "y": 835,
+     "text": "the framer",
+     "fontSize": 48,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "roof",
+     "x": 610,
+     "y": 400,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       350,
+       -130
+      ],
+      [
+       700,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "bis",
+     "x": 610,
+     "y": 420,
+     "width": 700,
+     "height": 190,
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "bis1",
+     "x": 854,
+     "y": 445,
+     "text": "Bank for",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "bis2",
+     "x": 658,
+     "y": 520,
+     "text": "International Settlements",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "up",
+     "x": 960,
+     "y": 750,
+     "width": 0,
+     "height": 130,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -130
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "com"
+     },
+     "end": {
+      "id": "bis"
+     }
+    },
+    {
+     "type": "text",
+     "id": "under",
+     "x": 995,
+     "y": 665,
+     "text": "works under",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "bankic",
+     "icon": "fluent-emoji-flat:bank",
+     "x": 1530,
+     "y": 330,
+     "width": 220,
+     "height": 220,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "basel",
+     "x": 1558,
+     "y": 580,
+     "text": "Basel",
+     "fontSize": 60,
+     "strokeColor": "#8ce99a",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "swiss",
+     "x": 1507,
+     "y": 660,
+     "text": "Switzerland",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "to",
+     "x": 1470,
+     "y": 520,
+     "width": 140,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -140,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 2,
+     "end": {
+      "id": "bis"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 BASEL ONE",
+   "heading": "Basel One: the first accord",
+   "say": [
+    "Basel One came in nineteen eighty-eight.",
+    "It covered credit risk only.",
+    "Assets went into five risk buckets, of zero, ten, twenty, fifty and one hundred per cent."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "yr",
+     "x": 251,
+     "y": 280,
+     "text": "1988",
+     "fontSize": 72,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "b1",
+     "x": 190,
+     "y": 390,
+     "text": "Basel I",
+     "fontSize": 56,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "cr",
+     "x": 100,
+     "y": 560,
+     "width": 460,
+     "height": 200,
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Credit risk only",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "warn",
+     "icon": "fluent-emoji-flat:warning",
+     "x": 240,
+     "y": 790,
+     "width": 170,
+     "height": 170,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "base",
+     "x": 680,
+     "y": 900,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1130,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "bar0",
+     "x": 720,
+     "y": 860,
+     "width": 170,
+     "height": 40,
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "lab0",
+     "x": 781,
+     "y": 920,
+     "text": "0%",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "bar1",
+     "x": 940,
+     "y": 810,
+     "width": 170,
+     "height": 90,
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "lab1",
+     "x": 989,
+     "y": 920,
+     "text": "10%",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "bar2",
+     "x": 1160,
+     "y": 750,
+     "width": 170,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "lab2",
+     "x": 1209,
+     "y": 920,
+     "text": "20%",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "bar3",
+     "x": 1380,
+     "y": 610,
+     "width": 170,
+     "height": 290,
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "lab3",
+     "x": 1429,
+     "y": 920,
+     "text": "50%",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "bar4",
+     "x": 1600,
+     "y": 430,
+     "width": 170,
+     "height": 470,
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "lab4",
+     "x": 1637,
+     "y": 920,
+     "text": "100%",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "five",
+     "x": 778,
+     "y": 300,
+     "text": "Five risk buckets",
+     "fontSize": 56,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "five2",
+     "x": 872,
+     "y": 385,
+     "text": "weights on assets",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 BASEL ONE",
+   "heading": "How much capital?",
+   "say": [
+    "The minimum capital was eight per cent of risk-weighted assets.",
+    "India brought in Basel One from April nineteen ninety-two.",
+    "The ratio, called C R A R, was later raised to nine per cent."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "rwa",
+     "x": 140,
+     "y": 330,
+     "width": 620,
+     "height": 640,
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "rwa1",
+     "x": 264,
+     "y": 480,
+     "text": "Risk-weighted",
+     "fontSize": 52,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "rwa2",
+     "x": 364,
+     "y": 560,
+     "text": "assets",
+     "fontSize": 52,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "cap",
+     "x": 140,
+     "y": 870,
+     "width": 620,
+     "height": 100,
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Capital: at least 8%",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "money",
+     "icon": "fluent-emoji-flat:money-bag",
+     "x": 820,
+     "y": 800,
+     "width": 180,
+     "height": 180,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "cal",
+     "icon": "fluent-emoji-flat:calendar",
+     "x": 1180,
+     "y": 320,
+     "width": 180,
+     "height": 180,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "adopt",
+     "x": 1445,
+     "y": 350,
+     "text": "India adopts",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "adopt2",
+     "x": 1511,
+     "y": 420,
+     "text": "1992",
+     "fontSize": 72,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "sep",
+     "x": 1080,
+     "y": 580,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       740,
+       0
+      ]
+     ],
+     "strokeColor": "#a5d8ff",
+     "strokeWidth": 2,
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "e8",
+     "x": 1150,
+     "y": 640,
+     "width": 260,
+     "height": 220,
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "label": {
+      "text": "8%",
+      "fontSize": 72,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "e9",
+     "x": 1530,
+     "y": 640,
+     "width": 260,
+     "height": 220,
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "label": {
+      "text": "9%",
+      "fontSize": 72,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a89",
+     "x": 1420,
+     "y": 750,
+     "width": 100,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       100,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "e8"
+     },
+     "end": {
+      "id": "e9"
+     }
+    },
+    {
+     "type": "text",
+     "id": "l8",
+     "x": 1151,
+     "y": 890,
+     "text": "Basel minimum",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "l9",
+     "x": 1531,
+     "y": 890,
+     "text": "CRAR in India",
+     "fontSize": 36,
+     "strokeColor": "#8ce99a",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 BASEL TWO",
+   "heading": "Basel Two: the road to it",
+   "say": [
+    "Basel Two was first proposed in June nineteen ninety-nine.",
+    "The framework came in June two thousand and four.",
+    "It sets international standards for measuring whether a bank's capital is adequate."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "road1",
+     "x": 100,
+     "y": 560,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       400,
+       -40
+      ],
+      [
+       860,
+       30
+      ],
+      [
+       1300,
+       -20
+      ],
+      [
+       1720,
+       20
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "road2",
+     "x": 100,
+     "y": 660,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       400,
+       -40
+      ],
+      [
+       860,
+       30
+      ],
+      [
+       1300,
+       -20
+      ],
+      [
+       1720,
+       20
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "p1",
+     "x": 330,
+     "y": 470,
+     "width": 110,
+     "height": 110,
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid"
+    },
+    {
+     "type": "text",
+     "id": "p1a",
+     "x": 246,
+     "y": 290,
+     "text": "June 1999",
+     "fontSize": 56,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "p1b",
+     "x": 297,
+     "y": 375,
+     "text": "proposed",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "p2",
+     "x": 1330,
+     "y": 470,
+     "width": 110,
+     "height": 110,
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid"
+    },
+    {
+     "type": "text",
+     "id": "p2a",
+     "x": 1246,
+     "y": 290,
+     "text": "June 2004",
+     "fontSize": 56,
+     "strokeColor": "#8ce99a",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "p2b",
+     "x": 1286,
+     "y": 375,
+     "text": "framework",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "scale",
+     "icon": "fluent-emoji-flat:balance-scale",
+     "x": 300,
+     "y": 750,
+     "width": 230,
+     "height": 230,
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "m",
+     "x": 560,
+     "y": 865,
+     "width": 180,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       180,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "end": {
+      "id": "std"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "std",
+     "x": 760,
+     "y": 760,
+     "width": 1000,
+     "height": 220,
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "s1",
+     "x": 956,
+     "y": 800,
+     "text": "International standards",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "s2",
+     "x": 930,
+     "y": 880,
+     "text": "Is bank capital adequate?",
+     "fontSize": 48,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 BASEL TWO",
+   "heading": "Three pillars hold it up",
+   "say": [
+    "Basel Two rests on three pillars.",
+    "The first pillar is minimum capital requirements.",
+    "The second is supervisory review.",
+    "The third is market discipline."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "roofb",
+     "x": 200,
+     "y": 390,
+     "width": 1520,
+     "height": 90,
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Basel II: three pillars",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "roof",
+     "x": 200,
+     "y": 385,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       760,
+       -125
+      ],
+      [
+       1520,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "floor",
+     "x": 160,
+     "y": 940,
+     "width": 1600,
+     "height": 60,
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "pil0",
+     "x": 260,
+     "y": 500,
+     "width": 360,
+     "height": 430,
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "n0",
+     "x": 420,
+     "y": 540,
+     "text": "1",
+     "fontSize": 72,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "a0",
+     "x": 275,
+     "y": 690,
+     "text": "Minimum capital",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "b0",
+     "x": 308,
+     "y": 760,
+     "text": "requirements",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "pil1",
+     "x": 780,
+     "y": 500,
+     "width": 360,
+     "height": 430,
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "n1",
+     "x": 940,
+     "y": 540,
+     "text": "2",
+     "fontSize": 72,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "a1",
+     "x": 839,
+     "y": 690,
+     "text": "Supervisory",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "b1",
+     "x": 894,
+     "y": 760,
+     "text": "review",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "pil2",
+     "x": 1300,
+     "y": 500,
+     "width": 360,
+     "height": 430,
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "n2",
+     "x": 1460,
+     "y": 540,
+     "text": "3",
+     "fontSize": 72,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "a2",
+     "x": 1414,
+     "y": 690,
+     "text": "Market",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "b2",
+     "x": 1370,
+     "y": 760,
+     "text": "discipline",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 BASEL THREE",
+   "heading": "Basel Three: a reply to a crisis",
+   "say": [
+    "A crisis struck from two thousand and seven to two thousand and nine.",
+    "Basel Three, in two thousand and ten, was the reply to it.",
+    "In India, it applies from the first of April, two thousand and thirteen."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "umb",
+     "icon": "fluent-emoji-flat:umbrella-with-rain-drops",
+     "x": 250,
+     "y": 320,
+     "width": 260,
+     "height": 260,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "cris",
+     "x": 120,
+     "y": 640,
+     "width": 520,
+     "height": 220,
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "c1",
+     "x": 288,
+     "y": 675,
+     "text": "Crisis",
+     "fontSize": 56,
+     "strokeColor": "#ff8787",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "c2",
+     "x": 272,
+     "y": 765,
+     "text": "2007-09",
+     "fontSize": 56,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "bolt",
+     "x": 560,
+     "y": 340,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -40,
+       100
+      ],
+      [
+       20,
+       100
+      ],
+      [
+       -30,
+       220
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 5,
+     "step": 0
+    },
+    {
+     "type": "arrow",
+     "id": "r1",
+     "x": 660,
+     "y": 750,
+     "width": 120,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       120,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "cris"
+     },
+     "end": {
+      "id": "b3"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b3",
+     "x": 800,
+     "y": 640,
+     "width": 420,
+     "height": 220,
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "b31",
+     "x": 871,
+     "y": 675,
+     "text": "Basel III",
+     "fontSize": 56,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "b32",
+     "x": 948,
+     "y": 765,
+     "text": "2010",
+     "fontSize": 56,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "shield",
+     "icon": "fluent-emoji-flat:shield",
+     "x": 900,
+     "y": 340,
+     "width": 220,
+     "height": 220,
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "r2",
+     "x": 1240,
+     "y": 750,
+     "width": 120,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       120,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "b3"
+     },
+     "end": {
+      "id": "ind"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "ind",
+     "x": 1380,
+     "y": 640,
+     "width": 440,
+     "height": 220,
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "i1",
+     "x": 1486,
+     "y": 675,
+     "text": "In India",
+     "fontSize": 52,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "i2",
+     "x": 1457,
+     "y": 765,
+     "text": "1 Apr 2013",
+     "fontSize": 52,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "cal",
+     "icon": "fluent-emoji-flat:spiral-calendar",
+     "x": 1500,
+     "y": 340,
+     "width": 220,
+     "height": 220,
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 BASEL THREE",
+   "heading": "What Basel Three wants",
+   "say": [
+    "Basel Three wants to improve three abilities of banks.",
+    "First, to deal with financial and economic stress.",
+    "Second, to manage risk.",
+    "Third, to be transparent."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "hub",
+     "x": 710,
+     "y": 300,
+     "width": 500,
+     "height": 150,
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Basel III aims",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "bk",
+     "icon": "fluent-emoji-flat:bank",
+     "x": 250,
+     "y": 280,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "lens",
+     "icon": "fluent-emoji-flat:magnifying-glass-tilted-right",
+     "x": 1470,
+     "y": 280,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "o0",
+     "x": 130,
+     "y": 640,
+     "width": 460,
+     "height": 340,
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "a0",
+     "x": 241,
+     "y": 745,
+     "text": "Cope with",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "b0",
+     "x": 281,
+     "y": 830,
+     "text": "stress",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "ar0",
+     "x": 760,
+     "y": 470,
+     "width": 400,
+     "height": 150,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -400,
+       150
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "hub"
+     },
+     "end": {
+      "id": "o0"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "o1",
+     "x": 730,
+     "y": 640,
+     "width": 460,
+     "height": 340,
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "a1",
+     "x": 815,
+     "y": 745,
+     "text": "Better risk",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "b1",
+     "x": 828,
+     "y": 830,
+     "text": "management",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "ar1",
+     "x": 960,
+     "y": 470,
+     "width": 0,
+     "height": 150,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       150
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "hub"
+     },
+     "end": {
+      "id": "o1"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "o2",
+     "x": 1330,
+     "y": 640,
+     "width": 460,
+     "height": 340,
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "a2",
+     "x": 1507,
+     "y": 745,
+     "text": "More",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "b2",
+     "x": 1402,
+     "y": 830,
+     "text": "transparency",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "arrow",
+     "id": "ar2",
+     "x": 1160,
+     "y": 470,
+     "width": 400,
+     "height": 150,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       400,
+       150
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "hub"
+     },
+     "end": {
+      "id": "o2"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 BASEL THREE",
+   "heading": "The tools it names",
+   "say": [
+    "Among its tools is C E T one.",
+    "It also has buffers.",
+    "Then comes the leverage ratio.",
+    "Last are two more measures, the L C R and the N S F R."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "t",
+     "x": 698,
+     "y": 280,
+     "text": "Basel III toolkit",
+     "fontSize": 56,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "cet",
+     "x": 160,
+     "y": 420,
+     "width": 460,
+     "height": 230,
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "CET1",
+      "fontSize": 72,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "money",
+     "icon": "fluent-emoji-flat:money-bag",
+     "x": 300,
+     "y": 730,
+     "width": 180,
+     "height": 180,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "buf",
+     "x": 730,
+     "y": 420,
+     "width": 460,
+     "height": 230,
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Buffers",
+      "fontSize": 64,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "sh",
+     "icon": "fluent-emoji-flat:shield",
+     "x": 870,
+     "y": 730,
+     "width": 180,
+     "height": 180,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "lev",
+     "x": 1300,
+     "y": 420,
+     "width": 460,
+     "height": 230,
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Leverage ratio",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "sc",
+     "icon": "fluent-emoji-flat:balance-scale",
+     "x": 1440,
+     "y": 730,
+     "width": 180,
+     "height": 180,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "lcr",
+     "x": 620,
+     "y": 920,
+     "width": 300,
+     "height": 90,
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "LCR",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "nsfr",
+     "x": 1000,
+     "y": 920,
+     "width": 300,
+     "height": 90,
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "NSFR",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "SAFER BANKS",
+   "subtitle": "Basel I, then II, then III",
+   "say": [
+    "Basel One looked only at credit risk, while Basel Two built three pillars.",
+    "Basel Three answered a crisis with stronger tools.",
+    "With each accord, ask what a bank must now do to stay safe."
+   ]
+  }
+ ]
+}
