@@ -1,0 +1,2166 @@
+{
+ "id": "g2-5-21-2",
+ "topic": "Energy Storage – Battery Technologies, Pli for Acc, Grid Storage",
+ "title": "Lithium-ion and New Battery Chemistries",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Science and Technology",
+   "title": "BATTERY CHEMISTRIES",
+   "subtitle": "Lithium-ion and the newer options",
+   "highlight": [],
+   "say": [
+    "The battery in your mobile phone is a lithium battery.",
+    "Let us see how it works, and what newer batteries offer."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 LITHIUM-ION",
+   "heading": "A Nobel-winning battery",
+   "say": [
+    "The Nobel Prize in Chemistry in 2019 honoured the development of lithium-ion batteries.",
+    "It recognised Goodenough, Whittingham and Yoshino.",
+    "Mobile phone batteries are lithium batteries too."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "i1",
+     "icon": "fluent-emoji-flat:trophy",
+     "x": 250,
+     "y": 330,
+     "width": 260,
+     "height": 260,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t2",
+     "x": 169,
+     "y": 640,
+     "text": "Nobel Prize 2019",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t3",
+     "x": 281,
+     "y": 720,
+     "text": "Chemistry",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "b4",
+     "x": 760,
+     "y": 320,
+     "width": 420,
+     "height": 110,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Goodenough",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "l5",
+     "x": 560,
+     "y": 460,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       180,
+       -85
+      ]
+     ],
+     "width": 180,
+     "height": 85,
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "b6",
+     "x": 760,
+     "y": 470,
+     "width": 420,
+     "height": 110,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Whittingham",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "l7",
+     "x": 560,
+     "y": 460,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       180,
+       65
+      ]
+     ],
+     "width": 180,
+     "height": 65,
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "b8",
+     "x": 760,
+     "y": 620,
+     "width": 420,
+     "height": 110,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Yoshino",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "l9",
+     "x": 560,
+     "y": 460,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       180,
+       215
+      ]
+     ],
+     "width": 180,
+     "height": 215,
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t13",
+     "x": 750,
+     "y": 820,
+     "text": "Lithium-ion pioneers",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "i10",
+     "icon": "fluent-emoji-flat:mobile-phone",
+     "x": 1440,
+     "y": 420,
+     "width": 260,
+     "height": 260,
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "l11",
+     "x": 1220,
+     "y": 525,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       190,
+       0
+      ]
+     ],
+     "width": 190,
+     "height": 0,
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t12",
+     "x": 1401,
+     "y": 720,
+     "text": "Lithium inside",
+     "fontSize": 44,
+     "strokeColor": "#8ce99a",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 LITHIUM-ION",
+   "heading": "Inside a lithium-ion cell",
+   "say": [
+    "A lithium-ion cell has two sides, the anode and the cathode.",
+    "The anode is made of graphite.",
+    "Between them is a lithium salt dissolved in an organic solvent.",
+    "On discharge, lithium ions move from the anode to the cathode.",
+    "The efficiency is high, around ninety to ninety five percent."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "b14",
+     "x": 170,
+     "y": 340,
+     "width": 360,
+     "height": 500,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b15",
+     "x": 1390,
+     "y": 340,
+     "width": 360,
+     "height": 500,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "t16",
+     "x": 278,
+     "y": 370,
+     "text": "ANODE",
+     "fontSize": 52,
+     "strokeColor": "#e7f5ff",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t17",
+     "x": 1470,
+     "y": 370,
+     "text": "CATHODE",
+     "fontSize": 52,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l18",
+     "x": 220,
+     "y": 520,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       260,
+       0
+      ]
+     ],
+     "width": 260,
+     "height": 0,
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "l19",
+     "x": 220,
+     "y": 580,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       260,
+       0
+      ]
+     ],
+     "width": 260,
+     "height": 0,
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "l20",
+     "x": 220,
+     "y": 640,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       260,
+       0
+      ]
+     ],
+     "width": 260,
+     "height": 0,
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "l21",
+     "x": 220,
+     "y": 700,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       260,
+       0
+      ]
+     ],
+     "width": 260,
+     "height": 0,
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t22",
+     "x": 253,
+     "y": 760,
+     "text": "Graphite",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "l23",
+     "x": 530,
+     "y": 340,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       860,
+       0
+      ]
+     ],
+     "width": 860,
+     "height": 0,
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "l24",
+     "x": 530,
+     "y": 840,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       860,
+       0
+      ]
+     ],
+     "width": 860,
+     "height": 0,
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t25",
+     "x": 827,
+     "y": 370,
+     "text": "Electrolyte",
+     "fontSize": 44,
+     "strokeColor": "#74c0fc",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t26",
+     "x": 670,
+     "y": 435,
+     "text": "Lithium salt in organic solvent",
+     "fontSize": 34,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "b27",
+     "x": 640,
+     "y": 540,
+     "width": 120,
+     "height": 120,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3,
+     "label": {
+      "text": "Li+",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "b28",
+     "x": 890,
+     "y": 540,
+     "width": 120,
+     "height": 120,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3,
+     "label": {
+      "text": "Li+",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "b29",
+     "x": 1140,
+     "y": 540,
+     "width": 120,
+     "height": 120,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3,
+     "label": {
+      "text": "Li+",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "l30",
+     "x": 600,
+     "y": 720,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       720,
+       0
+      ]
+     ],
+     "width": 720,
+     "height": 0,
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "t31",
+     "x": 693,
+     "y": 750,
+     "text": "Discharge: anode to cathode",
+     "fontSize": 36,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "b32",
+     "x": 640,
+     "y": 900,
+     "width": 640,
+     "height": 110,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Efficiency ~90 to 95%",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 LITHIUM-ION",
+   "heading": "What the cathode is made of",
+   "say": [
+    "The cathode is a lithium compound, often a metal oxide.",
+    "One example is lithium cobalt oxide.",
+    "Another cathode material is lithium iron phosphate, called L F P.",
+    "A third is known as N M C."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "root",
+     "x": 610,
+     "y": 290,
+     "width": 700,
+     "height": 150,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Lithium compound",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "l33",
+     "x": 960,
+     "y": 440,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       70
+      ],
+      [
+       -580,
+       70
+      ],
+      [
+       -580,
+       150
+      ]
+     ],
+     "width": 580,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "b34",
+     "x": 130,
+     "y": 590,
+     "width": 500,
+     "height": 170,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "LiCoO2",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t35",
+     "x": 193,
+     "y": 800,
+     "text": "Lithium cobalt oxide",
+     "fontSize": 34,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "i42",
+     "icon": "fluent-emoji-flat:battery",
+     "x": 290,
+     "y": 860,
+     "width": 140,
+     "height": 140,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "l36",
+     "x": 960,
+     "y": 440,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       70
+      ],
+      [
+       0,
+       70
+      ],
+      [
+       0,
+       150
+      ]
+     ],
+     "width": 0,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "b37",
+     "x": 710,
+     "y": 590,
+     "width": 500,
+     "height": 170,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "LiFePO4 (LFP)",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t38",
+     "x": 754,
+     "y": 800,
+     "text": "Lithium iron phosphate",
+     "fontSize": 34,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "i43",
+     "icon": "fluent-emoji-flat:battery",
+     "x": 870,
+     "y": 860,
+     "width": 140,
+     "height": 140,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "l39",
+     "x": 960,
+     "y": 440,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       70
+      ],
+      [
+       580,
+       70
+      ],
+      [
+       580,
+       150
+      ]
+     ],
+     "width": 580,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "b40",
+     "x": 1290,
+     "y": 590,
+     "width": 500,
+     "height": 170,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "NMC",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t41",
+     "x": 1353,
+     "y": 800,
+     "text": "Another cathode type",
+     "fontSize": 34,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    },
+    {
+     "type": "image",
+     "id": "i44",
+     "icon": "fluent-emoji-flat:battery",
+     "x": 1450,
+     "y": 860,
+     "width": 140,
+     "height": 140,
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 LITHIUM-ION",
+   "heading": "Metals in cars and phones",
+   "say": [
+    "In electric vehicles, cobalt, lithium and nickel are cathode materials.",
+    "In mobile phone batteries, the key metal is lithium."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "i45",
+     "icon": "fluent-emoji-flat:automobile",
+     "x": 300,
+     "y": 310,
+     "width": 260,
+     "height": 260,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t46",
+     "x": 236,
+     "y": 590,
+     "text": "Electric vehicle",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "b47",
+     "x": 100,
+     "y": 750,
+     "width": 220,
+     "height": 220,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "Cobalt",
+      "fontSize": 32,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "l48",
+     "x": 430,
+     "y": 660,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -220,
+       78
+      ]
+     ],
+     "width": 220,
+     "height": 78,
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "b49",
+     "x": 340,
+     "y": 750,
+     "width": 220,
+     "height": 220,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "Lithium",
+      "fontSize": 32,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "l50",
+     "x": 430,
+     "y": 660,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       20,
+       78
+      ]
+     ],
+     "width": 20,
+     "height": 78,
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "b51",
+     "x": 580,
+     "y": 750,
+     "width": 220,
+     "height": 220,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "Nickel",
+      "fontSize": 32,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "l52",
+     "x": 430,
+     "y": 660,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       260,
+       78
+      ]
+     ],
+     "width": 260,
+     "height": 78,
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l53",
+     "x": 960,
+     "y": 300,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       700
+      ]
+     ],
+     "width": 0,
+     "height": 700,
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "i54",
+     "icon": "fluent-emoji-flat:mobile-phone",
+     "x": 1340,
+     "y": 330,
+     "width": 260,
+     "height": 260,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t55",
+     "x": 1325,
+     "y": 640,
+     "text": "Mobile phone",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "b56",
+     "x": 1290,
+     "y": 760,
+     "width": 360,
+     "height": 200,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "label": {
+      "text": "Lithium",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 LITHIUM-ION",
+   "heading": "LFP: the steady one",
+   "say": [
+    "Among lithium-ion types, L F P stands out for two things.",
+    "It is safe.",
+    "And it has a long life."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "b57",
+     "x": 660,
+     "y": 310,
+     "width": 600,
+     "height": 220,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "LFP (Li-ion)",
+      "fontSize": 60,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t63",
+     "x": 726,
+     "y": 880,
+     "text": "Two strengths to remember",
+     "fontSize": 34,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "arrow",
+     "id": "l58",
+     "x": 780,
+     "y": 550,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -300,
+       150
+      ]
+     ],
+     "width": 300,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "i59",
+     "icon": "fluent-emoji-flat:shield",
+     "x": 350,
+     "y": 720,
+     "width": 200,
+     "height": 200,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t60",
+     "x": 388,
+     "y": 945,
+     "text": "Safe",
+     "fontSize": 56,
+     "strokeColor": "#8ce99a",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "l61",
+     "x": 1140,
+     "y": 550,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       300,
+       150
+      ]
+     ],
+     "width": 300,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "i62",
+     "icon": "fluent-emoji-flat:hourglass-not-done",
+     "x": 1370,
+     "y": 720,
+     "width": 200,
+     "height": 200,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t64",
+     "x": 1331,
+     "y": 945,
+     "text": "Long life",
+     "fontSize": 56,
+     "strokeColor": "#8ce99a",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 SODIUM-ION",
+   "heading": "Sodium-ion: the cheaper cousin",
+   "say": [
+    "Now meet a newer option, the sodium-ion battery.",
+    "Sodium is abundant, so these batteries are cheaper.",
+    "They need no cobalt and no nickel.",
+    "They are also safer and light on minerals."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "i65",
+     "icon": "fluent-emoji-flat:salt",
+     "x": 170,
+     "y": 450,
+     "width": 260,
+     "height": 260,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t66",
+     "x": 221,
+     "y": 750,
+     "text": "Sodium",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "arrow",
+     "id": "l67",
+     "x": 460,
+     "y": 580,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       150,
+       0
+      ]
+     ],
+     "width": 150,
+     "height": 0,
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "b68",
+     "x": 640,
+     "y": 470,
+     "width": 520,
+     "height": 220,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Sodium-ion",
+      "fontSize": 60,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b69",
+     "x": 1330,
+     "y": 290,
+     "width": 450,
+     "height": 140,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Abundant, cheaper",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "l70",
+     "x": 1170,
+     "y": 500,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       150,
+       -130
+      ]
+     ],
+     "width": 150,
+     "height": 130,
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "b71",
+     "x": 1330,
+     "y": 510,
+     "width": 450,
+     "height": 140,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "No cobalt, nickel",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "l72",
+     "x": 1170,
+     "y": 580,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       150,
+       0
+      ]
+     ],
+     "width": 150,
+     "height": 0,
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "b73",
+     "x": 1330,
+     "y": 730,
+     "width": 450,
+     "height": 140,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Safer",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "l74",
+     "x": 1170,
+     "y": 660,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       150,
+       130
+      ]
+     ],
+     "width": 150,
+     "height": 130,
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "b75",
+     "x": 650,
+     "y": 800,
+     "width": 500,
+     "height": 140,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Mineral-light",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "l76",
+     "x": 900,
+     "y": 700,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       85
+      ]
+     ],
+     "width": 0,
+     "height": 85,
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 SODIUM-ION",
+   "heading": "The trade-off and the role",
+   "say": [
+    "The catch is lower energy density than lithium-ion or L F P.",
+    "So one role for sodium-ion is storage on the power grid.",
+    "But it is not a replacement for pumped storage."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "t77",
+     "x": 291,
+     "y": 280,
+     "text": "Energy density",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l78",
+     "x": 130,
+     "y": 860,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       660,
+       0
+      ]
+     ],
+     "width": 660,
+     "height": 0,
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "b79",
+     "x": 200,
+     "y": 430,
+     "width": 220,
+     "height": 430,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b80",
+     "x": 520,
+     "y": 610,
+     "width": 220,
+     "height": 250,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "t81",
+     "x": 207,
+     "y": 890,
+     "text": "Li-ion, LFP",
+     "fontSize": 34,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t82",
+     "x": 536,
+     "y": 890,
+     "text": "Sodium-ion",
+     "fontSize": 34,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t83",
+     "x": 575,
+     "y": 545,
+     "text": "Lower",
+     "fontSize": 40,
+     "strokeColor": "#ff8787",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l84",
+     "x": 950,
+     "y": 860,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       90,
+       -330
+      ],
+      [
+       180,
+       0
+      ]
+     ],
+     "width": 180,
+     "height": 330,
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "l85",
+     "x": 995,
+     "y": 695,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       90,
+       0
+      ]
+     ],
+     "width": 90,
+     "height": 0,
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "l86",
+     "x": 975,
+     "y": 768,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       130,
+       0
+      ]
+     ],
+     "width": 130,
+     "height": 0,
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t87",
+     "x": 908,
+     "y": 890,
+     "text": "Grid storage",
+     "fontSize": 40,
+     "strokeColor": "#8ce99a",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "b88",
+     "x": 1520,
+     "y": 370,
+     "width": 260,
+     "height": 110,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b89",
+     "x": 1520,
+     "y": 740,
+     "width": 260,
+     "height": 110,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "line",
+     "id": "l90",
+     "x": 1650,
+     "y": 480,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       260
+      ]
+     ],
+     "width": 0,
+     "height": 260,
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 8,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t91",
+     "x": 1496,
+     "y": 890,
+     "text": "Pumped storage",
+     "fontSize": 40,
+     "strokeColor": "#74c0fc",
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "l92",
+     "x": 1150,
+     "y": 610,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       330,
+       0
+      ]
+     ],
+     "width": 330,
+     "height": 0,
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "l93",
+     "x": 1270,
+     "y": 560,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       100,
+       100
+      ]
+     ],
+     "width": 100,
+     "height": 100,
+     "strokeColor": "#ff8787",
+     "strokeWidth": 8,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "l94",
+     "x": 1370,
+     "y": 560,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -100,
+       100
+      ]
+     ],
+     "width": 100,
+     "height": 100,
+     "strokeColor": "#ff8787",
+     "strokeWidth": 8,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t95",
+     "x": 1221,
+     "y": 690,
+     "text": "Not a swap",
+     "fontSize": 36,
+     "strokeColor": "#ff8787",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 NEWER DESIGNS",
+   "heading": "Solid-state batteries",
+   "say": [
+    "A solid-state battery uses a solid electrolyte.",
+    "It offers higher energy density and is safer.",
+    "It is an emerging choice for electric vehicles."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "b96",
+     "x": 150,
+     "y": 400,
+     "width": 220,
+     "height": 440,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b97",
+     "x": 370,
+     "y": 400,
+     "width": 420,
+     "height": 440,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b98",
+     "x": 790,
+     "y": 400,
+     "width": 220,
+     "height": 440,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "t99",
+     "x": 498,
+     "y": 560,
+     "text": "SOLID",
+     "fontSize": 60,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t100",
+     "x": 447,
+     "y": 650,
+     "text": "electrolyte",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t101",
+     "x": 205,
+     "y": 870,
+     "text": "Anode",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t102",
+     "x": 823,
+     "y": 870,
+     "text": "Cathode",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "b103",
+     "x": 1150,
+     "y": 320,
+     "width": 620,
+     "height": 140,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Higher energy density",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b104",
+     "x": 1150,
+     "y": 500,
+     "width": 620,
+     "height": 140,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Safer",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i105",
+     "icon": "fluent-emoji-flat:automobile",
+     "x": 1340,
+     "y": 690,
+     "width": 240,
+     "height": 240,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t106",
+     "x": 1278,
+     "y": 950,
+     "text": "Emerging in EVs",
+     "fontSize": 44,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 NEWER DESIGNS",
+   "heading": "Flow batteries: liquid in tanks",
+   "say": [
+    "A vanadium redox flow battery works differently.",
+    "Its liquid electrolytes sit in external tanks.",
+    "So energy and power can be scaled separately.",
+    "This suits grid-scale storage over long durations."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "b107",
+     "x": 760,
+     "y": 430,
+     "width": 400,
+     "height": 330,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "t108",
+     "x": 828,
+     "y": 540,
+     "text": "Cell stack",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t109",
+     "x": 709,
+     "y": 270,
+     "text": "Vanadium redox flow",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "b110",
+     "x": 150,
+     "y": 400,
+     "width": 350,
+     "height": 400,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "t111",
+     "x": 246,
+     "y": 550,
+     "text": "Liquid",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t112",
+     "x": 272,
+     "y": 620,
+     "text": "tank",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "b113",
+     "x": 1420,
+     "y": 400,
+     "width": 350,
+     "height": 400,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "t114",
+     "x": 1516,
+     "y": 550,
+     "text": "Liquid",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t115",
+     "x": 1542,
+     "y": 620,
+     "text": "tank",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "l116",
+     "x": 500,
+     "y": 480,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       260,
+       0
+      ]
+     ],
+     "width": 260,
+     "height": 0,
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 6,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "l117",
+     "x": 1160,
+     "y": 480,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       260,
+       0
+      ]
+     ],
+     "width": 260,
+     "height": 0,
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 6,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "l118",
+     "x": 500,
+     "y": 710,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       260,
+       0
+      ]
+     ],
+     "width": 260,
+     "height": 0,
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 6,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "l119",
+     "x": 1160,
+     "y": 710,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       260,
+       0
+      ]
+     ],
+     "width": 260,
+     "height": 0,
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 6,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t120",
+     "x": 182,
+     "y": 830,
+     "text": "Tanks: energy",
+     "fontSize": 40,
+     "strokeColor": "#8ce99a",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t121",
+     "x": 828,
+     "y": 790,
+     "text": "Stack: power",
+     "fontSize": 40,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t122",
+     "x": 1427,
+     "y": 830,
+     "text": "Scaled separately",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "b123",
+     "x": 560,
+     "y": 890,
+     "width": 800,
+     "height": 120,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Grid-scale, long duration",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "RIGHT FIT",
+   "subtitle": "Each chemistry has its own strength",
+   "say": [
+    "No single battery is best at everything.",
+    "Lithium-ion, sodium-ion, solid-state and flow batteries each bring different strengths.",
+    "Remember what each one is made of, and what it does well."
+   ]
+  }
+ ]
+}
