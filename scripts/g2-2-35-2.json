@@ -1,0 +1,1889 @@
+{
+ "id": "g2-2-35-2",
+ "topic": "Andhra Pradesh Welfare and Social Security Programmes",
+ "title": "Education Welfare",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "AP Welfare Programmes",
+   "title": "EDUCATION WELFARE",
+   "subtitle": "From school kits to study abroad",
+   "highlight": [
+    "Andhra Pradesh"
+   ],
+   "say": [
+    "A poor mother in Andhra Pradesh wants her child to stay in school.",
+    "Let us see how the state's education schemes help."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 SUPPORT TO MOTHERS",
+   "heading": "Amma Vodi: money to the mother",
+   "say": [
+    "The first scheme is Jagananna Amma Vodi, started in January 2020.",
+    "It gave fifteen thousand rupees a year to the mother or recognised guardian.",
+    "The child had to be from a poor family, and had to enrol and attend school.",
+    "It was a massive programme to support school enrolment."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "sch",
+     "icon": "fluent-emoji-flat:school",
+     "x": 1480,
+     "y": 430,
+     "width": 240,
+     "height": 240,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "av",
+     "x": 120,
+     "y": 280,
+     "width": 760,
+     "height": 130,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Jagananna Amma Vodi",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "when",
+     "x": 1042,
+     "y": 320,
+     "text": "January 2020",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "gov",
+     "x": 120,
+     "y": 560,
+     "width": 360,
+     "height": 180,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Rs 15,000 a year",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "mum",
+     "x": 760,
+     "y": 560,
+     "width": 480,
+     "height": 180,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Mother or guardian",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 490,
+     "y": 650,
+     "width": 260,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       260,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "gov"
+     },
+     "end": {
+      "id": "mum"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "child",
+     "x": 760,
+     "y": 850,
+     "width": 480,
+     "height": 130,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Poor child",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1000,
+     "y": 750,
+     "width": 0,
+     "height": 90,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       90
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "mum"
+     },
+     "end": {
+      "id": "child"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "sc",
+     "x": 1400,
+     "y": 760,
+     "width": 360,
+     "height": 160,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Enrols, attends",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a3",
+     "x": 1250,
+     "y": 915,
+     "width": 140,
+     "height": 50,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       140,
+       -50
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "child"
+     },
+     "end": {
+      "id": "sc"
+     }
+    },
+    {
+     "type": "text",
+     "id": "big",
+     "x": 196,
+     "y": 860,
+     "text": "Massive enrolment",
+     "fontSize": 48,
+     "strokeColor": "#8ce99a",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "big2",
+     "x": 196,
+     "y": 930,
+     "text": "support programme",
+     "fontSize": 48,
+     "strokeColor": "#8ce99a",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 SUPPORT TO MOTHERS",
+   "heading": "How the amount was split",
+   "say": [
+    "From the year 2021-22, the fifteen thousand rupees was divided into two parts.",
+    "Two thousand rupees was kept for school and toilet maintenance.",
+    "The remaining thirteen thousand rupees was credited."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "from",
+     "x": 775,
+     "y": 270,
+     "text": "From 2021-22",
+     "fontSize": 56,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "tot",
+     "x": 610,
+     "y": 380,
+     "width": 700,
+     "height": 160,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Rs 15,000",
+      "fontSize": 72,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "kept",
+     "x": 160,
+     "y": 740,
+     "width": 660,
+     "height": 190,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Rs 2,000 kept back",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "cred",
+     "x": 1100,
+     "y": 740,
+     "width": 660,
+     "height": 190,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Rs 13,000 credited",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "s1",
+     "x": 760,
+     "y": 550,
+     "width": 250,
+     "height": 180,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -250,
+       180
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "tot"
+     },
+     "end": {
+      "id": "kept"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "s2",
+     "x": 1160,
+     "y": 550,
+     "width": 250,
+     "height": 180,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       250,
+       180
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "tot"
+     },
+     "end": {
+      "id": "cred"
+     }
+    },
+    {
+     "type": "image",
+     "id": "toi",
+     "icon": "fluent-emoji-flat:toilet",
+     "x": 200,
+     "y": 500,
+     "width": 180,
+     "height": 180,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "bag",
+     "icon": "fluent-emoji-flat:money-bag",
+     "x": 1540,
+     "y": 500,
+     "width": 180,
+     "height": 180,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "use",
+     "x": 226,
+     "y": 950,
+     "text": "school and toilet upkeep",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "use2",
+     "x": 1221,
+     "y": 950,
+     "text": "paid to the account",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 SUPPORT TO MOTHERS",
+   "heading": "Talliki Vandanam replaces it",
+   "say": [
+    "Amma Vodi has been replaced by Talliki Vandanam, one of the Super Six promises.",
+    "It gives fifteen thousand rupees a year for each child.",
+    "It covers children in government schools as well as private schools.",
+    "Its aim is to raise the Gross Enrolment Ratio."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "old",
+     "x": 120,
+     "y": 300,
+     "width": 620,
+     "height": 150,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Amma Vodi",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "new",
+     "x": 1080,
+     "y": 300,
+     "width": 720,
+     "height": 150,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Talliki Vandanam",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "r",
+     "x": 750,
+     "y": 375,
+     "width": 320,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       320,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 0,
+     "start": {
+      "id": "old"
+     },
+     "end": {
+      "id": "new"
+     }
+    },
+    {
+     "type": "text",
+     "id": "six",
+     "x": 1253,
+     "y": 480,
+     "text": "part of Super Six",
+     "fontSize": 40,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "amt",
+     "x": 610,
+     "y": 580,
+     "width": 700,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Rs 15,000 per child",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "g",
+     "x": 160,
+     "y": 830,
+     "width": 620,
+     "height": 150,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Government schools",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "p",
+     "x": 1140,
+     "y": 830,
+     "width": 620,
+     "height": 150,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Private schools",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "t1",
+     "x": 700,
+     "y": 740,
+     "width": 200,
+     "height": 80,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -200,
+       80
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "amt"
+     },
+     "end": {
+      "id": "g"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "t2",
+     "x": 1220,
+     "y": 740,
+     "width": 200,
+     "height": 80,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       200,
+       80
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "amt"
+     },
+     "end": {
+      "id": "p"
+     }
+    },
+    {
+     "type": "image",
+     "id": "cap",
+     "icon": "fluent-emoji-flat:graduation-cap",
+     "x": 300,
+     "y": 560,
+     "width": 200,
+     "height": 200,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "ger",
+     "x": 1494,
+     "y": 590,
+     "text": "Aim: raise",
+     "fontSize": 42,
+     "strokeColor": "#8ce99a",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "ger2",
+     "x": 1557,
+     "y": 660,
+     "text": "GER",
+     "fontSize": 64,
+     "strokeColor": "#8ce99a",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 COLLEGE AND BEYOND",
+   "heading": "Fees and living costs",
+   "say": [
+    "After matric, students are supported through the Post Matric Scholarship.",
+    "Its RTF part, earlier called Jagananna Vidya Deevena, fully reimburses fees for students beyond Intermediate.",
+    "Its MTF part, earlier called Jagananna Vasathi Deevena, supports hostel and boarding."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "pm",
+     "x": 560,
+     "y": 270,
+     "width": 800,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Post Matric Scholarship",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "rtf",
+     "x": 160,
+     "y": 520,
+     "width": 660,
+     "height": 150,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "RTF: full fee",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "mtf",
+     "x": 1100,
+     "y": 520,
+     "width": 660,
+     "height": 150,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "MTF: hostel, food",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "p1",
+     "x": 800,
+     "y": 410,
+     "width": 250,
+     "height": 100,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -250,
+       100
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "pm"
+     },
+     "end": {
+      "id": "rtf"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "p2",
+     "x": 1120,
+     "y": 410,
+     "width": 250,
+     "height": 100,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       250,
+       100
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "pm"
+     },
+     "end": {
+      "id": "mtf"
+     }
+    },
+    {
+     "type": "text",
+     "id": "o1",
+     "x": 236,
+     "y": 710,
+     "text": "Earlier: Vidya Deevena",
+     "fontSize": 42,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "o2",
+     "x": 1153,
+     "y": 710,
+     "text": "Earlier: Vasathi Deevena",
+     "fontSize": 42,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "cap",
+     "icon": "fluent-emoji-flat:graduation-cap",
+     "x": 380,
+     "y": 790,
+     "width": 220,
+     "height": 220,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "hs",
+     "icon": "fluent-emoji-flat:house",
+     "x": 1320,
+     "y": 790,
+     "width": 220,
+     "height": 220,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "bey",
+     "x": 751,
+     "y": 880,
+     "text": "beyond Intermediate",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 COLLEGE AND BEYOND",
+   "heading": "Study abroad",
+   "say": [
+    "For study abroad, there is the Ambedkar Overseas Vidya Nidhi.",
+    "It is meant for postgraduate and Ph.D. study.",
+    "It first covered the USA, the UK, Australia, Canada and Singapore."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "am",
+     "x": 460,
+     "y": 270,
+     "width": 1000,
+     "height": 130,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Ambedkar Overseas Vidya Nidhi",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "pg",
+     "x": 160,
+     "y": 520,
+     "width": 480,
+     "height": 170,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "PG and Ph.D.",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "pl",
+     "icon": "fluent-emoji-flat:airplane",
+     "x": 290,
+     "y": 760,
+     "width": 220,
+     "height": 220,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "c0",
+     "x": 1180,
+     "y": 460,
+     "width": 520,
+     "height": 80,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "USA",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "l0",
+     "x": 660,
+     "y": 605,
+     "width": 500,
+     "height": 105,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       500,
+       -105
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "pg"
+     },
+     "end": {
+      "id": "c0"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "c1",
+     "x": 1180,
+     "y": 580,
+     "width": 520,
+     "height": 80,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "UK",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "l1",
+     "x": 660,
+     "y": 605,
+     "width": 500,
+     "height": 15,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       500,
+       15
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "pg"
+     },
+     "end": {
+      "id": "c1"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "c2",
+     "x": 1180,
+     "y": 700,
+     "width": 520,
+     "height": 80,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Australia",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "l2",
+     "x": 660,
+     "y": 605,
+     "width": 500,
+     "height": 135,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       500,
+       135
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "pg"
+     },
+     "end": {
+      "id": "c2"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "c3",
+     "x": 1180,
+     "y": 820,
+     "width": 520,
+     "height": 80,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Canada",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "l3",
+     "x": 660,
+     "y": 605,
+     "width": 500,
+     "height": 255,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       500,
+       255
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "pg"
+     },
+     "end": {
+      "id": "c3"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "c4",
+     "x": 1180,
+     "y": 940,
+     "width": 520,
+     "height": 80,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Singapore",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "l4",
+     "x": 660,
+     "y": 605,
+     "width": 500,
+     "height": 375,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       500,
+       375
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "pg"
+     },
+     "end": {
+      "id": "c4"
+     }
+    },
+    {
+     "type": "text",
+     "id": "first",
+     "x": 537,
+     "y": 930,
+     "text": "first list of countries",
+     "fontSize": 40,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 BETTER SCHOOL DAYS",
+   "heading": "Better government schools",
+   "say": [
+    "Now look at the school itself.",
+    "Mana Badi Nadu-Nedu, launched on 14 November 2019, upgrades government school infrastructure.",
+    "It is now called Mana Badi, Mana Bhavishyathu."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "roof",
+     "x": 180,
+     "y": 520,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       420,
+       -230
+      ],
+      [
+       840,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "walls",
+     "x": 240,
+     "y": 520,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       440
+      ],
+      [
+       720,
+       440
+      ],
+      [
+       720,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "door",
+     "x": 520,
+     "y": 960,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -190
+      ],
+      [
+       160,
+       -190
+      ],
+      [
+       160,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "w1",
+     "x": 300,
+     "y": 600,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       140,
+       0
+      ],
+      [
+       140,
+       110
+      ],
+      [
+       0,
+       110
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "w2",
+     "x": 760,
+     "y": 600,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       140,
+       0
+      ],
+      [
+       140,
+       110
+      ],
+      [
+       0,
+       110
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "sch",
+     "icon": "fluent-emoji-flat:school",
+     "x": 510,
+     "y": 540,
+     "width": 180,
+     "height": 180,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "nn",
+     "x": 1120,
+     "y": 300,
+     "width": 640,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Mana Badi Nadu-Nedu",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "date",
+     "x": 1246,
+     "y": 480,
+     "text": "14 November 2019",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "up",
+     "x": 1174,
+     "y": 570,
+     "text": "Upgrades infrastructure",
+     "fontSize": 42,
+     "strokeColor": "#8ce99a",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "up2",
+     "x": 1197,
+     "y": 635,
+     "text": "of government schools",
+     "fontSize": 42,
+     "strokeColor": "#8ce99a",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "mb",
+     "x": 1120,
+     "y": 850,
+     "width": 640,
+     "height": 130,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Mana Bhavishyathu",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "n",
+     "x": 1440,
+     "y": 710,
+     "width": 0,
+     "height": 120,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       120
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "now",
+     "x": 1217,
+     "y": 745,
+     "text": "now",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 BETTER SCHOOL DAYS",
+   "heading": "Kits and meals: new names",
+   "say": [
+    "Jagananna Vidya Kanuka provides student kits.",
+    "It is now named Sarvepalli Radhakrishnan Vidyarthi Mitra.",
+    "Jagananna Gorumudda is the midday meal.",
+    "It is now called Dokka Seethamma Madhyahana Badi Bojanam."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "bp",
+     "icon": "fluent-emoji-flat:backpack",
+     "x": 130,
+     "y": 330,
+     "width": 220,
+     "height": 220,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "k",
+     "x": 420,
+     "y": 360,
+     "width": 520,
+     "height": 160,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Vidya Kanuka",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "kd",
+     "x": 548,
+     "y": 540,
+     "text": "student kits",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "k2",
+     "x": 1180,
+     "y": 340,
+     "width": 620,
+     "height": 200,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "k2a",
+     "x": 1226,
+     "y": 385,
+     "text": "Sarvepalli Radhakrishnan",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "k2b",
+     "x": 1325,
+     "y": 450,
+     "text": "Vidyarthi Mitra",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "x1",
+     "x": 950,
+     "y": 440,
+     "width": 220,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       220,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "k"
+     },
+     "end": {
+      "id": "k2"
+     }
+    },
+    {
+     "type": "image",
+     "id": "meal",
+     "icon": "fluent-emoji-flat:cooked-rice",
+     "x": 130,
+     "y": 710,
+     "width": 220,
+     "height": 220,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "m",
+     "x": 420,
+     "y": 740,
+     "width": 520,
+     "height": 160,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Gorumudda",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "md",
+     "x": 559,
+     "y": 920,
+     "text": "midday meal",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "m2",
+     "x": 1180,
+     "y": 720,
+     "width": 620,
+     "height": 200,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "m2a",
+     "x": 1325,
+     "y": 765,
+     "text": "Dokka Seethamma",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "m2b",
+     "x": 1237,
+     "y": 830,
+     "text": "Madhyahana Badi Bojanam",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "arrow",
+     "id": "x2",
+     "x": 950,
+     "y": 820,
+     "width": 220,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       220,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "m"
+     },
+     "end": {
+      "id": "m2"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 KEEPING CHILDREN IN",
+   "heading": "Bringing and keeping them in",
+   "say": [
+    "Badi Pilustondi, from 2014-15, is the flagship campaign for enrolment.",
+    "Its goal is to bring all children aged six to fourteen to school.",
+    "Badikosta gives free bicycles to Class Nine girls in government schools.",
+    "The aim is to cut the number of girls dropping out of high school."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "bpil",
+     "x": 120,
+     "y": 290,
+     "width": 720,
+     "height": 140,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Badi Pilustondi",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "yr",
+     "x": 388,
+     "y": 460,
+     "text": "2014-15",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "age",
+     "x": 160,
+     "y": 590,
+     "width": 640,
+     "height": 160,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "All children 6-14",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "sch",
+     "icon": "fluent-emoji-flat:school",
+     "x": 360,
+     "y": 790,
+     "width": 220,
+     "height": 220,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "div",
+     "x": 960,
+     "y": 290,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       700
+      ]
+     ],
+     "strokeColor": "#a5d8ff",
+     "strokeWidth": 2,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "bk",
+     "x": 1080,
+     "y": 290,
+     "width": 720,
+     "height": 140,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Badikosta",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "bi",
+     "icon": "fluent-emoji-flat:bicycle",
+     "x": 1320,
+     "y": 460,
+     "width": 240,
+     "height": 240,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "free",
+     "x": 1244,
+     "y": 720,
+     "text": "Free bicycles for",
+     "fontSize": 42,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "free2",
+     "x": 1278,
+     "y": 785,
+     "text": "Class IX girls",
+     "fontSize": 42,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "drop",
+     "x": 1100,
+     "y": 880,
+     "width": 680,
+     "height": 120,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "Fewer high school dropouts",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "d",
+     "x": 1440,
+     "y": 842,
+     "width": 0,
+     "height": 32,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       32
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "STAY IN SCHOOL",
+   "subtitle": "Money, meals, kits and cycles",
+   "say": [
+    "These schemes support a learner from the school gate to a university abroad.",
+    "Remember the old names along with the new ones.",
+    "Each scheme answers one reason why a child might stop studying."
+   ]
+  }
+ ]
+}
