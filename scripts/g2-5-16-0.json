@@ -1,0 +1,2709 @@
+{
+ "id": "g2-5-16-0",
+ "topic": "Emerging Technology Frontiers – Artificial Intelligence, Quantum Computing, Robotics, 3D Printing, Advanced Materials",
+ "title": "Quantum Computing and Supercomputers",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Science and Technology",
+   "title": "QUANTUM COMPUTING",
+   "subtitle": "Qubits, secure keys and supercomputers",
+   "highlight": [],
+   "say": [
+    "In 2019, a Google machine finished a set task in about two hundred seconds.",
+    "What makes quantum machines so different?"
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 THE QUBIT",
+   "heading": "The qubit and its two powers",
+   "say": [
+    "A qubit is the basic unit of quantum information, used in quantum computing.",
+    "Superposition means a quantum system can be in multiple states at once.",
+    "So a qubit can be zero and one, until it is measured.",
+    "Entanglement links the states of qubits, regardless of distance."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "sph",
+     "x": 160,
+     "y": 360,
+     "width": 480,
+     "height": 480,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "qb",
+     "x": 327,
+     "y": 270,
+     "text": "QUBIT",
+     "fontSize": 56,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "qb2",
+     "x": 108,
+     "y": 880,
+     "text": "Basic unit of quantum information",
+     "fontSize": 34,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "qb3",
+     "x": 179,
+     "y": 940,
+     "text": "used in quantum computing",
+     "fontSize": 34,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "sup",
+     "x": 760,
+     "y": 310,
+     "text": "Superposition",
+     "fontSize": 52,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "sup2",
+     "x": 760,
+     "y": 390,
+     "text": "Multiple states at once",
+     "fontSize": 38,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "z",
+     "x": 300,
+     "y": 420,
+     "width": 200,
+     "height": 150,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "label": {
+      "text": "0",
+      "fontSize": 60,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "o",
+     "x": 300,
+     "y": 630,
+     "width": 200,
+     "height": 150,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "label": {
+      "text": "1",
+      "fontSize": 60,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "meas",
+     "x": 760,
+     "y": 460,
+     "text": "Both 0 and 1 until measured",
+     "fontSize": 38,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "ent",
+     "x": 760,
+     "y": 640,
+     "text": "Entanglement",
+     "fontSize": 52,
+     "strokeColor": "#8ce99a",
+     "step": 3
+    },
+    {
+     "type": "ellipse",
+     "id": "q1",
+     "x": 790,
+     "y": 750,
+     "width": 170,
+     "height": 170,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "label": {
+      "text": "qubit",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "q2",
+     "x": 1590,
+     "y": 750,
+     "width": 170,
+     "height": 170,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "label": {
+      "text": "qubit",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "wave",
+     "x": 960,
+     "y": 835,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       105,
+       -40
+      ],
+      [
+       210,
+       40
+      ],
+      [
+       315,
+       -40
+      ],
+      [
+       420,
+       40
+      ],
+      [
+       525,
+       -40
+      ],
+      [
+       630,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 4,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "dist",
+     "x": 1069,
+     "y": 940,
+     "text": "linked at any distance",
+     "fontSize": 36,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 THE QUBIT",
+   "heading": "The main barrier and the big threat",
+   "say": [
+    "Decoherence is the loss of the quantum state to the environment.",
+    "It is the main barrier.",
+    "Shor's algorithm can break public-key cryptography.",
+    "Q-Day is the day it becomes able to do that."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "core",
+     "x": 330,
+     "y": 470,
+     "width": 260,
+     "height": 260,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "quantum state",
+      "fontSize": 32,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "leak0",
+     "x": 330,
+     "y": 480,
+     "width": 160,
+     "height": 110,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -160,
+       -110
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "arrow",
+     "id": "leak1",
+     "x": 590,
+     "y": 480,
+     "width": 160,
+     "height": 110,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       160,
+       -110
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "arrow",
+     "id": "leak2",
+     "x": 330,
+     "y": 720,
+     "width": 160,
+     "height": 110,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -160,
+       110
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "arrow",
+     "id": "leak3",
+     "x": 590,
+     "y": 720,
+     "width": 160,
+     "height": 110,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       160,
+       110
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "dec",
+     "x": 300,
+     "y": 270,
+     "text": "Decoherence",
+     "fontSize": 56,
+     "strokeColor": "#ff8787",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "env",
+     "x": 233,
+     "y": 865,
+     "text": "lost to the environment",
+     "fontSize": 38,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "bar",
+     "x": 180,
+     "y": 930,
+     "width": 560,
+     "height": 80,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "THE MAIN BARRIER",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "div",
+     "x": 920,
+     "y": 280,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       720
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "shor",
+     "x": 1155,
+     "y": 270,
+     "text": "Shor's algorithm",
+     "fontSize": 54,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "lk",
+     "icon": "fluent-emoji-flat:locked",
+     "x": 1010,
+     "y": 420,
+     "width": 200,
+     "height": 200,
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "brk",
+     "x": 1240,
+     "y": 520,
+     "width": 240,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       240,
+       0
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "unl",
+     "icon": "fluent-emoji-flat:unlocked",
+     "x": 1510,
+     "y": 420,
+     "width": 200,
+     "height": 200,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "pk",
+     "x": 1054,
+     "y": 660,
+     "text": "can break public-key cryptography",
+     "fontSize": 38,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "cal",
+     "icon": "fluent-emoji-flat:calendar",
+     "x": 1060,
+     "y": 770,
+     "width": 180,
+     "height": 180,
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "qday",
+     "x": 1300,
+     "y": 790,
+     "width": 450,
+     "height": 150,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Q-Day",
+      "fontSize": 64,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "qd2",
+     "x": 1137,
+     "y": 970,
+     "text": "the day it becomes able to",
+     "fontSize": 36,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 SECURE KEYS",
+   "heading": "Quantum key distribution (QKD)",
+   "say": [
+    "Quantum key distribution, or Q K D, sends bits as polarised photons.",
+    "They travel through optical fibre or by satellite.",
+    "Sender and receiver then compare a small part of the data.",
+    "Any discrepancy reveals that someone is eavesdropping.",
+    "If there is none, a secure key is generated."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "snd",
+     "x": 100,
+     "y": 480,
+     "width": 320,
+     "height": 180,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "SENDER",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "rcv",
+     "x": 1500,
+     "y": 480,
+     "width": 320,
+     "height": 180,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "RECEIVER",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "pho",
+     "x": 617,
+     "y": 270,
+     "text": "Bits sent as polarised photons",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "p0",
+     "x": 530,
+     "y": 525,
+     "width": 90,
+     "height": 90,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "pl0",
+     "x": 550,
+     "y": 590,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       50,
+       -40
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "p1",
+     "x": 770,
+     "y": 525,
+     "width": 90,
+     "height": 90,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "pl1",
+     "x": 790,
+     "y": 590,
+     "points": [
+      [
+       0,
+       -20
+      ],
+      [
+       50,
+       -20
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "p2",
+     "x": 1010,
+     "y": 525,
+     "width": 90,
+     "height": 90,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "pl2",
+     "x": 1030,
+     "y": 590,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       50,
+       -40
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "p3",
+     "x": 1250,
+     "y": 525,
+     "width": 90,
+     "height": 90,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "pl3",
+     "x": 1270,
+     "y": 590,
+     "points": [
+      [
+       0,
+       -20
+      ],
+      [
+       50,
+       -20
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "fib",
+     "x": 420,
+     "y": 570,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       100,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 5,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "fib0",
+     "x": 630,
+     "y": 570,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       130,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 5,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "fib1",
+     "x": 870,
+     "y": 570,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       130,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 5,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "fib2",
+     "x": 1110,
+     "y": 570,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       130,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 5,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "fib9",
+     "x": 1350,
+     "y": 570,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       140,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 5,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "of",
+     "x": 838,
+     "y": 640,
+     "text": "optical fibre",
+     "fontSize": 36,
+     "strokeColor": "#8ce99a",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "sat",
+     "icon": "fluent-emoji-flat:satellite",
+     "x": 890,
+     "y": 340,
+     "width": 140,
+     "height": 140,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "or",
+     "x": 1060,
+     "y": 390,
+     "text": "or by satellite",
+     "fontSize": 36,
+     "strokeColor": "#8ce99a",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "cmp",
+     "x": 610,
+     "y": 720,
+     "width": 700,
+     "height": 100,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Compare a small part of data",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "c1",
+     "x": 260,
+     "y": 670,
+     "width": 340,
+     "height": 100,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       340,
+       100
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "snd"
+     },
+     "end": {
+      "id": "cmp"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "c2",
+     "x": 1660,
+     "y": 670,
+     "width": 340,
+     "height": 100,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -340,
+       100
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "rcv"
+     },
+     "end": {
+      "id": "cmp"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "bad",
+     "x": 170,
+     "y": 890,
+     "width": 720,
+     "height": 120,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Mismatch: eavesdropper!",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a3",
+     "x": 760,
+     "y": 830,
+     "width": 150,
+     "height": 55,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -150,
+       55
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "cmp"
+     },
+     "end": {
+      "id": "bad"
+     }
+    },
+    {
+     "type": "image",
+     "id": "spy",
+     "icon": "fluent-emoji-flat:eye",
+     "x": 80,
+     "y": 780,
+     "width": 80,
+     "height": 80,
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "ok",
+     "x": 1030,
+     "y": 890,
+     "width": 720,
+     "height": 120,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "No mismatch: secure key",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a4",
+     "x": 1160,
+     "y": 830,
+     "width": 150,
+     "height": 55,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       150,
+       55
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 4,
+     "start": {
+      "id": "cmp"
+     },
+     "end": {
+      "id": "ok"
+     }
+    },
+    {
+     "type": "image",
+     "id": "key",
+     "icon": "fluent-emoji-flat:key",
+     "x": 1760,
+     "y": 910,
+     "width": 80,
+     "height": 80,
+     "step": 4
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 SECURE KEYS",
+   "heading": "Where quantum helps",
+   "say": [
+    "Applications include cryptography and drug discovery.",
+    "They also include financial modelling.",
+    "Logistics and materials complete the list."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "hub",
+     "x": 760,
+     "y": 500,
+     "width": 400,
+     "height": 280,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "Quantum uses",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "cr",
+     "x": 100,
+     "y": 280,
+     "width": 460,
+     "height": 150,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Cryptography",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i1",
+     "icon": "fluent-emoji-flat:locked-with-key",
+     "x": 600,
+     "y": 270,
+     "width": 140,
+     "height": 140,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "dr",
+     "x": 1360,
+     "y": 280,
+     "width": 460,
+     "height": 150,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Drug discovery",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i2",
+     "icon": "fluent-emoji-flat:pill",
+     "x": 1180,
+     "y": 270,
+     "width": 140,
+     "height": 140,
+     "step": 0
+    },
+    {
+     "type": "arrow",
+     "id": "u1",
+     "x": 800,
+     "y": 540,
+     "width": 260,
+     "height": 100,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -260,
+       -100
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 0,
+     "start": {
+      "id": "hub"
+     },
+     "end": {
+      "id": "cr"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "u2",
+     "x": 1120,
+     "y": 540,
+     "width": 260,
+     "height": 100,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       260,
+       -100
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 0,
+     "start": {
+      "id": "hub"
+     },
+     "end": {
+      "id": "dr"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "fin",
+     "x": 730,
+     "y": 870,
+     "width": 460,
+     "height": 140,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Financial modelling",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "u3",
+     "x": 960,
+     "y": 790,
+     "width": 0,
+     "height": 70,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       70
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "hub"
+     },
+     "end": {
+      "id": "fin"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i3",
+     "icon": "fluent-emoji-flat:money-bag",
+     "x": 1200,
+     "y": 865,
+     "width": 140,
+     "height": 140,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "lg",
+     "x": 100,
+     "y": 710,
+     "width": 460,
+     "height": 150,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Logistics",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "mt",
+     "x": 1360,
+     "y": 710,
+     "width": 460,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Materials",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "u4",
+     "x": 790,
+     "y": 720,
+     "width": 230,
+     "height": 60,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -230,
+       60
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "hub"
+     },
+     "end": {
+      "id": "lg"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "u5",
+     "x": 1130,
+     "y": 720,
+     "width": 230,
+     "height": 60,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       230,
+       60
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "hub"
+     },
+     "end": {
+      "id": "mt"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i4",
+     "icon": "fluent-emoji-flat:delivery-truck",
+     "x": 260,
+     "y": 540,
+     "width": 150,
+     "height": 150,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "i5",
+     "icon": "fluent-emoji-flat:test-tube",
+     "x": 1520,
+     "y": 540,
+     "width": 150,
+     "height": 150,
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 THE MACHINES",
+   "heading": "A satellite and a chip",
+   "say": [
+    "China launched Micius, also called QUESS, on sixteenth August 2016.",
+    "It is the world's first quantum communication satellite.",
+    "In 2019, Google's Sycamore achieved quantum supremacy.",
+    "It performed a set task in about two hundred seconds."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "ms",
+     "icon": "fluent-emoji-flat:satellite",
+     "x": 330,
+     "y": 330,
+     "width": 260,
+     "height": 260,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "mi",
+     "x": 271,
+     "y": 620,
+     "text": "Micius (QUESS)",
+     "fontSize": 52,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "mi2",
+     "x": 242,
+     "y": 700,
+     "text": "China, 16 August 2016",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "first",
+     "x": 110,
+     "y": 800,
+     "width": 700,
+     "height": 170,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "World's first quantum comm satellite",
+      "fontSize": 32,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "div",
+     "x": 920,
+     "y": 280,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       720
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "chip",
+     "x": 1220,
+     "y": 330,
+     "width": 320,
+     "height": 260,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Sycamore",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "pinl0",
+     "x": 1160,
+     "y": 370,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       60,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "pinr0",
+     "x": 1540,
+     "y": 370,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       60,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "pinl1",
+     "x": 1160,
+     "y": 440,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       60,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "pinr1",
+     "x": 1540,
+     "y": 440,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       60,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "pinl2",
+     "x": 1160,
+     "y": 510,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       60,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "pinr2",
+     "x": 1540,
+     "y": 510,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       60,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "go",
+     "x": 1230,
+     "y": 620,
+     "text": "Google, 2019",
+     "fontSize": 48,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "qs",
+     "x": 1168,
+     "y": 700,
+     "text": "Quantum supremacy",
+     "fontSize": 48,
+     "strokeColor": "#8ce99a",
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "sw",
+     "x": 1230,
+     "y": 790,
+     "width": 200,
+     "height": 200,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "label": {
+      "text": "~200 s",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "task",
+     "x": 1470,
+     "y": 870,
+     "text": "a set task",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 THE MACHINES",
+   "heading": "Supercomputers on the page",
+   "say": [
+    "Pratyush is a supercomputer at IITM Pune, from 2018.",
+    "It was India's fastest supercomputer as of March 2018.",
+    "In 2007, IBM unveiled Blue Gene P.",
+    "Blue Gene P was the successor of Blue Gene L."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "rk0",
+     "x": 150,
+     "y": 330,
+     "width": 170,
+     "height": 420,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "line",
+     "id": "sl0_0",
+     "x": 180,
+     "y": 390,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       110,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "sl0_1",
+     "x": 180,
+     "y": 465,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       110,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "sl0_2",
+     "x": 180,
+     "y": 540,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       110,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "sl0_3",
+     "x": 180,
+     "y": 615,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       110,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "sl0_4",
+     "x": 180,
+     "y": 690,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       110,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "rk1",
+     "x": 350,
+     "y": 330,
+     "width": 170,
+     "height": 420,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "line",
+     "id": "sl1_0",
+     "x": 380,
+     "y": 390,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       110,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "sl1_1",
+     "x": 380,
+     "y": 465,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       110,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "sl1_2",
+     "x": 380,
+     "y": 540,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       110,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "sl1_3",
+     "x": 380,
+     "y": 615,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       110,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "sl1_4",
+     "x": 380,
+     "y": 690,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       110,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "rk2",
+     "x": 550,
+     "y": 330,
+     "width": 170,
+     "height": 420,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "line",
+     "id": "sl2_0",
+     "x": 580,
+     "y": 390,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       110,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "sl2_1",
+     "x": 580,
+     "y": 465,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       110,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "sl2_2",
+     "x": 580,
+     "y": 540,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       110,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "sl2_3",
+     "x": 580,
+     "y": 615,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       110,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "sl2_4",
+     "x": 580,
+     "y": 690,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       110,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "pr",
+     "x": 319,
+     "y": 790,
+     "text": "Pratyush",
+     "fontSize": 56,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "pr2",
+     "x": 279,
+     "y": 870,
+     "text": "IITM Pune, 2018",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "fast",
+     "x": 120,
+     "y": 930,
+     "width": 640,
+     "height": 90,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "India's fastest: March 2018",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "div",
+     "x": 920,
+     "y": 280,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       720
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "yr",
+     "x": 1071,
+     "y": 290,
+     "text": "IBM, 2007",
+     "fontSize": 44,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "bgp",
+     "x": 1360,
+     "y": 420,
+     "width": 420,
+     "height": 240,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Blue Gene/P",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "ibm",
+     "x": 1422,
+     "y": 690,
+     "text": "unveiled by IBM",
+     "fontSize": 38,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "bgl",
+     "x": 990,
+     "y": 780,
+     "width": 360,
+     "height": 180,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Blue Gene/L",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "suc",
+     "x": 1360,
+     "y": 830,
+     "width": 180,
+     "height": 70,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       180,
+       -70
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "sc",
+     "x": 1500,
+     "y": 830,
+     "text": "successor",
+     "fontSize": 40,
+     "strokeColor": "#8ce99a",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 THE MISSION",
+   "heading": "India's National Quantum Mission",
+   "say": [
+    "The National Quantum Mission was approved on nineteenth April 2023.",
+    "Its outlay is six thousand and three point six five crore rupees.",
+    "It runs from 2023-24 to 2030-31.",
+    "The target is fifty to one thousand physical qubits in eight years."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "nqm",
+     "x": 460,
+     "y": 270,
+     "width": 1000,
+     "height": 130,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "National Quantum Mission",
+      "fontSize": 54,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "ap",
+     "x": 708,
+     "y": 430,
+     "text": "Approved 19 April 2023",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "cn",
+     "icon": "fluent-emoji-flat:coin",
+     "x": 180,
+     "y": 520,
+     "width": 180,
+     "height": 180,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "amt",
+     "x": 679,
+     "y": 520,
+     "text": "₹6,003.65 crore",
+     "fontSize": 72,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "road",
+     "x": 200,
+     "y": 750,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1520,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 5,
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "s",
+     "x": 175,
+     "y": 725,
+     "width": 50,
+     "height": 50,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "f",
+     "x": 1695,
+     "y": 725,
+     "width": 50,
+     "height": 50,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "y1",
+     "x": 150,
+     "y": 800,
+     "text": "2023-24",
+     "fontSize": 44,
+     "strokeColor": "#8ce99a",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "y2",
+     "x": 1600,
+     "y": 800,
+     "text": "2030-31",
+     "fontSize": 44,
+     "strokeColor": "#ff8787",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "qb",
+     "x": 510,
+     "y": 860,
+     "width": 900,
+     "height": 140,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "50 to 1,000 physical qubits",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "ey",
+     "x": 1470,
+     "y": 910,
+     "text": "in 8 years",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 THE MISSION",
+   "heading": "Four hubs of the mission",
+   "say": [
+    "The mission has four thematic hubs.",
+    "Two of them are computing and communication.",
+    "The other two are sensing and metrology, and materials and devices."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "mid",
+     "x": 750,
+     "y": 530,
+     "width": 420,
+     "height": 220,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "4 thematic hubs",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "h1",
+     "x": 120,
+     "y": 290,
+     "width": 540,
+     "height": 170,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Computing",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "h2",
+     "x": 1260,
+     "y": 290,
+     "width": 540,
+     "height": 170,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Communication",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "k1",
+     "x": 800,
+     "y": 570,
+     "width": 160,
+     "height": 110,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -160,
+       -110
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "mid"
+     },
+     "end": {
+      "id": "h1"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "k2",
+     "x": 1120,
+     "y": 570,
+     "width": 160,
+     "height": 110,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       160,
+       -110
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "mid"
+     },
+     "end": {
+      "id": "h2"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "h3",
+     "x": 120,
+     "y": 820,
+     "width": 540,
+     "height": 170,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Sensing & metrology",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "h4",
+     "x": 1260,
+     "y": 820,
+     "width": 540,
+     "height": 170,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Materials & devices",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "k3",
+     "x": 800,
+     "y": 710,
+     "width": 160,
+     "height": 110,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -160,
+       110
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "mid"
+     },
+     "end": {
+      "id": "h3"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "k4",
+     "x": 1120,
+     "y": 710,
+     "width": 160,
+     "height": 110,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       160,
+       110
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "mid"
+     },
+     "end": {
+      "id": "h4"
+     }
+    },
+    {
+     "type": "image",
+     "id": "h1i",
+     "icon": "fluent-emoji-flat:desktop-computer",
+     "x": 300,
+     "y": 550,
+     "width": 180,
+     "height": 180,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "h2i",
+     "icon": "fluent-emoji-flat:satellite-antenna",
+     "x": 1440,
+     "y": 550,
+     "width": 180,
+     "height": 180,
+     "step": 1
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 THE MISSION",
+   "heading": "A year for quantum",
+   "say": [
+    "The United Nations marked 2025 as the International Year of Quantum Science and Technology.",
+    "It celebrates the centenary of quantum mechanics."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "gl",
+     "icon": "fluent-emoji-flat:globe-with-meridians",
+     "x": 180,
+     "y": 420,
+     "width": 260,
+     "height": 260,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "un",
+     "x": 150,
+     "y": 730,
+     "text": "United Nations",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "yy",
+     "x": 1075,
+     "y": 290,
+     "text": "2025",
+     "fontSize": 72,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "iy",
+     "x": 620,
+     "y": 430,
+     "width": 1100,
+     "height": 240,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "International Year of Quantum",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "iy2",
+     "x": 895,
+     "y": 700,
+     "text": "Science and Technology",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "tl",
+     "x": 400,
+     "y": 900,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1140,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 5,
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "d1",
+     "x": 375,
+     "y": 875,
+     "width": 50,
+     "height": 50,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "d2",
+     "x": 1515,
+     "y": 875,
+     "width": 50,
+     "height": 50,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "c1",
+     "x": 848,
+     "y": 820,
+     "text": "100 years",
+     "fontSize": 48,
+     "strokeColor": "#8ce99a",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "c2",
+     "x": 648,
+     "y": 950,
+     "text": "centenary of quantum mechanics",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "c3",
+     "x": 1498,
+     "y": 950,
+     "text": "2025",
+     "fontSize": 40,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "QUBITS",
+   "subtitle": "Fragile states, powerful machines",
+   "say": [
+    "We went from a single qubit to secure keys and a national mission.",
+    "Remember, decoherence is still the main barrier."
+   ]
+  }
+ ]
+}
