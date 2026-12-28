@@ -1,0 +1,2361 @@
+{
+ "id": "g2-5-16-6",
+ "topic": "Emerging Technology Frontiers – Artificial Intelligence, Quantum Computing, Robotics, 3D Printing, Advanced Materials",
+ "title": "AI Strategy and Governance – Recap",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Science and Technology",
+   "title": "AI STRATEGY AND RULES",
+   "subtitle": "National plans, global summits, key terms",
+   "highlight": [],
+   "say": [
+    "One AI mission in India carries more than ten thousand crore rupees.",
+    "Let us recap how India plans, builds and discusses artificial intelligence."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 STRATEGY AND MISSION",
+   "heading": "NITI Aayog: #AIforAll",
+   "say": [
+    "Start with the strategy of NITI Aayog, known by the hashtag AI for All.",
+    "It picks focus sectors where artificial intelligence should be put to work.",
+    "Remember the exception: defence manufacturing is not one of those focus sectors.",
+    "Examiners can slip it into a list, so strike it out."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "niti",
+     "x": 120,
+     "y": 300,
+     "width": 520,
+     "height": 130,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "NITI Aayog",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "all",
+     "x": 170,
+     "y": 540,
+     "width": 420,
+     "height": 210,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "#AIforAll",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 380,
+     "y": 440,
+     "width": 0,
+     "height": 92,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       92
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 0,
+     "start": {
+      "id": "niti"
+     },
+     "end": {
+      "id": "all"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i2",
+     "icon": "fluent-emoji-flat:robot",
+     "x": 290,
+     "y": 790,
+     "width": 180,
+     "height": 180,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "focus",
+     "x": 780,
+     "y": 330,
+     "width": 460,
+     "height": 520,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "t3",
+     "x": 867,
+     "y": 370,
+     "text": "FOCUS SECTORS",
+     "fontSize": 40,
+     "strokeColor": "#8ce99a",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "l4",
+     "x": 850,
+     "y": 440,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       320,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a5",
+     "x": 600,
+     "y": 645,
+     "width": 170,
+     "height": -30,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       170,
+       -30
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "all"
+     },
+     "end": {
+      "id": "focus"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i6",
+     "icon": "fluent-emoji-flat:brain",
+     "x": 910,
+     "y": 500,
+     "width": 200,
+     "height": 200,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t7",
+     "x": 871,
+     "y": 750,
+     "text": "AI put to work",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "i8",
+     "icon": "fluent-emoji-flat:factory",
+     "x": 1430,
+     "y": 420,
+     "width": 260,
+     "height": 260,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t9",
+     "x": 1329,
+     "y": 720,
+     "text": "Defence manufacturing",
+     "fontSize": 40,
+     "strokeColor": "#ff8787",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t10",
+     "x": 1362,
+     "y": 780,
+     "text": "NOT a focus sector",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "l11",
+     "x": 1420,
+     "y": 420,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       280,
+       260
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 8,
+     "step": 3
+    },
+    {
+     "type": "line",
+     "id": "l12",
+     "x": 1700,
+     "y": 420,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -280,
+       260
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 8,
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "r13",
+     "x": 1350,
+     "y": 880,
+     "width": 420,
+     "height": 100,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Strike it out",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 STRATEGY AND MISSION",
+   "heading": "IndiaAI Mission",
+   "say": [
+    "Next comes the IndiaAI Mission, dated March 2024.",
+    "It sits under the Ministry of Electronics and Information Technology.",
+    "Its outlay is 10,371.92 crore rupees.",
+    "Inside the mission, the Innovation Centre builds foundation models.",
+    "Think of a foundation model as a base that other applications can stand on."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "m",
+     "x": 120,
+     "y": 320,
+     "width": 560,
+     "height": 170,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "IndiaAI Mission",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t14",
+     "x": 279,
+     "y": 520,
+     "text": "March 2024",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "meity",
+     "x": 120,
+     "y": 640,
+     "width": 560,
+     "height": 150,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Ministry of Electronics and IT",
+      "fontSize": 30,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a15",
+     "x": 400,
+     "y": 630,
+     "width": 0,
+     "height": -45,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -45
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "meity"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i16",
+     "icon": "fluent-emoji-flat:money-bag",
+     "x": 130,
+     "y": 820,
+     "width": 180,
+     "height": 180,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t17",
+     "x": 340,
+     "y": 880,
+     "text": "₹10,371.92 crore",
+     "fontSize": 48,
+     "strokeColor": "#8ce99a",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "ic",
+     "x": 940,
+     "y": 320,
+     "width": 700,
+     "height": 150,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Innovation Centre",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a18",
+     "x": 690,
+     "y": 400,
+     "width": 240,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       240,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "m"
+     },
+     "end": {
+      "id": "ic"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a24",
+     "x": 1290,
+     "y": 480,
+     "width": 0,
+     "height": 150,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       150
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "ic"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r20",
+     "x": 880,
+     "y": 840,
+     "width": 820,
+     "height": 130,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Foundation models",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r21",
+     "x": 940,
+     "y": 670,
+     "width": 200,
+     "height": 160,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "App",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r22",
+     "x": 1190,
+     "y": 670,
+     "width": 200,
+     "height": 160,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "App",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r23",
+     "x": 1440,
+     "y": 670,
+     "width": 200,
+     "height": 160,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "App",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 STRATEGY AND MISSION",
+   "heading": "Quantum and AI campus",
+   "say": [
+    "Now bring the story home to Andhra Pradesh.",
+    "A NIELIT Quantum and AI campus is linked with Amaravati.",
+    "The figure attached to it is 730.70 crore rupees.",
+    "Keep the two amounts apart: the national mission is far bigger than this campus."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "l25",
+     "x": 120,
+     "y": 900,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       960,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "i26",
+     "icon": "fluent-emoji-flat:classical-building",
+     "x": 150,
+     "y": 320,
+     "width": 190,
+     "height": 190,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t27",
+     "x": 380,
+     "y": 390,
+     "text": "Andhra Pradesh",
+     "fontSize": 48,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "r28",
+     "x": 320,
+     "y": 620,
+     "width": 560,
+     "height": 280,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "line",
+     "id": "l29",
+     "x": 290,
+     "y": 620,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       310,
+       -130
+      ],
+      [
+       620,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "l30",
+     "x": 400,
+     "y": 680,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       200
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 6,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "l31",
+     "x": 480,
+     "y": 680,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       200
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 6,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "l32",
+     "x": 720,
+     "y": 680,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       200
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 6,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "l33",
+     "x": 800,
+     "y": 680,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       200
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 6,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "r34",
+     "x": 540,
+     "y": 760,
+     "width": 120,
+     "height": 140,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "t35",
+     "x": 527,
+     "y": 660,
+     "text": "NIELIT",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t36",
+     "x": 248,
+     "y": 940,
+     "text": "Quantum and AI campus, Amaravati",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "r37",
+     "x": 1180,
+     "y": 330,
+     "width": 600,
+     "height": 190,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "₹730.70 crore",
+      "fontSize": 60,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t38",
+     "x": 1315,
+     "y": 530,
+     "text": "for this campus",
+     "fontSize": 40,
+     "strokeColor": "#8ce99a",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "r39",
+     "x": 1240,
+     "y": 640,
+     "width": 200,
+     "height": 330,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r40",
+     "x": 1540,
+     "y": 950,
+     "width": 200,
+     "height": 20,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "t41",
+     "x": 1211,
+     "y": 580,
+     "text": "₹10,371.92 cr",
+     "fontSize": 36,
+     "strokeColor": "#ffa94d",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "t42",
+     "x": 1541,
+     "y": 890,
+     "text": "₹730.70 cr",
+     "fontSize": 36,
+     "strokeColor": "#8ce99a",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "t43",
+     "x": 1282,
+     "y": 980,
+     "text": "Mission",
+     "fontSize": 30,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "t44",
+     "x": 1590,
+     "y": 980,
+     "text": "Campus",
+     "fontSize": 30,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 GLOBAL SUMMITS",
+   "heading": "Three summits, three stops",
+   "say": [
+    "Three global summits make a neat timeline.",
+    "The AI Safety Summit of 2023 was hosted by the United Kingdom, at Bletchley Park.",
+    "The AI Action Summit came in February 2025, in Paris, France.",
+    "India co-chaired that Paris summit.",
+    "Then India itself hosts the India AI Impact Summit of 2026."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "l45",
+     "x": 100,
+     "y": 720,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1720,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l46",
+     "x": 100,
+     "y": 800,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1720,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l47",
+     "x": 130,
+     "y": 760,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       140,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l48",
+     "x": 600,
+     "y": 760,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       140,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l49",
+     "x": 1140,
+     "y": 760,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       140,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l50",
+     "x": 1660,
+     "y": 760,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       140,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "e51",
+     "x": 330,
+     "y": 724,
+     "width": 72,
+     "height": 72,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "l52",
+     "x": 366,
+     "y": 720,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -70
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "r53",
+     "x": 140,
+     "y": 450,
+     "width": 460,
+     "height": 200,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "AI Safety Summit",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t54",
+     "x": 300,
+     "y": 350,
+     "text": "2023",
+     "fontSize": 64,
+     "strokeColor": "#74c0fc",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t55",
+     "x": 201,
+     "y": 840,
+     "text": "Bletchley Park",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t56",
+     "x": 224,
+     "y": 910,
+     "text": "United Kingdom",
+     "fontSize": 38,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "e57",
+     "x": 920,
+     "y": 724,
+     "width": 72,
+     "height": 72,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "l58",
+     "x": 956,
+     "y": 720,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -70
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "r59",
+     "x": 720,
+     "y": 450,
+     "width": 470,
+     "height": 200,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "AI Action Summit",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t60",
+     "x": 814,
+     "y": 350,
+     "text": "Feb 2025",
+     "fontSize": 64,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t61",
+     "x": 894,
+     "y": 840,
+     "text": "Paris",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t62",
+     "x": 892,
+     "y": 910,
+     "text": "France",
+     "fontSize": 38,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "r63",
+     "x": 800,
+     "y": 960,
+     "width": 310,
+     "height": 60,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Co-chair: India",
+      "fontSize": 30,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "e64",
+     "x": 1520,
+     "y": 724,
+     "width": 72,
+     "height": 72,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4
+    },
+    {
+     "type": "line",
+     "id": "l65",
+     "x": 1556,
+     "y": 720,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -70
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 4
+    },
+    {
+     "type": "rectangle",
+     "id": "r66",
+     "x": 1300,
+     "y": 450,
+     "width": 520,
+     "height": 200,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "India AI Impact Summit",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t67",
+     "x": 1490,
+     "y": 350,
+     "text": "2026",
+     "fontSize": 64,
+     "strokeColor": "#8ce99a",
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "t68",
+     "x": 1415,
+     "y": 850,
+     "text": "Host: India",
+     "fontSize": 48,
+     "strokeColor": "#8ce99a",
+     "step": 4
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 GLOBAL SUMMITS",
+   "heading": "Safety, then Action, then Impact",
+   "say": [
+    "The names themselves give you a memory trick.",
+    "First comes Safety, with the United Kingdom.",
+    "Next comes Action, with France and India in the chair together.",
+    "Last comes Impact, with India as the host.",
+    "Safety, Action, Impact: say it twice and the order stays."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "l69",
+     "x": 120,
+     "y": 980,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1680,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "r70",
+     "x": 160,
+     "y": 780,
+     "width": 500,
+     "height": 200,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "SAFETY",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t71",
+     "x": 322,
+     "y": 710,
+     "text": "UK, 2023",
+     "fontSize": 40,
+     "strokeColor": "#74c0fc",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "i72",
+     "icon": "fluent-emoji-flat:shield",
+     "x": 330,
+     "y": 540,
+     "width": 150,
+     "height": 150,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "r73",
+     "x": 710,
+     "y": 620,
+     "width": 500,
+     "height": 360,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "ACTION",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t74",
+     "x": 740,
+     "y": 550,
+     "text": "France + India, 2025",
+     "fontSize": 40,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "i75",
+     "icon": "fluent-emoji-flat:handshake",
+     "x": 885,
+     "y": 380,
+     "width": 150,
+     "height": 150,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "r76",
+     "x": 1260,
+     "y": 460,
+     "width": 500,
+     "height": 520,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "IMPACT",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t77",
+     "x": 1389,
+     "y": 390,
+     "text": "India, 2026",
+     "fontSize": 40,
+     "strokeColor": "#8ce99a",
+     "step": 3
+    },
+    {
+     "type": "image",
+     "id": "i78",
+     "icon": "fluent-emoji-flat:trophy",
+     "x": 1435,
+     "y": 260,
+     "width": 120,
+     "height": 120,
+     "step": 3
+    },
+    {
+     "type": "arrow",
+     "id": "a79",
+     "x": 560,
+     "y": 500,
+     "width": 230,
+     "height": -90,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       230,
+       -90
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 4
+    },
+    {
+     "type": "arrow",
+     "id": "a80",
+     "x": 1100,
+     "y": 340,
+     "width": 230,
+     "height": -30,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       230,
+       -30
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "t81",
+     "x": 594,
+     "y": 270,
+     "text": "Safety, Action, Impact",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 4
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 TERMS AND MILITARY AI",
+   "heading": "Deepfakes",
+   "say": [
+    "Two terms complete the recap, and the first is deepfakes.",
+    "Deepfakes use generative adversarial networks.",
+    "The word adversarial suggests two sides set against each other.",
+    "So when a question asks what deepfakes use, answer with these networks."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "i82",
+     "icon": "fluent-emoji-flat:performing-arts",
+     "x": 180,
+     "y": 380,
+     "width": 260,
+     "height": 260,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t83",
+     "x": 171,
+     "y": 690,
+     "text": "DEEPFAKES",
+     "fontSize": 56,
+     "strokeColor": "#ff8787",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "r84",
+     "x": 720,
+     "y": 330,
+     "width": 1060,
+     "height": 620,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "t85",
+     "x": 875,
+     "y": 370,
+     "text": "Generative Adversarial Networks",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a86",
+     "x": 710,
+     "y": 510,
+     "width": -240,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -240,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t87",
+     "x": 537,
+     "y": 450,
+     "text": "powers",
+     "fontSize": 32,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "e88",
+     "x": 800,
+     "y": 500,
+     "width": 70,
+     "height": 70,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "e89",
+     "x": 800,
+     "y": 640,
+     "width": 70,
+     "height": 70,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "e90",
+     "x": 800,
+     "y": 780,
+     "width": 70,
+     "height": 70,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "e91",
+     "x": 980,
+     "y": 570,
+     "width": 70,
+     "height": 70,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "e92",
+     "x": 980,
+     "y": 710,
+     "width": 70,
+     "height": 70,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "l93",
+     "x": 875,
+     "y": 535,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       100,
+       70
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 2,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "l94",
+     "x": 875,
+     "y": 675,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       100,
+       -70
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 2,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "l95",
+     "x": 875,
+     "y": 675,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       100,
+       70
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 2,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "l96",
+     "x": 875,
+     "y": 815,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       100,
+       -70
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 2,
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "e97",
+     "x": 1450,
+     "y": 500,
+     "width": 70,
+     "height": 70,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "e98",
+     "x": 1450,
+     "y": 640,
+     "width": 70,
+     "height": 70,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "e99",
+     "x": 1450,
+     "y": 780,
+     "width": 70,
+     "height": 70,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "e100",
+     "x": 1630,
+     "y": 570,
+     "width": 70,
+     "height": 70,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "e101",
+     "x": 1630,
+     "y": 710,
+     "width": 70,
+     "height": 70,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "l102",
+     "x": 1525,
+     "y": 535,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       100,
+       70
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 2,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "l103",
+     "x": 1525,
+     "y": 675,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       100,
+       -70
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 2,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "l104",
+     "x": 1525,
+     "y": 675,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       100,
+       70
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 2,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "l105",
+     "x": 1525,
+     "y": 815,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       100,
+       -70
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 2,
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "a106",
+     "x": 1090,
+     "y": 650,
+     "width": 310,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       310,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "a107",
+     "x": 1400,
+     "y": 720,
+     "width": -310,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -310,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t108",
+     "x": 1168,
+     "y": 800,
+     "text": "against",
+     "fontSize": 40,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "r109",
+     "x": 140,
+     "y": 830,
+     "width": 500,
+     "height": 130,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Deepfakes use GANs",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 TERMS AND MILITARY AI",
+   "heading": "Generative AI creates",
+   "say": [
+    "The second term is Generative AI.",
+    "It creates new content, starting with text.",
+    "It also creates images.",
+    "And it can create music too."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "gen",
+     "x": 140,
+     "y": 480,
+     "width": 520,
+     "height": 320,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "Generative AI",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i110",
+     "icon": "fluent-emoji-flat:robot",
+     "x": 310,
+     "y": 270,
+     "width": 180,
+     "height": 180,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "tx",
+     "x": 1150,
+     "y": 270,
+     "width": 620,
+     "height": 200,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "image",
+     "id": "i111",
+     "icon": "fluent-emoji-flat:memo",
+     "x": 1200,
+     "y": 295,
+     "width": 150,
+     "height": 150,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t112",
+     "x": 1430,
+     "y": 345,
+     "text": "Text",
+     "fontSize": 56,
+     "strokeColor": "#74c0fc",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a113",
+     "x": 640,
+     "y": 550,
+     "width": 490,
+     "height": -180,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       490,
+       -180
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "gen"
+     },
+     "end": {
+      "id": "tx"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "im",
+     "x": 1150,
+     "y": 540,
+     "width": 620,
+     "height": 200,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "image",
+     "id": "i114",
+     "icon": "fluent-emoji-flat:framed-picture",
+     "x": 1200,
+     "y": 565,
+     "width": 150,
+     "height": 150,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t115",
+     "x": 1430,
+     "y": 615,
+     "text": "Images",
+     "fontSize": 56,
+     "strokeColor": "#8ce99a",
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "a116",
+     "x": 670,
+     "y": 640,
+     "width": 465,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       465,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "gen"
+     },
+     "end": {
+      "id": "im"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "mu",
+     "x": 1150,
+     "y": 810,
+     "width": 620,
+     "height": 200,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "image",
+     "id": "i117",
+     "icon": "fluent-emoji-flat:musical-keyboard",
+     "x": 1200,
+     "y": 835,
+     "width": 150,
+     "height": 150,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "t118",
+     "x": 1430,
+     "y": 885,
+     "text": "Music",
+     "fontSize": 56,
+     "strokeColor": "#ffa94d",
+     "step": 3
+    },
+    {
+     "type": "arrow",
+     "id": "a119",
+     "x": 640,
+     "y": 730,
+     "width": 490,
+     "height": 180,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       490,
+       180
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "gen"
+     },
+     "end": {
+      "id": "mu"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 TERMS AND MILITARY AI",
+   "heading": "REAIM: AI in the military",
+   "say": [
+    "Finally, artificial intelligence also raises questions in the military domain.",
+    "REAIM stands for responsible AI in the military domain.",
+    "The REAIM meeting of 2023 was hosted by the Netherlands.",
+    "Do not confuse it with the Safety Summit of 2023 in the United Kingdom."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "i120",
+     "icon": "fluent-emoji-flat:military-helmet",
+     "x": 160,
+     "y": 330,
+     "width": 240,
+     "height": 240,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "i121",
+     "icon": "fluent-emoji-flat:shield",
+     "x": 450,
+     "y": 340,
+     "width": 220,
+     "height": 220,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t122",
+     "x": 222,
+     "y": 620,
+     "text": "Military domain",
+     "fontSize": 48,
+     "strokeColor": "#ff8787",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "r123",
+     "x": 120,
+     "y": 740,
+     "width": 640,
+     "height": 220,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "t124",
+     "x": 341,
+     "y": 780,
+     "text": "REAIM",
+     "fontSize": 72,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t125",
+     "x": 202,
+     "y": 890,
+     "text": "Responsible AI, military",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "r126",
+     "x": 960,
+     "y": 330,
+     "width": 820,
+     "height": 250,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "image",
+     "id": "i127",
+     "icon": "fluent-emoji-flat:tulip",
+     "x": 1000,
+     "y": 375,
+     "width": 160,
+     "height": 160,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t128",
+     "x": 1316,
+     "y": 380,
+     "text": "REAIM 2023",
+     "fontSize": 56,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t129",
+     "x": 1301,
+     "y": 480,
+     "text": "Netherlands",
+     "fontSize": 56,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t130",
+     "x": 1205,
+     "y": 640,
+     "text": "not the same as",
+     "fontSize": 40,
+     "strokeColor": "#ff8787",
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "r131",
+     "x": 960,
+     "y": 730,
+     "width": 820,
+     "height": 230,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "t132",
+     "x": 1093,
+     "y": 770,
+     "text": "AI Safety Summit 2023",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "t133",
+     "x": 1185,
+     "y": 870,
+     "text": "United Kingdom",
+     "fontSize": 48,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "RECAP DONE",
+   "subtitle": "Who, when, where and how much",
+   "say": [
+    "Match each name with its place, its year and its amount.",
+    "Artificial intelligence is moving fast, and the rules around it are still being discussed.",
+    "A clear head for these facts will serve you well."
+   ]
+  }
+ ]
+}
