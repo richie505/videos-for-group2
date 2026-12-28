@@ -1,0 +1,1382 @@
+{
+ "id": "g2-4-49-4",
+ "topic": "Andhra Pradesh – Rocks and Minerals: Barytes, Limestone, Mica, Coal, Oil and Gas (kg Basin)",
+ "title": "Oil and Gas – Krishna-Godavari Basin",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "AP Rocks and Minerals",
+   "title": "OIL AND GAS",
+   "subtitle": "The Krishna-Godavari Basin",
+   "highlight": [
+    "Andhra Pradesh"
+   ],
+   "say": [
+    "In January 1995, an O N G C well near Amalapuram blew out.",
+    "It burned for about sixty five days, in the oil and gas story of Andhra Pradesh."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 THE BASIN",
+   "heading": "Where is AP's oil and gas?",
+   "say": [
+    "Andhra Pradesh's oil and gas basin is the Krishna-Godavari basin, also called the K G basin.",
+    "It has an onshore part, in Konaseema and the Godavari delta.",
+    "It also has an offshore part, under the sea.",
+    "Do not confuse it with the Barmer Sanchore basin, which is in Rajasthan."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "t0",
+     "x": 430,
+     "y": 270,
+     "text": "Krishna-Godavari (KG) basin",
+     "fontSize": 54,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "coast",
+     "x": 800,
+     "y": 370,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       60,
+       120
+      ],
+      [
+       10,
+       250
+      ],
+      [
+       90,
+       380
+      ],
+      [
+       40,
+       500
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "land",
+     "x": 130,
+     "y": 420,
+     "width": 590,
+     "height": 230,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Onshore",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "l1",
+     "x": 170,
+     "y": 680,
+     "text": "Konaseema and Godavari delta",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "palm",
+     "icon": "fluent-emoji-flat:palm-tree",
+     "x": 330,
+     "y": 790,
+     "width": 170,
+     "height": 170,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "sea",
+     "x": 960,
+     "y": 420,
+     "width": 520,
+     "height": 230,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Offshore",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "w1",
+     "x": 970,
+     "y": 710,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       60,
+       -22
+      ],
+      [
+       120,
+       0
+      ],
+      [
+       180,
+       -22
+      ],
+      [
+       240,
+       0
+      ],
+      [
+       300,
+       -22
+      ],
+      [
+       360,
+       0
+      ],
+      [
+       420,
+       -22
+      ],
+      [
+       480,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "w2",
+     "x": 1010,
+     "y": 760,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       60,
+       -22
+      ],
+      [
+       120,
+       0
+      ],
+      [
+       180,
+       -22
+      ],
+      [
+       240,
+       0
+      ],
+      [
+       300,
+       -22
+      ],
+      [
+       360,
+       0
+      ],
+      [
+       420,
+       -22
+      ],
+      [
+       480,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "ship",
+     "icon": "fluent-emoji-flat:ship",
+     "x": 1130,
+     "y": 800,
+     "width": 160,
+     "height": 160,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "raj",
+     "x": 1540,
+     "y": 440,
+     "width": 290,
+     "height": 190,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "transparent",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Rajasthan",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "r1",
+     "x": 1490,
+     "y": 660,
+     "text": "Barmer-Sanchore",
+     "fontSize": 34,
+     "strokeColor": "#ff8787",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "r2",
+     "x": 1490,
+     "y": 710,
+     "text": "a different basin",
+     "fontSize": 30,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 THE BASIN",
+   "heading": "How big is the basin?",
+   "say": [
+    "According to the D G H, the K G basin covers about fifty two thousand square kilometres.",
+    "Its hydrocarbon resource base is about one thousand one hundred and thirty million tonnes.",
+    "So it is large in area, and large in what lies beneath."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "area",
+     "x": 140,
+     "y": 330,
+     "width": 720,
+     "height": 340,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "a1",
+     "x": 330,
+     "y": 390,
+     "text": "Area (DGH)",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "a2",
+     "x": 285,
+     "y": 470,
+     "text": "52,000",
+     "fontSize": 110,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "a3",
+     "x": 345,
+     "y": 612,
+     "text": "sq km, about",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "res",
+     "x": 1060,
+     "y": 330,
+     "width": 720,
+     "height": 340,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "b1",
+     "x": 1180,
+     "y": 390,
+     "text": "Hydrocarbon resource base",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "b2",
+     "x": 1280,
+     "y": 470,
+     "text": "1,130",
+     "fontSize": 110,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "b3",
+     "x": 1220,
+     "y": 612,
+     "text": "million tonnes, about",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "ground",
+     "x": 140,
+     "y": 780,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       400,
+       -20
+      ],
+      [
+       820,
+       10
+      ],
+      [
+       1240,
+       -15
+      ],
+      [
+       1640,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "drum1",
+     "icon": "fluent-emoji-flat:oil-drum",
+     "x": 420,
+     "y": 830,
+     "width": 160,
+     "height": 160,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "drum2",
+     "icon": "fluent-emoji-flat:oil-drum",
+     "x": 880,
+     "y": 830,
+     "width": 160,
+     "height": 160,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "drum3",
+     "icon": "fluent-emoji-flat:oil-drum",
+     "x": 1340,
+     "y": 830,
+     "width": 160,
+     "height": 160,
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 FIELDS AND GAS",
+   "heading": "Ravva: oil and gas in shallow sea",
+   "say": [
+    "Now let us meet the fields, starting with Ravva, which lies in shallow water offshore.",
+    "It was found by O N G C in 1987.",
+    "Ravva is run as a joint venture, and Cairn India has been the operator since 1996.",
+    "The other partners are O N G C, Videocon Petroleum and Ravva Oil."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "s1",
+     "x": 100,
+     "y": 520,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       60,
+       -22
+      ],
+      [
+       120,
+       0
+      ],
+      [
+       180,
+       -22
+      ],
+      [
+       240,
+       0
+      ],
+      [
+       300,
+       -22
+      ],
+      [
+       360,
+       0
+      ],
+      [
+       420,
+       -22
+      ],
+      [
+       480,
+       0
+      ],
+      [
+       540,
+       -22
+      ],
+      [
+       600,
+       0
+      ],
+      [
+       660,
+       -22
+      ],
+      [
+       720,
+       0
+      ],
+      [
+       780,
+       -22
+      ],
+      [
+       840,
+       0
+      ],
+      [
+       900,
+       -22
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "bed",
+     "x": 100,
+     "y": 820,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       250,
+       -20
+      ],
+      [
+       520,
+       15
+      ],
+      [
+       900,
+       -5
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "rig",
+     "x": 330,
+     "y": 380,
+     "points": [
+      [
+       0,
+       440
+      ],
+      [
+       70,
+       0
+      ],
+      [
+       150,
+       0
+      ],
+      [
+       220,
+       440
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "deck",
+     "x": 360,
+     "y": 380,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       160,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 8,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "rv",
+     "x": 340,
+     "y": 300,
+     "text": "Ravva",
+     "fontSize": 56,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "sh",
+     "x": 630,
+     "y": 560,
+     "text": "Shallow water",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "disc",
+     "x": 170,
+     "y": 880,
+     "width": 560,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Found by ONGC, 1987",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "op",
+     "x": 1120,
+     "y": 300,
+     "width": 640,
+     "height": 170,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Cairn India",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "op2",
+     "x": 1250,
+     "y": 495,
+     "text": "Operator since 1996",
+     "fontSize": 36,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "p1",
+     "x": 1120,
+     "y": 590,
+     "width": 640,
+     "height": 110,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "ONGC",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "p2",
+     "x": 1120,
+     "y": 730,
+     "width": 640,
+     "height": 110,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Videocon Petroleum",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "p3",
+     "x": 1120,
+     "y": 870,
+     "width": 640,
+     "height": 110,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Ravva Oil",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 FIELDS AND GAS",
+   "heading": "KG-D6: gas from deep water",
+   "say": [
+    "The next name to remember is K G D six.",
+    "It is linked with Reliance Industries, along with B P.",
+    "It produces gas from deep water, unlike Ravva, which is in shallow water."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "s1",
+     "x": 100,
+     "y": 420,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       60,
+       -22
+      ],
+      [
+       120,
+       0
+      ],
+      [
+       180,
+       -22
+      ],
+      [
+       240,
+       0
+      ],
+      [
+       300,
+       -22
+      ],
+      [
+       360,
+       0
+      ],
+      [
+       420,
+       -22
+      ],
+      [
+       480,
+       0
+      ],
+      [
+       540,
+       -22
+      ],
+      [
+       600,
+       0
+      ],
+      [
+       660,
+       -22
+      ],
+      [
+       720,
+       0
+      ],
+      [
+       780,
+       -22
+      ],
+      [
+       840,
+       0
+      ],
+      [
+       900,
+       -22
+      ],
+      [
+       960,
+       0
+      ],
+      [
+       1020,
+       -22
+      ],
+      [
+       1080,
+       0
+      ],
+      [
+       1140,
+       -22
+      ],
+      [
+       1200,
+       0
+      ],
+      [
+       1260,
+       -22
+      ],
+      [
+       1320,
+       0
+      ],
+      [
+       1380,
+       -22
+      ],
+      [
+       1440,
+       0
+      ],
+      [
+       1500,
+       -22
+      ],
+      [
+       1560,
+       0
+      ],
+      [
+       1620,
+       -22
+      ],
+      [
+       1680,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "k",
+     "x": 160,
+     "y": 290,
+     "text": "KG-D6",
+     "fontSize": 64,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "ril",
+     "x": 620,
+     "y": 500,
+     "width": 680,
+     "height": 160,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Reliance Industries",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "bp",
+     "x": 900,
+     "y": 690,
+     "text": "with BP",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "bed",
+     "x": 100,
+     "y": 930,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       500,
+       -20
+      ],
+      [
+       1000,
+       15
+      ],
+      [
+       1700,
+       -10
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "pipe",
+     "x": 1560,
+     "y": 430,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       490
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 10,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "fl",
+     "icon": "fluent-emoji-flat:fire",
+     "x": 1485,
+     "y": 250,
+     "width": 135,
+     "height": 135,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "dg",
+     "x": 1130,
+     "y": 800,
+     "text": "Deepwater gas",
+     "fontSize": 46,
+     "strokeColor": "#8ce99a",
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "sh",
+     "x": 260,
+     "y": 420,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       200
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 6,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "shl",
+     "x": 160,
+     "y": 650,
+     "text": "Ravva: shallow",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 REFINING AND RISK",
+   "heading": "Two refineries to remember",
+   "say": [
+    "Oil must be refined, and two names matter here.",
+    "Tatipaka, in Konaseema, has an O N G C mini refinery, counted among India's oil refineries.",
+    "The main refinery of Andhra Pradesh is the H P C L refinery at Visakhapatnam."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "oil",
+     "icon": "fluent-emoji-flat:oil-drum",
+     "x": 870,
+     "y": 280,
+     "width": 180,
+     "height": 180,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "f1",
+     "icon": "fluent-emoji-flat:factory",
+     "x": 390,
+     "y": 500,
+     "width": 150,
+     "height": 150,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "tat",
+     "x": 180,
+     "y": 680,
+     "width": 580,
+     "height": 150,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Tatipaka",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t1",
+     "x": 260,
+     "y": 860,
+     "text": "ONGC mini-refinery, Konaseema",
+     "fontSize": 30,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t2",
+     "x": 300,
+     "y": 915,
+     "text": "An oil refinery of India",
+     "fontSize": 30,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "f2",
+     "icon": "fluent-emoji-flat:factory",
+     "x": 1310,
+     "y": 400,
+     "width": 260,
+     "height": 260,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "viz",
+     "x": 1060,
+     "y": 680,
+     "width": 760,
+     "height": 150,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "HPCL Visakhapatnam",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "v1",
+     "x": 1220,
+     "y": 860,
+     "text": "AP's main refinery",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 850,
+     "y": 420,
+     "width": 270,
+     "height": 90,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -270,
+       90
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1070,
+     "y": 420,
+     "width": 210,
+     "height": 80,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       210,
+       80
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 REFINING AND RISK",
+   "heading": "The Pasarlapudi blowout",
+   "say": [
+    "Finally, the Pasarlapudi blowout, at an O N G C well near Amalapuram.",
+    "The blowout began on the eighth of January 1995.",
+    "The fire burned for about sixty five days."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "ground",
+     "x": 100,
+     "y": 860,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1720,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "well",
+     "x": 420,
+     "y": 560,
+     "points": [
+      [
+       0,
+       300
+      ],
+      [
+       60,
+       0
+      ],
+      [
+       140,
+       0
+      ],
+      [
+       200,
+       300
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "fire",
+     "icon": "fluent-emoji-flat:fire",
+     "x": 395,
+     "y": 300,
+     "width": 250,
+     "height": 250,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "p",
+     "x": 240,
+     "y": 900,
+     "text": "Pasarlapudi ONGC well",
+     "fontSize": 40,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "am",
+     "x": 290,
+     "y": 960,
+     "text": "near Amalapuram",
+     "fontSize": 34,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "d",
+     "x": 860,
+     "y": 330,
+     "width": 860,
+     "height": 180,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Began 8 January 1995",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "tl",
+     "x": 880,
+     "y": 680,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       820,
+       0
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 8,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "e1",
+     "x": 880,
+     "y": 650,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       60
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 6,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "e2",
+     "x": 1700,
+     "y": 650,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       60
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 6,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "dur",
+     "x": 1060,
+     "y": 590,
+     "text": "about 65 days",
+     "fontSize": 56,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "fl",
+     "x": 1150,
+     "y": 730,
+     "text": "Fire burning",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "KG BASIN",
+   "subtitle": "Land, sea, fields and refineries",
+   "say": [
+    "Remember the basin, its fields, its refineries and the blowout.",
+    "Ravva is shallow, K G D six is deepwater, and Visakhapatnam has the state's main refinery."
+   ]
+  }
+ ]
+}
