@@ -1,0 +1,1419 @@
+{
+ "id": "g2-4-74-5",
+ "topic": "Demographic Dividend, Ageing and Population Policy",
+ "title": "Growth Terms – Natural Increase, RNI and Demographic Gap",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Population Studies",
+   "title": "POPULATION GROWTH TERMS",
+   "subtitle": "Natural increase, RNI and demographic gap",
+   "highlight": [],
+   "say": [
+    "A country records its births and its deaths every year.",
+    "What do these two counts tell us about population growth?"
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 BIRTHS AND DEATHS",
+   "heading": "Two basic rates",
+   "say": [
+    "Start with the crude birth rate, written in short as C B R.",
+    "It is the number of live births per thousand people in a year.",
+    "Next is the crude death rate, or C D R.",
+    "It is the number of deaths per thousand in a year."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "e1",
+     "icon": "fluent-emoji-flat:baby",
+     "x": 370,
+     "y": 260,
+     "width": 220,
+     "height": 220,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "e2",
+     "x": 180,
+     "y": 520,
+     "width": 600,
+     "height": 150,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Crude birth rate (CBR)",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e3",
+     "x": 311,
+     "y": 730,
+     "text": "Live births",
+     "fontSize": 56,
+     "strokeColor": "#74c0fc",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e4",
+     "x": 269,
+     "y": 830,
+     "text": "per 1,000 people",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e5",
+     "x": 359,
+     "y": 920,
+     "text": "in one year",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "e6",
+     "x": 960,
+     "y": 280,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       720
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 2,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "e7",
+     "icon": "fluent-emoji-flat:headstone",
+     "x": 1330,
+     "y": 260,
+     "width": 220,
+     "height": 220,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "e8",
+     "x": 1140,
+     "y": 520,
+     "width": 600,
+     "height": 150,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Crude death rate (CDR)",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e9",
+     "x": 1348,
+     "y": 730,
+     "text": "Deaths",
+     "fontSize": 56,
+     "strokeColor": "#ff8787",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "e10",
+     "x": 1321,
+     "y": 830,
+     "text": "per 1,000",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "e11",
+     "x": 1319,
+     "y": 920,
+     "text": "in one year",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 BIRTHS AND DEATHS",
+   "heading": "Natural increase",
+   "say": [
+    "Natural increase means births minus deaths.",
+    "In rates, it is the crude birth rate minus the crude death rate.",
+    "It does not include migration.",
+    "It also does not include marriage."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "e12",
+     "x": 140,
+     "y": 320,
+     "width": 420,
+     "height": 190,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Births",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e13",
+     "x": 634,
+     "y": 355,
+     "text": "−",
+     "fontSize": 96,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "e14",
+     "x": 760,
+     "y": 320,
+     "width": 420,
+     "height": 190,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Deaths",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e15",
+     "x": 1254,
+     "y": 355,
+     "text": "=",
+     "fontSize": 96,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "e16",
+     "x": 1380,
+     "y": 320,
+     "width": 440,
+     "height": 190,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Natural increase",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e17",
+     "x": 360,
+     "y": 590,
+     "width": 1200,
+     "height": 120,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Crude birth rate − crude death rate",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e18",
+     "x": 501,
+     "y": 790,
+     "text": "Left out:",
+     "fontSize": 48,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "e19",
+     "icon": "fluent-emoji-flat:airplane",
+     "x": 460,
+     "y": 870,
+     "width": 140,
+     "height": 140,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e20",
+     "x": 661,
+     "y": 915,
+     "text": "Migration",
+     "fontSize": 48,
+     "strokeColor": "#ff8787",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "e21",
+     "icon": "fluent-emoji-flat:wedding",
+     "x": 1120,
+     "y": 870,
+     "width": 140,
+     "height": 140,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "e22",
+     "x": 1314,
+     "y": 915,
+     "text": "Marriage",
+     "fontSize": 48,
+     "strokeColor": "#ff8787",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 BIRTHS AND DEATHS",
+   "heading": "Demographic gap",
+   "say": [
+    "The difference between the birth rate and the death rate has a name.",
+    "It is called the demographic gap.",
+    "In the demographic transition, this gap is widest in stage two."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "e23",
+     "x": 198,
+     "y": 350,
+     "text": "Birth rate",
+     "fontSize": 48,
+     "strokeColor": "#8ce99a",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "e24",
+     "x": 540,
+     "y": 380,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       300,
+       -10
+      ],
+      [
+       650,
+       5
+      ],
+      [
+       950,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 5,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e25",
+     "x": 198,
+     "y": 720,
+     "text": "Death rate",
+     "fontSize": 48,
+     "strokeColor": "#ff8787",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "e26",
+     "x": 540,
+     "y": 750,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       300,
+       10
+      ],
+      [
+       650,
+       -5
+      ],
+      [
+       950,
+       0
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 5,
+     "step": 0
+    },
+    {
+     "type": "arrow",
+     "id": "e27",
+     "x": 790,
+     "y": 400,
+     "width": 0,
+     "height": 330,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       330
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "e28",
+     "x": 790,
+     "y": 730,
+     "width": 0,
+     "height": 330,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -330
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "e29",
+     "x": 860,
+     "y": 500,
+     "width": 520,
+     "height": 130,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Demographic gap",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e30",
+     "x": 460,
+     "y": 850,
+     "width": 1000,
+     "height": 140,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Widest in stage 2 of the transition",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "e31",
+     "icon": "fluent-emoji-flat:hourglass-not-done",
+     "x": 1600,
+     "y": 840,
+     "width": 160,
+     "height": 160,
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 BIRTHS AND DEATHS",
+   "heading": "Rate of natural increase",
+   "say": [
+    "The rate of natural increase, or R N I, is written as a percentage.",
+    "Take the birth rate minus the death rate, then divide by ten.",
+    "This works when both rates are per thousand.",
+    "For example, take a birth rate of forty four and a death rate of eleven.",
+    "The difference is thirty three per thousand.",
+    "That is a natural increase of three point three percent a year."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "e32",
+     "x": 110,
+     "y": 280,
+     "width": 520,
+     "height": 130,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "RNI as a percentage",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e33",
+     "x": 700,
+     "y": 280,
+     "width": 1100,
+     "height": 130,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "RNI (%) = (CBR − CDR) / 10",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e34",
+     "x": 986,
+     "y": 440,
+     "text": "Both rates are per 1,000",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "e35",
+     "x": 140,
+     "y": 580,
+     "width": 400,
+     "height": 160,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "CBR 44",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e36",
+     "x": 140,
+     "y": 810,
+     "width": 400,
+     "height": 160,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "CDR 11",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e37",
+     "x": 570,
+     "y": 660,
+     "width": 200,
+     "height": 80,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       200,
+       80
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 4
+    },
+    {
+     "type": "arrow",
+     "id": "e38",
+     "x": 570,
+     "y": 890,
+     "width": 200,
+     "height": 80,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       200,
+       -80
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 4
+    },
+    {
+     "type": "rectangle",
+     "id": "e39",
+     "x": 800,
+     "y": 690,
+     "width": 420,
+     "height": 180,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 4,
+     "label": {
+      "text": "33 per 1,000",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e40",
+     "x": 1250,
+     "y": 780,
+     "width": 160,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       160,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 5
+    },
+    {
+     "type": "rectangle",
+     "id": "e41",
+     "x": 1440,
+     "y": 660,
+     "width": 380,
+     "height": 240,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 5,
+     "label": {
+      "text": "3.3% a year",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 ADDING MIGRATION",
+   "heading": "Actual growth",
+   "say": [
+    "Natural increase is not the whole story, because people also move.",
+    "Actual growth is natural increase plus net migration.",
+    "Net migration means in-migrants minus out-migrants."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "e42",
+     "x": 160,
+     "y": 330,
+     "width": 520,
+     "height": 190,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Natural increase",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "e43",
+     "icon": "fluent-emoji-flat:luggage",
+     "x": 880,
+     "y": 330,
+     "width": 180,
+     "height": 180,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e44",
+     "x": 754,
+     "y": 375,
+     "text": "+",
+     "fontSize": 96,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "e45",
+     "x": 1160,
+     "y": 330,
+     "width": 520,
+     "height": 190,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Net migration",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e46",
+     "x": 420,
+     "y": 550,
+     "width": 400,
+     "height": 150,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       400,
+       150
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "e47",
+     "x": 1420,
+     "y": 550,
+     "width": 400,
+     "height": 150,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -400,
+       150
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "e48",
+     "x": 660,
+     "y": 720,
+     "width": 600,
+     "height": 120,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Actual growth",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e49",
+     "x": 275,
+     "y": 910,
+     "text": "In-migrants",
+     "fontSize": 48,
+     "strokeColor": "#8ce99a",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e50",
+     "x": 700,
+     "y": 890,
+     "text": "−",
+     "fontSize": 72,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e51",
+     "x": 862,
+     "y": 910,
+     "text": "Out-migrants",
+     "fontSize": 48,
+     "strokeColor": "#ff8787",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e52",
+     "x": 1318,
+     "y": 910,
+     "text": "= net migration",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 ADDING MIGRATION",
+   "heading": "Positive or negative growth",
+   "say": [
+    "Growth is positive when births exceed deaths.",
+    "It is also positive with permanent net in-migration.",
+    "Growth is negative when births are below deaths.",
+    "Out-migration also gives negative growth."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "e53",
+     "x": 140,
+     "y": 270,
+     "width": 720,
+     "height": 120,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Positive growth",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e54",
+     "x": 200,
+     "y": 720,
+     "width": 0,
+     "height": 240,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -240
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "e55",
+     "x": 300,
+     "y": 470,
+     "width": 560,
+     "height": 130,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Births exceed deaths",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e56",
+     "x": 300,
+     "y": 650,
+     "width": 560,
+     "height": 130,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Permanent net in-migration",
+      "fontSize": 32,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "e57",
+     "icon": "fluent-emoji-flat:airplane-arrival",
+     "x": 420,
+     "y": 830,
+     "width": 170,
+     "height": 170,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "e58",
+     "x": 960,
+     "y": 270,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       730
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 2,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "e59",
+     "x": 1060,
+     "y": 270,
+     "width": 720,
+     "height": 120,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Negative growth",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e60",
+     "x": 1720,
+     "y": 480,
+     "width": 0,
+     "height": 240,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       240
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "e61",
+     "x": 1060,
+     "y": 470,
+     "width": 560,
+     "height": 130,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Births below deaths",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e62",
+     "x": 1060,
+     "y": 650,
+     "width": 560,
+     "height": 130,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "Out-migration",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "e63",
+     "icon": "fluent-emoji-flat:airplane-departure",
+     "x": 1280,
+     "y": 830,
+     "width": 170,
+     "height": 170,
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 WORLD MILESTONES",
+   "heading": "World population milestones",
+   "say": [
+    "Finally, look at how fast the world's population has grown.",
+    "It took over a million years to reach one billion.",
+    "The world reached five billion in nineteen eighty seven.",
+    "It reached six billion in nineteen ninety nine.",
+    "So that billion was added in just twelve years."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "e64",
+     "icon": "fluent-emoji-flat:globe-showing-asia-australia",
+     "x": 150,
+     "y": 270,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "e65",
+     "x": 100,
+     "y": 700,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       85,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 6,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "e66",
+     "x": 335,
+     "y": 700,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       330,
+       14
+      ],
+      [
+       650,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 6,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "e67",
+     "x": 1135,
+     "y": 700,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       220,
+       -12
+      ],
+      [
+       430,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 6,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "e68",
+     "x": 1715,
+     "y": 700,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       115,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 6,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "e69",
+     "x": 200,
+     "y": 640,
+     "width": 120,
+     "height": 120,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e70",
+     "x": 191,
+     "y": 800,
+     "text": "1 billion",
+     "fontSize": 56,
+     "strokeColor": "#74c0fc",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e71",
+     "x": 180,
+     "y": 900,
+     "text": "Over a million years",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "e72",
+     "x": 1000,
+     "y": 640,
+     "width": 120,
+     "height": 120,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e73",
+     "x": 921,
+     "y": 800,
+     "text": "5 billion",
+     "fontSize": 56,
+     "strokeColor": "#8ce99a",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e74",
+     "x": 1007,
+     "y": 900,
+     "text": "1987",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "e75",
+     "x": 1580,
+     "y": 640,
+     "width": 120,
+     "height": 120,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "e76",
+     "x": 1501,
+     "y": 800,
+     "text": "6 billion",
+     "fontSize": 56,
+     "strokeColor": "#ffa94d",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "e77",
+     "x": 1587,
+     "y": 900,
+     "text": "1999",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "line",
+     "id": "e78",
+     "x": 1060,
+     "y": 600,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -80
+      ],
+      [
+       580,
+       -80
+      ],
+      [
+       580,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 4,
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "e79",
+     "x": 1150,
+     "y": 420,
+     "text": "Just 12 years",
+     "fontSize": 56,
+     "strokeColor": "#ffd43b",
+     "step": 4
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "GROWTH TERMS",
+   "subtitle": "Births, deaths and migration",
+   "say": [
+    "Births minus deaths gives natural increase, and the gap between the two rates is the demographic gap.",
+    "Add net migration, and you get actual growth.",
+    "Keep these three ideas separate, and the terms stay clear."
+   ]
+  }
+ ]
+}
