@@ -1,0 +1,1957 @@
+{
+ "id": "g2-2-55-5",
+ "topic": "Salient Features of the Indian Constitution",
+ "title": "Federal System with Unitary Bias",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Indian Polity",
+   "title": "FEDERAL, WITH A TILT",
+   "subtitle": "Federal system with a unitary bias",
+   "highlight": [],
+   "say": [
+    "India has states, yet every Indian holds only one citizenship.",
+    "So is India a true federation, or something in between?"
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 THE NAME",
+   "heading": "A word that is missing",
+   "say": [
+    "Search the Constitution for the word federation.",
+    "You will not find it used there.",
+    "Instead, India is called a Union of States.",
+    "Yet it has both federal features and unitary features."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "book",
+     "x": 120,
+     "y": 300,
+     "width": 640,
+     "height": 520,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "line",
+     "id": "spine",
+     "x": 180,
+     "y": 300,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       520
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "bk",
+     "x": 260,
+     "y": 340,
+     "text": "THE CONSTITUTION",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "mag",
+     "icon": "fluent-emoji-flat:magnifying-glass-tilted-left",
+     "x": 340,
+     "y": 440,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "fed",
+     "x": 300,
+     "y": 690,
+     "text": "\"federation\" ?",
+     "fontSize": 52,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "nouse",
+     "x": 860,
+     "y": 330,
+     "width": 420,
+     "height": 150,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Not used",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 760,
+     "y": 405,
+     "width": 100,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       100,
+       0
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "book"
+     },
+     "end": {
+      "id": "nouse"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "uos",
+     "x": 1360,
+     "y": 330,
+     "width": 460,
+     "height": 150,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Union of States",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1280,
+     "y": 405,
+     "width": 80,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       80,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "nouse"
+     },
+     "end": {
+      "id": "uos"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "f1",
+     "x": 860,
+     "y": 640,
+     "width": 430,
+     "height": 240,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "label": {
+      "text": "Federal",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "u1",
+     "x": 1380,
+     "y": 640,
+     "width": 430,
+     "height": 240,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "label": {
+      "text": "Unitary",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "plus",
+     "x": 1315,
+     "y": 730,
+     "text": "+",
+     "fontSize": 64,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 FEDERAL FEATURES",
+   "heading": "Power is divided",
+   "say": [
+    "Start with the federal side.",
+    "India has two levels of government, and later three.",
+    "Powers are divided between them through three Lists.",
+    "These Lists sit in the Seventh Schedule of the Constitution."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "bld",
+     "icon": "fluent-emoji-flat:classical-building",
+     "x": 130,
+     "y": 280,
+     "width": 190,
+     "height": 190,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "h0",
+     "x": 360,
+     "y": 350,
+     "text": "FEDERAL SIDE",
+     "fontSize": 56,
+     "strokeColor": "#74c0fc",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "un",
+     "x": 130,
+     "y": 520,
+     "width": 460,
+     "height": 120,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Union",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "st",
+     "x": 130,
+     "y": 690,
+     "width": 460,
+     "height": 120,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "States",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "th",
+     "x": 130,
+     "y": 860,
+     "width": 460,
+     "height": 120,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Third level (later)",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "l1",
+     "x": 900,
+     "y": 420,
+     "width": 260,
+     "height": 330,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "List 1",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "l2",
+     "x": 1210,
+     "y": 420,
+     "width": 260,
+     "height": 330,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "List 2",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "l3",
+     "x": 1520,
+     "y": 420,
+     "width": 260,
+     "height": 330,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "List 3",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "dp",
+     "x": 1110,
+     "y": 330,
+     "text": "Division of powers",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "brace",
+     "x": 900,
+     "y": 790,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       40
+      ],
+      [
+       880,
+       40
+      ],
+      [
+       880,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "sch",
+     "x": 1130,
+     "y": 880,
+     "text": "Seventh Schedule",
+     "fontSize": 52,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 FEDERAL FEATURES",
+   "heading": "The pillars of the federal side",
+   "say": [
+    "The Constitution is written, supreme and rigid.",
+    "The judiciary is independent.",
+    "Parliament is bicameral, which means it has two houses."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "roof",
+     "x": 160,
+     "y": 450,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       800,
+       -180
+      ],
+      [
+       1600,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "base",
+     "x": 140,
+     "y": 940,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1640,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "p1",
+     "x": 200,
+     "y": 480,
+     "width": 460,
+     "height": 440,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "p1a",
+     "x": 330,
+     "y": 560,
+     "text": "Written",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "p1b",
+     "x": 320,
+     "y": 670,
+     "text": "Supreme",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "p1c",
+     "x": 355,
+     "y": 780,
+     "text": "Rigid",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "p2",
+     "x": 730,
+     "y": 480,
+     "width": 460,
+     "height": 440,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "image",
+     "id": "sc",
+     "icon": "fluent-emoji-flat:balance-scale",
+     "x": 860,
+     "y": 510,
+     "width": 200,
+     "height": 200,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "p2a",
+     "x": 810,
+     "y": 750,
+     "text": "Independent",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "p2b",
+     "x": 845,
+     "y": 830,
+     "text": "judiciary",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "p3",
+     "x": 1260,
+     "y": 480,
+     "width": 460,
+     "height": 440,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "p3a",
+     "x": 1370,
+     "y": 510,
+     "text": "Bicameral",
+     "fontSize": 44,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "h1",
+     "x": 1300,
+     "y": 600,
+     "width": 380,
+     "height": 130,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "House one",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "h2",
+     "x": 1300,
+     "y": 760,
+     "width": 380,
+     "height": 130,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "House two",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 FEDERAL FEATURES",
+   "heading": "Which features stand out?",
+   "say": [
+    "The most prominent federal feature is the division of powers.",
+    "Next come the independent judiciary and the supremacy of the Constitution."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "top",
+     "x": 710,
+     "y": 460,
+     "width": 500,
+     "height": 520,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "one",
+     "x": 935,
+     "y": 500,
+     "text": "1",
+     "fontSize": 72,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t1",
+     "x": 810,
+     "y": 660,
+     "text": "Division of",
+     "fontSize": 52,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t2",
+     "x": 850,
+     "y": 750,
+     "text": "powers",
+     "fontSize": 52,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "cr",
+     "icon": "fluent-emoji-flat:crown",
+     "x": 870,
+     "y": 270,
+     "width": 170,
+     "height": 170,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "ij",
+     "x": 150,
+     "y": 640,
+     "width": 480,
+     "height": 340,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "ij1",
+     "x": 240,
+     "y": 740,
+     "text": "Independent",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "ij2",
+     "x": 270,
+     "y": 830,
+     "text": "judiciary",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "sup",
+     "x": 1290,
+     "y": 640,
+     "width": 480,
+     "height": 340,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "s1",
+     "x": 1370,
+     "y": 740,
+     "text": "Supremacy of",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "s2",
+     "x": 1350,
+     "y": 830,
+     "text": "Constitution",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 FEDERAL FEATURES",
+   "heading": "Not \"the\" federal feature",
+   "say": [
+    "Be careful with four other items in an exam.",
+    "Allocation of financial resources is not counted as the federal feature.",
+    "Nor is the Finance Commission.",
+    "The same is true of the integrated judiciary and emergency powers."
+   ],
+   "elements": [
+    {
+     "type": "diamond",
+     "id": "warn",
+     "x": 760,
+     "y": 270,
+     "width": 400,
+     "height": 230,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "Careful",
+      "fontSize": 30,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "mg",
+     "icon": "fluent-emoji-flat:magnifying-glass-tilted-right",
+     "x": 1240,
+     "y": 280,
+     "width": 180,
+     "height": 180,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "c1",
+     "x": 110,
+     "y": 640,
+     "width": 390,
+     "height": 240,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "image",
+     "id": "mb",
+     "icon": "fluent-emoji-flat:money-bag",
+     "x": 245,
+     "y": 490,
+     "width": 120,
+     "height": 120,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "c1a",
+     "x": 195,
+     "y": 700,
+     "text": "Financial",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "c1b",
+     "x": 195,
+     "y": 780,
+     "text": "resources",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "c2",
+     "x": 540,
+     "y": 640,
+     "width": 390,
+     "height": 240,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "c2a",
+     "x": 640,
+     "y": 700,
+     "text": "Finance",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "c2b",
+     "x": 590,
+     "y": 780,
+     "text": "Commission",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "c3",
+     "x": 990,
+     "y": 640,
+     "width": 390,
+     "height": 240,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "c3a",
+     "x": 1070,
+     "y": 700,
+     "text": "Integrated",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "c3b",
+     "x": 1080,
+     "y": 780,
+     "text": "judiciary",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "c4",
+     "x": 1420,
+     "y": 640,
+     "width": 390,
+     "height": 240,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "c4a",
+     "x": 1500,
+     "y": 700,
+     "text": "Emergency",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "c4b",
+     "x": 1540,
+     "y": 780,
+     "text": "powers",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "not",
+     "x": 660,
+     "y": 940,
+     "text": "Not \"the\" federal feature",
+     "fontSize": 48,
+     "strokeColor": "#ff8787",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 UNITARY BIAS",
+   "heading": "A strong Centre",
+   "say": [
+    "Now look at the unitary side.",
+    "India has a strong Centre, following the Canada model.",
+    "The Centre appoints the Governor of a state.",
+    "There are also all-India services.",
+    "States do not have their own separate constitutions."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "h",
+     "x": 130,
+     "y": 290,
+     "text": "UNITARY SIDE",
+     "fontSize": 56,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "cen",
+     "x": 710,
+     "y": 420,
+     "width": 500,
+     "height": 260,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "label": {
+      "text": "Strong Centre",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "can",
+     "x": 750,
+     "y": 310,
+     "text": "Canada model",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "gov",
+     "x": 130,
+     "y": 830,
+     "width": 440,
+     "height": 150,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Governor",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 760,
+     "y": 630,
+     "width": 360,
+     "height": 190,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -360,
+       190
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "cen"
+     },
+     "end": {
+      "id": "gov"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "ais",
+     "x": 740,
+     "y": 830,
+     "width": 440,
+     "height": 150,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "All-India services",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 960,
+     "y": 690,
+     "width": 0,
+     "height": 130,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       130
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "cen"
+     },
+     "end": {
+      "id": "ais"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "nsc",
+     "x": 1350,
+     "y": 830,
+     "width": 440,
+     "height": 150,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "State level",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "no1",
+     "x": 1380,
+     "y": 560,
+     "text": "No separate",
+     "fontSize": 44,
+     "strokeColor": "#ff8787",
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "no2",
+     "x": 1380,
+     "y": 630,
+     "text": "state constitutions",
+     "fontSize": 44,
+     "strokeColor": "#ff8787",
+     "step": 4
+    },
+    {
+     "type": "image",
+     "id": "sc",
+     "icon": "fluent-emoji-flat:scroll",
+     "x": 1590,
+     "y": 370,
+     "width": 160,
+     "height": 160,
+     "step": 4
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 UNITARY BIAS",
+   "heading": "One citizen, one court system",
+   "say": [
+    "Citizenship is single, as given in Part Two.",
+    "India has no dual citizenship.",
+    "The judiciary is integrated, not split into two separate systems.",
+    "Emergency provisions add to the Centre's strength."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "pp",
+     "icon": "fluent-emoji-flat:passport-control",
+     "x": 190,
+     "y": 290,
+     "width": 170,
+     "height": 170,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "cit",
+     "x": 110,
+     "y": 520,
+     "width": 430,
+     "height": 230,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "Citizen of India",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "pt",
+     "x": 240,
+     "y": 790,
+     "text": "Part II",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "nd1",
+     "x": 130,
+     "y": 900,
+     "text": "No dual citizenship",
+     "fontSize": 44,
+     "strokeColor": "#ff8787",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "sct",
+     "x": 750,
+     "y": 300,
+     "width": 420,
+     "height": 130,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Supreme Court",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "hct",
+     "x": 750,
+     "y": 520,
+     "width": 420,
+     "height": 130,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "High Courts",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "lct",
+     "x": 750,
+     "y": 740,
+     "width": 420,
+     "height": 130,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Lower courts",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "j1",
+     "x": 960,
+     "y": 430,
+     "width": 0,
+     "height": 90,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       90
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "sct"
+     },
+     "end": {
+      "id": "hct"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "j2",
+     "x": 960,
+     "y": 650,
+     "width": 0,
+     "height": 90,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       90
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "hct"
+     },
+     "end": {
+      "id": "lct"
+     }
+    },
+    {
+     "type": "text",
+     "id": "ij",
+     "x": 770,
+     "y": 920,
+     "text": "Integrated judiciary",
+     "fontSize": 44,
+     "strokeColor": "#8ce99a",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "sh",
+     "icon": "fluent-emoji-flat:shield",
+     "x": 1470,
+     "y": 290,
+     "width": 190,
+     "height": 190,
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "em",
+     "x": 1340,
+     "y": 540,
+     "width": 450,
+     "height": 330,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "e1",
+     "x": 1440,
+     "y": 620,
+     "text": "Emergency",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "e2",
+     "x": 1430,
+     "y": 720,
+     "text": "provisions",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 UNITARY BIAS",
+   "heading": "One auditor for all",
+   "say": [
+    "The Comptroller and Auditor General audits the Union accounts.",
+    "The same office audits the State accounts too.",
+    "A single office for the whole country is a unitary feature, not a federal one."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "cag",
+     "x": 680,
+     "y": 320,
+     "width": 560,
+     "height": 180,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "CAG",
+      "fontSize": 64,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "led",
+     "icon": "fluent-emoji-flat:ledger",
+     "x": 1330,
+     "y": 310,
+     "width": 190,
+     "height": 190,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "ua",
+     "x": 180,
+     "y": 720,
+     "width": 520,
+     "height": 180,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Union accounts",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 760,
+     "y": 500,
+     "width": 260,
+     "height": 220,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -260,
+       220
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 0,
+     "start": {
+      "id": "cag"
+     },
+     "end": {
+      "id": "ua"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "sa",
+     "x": 1220,
+     "y": 720,
+     "width": 520,
+     "height": 180,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "State accounts",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1160,
+     "y": 500,
+     "width": 260,
+     "height": 220,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       260,
+       220
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "cag"
+     },
+     "end": {
+      "id": "sa"
+     }
+    },
+    {
+     "type": "text",
+     "id": "one",
+     "x": 750,
+     "y": 620,
+     "text": "One single office",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "uf",
+     "x": 720,
+     "y": 950,
+     "text": "Unitary, not federal",
+     "fontSize": 48,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 UNITARY BIAS",
+   "heading": "India and the USA",
+   "say": [
+    "Compare Indian States with those in the USA.",
+    "In the USA, states have their own constitutions and there is dual citizenship.",
+    "Indian States have no separate constitutions and no dual citizenship."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "mid",
+     "x": 960,
+     "y": 290,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       690
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "u",
+     "x": 420,
+     "y": 290,
+     "text": "USA",
+     "fontSize": 72,
+     "strokeColor": "#74c0fc",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "i",
+     "x": 1310,
+     "y": 290,
+     "text": "INDIA",
+     "fontSize": 72,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "u1",
+     "x": 190,
+     "y": 480,
+     "width": 620,
+     "height": 180,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Own state constitutions",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "u2",
+     "x": 190,
+     "y": 730,
+     "width": 620,
+     "height": 180,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Dual citizenship",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "i1",
+     "x": 1110,
+     "y": 480,
+     "width": 620,
+     "height": 180,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "No state constitutions",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "i2",
+     "x": 1110,
+     "y": 730,
+     "width": 620,
+     "height": 180,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "No dual citizenship",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 QUASI-FEDERAL",
+   "heading": "Federal in form, unitary in spirit",
+   "say": [
+    "So India is described as quasi-federal.",
+    "Wheare's name goes with this idea: federal in form, unitary in spirit.",
+    "In an emergency, the structure turns unitary.",
+    "This happens without any formal amendment."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "q",
+     "x": 660,
+     "y": 270,
+     "width": 600,
+     "height": 170,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "Quasi-federal",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "wh",
+     "x": 180,
+     "y": 500,
+     "text": "Wheare",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "form",
+     "x": 160,
+     "y": 580,
+     "width": 620,
+     "height": 220,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Federal in form",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "sp",
+     "x": 250,
+     "y": 870,
+     "text": "Unitary in spirit",
+     "fontSize": 52,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "sir",
+     "icon": "fluent-emoji-flat:shield",
+     "x": 880,
+     "y": 590,
+     "width": 170,
+     "height": 170,
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "a",
+     "x": 800,
+     "y": 690,
+     "width": 60,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       60,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "form"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1070,
+     "y": 690,
+     "width": 60,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       60,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "end": {
+      "id": "uni"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "uni",
+     "x": 1140,
+     "y": 580,
+     "width": 620,
+     "height": 220,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Unitary",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "em",
+     "x": 850,
+     "y": 500,
+     "text": "Emergency",
+     "fontSize": 44,
+     "strokeColor": "#ff8787",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "na",
+     "x": 1150,
+     "y": 870,
+     "text": "No formal amendment",
+     "fontSize": 48,
+     "strokeColor": "#ff8787",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "QUASI-FEDERAL",
+   "subtitle": "Federal form, unitary spirit",
+   "say": [
+    "India divides power between levels, yet keeps a strong Centre.",
+    "In an emergency, that tilt becomes a full turn towards unity.",
+    "Remember it as federal in form and unitary in spirit."
+   ]
+  }
+ ]
+}
