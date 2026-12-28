@@ -1,0 +1,1946 @@
+{
+ "id": "g2-4-41-12",
+ "topic": "Natural Vegetation of India and Forest Cover (india State of Forest Report)",
+ "title": "Forest Types and Natural Vegetation",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Indian Geography",
+   "title": "FOREST TYPES",
+   "subtitle": "Rainfall, regions and mangroves",
+   "highlight": [
+    "Andhra Pradesh"
+   ],
+   "say": [
+    "Why does Andhra Pradesh have bamboo hills, red sanders slopes and mangrove creeks?",
+    "Let us read its forests, starting with the rain that feeds them."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 FORESTS BY RAINFALL",
+   "heading": "Rainfall decides the forest",
+   "say": [
+    "Forest types here are sorted mainly by how much rain they receive.",
+    "Moist deciduous forests get 125 to 200 centimetres, the maximum rain.",
+    "For India as a whole, their range is 100 to 200 centimetres.",
+    "Dry deciduous forests, the largest group, get 75 to 100 centimetres.",
+    "Short thorn forests survive on less than 70 centimetres.",
+    "The fourth type, the tidal or mangrove forest, belongs to the coast."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "rain",
+     "icon": "fluent-emoji-flat:cloud-with-rain",
+     "x": 90,
+     "y": 270,
+     "width": 170,
+     "height": 170,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "h",
+     "x": 290,
+     "y": 330,
+     "text": "More rain, different forest",
+     "fontSize": 48,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "m",
+     "x": 120,
+     "y": 500,
+     "width": 420,
+     "height": 460,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Moist deciduous",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "mr",
+     "x": 185,
+     "y": 440,
+     "text": "125 to 200 cm",
+     "fontSize": 44,
+     "strokeColor": "#8ce99a",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "mi",
+     "x": 1180,
+     "y": 330,
+     "text": "India range: 100 to 200 cm",
+     "fontSize": 40,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "d",
+     "x": 580,
+     "y": 640,
+     "width": 420,
+     "height": 320,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Dry deciduous",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "dr",
+     "x": 660,
+     "y": 580,
+     "text": "75 to 100 cm",
+     "fontSize": 44,
+     "strokeColor": "#ffa94d",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "dl",
+     "x": 710,
+     "y": 860,
+     "text": "Largest",
+     "fontSize": 36,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "s",
+     "x": 1040,
+     "y": 790,
+     "width": 360,
+     "height": 170,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Short thorn",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "sr",
+     "x": 1090,
+     "y": 730,
+     "text": "Below 70 cm",
+     "fontSize": 44,
+     "strokeColor": "#ff8787",
+     "step": 4
+    },
+    {
+     "type": "rectangle",
+     "id": "t",
+     "x": 1460,
+     "y": 700,
+     "width": 360,
+     "height": 260,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 5,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Mangrove",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "tr",
+     "x": 1565,
+     "y": 640,
+     "text": "Coastal",
+     "fontSize": 44,
+     "strokeColor": "#74c0fc",
+     "step": 5
+    },
+    {
+     "type": "image",
+     "id": "wv",
+     "icon": "fluent-emoji-flat:water-wave",
+     "x": 1560,
+     "y": 460,
+     "width": 160,
+     "height": 160,
+     "step": 5
+    },
+    {
+     "type": "line",
+     "id": "base",
+     "x": 100,
+     "y": 980,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1740,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 5
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 FORESTS BY RAINFALL",
+   "heading": "Moist deciduous: the north coast hills",
+   "say": [
+    "Moist deciduous forests grow in the erstwhile Srikakulam and Visakhapatnam districts.",
+    "They also cover the agency area of East Godavari.",
+    "Papikonda National Park is a moist deciduous forest.",
+    "These moist hills give us bamboo and sandalwood."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "hill",
+     "x": 100,
+     "y": 720,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       220,
+       -300
+      ],
+      [
+       380,
+       -130
+      ],
+      [
+       580,
+       -380
+      ],
+      [
+       790,
+       -90
+      ],
+      [
+       950,
+       -260
+      ],
+      [
+       1140,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "a",
+     "x": 100,
+     "y": 760,
+     "width": 520,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Srikakulam",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b",
+     "x": 660,
+     "y": 760,
+     "width": 520,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Visakhapatnam",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "c",
+     "x": 100,
+     "y": 900,
+     "width": 1080,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "East Godavari agency area",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "p",
+     "x": 1330,
+     "y": 300,
+     "width": 500,
+     "height": 240,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "label": {
+      "text": "Papikonda NP",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "t1",
+     "icon": "fluent-emoji-flat:deciduous-tree",
+     "x": 1480,
+     "y": 580,
+     "width": 200,
+     "height": 200,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "bm",
+     "x": 1280,
+     "y": 850,
+     "width": 260,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Bamboo",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "sw",
+     "x": 1580,
+     "y": 850,
+     "width": 260,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Sandalwood",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "h1",
+     "icon": "fluent-emoji-flat:herb",
+     "x": 1350,
+     "y": 660,
+     "width": 120,
+     "height": 120,
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 FORESTS BY RAINFALL",
+   "heading": "Dry deciduous: the largest group",
+   "say": [
+    "Dry deciduous forests are found in the erstwhile Kadapa and Kurnool districts.",
+    "They run along the Seshachalam and Nallamala hill belt.",
+    "The Seshachalam hills themselves carry dry deciduous forest.",
+    "Common species are teak, Terminalia, red sanders and Anogeissus."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "k",
+     "x": 100,
+     "y": 280,
+     "width": 440,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Kadapa",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "u",
+     "x": 100,
+     "y": 450,
+     "width": 440,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Kurnool",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "ridge",
+     "x": 660,
+     "y": 600,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       160,
+       -230
+      ],
+      [
+       300,
+       -110
+      ],
+      [
+       500,
+       -300
+      ],
+      [
+       700,
+       -90
+      ],
+      [
+       900,
+       -250
+      ],
+      [
+       1160,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "rl",
+     "x": 850,
+     "y": 620,
+     "text": "Seshachalam and Nallamala belt",
+     "fontSize": 40,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "se",
+     "x": 100,
+     "y": 640,
+     "width": 560,
+     "height": 180,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "label": {
+      "text": "Seshachalam hills",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "sl",
+     "x": 215,
+     "y": 840,
+     "text": "Dry deciduous",
+     "fontSize": 40,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "s1",
+     "x": 740,
+     "y": 860,
+     "width": 240,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Teak",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "s2",
+     "x": 1010,
+     "y": 860,
+     "width": 260,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Terminalia",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "s3",
+     "x": 1300,
+     "y": 860,
+     "width": 270,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Red sanders",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "s4",
+     "x": 1600,
+     "y": 860,
+     "width": 240,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Anogeissus",
+      "fontSize": 30,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "tr",
+     "icon": "fluent-emoji-flat:deciduous-tree",
+     "x": 1200,
+     "y": 680,
+     "width": 150,
+     "height": 150,
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 FORESTS BY RAINFALL",
+   "heading": "Thorn and tidal forests",
+   "say": [
+    "Short thorn forests occur in Kadapa, Kurnool, Chittoor and Anantapur.",
+    "Mangroves, also called Koringa forests, grow at the mouths of the Godavari and Krishna.",
+    "Look for them in the Coringa and Krishna wildlife sanctuaries.",
+    "They also spread over the coastal alluvial belt of Krishna district."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "cac",
+     "icon": "fluent-emoji-flat:cactus",
+     "x": 90,
+     "y": 280,
+     "width": 180,
+     "height": 180,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "th",
+     "x": 285,
+     "y": 340,
+     "text": "Short thorn",
+     "fontSize": 52,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "a",
+     "x": 100,
+     "y": 520,
+     "width": 360,
+     "height": 100,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Kadapa",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b",
+     "x": 100,
+     "y": 650,
+     "width": 360,
+     "height": 100,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Kurnool",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "c",
+     "x": 100,
+     "y": 780,
+     "width": 360,
+     "height": 100,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Chittoor",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "d",
+     "x": 100,
+     "y": 910,
+     "width": 360,
+     "height": 100,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Anantapur",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "div",
+     "x": 640,
+     "y": 270,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       740
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 2,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "mh",
+     "x": 720,
+     "y": 280,
+     "text": "Mangroves or Koringa forests",
+     "fontSize": 48,
+     "strokeColor": "#74c0fc",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "god",
+     "x": 720,
+     "y": 420,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       200,
+       40
+      ],
+      [
+       400,
+       10
+      ],
+      [
+       620,
+       90
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 5,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "gl",
+     "x": 760,
+     "y": 500,
+     "text": "Godavari",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "kri",
+     "x": 720,
+     "y": 720,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       220,
+       -50
+      ],
+      [
+       420,
+       10
+      ],
+      [
+       620,
+       -20
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 5,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "kl",
+     "x": 760,
+     "y": 740,
+     "text": "Krishna",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "w1",
+     "x": 1390,
+     "y": 370,
+     "width": 450,
+     "height": 190,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "label": {
+      "text": "Coringa WLS",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "w2",
+     "x": 1390,
+     "y": 620,
+     "width": 450,
+     "height": 190,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "label": {
+      "text": "Krishna WLS",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "al",
+     "x": 720,
+     "y": 890,
+     "width": 1120,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Coastal alluvial belt, Krishna district",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 THE DRY FOREST STATE",
+   "heading": "A tropical deciduous state",
+   "say": [
+    "Andhra Pradesh forests are mainly tropical deciduous.",
+    "Most of the natural vegetation is dry deciduous.",
+    "Dense tropical forests are found in the Eastern Ghats.",
+    "Shrub or scrub vegetation is common on the Deccan plateau in Rayalaseema.",
+    "Red sanders is endemic to Andhra Pradesh."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "top",
+     "x": 560,
+     "y": 270,
+     "width": 800,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "Tropical deciduous",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "most",
+     "x": 660,
+     "y": 450,
+     "text": "Mostly dry deciduous",
+     "fontSize": 52,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "gh",
+     "x": 100,
+     "y": 800,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       150,
+       -220
+      ],
+      [
+       270,
+       -90
+      ],
+      [
+       430,
+       -260
+      ],
+      [
+       600,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "g1",
+     "icon": "fluent-emoji-flat:evergreen-tree",
+     "x": 150,
+     "y": 830,
+     "width": 150,
+     "height": 150,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "gl",
+     "x": 340,
+     "y": 860,
+     "text": "Eastern Ghats",
+     "fontSize": 44,
+     "strokeColor": "#8ce99a",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "gd",
+     "x": 340,
+     "y": 930,
+     "text": "Dense forests",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "pl",
+     "x": 1060,
+     "y": 800,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       120,
+       -150
+      ],
+      [
+       640,
+       -150
+      ],
+      [
+       760,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 3
+    },
+    {
+     "type": "image",
+     "id": "g2",
+     "icon": "fluent-emoji-flat:herb",
+     "x": 1080,
+     "y": 830,
+     "width": 150,
+     "height": 150,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "pl1",
+     "x": 1270,
+     "y": 860,
+     "text": "Deccan plateau",
+     "fontSize": 44,
+     "strokeColor": "#ffa94d",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "pl2",
+     "x": 1270,
+     "y": 930,
+     "text": "Scrub in Rayalaseema",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "rs",
+     "x": 700,
+     "y": 840,
+     "width": 320,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Red sanders",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "en",
+     "x": 760,
+     "y": 780,
+     "text": "Endemic",
+     "fontSize": 36,
+     "strokeColor": "#ff8787",
+     "step": 4
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 THE DRY FOREST STATE",
+   "heading": "Nallamala: the biggest forest",
+   "say": [
+    "The biggest forest of the state is Nallamala.",
+    "It is a dry deciduous forest.",
+    "The Gundlakamma forest zone is a part of it."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "n",
+     "x": 160,
+     "y": 300,
+     "width": 1200,
+     "height": 700,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "nt",
+     "x": 560,
+     "y": 400,
+     "text": "NALLAMALA",
+     "fontSize": 72,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "nb",
+     "x": 540,
+     "y": 500,
+     "text": "Biggest forest",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "t1",
+     "icon": "fluent-emoji-flat:deciduous-tree",
+     "x": 330,
+     "y": 600,
+     "width": 200,
+     "height": 200,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "dd",
+     "x": 610,
+     "y": 620,
+     "text": "Dry deciduous",
+     "fontSize": 48,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "gz",
+     "x": 640,
+     "y": 730,
+     "width": 560,
+     "height": 190,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "label": {
+      "text": "Gundlakamma zone",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "po",
+     "x": 1460,
+     "y": 740,
+     "text": "Part of",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "po2",
+     "x": 1460,
+     "y": 800,
+     "text": "Nallamala",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "t2",
+     "icon": "fluent-emoji-flat:evergreen-tree",
+     "x": 1520,
+     "y": 360,
+     "width": 220,
+     "height": 220,
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 THE DRY FOREST STATE",
+   "heading": "ISFR 2019 forest types",
+   "say": [
+    "The India State of Forest Report of 2019 also measures forest types.",
+    "Southern Dry Mixed Deciduous forest is the largest, with 15,128 square kilometres.",
+    "Dry Deciduous Scrub comes next, with 12,551 square kilometres.",
+    "Mangroves and Littoral forests cover 418 square kilometres."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "u",
+     "x": 120,
+     "y": 280,
+     "text": "Area in sq km",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "ax",
+     "x": 500,
+     "y": 370,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       640
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "l1",
+     "x": 100,
+     "y": 440,
+     "text": "Southern Dry",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "l1b",
+     "x": 100,
+     "y": 495,
+     "text": "Mixed Deciduous",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "b1",
+     "x": 520,
+     "y": 420,
+     "width": 1080,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Largest",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "v1",
+     "x": 1630,
+     "y": 465,
+     "text": "15,128",
+     "fontSize": 56,
+     "strokeColor": "#8ce99a",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "l2",
+     "x": 100,
+     "y": 660,
+     "text": "Dry Deciduous",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "l2b",
+     "x": 100,
+     "y": 715,
+     "text": "Scrub",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "b2",
+     "x": 520,
+     "y": 640,
+     "width": 896,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "v2",
+     "x": 1446,
+     "y": 685,
+     "text": "12,551",
+     "fontSize": 56,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "l3",
+     "x": 100,
+     "y": 880,
+     "text": "Mangroves and",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "l3b",
+     "x": 100,
+     "y": 935,
+     "text": "Littoral",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "b3",
+     "x": 520,
+     "y": 860,
+     "width": 34,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "v3",
+     "x": 590,
+     "y": 900,
+     "text": "418",
+     "fontSize": 56,
+     "strokeColor": "#74c0fc",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 MANGROVE COAST",
+   "heading": "Coringa: forest at the river mouth",
+   "say": [
+    "Coringa is a mangrove forest.",
+    "It stands where the Godavari meets the backwaters of the Bay of Bengal.",
+    "Tidal forests were taken up on a large scale in the Sixth Five Year Plan."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "co",
+     "x": 700,
+     "y": 460,
+     "width": 520,
+     "height": 260,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "Coringa",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "cr",
+     "icon": "fluent-emoji-flat:crab",
+     "x": 870,
+     "y": 740,
+     "width": 160,
+     "height": 160,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "tr",
+     "icon": "fluent-emoji-flat:palm-tree",
+     "x": 870,
+     "y": 270,
+     "width": 170,
+     "height": 170,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "gd",
+     "x": 100,
+     "y": 520,
+     "width": 380,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Godavari",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "bb",
+     "x": 1440,
+     "y": 520,
+     "width": 400,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Bay of Bengal",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 490,
+     "y": 590,
+     "width": 200,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       200,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "start": {
+      "id": "gd"
+     },
+     "end": {
+      "id": "co"
+     },
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1430,
+     "y": 590,
+     "width": 200,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -200,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "start": {
+      "id": "bb"
+     },
+     "end": {
+      "id": "co"
+     },
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "bw",
+     "x": 1210,
+     "y": 750,
+     "text": "Backwaters",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "fp",
+     "x": 460,
+     "y": 910,
+     "width": 1000,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "6th Five-Year Plan: large scale",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 MANGROVE COAST",
+   "heading": "How big is this mangrove belt?",
+   "say": [
+    "The Godavari and Krishna estuaries are called India's second largest mangrove ecosystem.",
+    "That ranking holds true on the east coast.",
+    "By the forest report's area figures, Andhra Pradesh is behind West Bengal, Gujarat, and Andaman and Nicobar."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "es",
+     "x": 100,
+     "y": 320,
+     "width": 760,
+     "height": 300,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "Godavari-Krishna",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "sec",
+     "x": 200,
+     "y": 650,
+     "text": "Called India's 2nd largest",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "src",
+     "x": 330,
+     "y": 720,
+     "text": "Source: APSES",
+     "fontSize": 34,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "ec",
+     "x": 150,
+     "y": 840,
+     "width": 660,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "True on the east coast",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "hd",
+     "x": 1100,
+     "y": 280,
+     "text": "ISFR area: AP is behind",
+     "fontSize": 44,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "w",
+     "x": 1100,
+     "y": 380,
+     "width": 700,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "West Bengal",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "g",
+     "x": 1100,
+     "y": 570,
+     "width": 700,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Gujarat",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "an",
+     "x": 1100,
+     "y": 760,
+     "width": 700,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Andaman and Nicobar",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 MANGROVE COAST",
+   "heading": "Recent mangrove news",
+   "say": [
+    "The forest report of 2023 showed good news for mangroves.",
+    "Andhra Pradesh mangrove cover rose by 13.01 square kilometres.",
+    "The Mishti programme for mangroves was launched on 5 June 2023."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "r",
+     "x": 100,
+     "y": 300,
+     "width": 520,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "ISFR 2023",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "sd",
+     "icon": "fluent-emoji-flat:seedling",
+     "x": 260,
+     "y": 500,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "up",
+     "x": 760,
+     "y": 700,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       140,
+       -90
+      ],
+      [
+       260,
+       -60
+      ],
+      [
+       420,
+       -280
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 6,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "hd",
+     "x": 1180,
+     "y": 420,
+     "points": [
+      [
+       -70,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       70
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 6,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "v",
+     "x": 1280,
+     "y": 420,
+     "text": "+13.01",
+     "fontSize": 72,
+     "strokeColor": "#8ce99a",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "v2",
+     "x": 1280,
+     "y": 530,
+     "text": "sq km of mangroves",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "m",
+     "x": 400,
+     "y": 780,
+     "width": 1120,
+     "height": 200,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "MISHTI: 5 June 2023",
+      "fontSize": 64,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "wv",
+     "icon": "fluent-emoji-flat:water-wave",
+     "x": 150,
+     "y": 800,
+     "width": 180,
+     "height": 180,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "wv2",
+     "icon": "fluent-emoji-flat:water-wave",
+     "x": 1590,
+     "y": 800,
+     "width": 180,
+     "height": 180,
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "FOREST RAIN",
+   "subtitle": "Rainfall explains the forest",
+   "say": [
+    "Remember the ladder of rain, from moist forest down to thorn.",
+    "Then place the mangroves at the river mouths, where land meets the sea.",
+    "Every forest tells you something about its water."
+   ]
+  }
+ ]
+}
