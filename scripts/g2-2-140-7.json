@@ -1,0 +1,1995 @@
+{
+ "id": "g2-2-140-7",
+ "topic": "Elections – Delimitation, Model Code of Conduct, Evm-vvpat, Nota, Election Petitions",
+ "title": "Candidates, RPA Acts, Machinery and Election Petitions",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Indian Polity",
+   "title": "CANDIDATES AND PETITIONS",
+   "subtitle": "RPA Acts and election machinery",
+   "highlight": [],
+   "say": [
+    "Anyone can dream of a seat in the Lok Sabha.",
+    "But who may stand, who runs the poll, and who settles disputes?"
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 CANDIDATES",
+   "heading": "Who can stand?",
+   "say": [
+    "A Lok Sabha candidate must be an Indian citizen on the roll of any constituency, aged 25 or more.",
+    "Residence in the constituency being contested is not needed.",
+    "Under Section 8 of the 1951 Act, made by Parliament, a sentence of two years or more disqualifies.",
+    "It lasts during the sentence and for six more years after release.",
+    "A minister who is not a member must be qualified for membership, not merely be a voter."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:person-raising-hand",
+     "x": 90,
+     "y": 260,
+     "width": 200,
+     "height": 200,
+     "step": 0,
+     "id": "e1"
+    },
+    {
+     "type": "rectangle",
+     "x": 320,
+     "y": 270,
+     "width": 560,
+     "height": 180,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Citizen on any roll\nage 25+",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e2"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:house-with-garden",
+     "x": 990,
+     "y": 270,
+     "width": 180,
+     "height": 180,
+     "step": 1,
+     "id": "e3"
+    },
+    {
+     "type": "text",
+     "x": 1310,
+     "y": 300,
+     "text": "Residence there\nnot needed",
+     "fontSize": 46,
+     "strokeColor": "#ffd43b",
+     "step": 1,
+     "id": "e4"
+    },
+    {
+     "type": "line",
+     "x": 100,
+     "y": 500,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1720,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 2,
+     "id": "e5"
+    },
+    {
+     "type": "text",
+     "x": 235,
+     "y": 530,
+     "text": "Sec. 8, RPA 1951",
+     "fontSize": 42,
+     "strokeColor": "#ffa94d",
+     "step": 2,
+     "id": "e6"
+    },
+    {
+     "type": "rectangle",
+     "x": 110,
+     "y": 610,
+     "width": 440,
+     "height": 140,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Conviction:\n2+ years",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "con"
+    },
+    {
+     "type": "arrow",
+     "x": 550,
+     "y": 680,
+     "width": 130,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       130,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "con"
+     },
+     "end": {
+      "id": "dur"
+     },
+     "id": "e8"
+    },
+    {
+     "type": "rectangle",
+     "x": 680,
+     "y": 610,
+     "width": 420,
+     "height": 140,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Disqualified:\nsentence",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "dur"
+    },
+    {
+     "type": "arrow",
+     "x": 1100,
+     "y": 680,
+     "width": 130,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       130,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "dur"
+     },
+     "end": {
+      "id": "six"
+     },
+     "id": "e10"
+    },
+    {
+     "type": "rectangle",
+     "x": 1230,
+     "y": 610,
+     "width": 560,
+     "height": 140,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "+ 6 years\nafter release",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "six"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:necktie",
+     "x": 150,
+     "y": 830,
+     "width": 160,
+     "height": 160,
+     "step": 4,
+     "id": "e12"
+    },
+    {
+     "type": "text",
+     "x": 401,
+     "y": 850,
+     "text": "Non-member minister",
+     "fontSize": 42,
+     "strokeColor": "#a5d8ff",
+     "step": 4,
+     "id": "e13"
+    },
+    {
+     "type": "arrow",
+     "x": 900,
+     "y": 880,
+     "width": 180,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       180,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 4,
+     "id": "e14"
+    },
+    {
+     "type": "rectangle",
+     "x": 1100,
+     "y": 810,
+     "width": 690,
+     "height": 140,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Must qualify for membership",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e15"
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 ACTS AND POLLS",
+   "heading": "Two Acts, two jobs",
+   "say": [
+    "The Representation of the People Act, 1950, covers seat allocation, delimitation framework, voter qualifications and rolls.",
+    "Its linked Articles are 81, 82, 170, 171, 325 and 326.",
+    "The 1951 Act covers conduct of elections, disqualifications and registration of parties under Section 29A.",
+    "It also covers corrupt practices and election petitions.",
+    "Its linked Articles are 84, 102, 173, 191, 324 and 329."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "x": 960,
+     "y": 270,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       730
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 0,
+     "id": "e1"
+    },
+    {
+     "type": "text",
+     "x": 359,
+     "y": 260,
+     "text": "RPA 1950",
+     "fontSize": 64,
+     "strokeColor": "#ffd43b",
+     "step": 0,
+     "id": "e2"
+    },
+    {
+     "type": "rectangle",
+     "x": 150,
+     "y": 370,
+     "width": 700,
+     "height": 110,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Seats and delimitation",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e3"
+    },
+    {
+     "type": "rectangle",
+     "x": 150,
+     "y": 520,
+     "width": 700,
+     "height": 110,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Voter qualifications, rolls",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e4"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:scroll",
+     "x": 120,
+     "y": 750,
+     "width": 160,
+     "height": 160,
+     "step": 1,
+     "id": "e5"
+    },
+    {
+     "type": "text",
+     "x": 349,
+     "y": 770,
+     "text": "Articles 81, 82, 170,\n171, 325, 326",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 1,
+     "id": "e6"
+    },
+    {
+     "type": "text",
+     "x": 1279,
+     "y": 260,
+     "text": "RPA 1951",
+     "fontSize": 64,
+     "strokeColor": "#ffa94d",
+     "step": 2,
+     "id": "e7"
+    },
+    {
+     "type": "rectangle",
+     "x": 1070,
+     "y": 370,
+     "width": 700,
+     "height": 110,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Conduct, disqualifications",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e8"
+    },
+    {
+     "type": "rectangle",
+     "x": 1070,
+     "y": 520,
+     "width": 700,
+     "height": 110,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Party registration: Sec. 29A",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e9"
+    },
+    {
+     "type": "rectangle",
+     "x": 1070,
+     "y": 670,
+     "width": 700,
+     "height": 110,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Corrupt practices, petitions",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e10"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:balance-scale",
+     "x": 1030,
+     "y": 840,
+     "width": 150,
+     "height": 150,
+     "step": 4,
+     "id": "e11"
+    },
+    {
+     "type": "text",
+     "x": 1258,
+     "y": 860,
+     "text": "Articles 84, 102, 173,\n191, 324, 329",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 4,
+     "id": "e12"
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 ACTS AND POLLS",
+   "heading": "Starting and running a poll",
+   "say": [
+    "On the Election Commission's recommendation, the formal notification is issued under Sections 14 and 15.",
+    "The President issues it for the Lok Sabha, and the Governor for an Assembly.",
+    "The Commission notifies the schedule and allots symbols, and nominations are scrutinised.",
+    "But the validity of an election is settled only by the courts.",
+    "Under Sections 77 and 78, expense accounts go to the District Election Officer within 30 days."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "x": 80,
+     "y": 320,
+     "width": 420,
+     "height": 140,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "ECI\nrecommends",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "eci"
+    },
+    {
+     "type": "arrow",
+     "x": 500,
+     "y": 390,
+     "width": 140,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       140,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 0,
+     "start": {
+      "id": "eci"
+     },
+     "end": {
+      "id": "not"
+     },
+     "id": "e2"
+    },
+    {
+     "type": "rectangle",
+     "x": 640,
+     "y": 320,
+     "width": 500,
+     "height": 140,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Notification\nSec. 14 / 15",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "not"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:classical-building",
+     "x": 1220,
+     "y": 280,
+     "width": 150,
+     "height": 150,
+     "step": 1,
+     "id": "e4"
+    },
+    {
+     "type": "text",
+     "x": 1504,
+     "y": 290,
+     "text": "President:\nLok Sabha",
+     "fontSize": 42,
+     "strokeColor": "#8ce99a",
+     "step": 1,
+     "id": "e5"
+    },
+    {
+     "type": "text",
+     "x": 1516,
+     "y": 440,
+     "text": "Governor:\nAssembly",
+     "fontSize": 42,
+     "strokeColor": "#ffa94d",
+     "step": 1,
+     "id": "e6"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:calendar",
+     "x": 130,
+     "y": 580,
+     "width": 160,
+     "height": 160,
+     "step": 2,
+     "id": "e7"
+    },
+    {
+     "type": "text",
+     "x": 131,
+     "y": 760,
+     "text": "Schedule",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 2,
+     "id": "e8"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:magnifying-glass-tilted-left",
+     "x": 430,
+     "y": 580,
+     "width": 160,
+     "height": 160,
+     "step": 2,
+     "id": "e9"
+    },
+    {
+     "type": "text",
+     "x": 401,
+     "y": 760,
+     "text": "Nominations",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 2,
+     "id": "e10"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:identification-card",
+     "x": 730,
+     "y": 580,
+     "width": 160,
+     "height": 160,
+     "step": 2,
+     "id": "e11"
+    },
+    {
+     "type": "text",
+     "x": 741,
+     "y": 760,
+     "text": "Symbols",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 2,
+     "id": "e12"
+    },
+    {
+     "type": "line",
+     "x": 1000,
+     "y": 550,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       440
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 3,
+     "id": "e13"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:balance-scale",
+     "x": 1090,
+     "y": 580,
+     "width": 190,
+     "height": 190,
+     "step": 3,
+     "id": "e14"
+    },
+    {
+     "type": "text",
+     "x": 1306,
+     "y": 630,
+     "text": "Validity: courts only",
+     "fontSize": 44,
+     "strokeColor": "#ff8787",
+     "step": 3,
+     "id": "e15"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:receipt",
+     "x": 1090,
+     "y": 820,
+     "width": 160,
+     "height": 160,
+     "step": 4,
+     "id": "e16"
+    },
+    {
+     "type": "rectangle",
+     "x": 1310,
+     "y": 830,
+     "width": 500,
+     "height": 150,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Accounts to DEO\nin 30 days",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e17"
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 ROLLS AND PARTIES",
+   "heading": "Cleaning and building the rolls",
+   "say": [
+    "Electoral rolls have four qualifying dates.",
+    "They are 1 January, 1 April, 1 July and 1 October.",
+    "A Special Intensive Revision rebuilds the roll.",
+    "In Bihar, this revision removed about 70 lakh names."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:clipboard",
+     "x": 100,
+     "y": 260,
+     "width": 190,
+     "height": 190,
+     "step": 0,
+     "id": "e1"
+    },
+    {
+     "type": "text",
+     "x": 483,
+     "y": 290,
+     "text": "4 qualifying dates",
+     "fontSize": 56,
+     "strokeColor": "#ffd43b",
+     "step": 0,
+     "id": "e2"
+    },
+    {
+     "type": "line",
+     "x": 150,
+     "y": 520,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1620,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 5,
+     "step": 1,
+     "id": "e3"
+    },
+    {
+     "type": "ellipse",
+     "x": 275,
+     "y": 495,
+     "width": 50,
+     "height": 50,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "id": "e4"
+    },
+    {
+     "type": "text",
+     "x": 237,
+     "y": 580,
+     "text": "1 Jan",
+     "fontSize": 46,
+     "strokeColor": "#f1f3f5",
+     "step": 1,
+     "id": "e5"
+    },
+    {
+     "type": "ellipse",
+     "x": 715,
+     "y": 495,
+     "width": 50,
+     "height": 50,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "id": "e6"
+    },
+    {
+     "type": "text",
+     "x": 677,
+     "y": 580,
+     "text": "1 Apr",
+     "fontSize": 46,
+     "strokeColor": "#f1f3f5",
+     "step": 1,
+     "id": "e7"
+    },
+    {
+     "type": "ellipse",
+     "x": 1155,
+     "y": 495,
+     "width": 50,
+     "height": 50,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "id": "e8"
+    },
+    {
+     "type": "text",
+     "x": 1117,
+     "y": 580,
+     "text": "1 Jul",
+     "fontSize": 46,
+     "strokeColor": "#f1f3f5",
+     "step": 1,
+     "id": "e9"
+    },
+    {
+     "type": "ellipse",
+     "x": 1595,
+     "y": 495,
+     "width": 50,
+     "height": 50,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "id": "e10"
+    },
+    {
+     "type": "text",
+     "x": 1557,
+     "y": 580,
+     "text": "1 Oct",
+     "fontSize": 46,
+     "strokeColor": "#f1f3f5",
+     "step": 1,
+     "id": "e11"
+    },
+    {
+     "type": "rectangle",
+     "x": 150,
+     "y": 740,
+     "width": 640,
+     "height": 170,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Special Intensive\nRevision",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "sir"
+    },
+    {
+     "type": "arrow",
+     "x": 790,
+     "y": 825,
+     "width": 250,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       250,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "sir"
+     },
+     "id": "e13"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:page-facing-up",
+     "x": 1060,
+     "y": 745,
+     "width": 160,
+     "height": 160,
+     "step": 2,
+     "id": "e14"
+    },
+    {
+     "type": "text",
+     "x": 1478,
+     "y": 760,
+     "text": "Bihar",
+     "fontSize": 52,
+     "strokeColor": "#ff8787",
+     "step": 3,
+     "id": "e15"
+    },
+    {
+     "type": "text",
+     "x": 1400,
+     "y": 850,
+     "text": "about 70 lakh\nnames removed",
+     "fontSize": 42,
+     "strokeColor": "#f1f3f5",
+     "step": 3,
+     "id": "e16"
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 ROLLS AND PARTIES",
+   "heading": "Officers and parties",
+   "say": [
+    "The Chief Electoral Officer heads the work in a State.",
+    "The District Election Officer is usually the District Collector.",
+    "The Returning Officer conducts the poll and declares the result.",
+    "The Commission registers parties under Section 29A of the 1951 Act.",
+    "It recognises them under the Election Symbols Reservation and Allotment Order of 1968."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "x": 110,
+     "y": 280,
+     "width": 520,
+     "height": 130,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "CEO: State",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "ceo"
+    },
+    {
+     "type": "arrow",
+     "x": 370,
+     "y": 410,
+     "width": 0,
+     "height": 70,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       70
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "ceo"
+     },
+     "end": {
+      "id": "deo"
+     },
+     "id": "e2"
+    },
+    {
+     "type": "rectangle",
+     "x": 110,
+     "y": 480,
+     "width": 520,
+     "height": 150,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "DEO: usually the\nDistrict Collector",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "deo"
+    },
+    {
+     "type": "arrow",
+     "x": 370,
+     "y": 630,
+     "width": 0,
+     "height": 80,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       80
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "deo"
+     },
+     "end": {
+      "id": "ro"
+     },
+     "id": "e4"
+    },
+    {
+     "type": "rectangle",
+     "x": 110,
+     "y": 710,
+     "width": 520,
+     "height": 150,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Returning Officer:\npoll and result",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "ro"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:ballot-box-with-ballot",
+     "x": 670,
+     "y": 700,
+     "width": 170,
+     "height": 170,
+     "step": 2,
+     "id": "e6"
+    },
+    {
+     "type": "line",
+     "x": 960,
+     "y": 270,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       730
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 3,
+     "id": "e7"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:busts-in-silhouette",
+     "x": 1050,
+     "y": 280,
+     "width": 180,
+     "height": 180,
+     "step": 3,
+     "id": "e8"
+    },
+    {
+     "type": "text",
+     "x": 1434,
+     "y": 330,
+     "text": "Parties",
+     "fontSize": 60,
+     "strokeColor": "#ffd43b",
+     "step": 3,
+     "id": "e9"
+    },
+    {
+     "type": "rectangle",
+     "x": 1070,
+     "y": 500,
+     "width": 720,
+     "height": 150,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "REGISTERED\nSec. 29A, RPA 1951",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "reg"
+    },
+    {
+     "type": "arrow",
+     "x": 1430,
+     "y": 650,
+     "width": 0,
+     "height": 100,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       100
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 4,
+     "start": {
+      "id": "reg"
+     },
+     "end": {
+      "id": "rec"
+     },
+     "id": "e11"
+    },
+    {
+     "type": "rectangle",
+     "x": 1070,
+     "y": 750,
+     "width": 720,
+     "height": 180,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "RECOGNISED\nSymbols Order, 1968",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "rec"
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 ROLLS AND PARTIES",
+   "heading": "Becoming a national party",
+   "say": [
+    "A party can be national if it is a State party in four States.",
+    "Or it wins six percent votes in four States, plus four Lok Sabha seats.",
+    "Or it wins two percent of Lok Sabha seats from three States."
+   ],
+   "elements": [
+    {
+     "type": "diamond",
+     "x": 760,
+     "y": 270,
+     "width": 400,
+     "height": 210,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "NATIONAL\nPARTY",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "np"
+    },
+    {
+     "type": "arrow",
+     "x": 760,
+     "y": 375,
+     "width": -390,
+     "height": 185,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -390,
+       185
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 0,
+     "start": {
+      "id": "np"
+     },
+     "end": {
+      "id": "a"
+     },
+     "id": "e2"
+    },
+    {
+     "type": "rectangle",
+     "x": 110,
+     "y": 560,
+     "width": 520,
+     "height": 200,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "State party in\n4 States",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "a"
+    },
+    {
+     "type": "arrow",
+     "x": 960,
+     "y": 480,
+     "width": 0,
+     "height": 80,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       80
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "np"
+     },
+     "end": {
+      "id": "b"
+     },
+     "id": "e4"
+    },
+    {
+     "type": "rectangle",
+     "x": 700,
+     "y": 560,
+     "width": 520,
+     "height": 200,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "6% votes in 4 States\n+ 4 LS seats",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "b"
+    },
+    {
+     "type": "text",
+     "x": 639,
+     "y": 820,
+     "text": "OR",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 1,
+     "id": "e6"
+    },
+    {
+     "type": "arrow",
+     "x": 1160,
+     "y": 375,
+     "width": 390,
+     "height": 185,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       390,
+       185
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "np"
+     },
+     "end": {
+      "id": "c"
+     },
+     "id": "e7"
+    },
+    {
+     "type": "rectangle",
+     "x": 1290,
+     "y": 560,
+     "width": 520,
+     "height": 200,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "2% LS seats\nfrom 3 States",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "c"
+    },
+    {
+     "type": "text",
+     "x": 1229,
+     "y": 820,
+     "text": "OR",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 2,
+     "id": "e9"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:chart-increasing",
+     "x": 880,
+     "y": 850,
+     "width": 160,
+     "height": 160,
+     "step": 2,
+     "id": "e10"
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 PETITIONS AND MORE",
+   "heading": "Election petitions",
+   "say": [
+    "Under Section 80 and Article 329 clause b, only an election petition can question an election.",
+    "Section 80A sends it to the High Court, as original jurisdiction, which tries to decide in six months.",
+    "Section 81 requires filing within 45 days of the result.",
+    "Section 100 gives grounds to void it, such as disqualification, corrupt practice or wrongly rejected nomination.",
+    "A small winning margin is no ground.",
+    "Appeals go to the Supreme Court, which alone decides Presidential and Vice-Presidential disputes, under Article 71."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:envelope-with-arrow",
+     "x": 90,
+     "y": 270,
+     "width": 150,
+     "height": 150,
+     "step": 0,
+     "id": "e1"
+    },
+    {
+     "type": "rectangle",
+     "x": 270,
+     "y": 280,
+     "width": 520,
+     "height": 140,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Petition only\nSec. 80, Art. 329(b)",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "pet"
+    },
+    {
+     "type": "arrow",
+     "x": 790,
+     "y": 350,
+     "width": 150,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       150,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "pet"
+     },
+     "end": {
+      "id": "hc"
+     },
+     "id": "e3"
+    },
+    {
+     "type": "rectangle",
+     "x": 940,
+     "y": 280,
+     "width": 520,
+     "height": 140,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "High Court: try to\ndecide in 6 months",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "hc"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:calendar",
+     "x": 130,
+     "y": 490,
+     "width": 150,
+     "height": 150,
+     "step": 2,
+     "id": "e5"
+    },
+    {
+     "type": "text",
+     "x": 300,
+     "y": 530,
+     "text": "File within 45 days",
+     "fontSize": 46,
+     "strokeColor": "#8ce99a",
+     "step": 2,
+     "id": "e6"
+    },
+    {
+     "type": "line",
+     "x": 100,
+     "y": 670,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1720,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 3,
+     "id": "e7"
+    },
+    {
+     "type": "text",
+     "x": 303,
+     "y": 700,
+     "text": "Sec. 100: election void for",
+     "fontSize": 40,
+     "strokeColor": "#ffa94d",
+     "step": 3,
+     "id": "e8"
+    },
+    {
+     "type": "rectangle",
+     "x": 90,
+     "y": 780,
+     "width": 360,
+     "height": 100,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Disqualification",
+      "fontSize": 32,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e9"
+    },
+    {
+     "type": "rectangle",
+     "x": 480,
+     "y": 780,
+     "width": 360,
+     "height": 100,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Corrupt practice",
+      "fontSize": 32,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e10"
+    },
+    {
+     "type": "rectangle",
+     "x": 90,
+     "y": 900,
+     "width": 750,
+     "height": 100,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Nomination wrongly rejected",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "e11"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:cross-mark",
+     "x": 900,
+     "y": 790,
+     "width": 110,
+     "height": 110,
+     "step": 4,
+     "id": "e12"
+    },
+    {
+     "type": "text",
+     "x": 848,
+     "y": 920,
+     "text": "Small margin",
+     "fontSize": 34,
+     "strokeColor": "#ff8787",
+     "step": 4,
+     "id": "e13"
+    },
+    {
+     "type": "arrow",
+     "x": 1460,
+     "y": 350,
+     "width": 160,
+     "height": 150,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       160,
+       150
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 5,
+     "start": {
+      "id": "hc"
+     },
+     "end": {
+      "id": "sc"
+     },
+     "id": "e14"
+    },
+    {
+     "type": "rectangle",
+     "x": 1170,
+     "y": 500,
+     "width": 640,
+     "height": 140,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 5,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Appeal: Supreme Court",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "sc"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:classical-building",
+     "x": 1140,
+     "y": 770,
+     "width": 150,
+     "height": 150,
+     "step": 5,
+     "id": "e16"
+    },
+    {
+     "type": "text",
+     "x": 1382,
+     "y": 780,
+     "text": "President, V-P:\nonly Supreme Court\nArt. 71",
+     "fontSize": 36,
+     "strokeColor": "#ffd43b",
+     "step": 5,
+     "id": "e17"
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 PETITIONS AND MORE",
+   "heading": "Offences and exam facts",
+   "say": [
+    "From 1 July 2024, bribery, undue influence and personation fall under the Bharatiya Nyaya Sanhita.",
+    "That is Chapter Nine, Sections 169 to 177.",
+    "In the Andhra Pradesh Assembly by-elections of June 2012, G. Deepak Reddy declared the highest assets.",
+    "That is as per the APPSC final key.",
+    "In smaller States like Manipur, the Assembly expenditure limit is 28 lakh rupees since 6 January 2022.",
+    "Earlier, it was 20 lakh rupees."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:man-police-officer",
+     "x": 100,
+     "y": 260,
+     "width": 180,
+     "height": 180,
+     "step": 0,
+     "id": "e1"
+    },
+    {
+     "type": "rectangle",
+     "x": 330,
+     "y": 270,
+     "width": 800,
+     "height": 150,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Bribery, undue influence,\npersonation",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "off"
+    },
+    {
+     "type": "arrow",
+     "x": 1130,
+     "y": 345,
+     "width": 130,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       130,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "off"
+     },
+     "end": {
+      "id": "bns"
+     },
+     "id": "e3"
+    },
+    {
+     "type": "rectangle",
+     "x": 1260,
+     "y": 270,
+     "width": 550,
+     "height": 150,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "BNS Chapter IX\nSecs. 169-177",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "bns"
+    },
+    {
+     "type": "line",
+     "x": 100,
+     "y": 480,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1720,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 2,
+     "id": "e5"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:money-bag",
+     "x": 140,
+     "y": 540,
+     "width": 180,
+     "height": 180,
+     "step": 2,
+     "id": "e6"
+    },
+    {
+     "type": "text",
+     "x": 565,
+     "y": 540,
+     "text": "AP by-elections, June 2012",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 2,
+     "id": "e7"
+    },
+    {
+     "type": "text",
+     "x": 488,
+     "y": 620,
+     "text": "G. Deepak Reddy: highest assets",
+     "fontSize": 46,
+     "strokeColor": "#ffd43b",
+     "step": 2,
+     "id": "e8"
+    },
+    {
+     "type": "text",
+     "x": 1551,
+     "y": 590,
+     "text": "APPSC\nfinal key",
+     "fontSize": 40,
+     "strokeColor": "#8ce99a",
+     "step": 3,
+     "id": "e9"
+    },
+    {
+     "type": "line",
+     "x": 100,
+     "y": 730,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1720,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 4,
+     "id": "e10"
+    },
+    {
+     "type": "text",
+     "x": 158,
+     "y": 780,
+     "text": "Manipur: expense limit",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 4,
+     "id": "e11"
+    },
+    {
+     "type": "rectangle",
+     "x": 1170,
+     "y": 790,
+     "width": 500,
+     "height": 180,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Rs 28 lakh\nfrom 6 Jan 2022",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "new"
+    },
+    {
+     "type": "rectangle",
+     "x": 400,
+     "y": 870,
+     "width": 340,
+     "height": 120,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 5,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Rs 20 lakh",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "old"
+    },
+    {
+     "type": "arrow",
+     "x": 740,
+     "y": 920,
+     "width": 430,
+     "height": -30,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       430,
+       -30
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 5,
+     "start": {
+      "id": "old"
+     },
+     "end": {
+      "id": "new"
+     },
+     "id": "e14"
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "FAIR POLLS",
+   "subtitle": "Stand, vote, count, challenge",
+   "say": [
+    "Parliament makes the law, officers run the poll, and courts settle disputes.",
+    "Keep these three roles apart, and this page becomes easy."
+   ]
+  }
+ ]
+}
