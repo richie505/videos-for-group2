@@ -1,0 +1,2200 @@
+{
+ "id": "g2-4-36-5",
+ "topic": "Himalayan Drainage System – Indus, Ganga and Brahmaputra Basins",
+ "title": "Character of Himalayan Rivers – Antecedent, Perennial, Inland Drainage",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Indian Geography",
+   "title": "HIMALAYAN RIVERS",
+   "subtitle": "Antecedent, perennial and inland drainage",
+   "highlight": [],
+   "say": [
+    "Some rivers are thought to be older than the Himalayas themselves.",
+    "How did a river get across a rising mountain?"
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 RIVER GROUPS",
+   "heading": "Two groups, or four",
+   "say": [
+    "Indian rivers fall into two major groups.",
+    "These are the Himalayan rivers and the Peninsular rivers.",
+    "A four-way split adds coastal rivers and inland drainage rivers."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "root",
+     "x": 710,
+     "y": 270,
+     "width": 500,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Indian rivers",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "him",
+     "x": 200,
+     "y": 560,
+     "width": 420,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Himalayan",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "pen",
+     "x": 680,
+     "y": 560,
+     "width": 420,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Peninsular",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e1",
+     "x": 790,
+     "y": 405,
+     "width": -340,
+     "height": 150,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -340,
+       150
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "root"
+     },
+     "end": {
+      "id": "him"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e2",
+     "x": 920,
+     "y": 420,
+     "width": -30,
+     "height": 140,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -30,
+       140
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "root"
+     },
+     "end": {
+      "id": "pen"
+     }
+    },
+    {
+     "type": "image",
+     "id": "e3",
+     "icon": "fluent-emoji-flat:snow-capped-mountain",
+     "x": 335,
+     "y": 750,
+     "width": 150,
+     "height": 150,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "e4",
+     "icon": "fluent-emoji-flat:national-park",
+     "x": 815,
+     "y": 750,
+     "width": 150,
+     "height": 150,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "coa",
+     "x": 1170,
+     "y": 560,
+     "width": 300,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Coastal",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "inl",
+     "x": 1530,
+     "y": 560,
+     "width": 300,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Inland",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e5",
+     "x": 1100,
+     "y": 400,
+     "width": 220,
+     "height": 155,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       220,
+       155
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "root"
+     },
+     "end": {
+      "id": "coa"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e6",
+     "x": 1200,
+     "y": 350,
+     "width": 480,
+     "height": 205,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       480,
+       205
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "root"
+     },
+     "end": {
+      "id": "inl"
+     }
+    },
+    {
+     "type": "image",
+     "id": "e7",
+     "icon": "fluent-emoji-flat:water-wave",
+     "x": 1245,
+     "y": 750,
+     "width": 150,
+     "height": 150,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "e8",
+     "icon": "fluent-emoji-flat:desert",
+     "x": 1605,
+     "y": 750,
+     "width": 150,
+     "height": 150,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e9",
+     "x": 1190,
+     "y": 930,
+     "text": "added in the four-way split",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 RIVER GROUPS",
+   "heading": "Who belongs where",
+   "say": [
+    "The Himalayan examples are the Indus, the Ganga and the Brahmaputra.",
+    "The Deccan, or Peninsular, examples are the Godavari, Krishna and Mahanadi.",
+    "These three are seasonal, not perennial.",
+    "Coastal rivers are the short streams of the west coast."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "e10",
+     "x": 200,
+     "y": 270,
+     "text": "Himalayan",
+     "fontSize": 52,
+     "strokeColor": "#74c0fc",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "e11",
+     "x": 120,
+     "y": 370,
+     "width": 480,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Indus",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e12",
+     "x": 120,
+     "y": 530,
+     "width": 480,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Ganga",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e13",
+     "x": 120,
+     "y": 690,
+     "width": 480,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Brahmaputra",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e14",
+     "x": 800,
+     "y": 270,
+     "text": "Peninsular",
+     "fontSize": 52,
+     "strokeColor": "#8ce99a",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "e15",
+     "x": 720,
+     "y": 370,
+     "width": 480,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Godavari",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e16",
+     "x": 720,
+     "y": 530,
+     "width": 480,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Krishna",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e17",
+     "x": 720,
+     "y": 690,
+     "width": 480,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Mahanadi",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "e18",
+     "icon": "fluent-emoji-flat:sun",
+     "x": 780,
+     "y": 850,
+     "width": 140,
+     "height": 140,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e19",
+     "x": 950,
+     "y": 895,
+     "text": "Seasonal",
+     "fontSize": 52,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e20",
+     "x": 1450,
+     "y": 270,
+     "text": "Coastal",
+     "fontSize": 52,
+     "strokeColor": "#ffa94d",
+     "step": 3
+    },
+    {
+     "type": "line",
+     "id": "e21",
+     "x": 1740,
+     "y": 370,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -40,
+       110
+      ],
+      [
+       10,
+       230
+      ],
+      [
+       -50,
+       350
+      ],
+      [
+       -10,
+       470
+      ],
+      [
+       -70,
+       580
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 6,
+     "step": 3
+    },
+    {
+     "type": "line",
+     "id": "e22",
+     "x": 1440,
+     "y": 430,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       130,
+       30
+      ],
+      [
+       250,
+       10
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 5,
+     "step": 3
+    },
+    {
+     "type": "line",
+     "id": "e23",
+     "x": 1440,
+     "y": 580,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       140,
+       -20
+      ],
+      [
+       275,
+       15
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 5,
+     "step": 3
+    },
+    {
+     "type": "line",
+     "id": "e24",
+     "x": 1440,
+     "y": 730,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       120,
+       25
+      ],
+      [
+       245,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 5,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "e25",
+     "x": 1290,
+     "y": 840,
+     "text": "Short west coast",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "e26",
+     "x": 1290,
+     "y": 900,
+     "text": "streams",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 RIVER GROUPS",
+   "heading": "Inland drainage: never reaching the sea",
+   "say": [
+    "Inland drainage is found in western Rajasthan.",
+    "The Ghaggar is one such river. Do not confuse it with the Ghaghara.",
+    "The Ghaghara is a tributary of the Ganga.",
+    "The Luni flows into the Rann and is the river of the Great Thar Desert.",
+    "The Rupen is another. These rivers do not reach the sea."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "e27",
+     "x": 100,
+     "y": 270,
+     "text": "Western Rajasthan",
+     "fontSize": 52,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "e28",
+     "icon": "fluent-emoji-flat:desert",
+     "x": 150,
+     "y": 390,
+     "width": 220,
+     "height": 220,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "e29",
+     "icon": "fluent-emoji-flat:camel",
+     "x": 180,
+     "y": 660,
+     "width": 180,
+     "height": 180,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "e30",
+     "x": 520,
+     "y": 400,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       130,
+       40
+      ],
+      [
+       260,
+       0
+      ],
+      [
+       400,
+       35
+      ],
+      [
+       520,
+       20
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 7,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e31",
+     "x": 700,
+     "y": 320,
+     "text": "Ghaggar",
+     "fontSize": 48,
+     "strokeColor": "#74c0fc",
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "e32",
+     "x": 1025,
+     "y": 400,
+     "width": 40,
+     "height": 40,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "e33",
+     "x": 1270,
+     "y": 300,
+     "width": 560,
+     "height": 170,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Ghaghara",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e34",
+     "x": 1360,
+     "y": 490,
+     "text": "a Ganga tributary",
+     "fontSize": 40,
+     "strokeColor": "#ff8787",
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "e35",
+     "x": 520,
+     "y": 620,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       160,
+       40
+      ],
+      [
+       330,
+       10
+      ],
+      [
+       520,
+       80
+      ],
+      [
+       680,
+       70
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 7,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "e36",
+     "x": 540,
+     "y": 550,
+     "text": "Luni",
+     "fontSize": 48,
+     "strokeColor": "#74c0fc",
+     "step": 3
+    },
+    {
+     "type": "ellipse",
+     "id": "e37",
+     "x": 1210,
+     "y": 640,
+     "width": 300,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "Rann",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e38",
+     "x": 620,
+     "y": 710,
+     "text": "River of the Thar Desert",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    },
+    {
+     "type": "line",
+     "id": "e39",
+     "x": 520,
+     "y": 850,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       140,
+       -30
+      ],
+      [
+       300,
+       25
+      ],
+      [
+       470,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 7,
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "e40",
+     "x": 540,
+     "y": 880,
+     "text": "Rupen",
+     "fontSize": 48,
+     "strokeColor": "#74c0fc",
+     "step": 4
+    },
+    {
+     "type": "ellipse",
+     "id": "e41",
+     "x": 1025,
+     "y": 830,
+     "width": 40,
+     "height": 40,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 4
+    },
+    {
+     "type": "image",
+     "id": "e42",
+     "icon": "fluent-emoji-flat:water-wave",
+     "x": 1640,
+     "y": 690,
+     "width": 170,
+     "height": 170,
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "e43",
+     "x": 1620,
+     "y": 890,
+     "text": "Sea",
+     "fontSize": 48,
+     "strokeColor": "#a5d8ff",
+     "step": 4
+    },
+    {
+     "type": "line",
+     "id": "e44",
+     "x": 1580,
+     "y": 620,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       370
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 8,
+     "step": 4
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 ANTECEDENT RIVERS",
+   "heading": "What is an antecedent river?",
+   "say": [
+    "An antecedent river existed before the Himalayas rose.",
+    "The land then began to rise across its path.",
+    "The river kept its course by cutting deep gorges as the land rose."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "e45",
+     "x": 120,
+     "y": 270,
+     "text": "1. River first",
+     "fontSize": 48,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "e46",
+     "x": 120,
+     "y": 700,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       520,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 5,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "e47",
+     "x": 130,
+     "y": 640,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       130,
+       -20
+      ],
+      [
+       260,
+       15
+      ],
+      [
+       390,
+       -15
+      ],
+      [
+       500,
+       5
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 9,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e48",
+     "x": 190,
+     "y": 740,
+     "text": "older than the mountains",
+     "fontSize": 38,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e49",
+     "x": 760,
+     "y": 270,
+     "text": "2. Land rises",
+     "fontSize": 48,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "e50",
+     "x": 720,
+     "y": 700,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       140,
+       -180
+      ],
+      [
+       240,
+       -270
+      ],
+      [
+       340,
+       -180
+      ],
+      [
+       480,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 6,
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "e51",
+     "x": 850,
+     "y": 850,
+     "width": 0,
+     "height": -110,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -110
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "e52",
+     "x": 1070,
+     "y": 850,
+     "width": 0,
+     "height": -110,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -110
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e53",
+     "x": 880,
+     "y": 870,
+     "text": "uplift",
+     "fontSize": 44,
+     "strokeColor": "#ff8787",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e54",
+     "x": 1340,
+     "y": 270,
+     "text": "3. Gorge is cut",
+     "fontSize": 48,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "e55",
+     "x": 1310,
+     "y": 700,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       80,
+       -220
+      ],
+      [
+       160,
+       -300
+      ],
+      [
+       240,
+       -40
+      ],
+      [
+       270,
+       0
+      ],
+      [
+       300,
+       -40
+      ],
+      [
+       380,
+       -300
+      ],
+      [
+       460,
+       -220
+      ],
+      [
+       520,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 6,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "e56",
+     "x": 1550,
+     "y": 450,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       20,
+       90
+      ],
+      [
+       -5,
+       180
+      ],
+      [
+       30,
+       250
+      ],
+      [
+       20,
+       330
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 9,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e57",
+     "x": 1370,
+     "y": 820,
+     "text": "deep gorge",
+     "fontSize": 48,
+     "strokeColor": "#8ce99a",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e58",
+     "x": 1370,
+     "y": 900,
+     "text": "same old course",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 ANTECEDENT RIVERS",
+   "heading": "Three antecedent examples",
+   "say": [
+    "The Indus, the Sutlej and the Brahmaputra are examples.",
+    "The Indus has a gorge at Nanga Parbat.",
+    "It is the river most often cited for gorges.",
+    "The Brahmaputra, with its Dihang gorge, is called older than the Himalayas."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "e59",
+     "x": 120,
+     "y": 290,
+     "width": 500,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Indus",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e60",
+     "x": 710,
+     "y": 290,
+     "width": 500,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Sutlej",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e61",
+     "x": 1300,
+     "y": 290,
+     "width": 500,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Brahmaputra",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "e62",
+     "x": 120,
+     "y": 820,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       100,
+       -250
+      ],
+      [
+       190,
+       -320
+      ],
+      [
+       240,
+       -40
+      ],
+      [
+       260,
+       0
+      ],
+      [
+       280,
+       -40
+      ],
+      [
+       330,
+       -260
+      ],
+      [
+       420,
+       -200
+      ],
+      [
+       500,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 5,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "e63",
+     "x": 370,
+     "y": 510,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       15,
+       100
+      ],
+      [
+       -10,
+       190
+      ],
+      [
+       10,
+       310
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 8,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e64",
+     "x": 190,
+     "y": 850,
+     "text": "Nanga Parbat",
+     "fontSize": 46,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "e65",
+     "icon": "fluent-emoji-flat:snow-capped-mountain",
+     "x": 850,
+     "y": 540,
+     "width": 220,
+     "height": 220,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e66",
+     "x": 790,
+     "y": 800,
+     "text": "Most cited for",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e67",
+     "x": 850,
+     "y": 865,
+     "text": "gorges",
+     "fontSize": 52,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "e68",
+     "x": 1300,
+     "y": 820,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       90,
+       -270
+      ],
+      [
+       200,
+       -310
+      ],
+      [
+       240,
+       -30
+      ],
+      [
+       260,
+       0
+      ],
+      [
+       280,
+       -30
+      ],
+      [
+       320,
+       -310
+      ],
+      [
+       430,
+       -270
+      ],
+      [
+       500,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 5,
+     "step": 3
+    },
+    {
+     "type": "line",
+     "id": "e69",
+     "x": 1560,
+     "y": 510,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -15,
+       100
+      ],
+      [
+       10,
+       200
+      ],
+      [
+       0,
+       310
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 8,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "e70",
+     "x": 1420,
+     "y": 850,
+     "text": "Dihang gorge",
+     "fontSize": 46,
+     "strokeColor": "#ffa94d",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "e71",
+     "x": 1280,
+     "y": 930,
+     "text": "Older than the Himalayas",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 ANTECEDENT RIVERS",
+   "heading": "Where does the Ganga rise?",
+   "say": [
+    "The Ganga is often also listed as antecedent.",
+    "It rises at Gangotri, within the Himalayas.",
+    "The Indus, Sutlej and Brahmaputra rise beyond the mountains, in Tibet.",
+    "So they are called Trans-Himalayan rivers."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "e72",
+     "x": 120,
+     "y": 280,
+     "width": 620,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Ganga: antecedent too",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "e73",
+     "x": 100,
+     "y": 850,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       250,
+       -250
+      ],
+      [
+       400,
+       -150
+      ],
+      [
+       600,
+       -370
+      ],
+      [
+       800,
+       -170
+      ],
+      [
+       950,
+       -250
+      ],
+      [
+       1150,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 5,
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "e74",
+     "x": 685,
+     "y": 570,
+     "width": 36,
+     "height": 36,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#ffd43b",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "e75",
+     "x": 703,
+     "y": 610,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -60,
+       80
+      ],
+      [
+       -20,
+       160
+      ],
+      [
+       -110,
+       330
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 8,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e76",
+     "x": 760,
+     "y": 880,
+     "text": "Gangotri",
+     "fontSize": 46,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e77",
+     "x": 200,
+     "y": 880,
+     "text": "Himalayas",
+     "fontSize": 46,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "e78",
+     "x": 775,
+     "y": 870,
+     "width": -55,
+     "height": -250,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -55,
+       -250
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e79",
+     "x": 1430,
+     "y": 280,
+     "text": "Tibet",
+     "fontSize": 56,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "e80",
+     "x": 1340,
+     "y": 390,
+     "width": 460,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Indus",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e81",
+     "x": 1340,
+     "y": 530,
+     "width": 460,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Sutlej",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e82",
+     "x": 1340,
+     "y": 670,
+     "width": 460,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Brahmaputra",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e83",
+     "x": 1350,
+     "y": 850,
+     "text": "Trans-Himalayan",
+     "fontSize": 52,
+     "strokeColor": "#8ce99a",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "e84",
+     "x": 1350,
+     "y": 930,
+     "text": "rise beyond the range",
+     "fontSize": 38,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 PERENNIAL FLOW",
+   "heading": "Why they stay full in winter",
+   "say": [
+    "Himalayan rivers are perennial.",
+    "They are fed by both rain and snowmelt, which means melting ice.",
+    "So they do not run dry in winter.",
+    "South-west monsoon rain alone cannot explain this. The snowmelt does."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "e85",
+     "x": 760,
+     "y": 270,
+     "text": "Perennial rivers",
+     "fontSize": 56,
+     "strokeColor": "#8ce99a",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "e86",
+     "icon": "fluent-emoji-flat:cloud-with-rain",
+     "x": 200,
+     "y": 300,
+     "width": 220,
+     "height": 220,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e87",
+     "x": 250,
+     "y": 540,
+     "text": "Rain",
+     "fontSize": 48,
+     "strokeColor": "#74c0fc",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "e88",
+     "icon": "fluent-emoji-flat:snow-capped-mountain",
+     "x": 1500,
+     "y": 300,
+     "width": 220,
+     "height": 220,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e89",
+     "x": 1470,
+     "y": 540,
+     "text": "Snowmelt",
+     "fontSize": 48,
+     "strokeColor": "#74c0fc",
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "riv",
+     "x": 710,
+     "y": 520,
+     "width": 500,
+     "height": 200,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "River",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e90",
+     "x": 450,
+     "y": 430,
+     "width": 270,
+     "height": 130,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       270,
+       130
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 1,
+     "end": {
+      "id": "riv"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e91",
+     "x": 1460,
+     "y": 430,
+     "width": -260,
+     "height": 130,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -260,
+       130
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 1,
+     "end": {
+      "id": "riv"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "win",
+     "x": 710,
+     "y": 790,
+     "width": 500,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Not dry in winter",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e92",
+     "x": 960,
+     "y": 725,
+     "width": 0,
+     "height": 60,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       60
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "riv"
+     },
+     "end": {
+      "id": "win"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e93",
+     "x": 120,
+     "y": 800,
+     "text": "Monsoon alone?",
+     "fontSize": 48,
+     "strokeColor": "#ff8787",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "e94",
+     "x": 120,
+     "y": 880,
+     "text": "Not enough",
+     "fontSize": 48,
+     "strokeColor": "#ff8787",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "e95",
+     "x": 1340,
+     "y": 800,
+     "text": "Snowmelt is",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "e96",
+     "x": 1340,
+     "y": 880,
+     "text": "the answer",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 PERENNIAL FLOW",
+   "heading": "Building the Northern Plain",
+   "say": [
+    "These rivers also do great work in the plains.",
+    "The Northern Plain is formed by the interplay of three rivers.",
+    "They are the Indus, the Ganga and the Brahmaputra."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "e97",
+     "x": 100,
+     "y": 430,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       200,
+       -140
+      ],
+      [
+       330,
+       -50
+      ],
+      [
+       520,
+       -160
+      ],
+      [
+       700,
+       -40
+      ],
+      [
+       900,
+       -150
+      ],
+      [
+       1100,
+       -50
+      ],
+      [
+       1300,
+       -160
+      ],
+      [
+       1500,
+       -60
+      ],
+      [
+       1720,
+       -130
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 5,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e98",
+     "x": 860,
+     "y": 450,
+     "text": "Himalayas",
+     "fontSize": 48,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "e99",
+     "x": 260,
+     "y": 720,
+     "width": 1400,
+     "height": 240,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Northern Plain",
+      "fontSize": 64,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "e100",
+     "icon": "fluent-emoji-flat:sheaf-of-rice",
+     "x": 100,
+     "y": 750,
+     "width": 140,
+     "height": 140,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "e101",
+     "icon": "fluent-emoji-flat:sheaf-of-rice",
+     "x": 1690,
+     "y": 750,
+     "width": 140,
+     "height": 140,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "e102",
+     "x": 480,
+     "y": 430,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -30,
+       90
+      ],
+      [
+       20,
+       180
+      ],
+      [
+       0,
+       280
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 9,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "e103",
+     "x": 960,
+     "y": 540,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       30,
+       60
+      ],
+      [
+       -10,
+       120
+      ],
+      [
+       0,
+       170
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 9,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "e104",
+     "x": 1430,
+     "y": 430,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       30,
+       90
+      ],
+      [
+       -20,
+       180
+      ],
+      [
+       0,
+       280
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 9,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e105",
+     "x": 260,
+     "y": 560,
+     "text": "Indus",
+     "fontSize": 50,
+     "strokeColor": "#74c0fc",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e106",
+     "x": 1020,
+     "y": 590,
+     "text": "Ganga",
+     "fontSize": 50,
+     "strokeColor": "#74c0fc",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e107",
+     "x": 1490,
+     "y": 560,
+     "text": "Brahmaputra",
+     "fontSize": 50,
+     "strokeColor": "#74c0fc",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "KEEP FLOWING",
+   "subtitle": "Old rivers, deep gorges, melting snow",
+   "say": [
+    "Remember that antecedent rivers held their course while the land rose.",
+    "Snowmelt and rain keep Himalayan rivers flowing through the year.",
+    "And inland rivers like the Luni never reach the sea."
+   ]
+  }
+ ]
+}
