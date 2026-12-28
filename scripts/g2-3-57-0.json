@@ -1,0 +1,2857 @@
+{
+ "id": "g2-3-57-0",
+ "topic": "Money Supply – M0 to M4, High-powered Money, Money Multiplier, Velocity",
+ "title": "Money – Functions, Kinds and Key Terms",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Indian Economy",
+   "title": "MONEY AND ITS KINDS",
+   "subtitle": "Functions, kinds and key terms",
+   "highlight": [],
+   "say": [
+    "You hand over a ten rupee note and get something back.",
+    "What has that note done, and what kind of money is it?"
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 FUNCTIONS",
+   "heading": "Primary and secondary functions",
+   "say": [
+    "The primary functions come first.",
+    "Money is a medium of exchange.",
+    "It is also a measure of value, called the unit of account.",
+    "Then come the secondary functions.",
+    "Money is a store of value.",
+    "It is the standard of deferred payments.",
+    "It also transfers value."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "e1",
+     "x": 296,
+     "y": 262,
+     "text": "Primary functions",
+     "fontSize": 48,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "e4",
+     "icon": "fluent-emoji-flat:handshake",
+     "x": 400,
+     "y": 350,
+     "width": 240,
+     "height": 240,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "e5",
+     "x": 150,
+     "y": 620,
+     "width": 740,
+     "height": 130,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Medium of exchange",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "e6",
+     "icon": "fluent-emoji-flat:straight-ruler",
+     "x": 110,
+     "y": 830,
+     "width": 140,
+     "height": 140,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "e7",
+     "x": 290,
+     "y": 810,
+     "width": 600,
+     "height": 170,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Measure of value",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e8",
+     "x": 458,
+     "y": 930,
+     "text": "unit of account",
+     "fontSize": 32,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e2",
+     "x": 1149,
+     "y": 262,
+     "text": "Secondary functions",
+     "fontSize": 48,
+     "strokeColor": "#74c0fc",
+     "step": 3
+    },
+    {
+     "type": "line",
+     "id": "e3",
+     "x": 960,
+     "y": 270,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       730
+      ]
+     ],
+     "strokeColor": "#a5d8ff",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "image",
+     "id": "e9",
+     "icon": "fluent-emoji-flat:money-bag",
+     "x": 1040,
+     "y": 360,
+     "width": 170,
+     "height": 170,
+     "step": 4
+    },
+    {
+     "type": "rectangle",
+     "id": "e10",
+     "x": 1260,
+     "y": 380,
+     "width": 560,
+     "height": 130,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Store of value",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "e11",
+     "icon": "fluent-emoji-flat:hourglass-not-done",
+     "x": 1040,
+     "y": 590,
+     "width": 170,
+     "height": 170,
+     "step": 5
+    },
+    {
+     "type": "rectangle",
+     "id": "e12",
+     "x": 1260,
+     "y": 610,
+     "width": 560,
+     "height": 130,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 5,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Deferred payments",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e13",
+     "x": 1320,
+     "y": 755,
+     "text": "standard for paying later",
+     "fontSize": 32,
+     "strokeColor": "#a5d8ff",
+     "step": 5
+    },
+    {
+     "type": "image",
+     "id": "e14",
+     "icon": "fluent-emoji-flat:money-with-wings",
+     "x": 1040,
+     "y": 840,
+     "width": 160,
+     "height": 160,
+     "step": 6
+    },
+    {
+     "type": "rectangle",
+     "id": "e15",
+     "x": 1260,
+     "y": 855,
+     "width": 560,
+     "height": 130,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 6,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Transfer of value",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 FUNCTIONS",
+   "heading": "Contingent functions",
+   "say": [
+    "The third class is called contingent functions.",
+    "Money forms the basis of credit.",
+    "It helps in the distribution of national income.",
+    "And it is what gives liquidity.",
+    "But production of goods is no function of money."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "e1",
+     "x": 120,
+     "y": 520,
+     "width": 440,
+     "height": 180,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Contingent",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e2",
+     "x": 575,
+     "y": 610,
+     "width": 215,
+     "height": 250,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       215,
+       -250
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "e1"
+     }
+    },
+    {
+     "type": "image",
+     "id": "e3",
+     "icon": "fluent-emoji-flat:bank",
+     "x": 810,
+     "y": 290,
+     "width": 140,
+     "height": 140,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "e4",
+     "x": 980,
+     "y": 295,
+     "width": 560,
+     "height": 130,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Basis of credit",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e5",
+     "x": 575,
+     "y": 610,
+     "width": 215,
+     "height": 10,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       215,
+       -10
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "e1"
+     }
+    },
+    {
+     "type": "image",
+     "id": "e6",
+     "icon": "fluent-emoji-flat:balance-scale",
+     "x": 810,
+     "y": 530,
+     "width": 140,
+     "height": 140,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "e7",
+     "x": 980,
+     "y": 535,
+     "width": 560,
+     "height": 130,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "National income shared",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e8",
+     "x": 575,
+     "y": 610,
+     "width": 215,
+     "height": 230,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       215,
+       230
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "e1"
+     }
+    },
+    {
+     "type": "image",
+     "id": "e9",
+     "icon": "fluent-emoji-flat:droplet",
+     "x": 810,
+     "y": 770,
+     "width": 140,
+     "height": 140,
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "e10",
+     "x": 980,
+     "y": 775,
+     "width": 560,
+     "height": 130,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Giving liquidity",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "e11",
+     "icon": "fluent-emoji-flat:factory",
+     "x": 1620,
+     "y": 480,
+     "width": 200,
+     "height": 200,
+     "step": 4
+    },
+    {
+     "type": "line",
+     "id": "e12",
+     "x": 1610,
+     "y": 470,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       220,
+       220
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 8,
+     "step": 4
+    },
+    {
+     "type": "line",
+     "id": "e13",
+     "x": 1830,
+     "y": 470,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -220,
+       220
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 8,
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "e14",
+     "x": 1513,
+     "y": 720,
+     "text": "Production of goods",
+     "fontSize": 30,
+     "strokeColor": "#ff8787",
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "e15",
+     "x": 1554,
+     "y": 765,
+     "text": "not a function",
+     "fontSize": 30,
+     "strokeColor": "#ff8787",
+     "step": 4
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 FUNCTIONS",
+   "heading": "What makes good money",
+   "say": [
+    "What qualities should good money have?",
+    "It needs general acceptability.",
+    "It should carry legal tender status.",
+    "It must be portable.",
+    "It must be durable.",
+    "And its value should be stable.",
+    "A fall in its purchasing power is undesirable."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "e1",
+     "x": 577,
+     "y": 262,
+     "text": "Desirable attributes of money",
+     "fontSize": 48,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "e2",
+     "x": 810,
+     "y": 540,
+     "width": 300,
+     "height": 220,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "Money",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e3",
+     "x": 140,
+     "y": 360,
+     "width": 510,
+     "height": 130,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "General acceptability",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e7",
+     "x": 810,
+     "y": 590,
+     "width": 150,
+     "height": 160,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -150,
+       -160
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "e2"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e4",
+     "x": 1270,
+     "y": 360,
+     "width": 510,
+     "height": 130,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Legal-tender status",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e8",
+     "x": 1110,
+     "y": 590,
+     "width": 150,
+     "height": 160,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       150,
+       -160
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "e2"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e5",
+     "x": 140,
+     "y": 640,
+     "width": 510,
+     "height": 130,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Portability",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e9",
+     "x": 810,
+     "y": 710,
+     "width": 150,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -150,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "e2"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e6",
+     "x": 1270,
+     "y": 640,
+     "width": 510,
+     "height": 130,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Durability",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e10",
+     "x": 1110,
+     "y": 710,
+     "width": 150,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       150,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 4,
+     "start": {
+      "id": "e2"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e11",
+     "x": 960,
+     "y": 770,
+     "width": 0,
+     "height": 80,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       80
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 5,
+     "start": {
+      "id": "e2"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e12",
+     "x": 660,
+     "y": 860,
+     "width": 600,
+     "height": 130,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 5,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Stable value",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "e13",
+     "icon": "fluent-emoji-flat:chart-decreasing",
+     "x": 1310,
+     "y": 840,
+     "width": 160,
+     "height": 160,
+     "step": 6
+    },
+    {
+     "type": "text",
+     "id": "e14",
+     "x": 1500,
+     "y": 870,
+     "text": "Falling purchasing",
+     "fontSize": 30,
+     "strokeColor": "#ff8787",
+     "step": 6
+    },
+    {
+     "type": "text",
+     "id": "e15",
+     "x": 1500,
+     "y": 915,
+     "text": "power: undesirable",
+     "fontSize": 30,
+     "strokeColor": "#ff8787",
+     "step": 6
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 KINDS OF MONEY",
+   "heading": "Fiat money and commodity money",
+   "say": [
+    "Now the kinds of money, starting with fiat money.",
+    "Fiat notes and coins have no intrinsic value.",
+    "They are money by government order, and they are legal tender.",
+    "Commodity money does have intrinsic value.",
+    "Gold and silver are the examples.",
+    "So a paper note is not commodity money."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "e1",
+     "x": 347,
+     "y": 262,
+     "text": "Fiat money",
+     "fontSize": 52,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "e4",
+     "x": 250,
+     "y": 360,
+     "width": 480,
+     "height": 240,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Note: just paper",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "e5",
+     "icon": "fluent-emoji-flat:coin",
+     "x": 750,
+     "y": 420,
+     "width": 130,
+     "height": 130,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "e6",
+     "x": 130,
+     "y": 640,
+     "width": 720,
+     "height": 100,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "No intrinsic value",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e7",
+     "x": 130,
+     "y": 760,
+     "width": 720,
+     "height": 100,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Money by government order",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e8",
+     "x": 282,
+     "y": 885,
+     "text": "and also legal tender",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e2",
+     "x": 1216,
+     "y": 262,
+     "text": "Commodity money",
+     "fontSize": 52,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    },
+    {
+     "type": "line",
+     "id": "e3",
+     "x": 960,
+     "y": 270,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       570
+      ]
+     ],
+     "strokeColor": "#a5d8ff",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "image",
+     "id": "e9",
+     "icon": "fluent-emoji-flat:coin",
+     "x": 1120,
+     "y": 380,
+     "width": 210,
+     "height": 210,
+     "step": 3
+    },
+    {
+     "type": "image",
+     "id": "e10",
+     "icon": "fluent-emoji-flat:gem-stone",
+     "x": 1530,
+     "y": 380,
+     "width": 210,
+     "height": 210,
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "e11",
+     "x": 1070,
+     "y": 640,
+     "width": 720,
+     "height": 100,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Has intrinsic value",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e12",
+     "x": 1232,
+     "y": 775,
+     "text": "gold and silver",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 4
+    },
+    {
+     "type": "rectangle",
+     "id": "e13",
+     "x": 520,
+     "y": 930,
+     "width": 880,
+     "height": 90,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 5,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Paper note is not commodity money",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 KINDS OF MONEY",
+   "heading": "Legal tender",
+   "say": [
+    "A creditor is compelled to accept legal tender.",
+    "This applies when claims are settled.",
+    "Reserve Bank of India notes are unlimited legal tender.",
+    "Coins are only limited legal tender."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "e1",
+     "x": 564,
+     "y": 262,
+     "text": "Legal tender: must be accepted",
+     "fontSize": 48,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "e2",
+     "icon": "fluent-emoji-flat:bust-in-silhouette",
+     "x": 160,
+     "y": 360,
+     "width": 200,
+     "height": 200,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e3",
+     "x": 157,
+     "y": 580,
+     "text": "Debtor pays",
+     "fontSize": 34,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "e4",
+     "x": 420,
+     "y": 460,
+     "width": 340,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       340,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "e5",
+     "icon": "fluent-emoji-flat:bust-in-silhouette",
+     "x": 830,
+     "y": 360,
+     "width": 200,
+     "height": 200,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e6",
+     "x": 855,
+     "y": 580,
+     "text": "Creditor",
+     "fontSize": 34,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "e7",
+     "x": 1120,
+     "y": 380,
+     "width": 690,
+     "height": 160,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Compelled to accept",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e8",
+     "x": 120,
+     "y": 685,
+     "text": "RBI notes",
+     "fontSize": 42,
+     "strokeColor": "#8ce99a",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "e9",
+     "x": 440,
+     "y": 660,
+     "width": 1180,
+     "height": 100,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Unlimited legal tender",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e10",
+     "x": 1640,
+     "y": 710,
+     "width": 170,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       170,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e11",
+     "x": 120,
+     "y": 845,
+     "text": "Coins",
+     "fontSize": 42,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "e12",
+     "x": 440,
+     "y": 820,
+     "width": 620,
+     "height": 100,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Limited legal tender",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "e13",
+     "x": 1085,
+     "y": 800,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       140
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 8,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "e14",
+     "x": 1130,
+     "y": 852,
+     "text": "there is a cap",
+     "fontSize": 32,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 KINDS OF MONEY",
+   "heading": "The Digital Rupee",
+   "say": [
+    "The Digital Rupee is also legal tender.",
+    "Its legal footing is the Reserve Bank of India Act.",
+    "That Act was amended by the Finance Act of 2022."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "e1",
+     "x": 760,
+     "y": 262,
+     "text": "Digital Rupee",
+     "fontSize": 56,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "e2",
+     "icon": "fluent-emoji-flat:mobile-phone",
+     "x": 180,
+     "y": 440,
+     "width": 240,
+     "height": 240,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "e3",
+     "x": 540,
+     "y": 480,
+     "width": 500,
+     "height": 160,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Legal tender",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e4",
+     "x": 1300,
+     "y": 560,
+     "width": 250,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -250,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "end": {
+      "id": "e3"
+     }
+    },
+    {
+     "type": "image",
+     "id": "e5",
+     "icon": "fluent-emoji-flat:classical-building",
+     "x": 1330,
+     "y": 340,
+     "width": 180,
+     "height": 180,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "e6",
+     "x": 1310,
+     "y": 540,
+     "width": 500,
+     "height": 130,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "RBI Act",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e7",
+     "x": 1429,
+     "y": 710,
+     "text": "amended by the",
+     "fontSize": 34,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "e8",
+     "x": 1310,
+     "y": 780,
+     "width": 500,
+     "height": 130,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Finance Act 2022",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 KINDS OF MONEY",
+   "heading": "Near money",
+   "say": [
+    "Near money is liquid, but it cannot pay directly.",
+    "Bills of exchange are near money.",
+    "So are time deposits.",
+    "Treasury bills belong here too.",
+    "Add bonds that are near redemption.",
+    "And savings certificates complete the list.",
+    "Remember, not every highly liquid asset is legal tender."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "e1",
+     "x": 416,
+     "y": 262,
+     "text": "Near money: liquid, but cannot pay directly",
+     "fontSize": 46,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "e2",
+     "x": 700,
+     "y": 620,
+     "width": 520,
+     "height": 160,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Near money",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e3",
+     "x": 120,
+     "y": 360,
+     "width": 470,
+     "height": 120,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Bills of exchange",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "e8",
+     "icon": "fluent-emoji-flat:scroll",
+     "x": 610,
+     "y": 330,
+     "width": 120,
+     "height": 120,
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "e13",
+     "x": 760,
+     "y": 610,
+     "width": 160,
+     "height": 160,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -160,
+       -160
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "e4",
+     "x": 1330,
+     "y": 360,
+     "width": 470,
+     "height": 120,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Time deposits",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "e9",
+     "icon": "fluent-emoji-flat:bank",
+     "x": 1190,
+     "y": 330,
+     "width": 120,
+     "height": 120,
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "e14",
+     "x": 1160,
+     "y": 610,
+     "width": 160,
+     "height": 160,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       160,
+       -160
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "e5",
+     "x": 120,
+     "y": 620,
+     "width": 470,
+     "height": 120,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Treasury bills",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "e10",
+     "icon": "fluent-emoji-flat:receipt",
+     "x": 440,
+     "y": 480,
+     "width": 120,
+     "height": 120,
+     "step": 3
+    },
+    {
+     "type": "arrow",
+     "id": "e15",
+     "x": 690,
+     "y": 690,
+     "width": 90,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -90,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "e6",
+     "x": 1330,
+     "y": 620,
+     "width": 470,
+     "height": 120,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Bonds near redemption",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "e11",
+     "icon": "fluent-emoji-flat:hourglass-done",
+     "x": 1360,
+     "y": 480,
+     "width": 120,
+     "height": 120,
+     "step": 4
+    },
+    {
+     "type": "arrow",
+     "id": "e16",
+     "x": 1230,
+     "y": 690,
+     "width": 90,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       90,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 4
+    },
+    {
+     "type": "rectangle",
+     "id": "e7",
+     "x": 120,
+     "y": 880,
+     "width": 470,
+     "height": 120,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 5,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Savings certificates",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "e12",
+     "icon": "fluent-emoji-flat:page-facing-up",
+     "x": 440,
+     "y": 760,
+     "width": 110,
+     "height": 110,
+     "step": 5
+    },
+    {
+     "type": "arrow",
+     "id": "e17",
+     "x": 760,
+     "y": 790,
+     "width": 160,
+     "height": 130,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -160,
+       130
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 5
+    },
+    {
+     "type": "rectangle",
+     "id": "e18",
+     "x": 830,
+     "y": 900,
+     "width": 980,
+     "height": 110,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 6,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Highly liquid is not always legal tender",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 KINDS OF MONEY",
+   "heading": "Plastic money and cheques",
+   "say": [
+    "Plastic money means cards.",
+    "These are credit cards, and also debit and prepaid cards.",
+    "They are mainly issued by banks and used in place of cash.",
+    "But plastic money is not legal tender.",
+    "A cheque is bank money, also called credit money.",
+    "It is an alternative to cash.",
+    "Yet it can be refused, so it is no legal tender."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "e1",
+     "x": 314,
+     "y": 262,
+     "text": "Plastic money",
+     "fontSize": 52,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "e4",
+     "icon": "fluent-emoji-flat:credit-card",
+     "x": 380,
+     "y": 340,
+     "width": 240,
+     "height": 240,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "e5",
+     "x": 207,
+     "y": 600,
+     "text": "Credit, debit, prepaid cards",
+     "fontSize": 38,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "e6",
+     "x": 150,
+     "y": 680,
+     "width": 700,
+     "height": 100,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Mainly issued by banks",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e7",
+     "x": 150,
+     "y": 800,
+     "width": 700,
+     "height": 100,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Used in place of cash",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "e3",
+     "x": 960,
+     "y": 270,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       730
+      ]
+     ],
+     "strokeColor": "#a5d8ff",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "e8",
+     "x": 150,
+     "y": 920,
+     "width": 700,
+     "height": 90,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Not legal tender",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e2",
+     "x": 1344,
+     "y": 262,
+     "text": "Cheque",
+     "fontSize": 52,
+     "strokeColor": "#74c0fc",
+     "step": 4
+    },
+    {
+     "type": "image",
+     "id": "e9",
+     "icon": "fluent-emoji-flat:memo",
+     "x": 1310,
+     "y": 340,
+     "width": 240,
+     "height": 240,
+     "step": 4
+    },
+    {
+     "type": "rectangle",
+     "id": "e10",
+     "x": 1080,
+     "y": 620,
+     "width": 700,
+     "height": 100,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Bank money, or credit money",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e11",
+     "x": 1080,
+     "y": 760,
+     "width": 700,
+     "height": 100,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 5,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "An alternative to cash",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e12",
+     "x": 1080,
+     "y": 900,
+     "width": 700,
+     "height": 110,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 6,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Can be refused: no legal tender",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 KEY TERMS",
+   "heading": "Seigniorage",
+   "say": [
+    "First key term, seigniorage.",
+    "Take the face value and subtract the cost of production.",
+    "The result is the issuer's profit, earned by the central bank.",
+    "A five hundred rupee note costs only about three rupees to make.",
+    "A Lok Sabha reply in March 2017 put it at 2.87 to 3.09 rupees per piece."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "e1",
+     "x": 498,
+     "y": 262,
+     "text": "Seigniorage = face value minus cost",
+     "fontSize": 48,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "e2",
+     "x": 180,
+     "y": 400,
+     "width": 420,
+     "height": 160,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Face value",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e3",
+     "x": 670,
+     "y": 440,
+     "text": "-",
+     "fontSize": 72,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "e4",
+     "x": 780,
+     "y": 400,
+     "width": 420,
+     "height": 160,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Cost to make",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e5",
+     "x": 1270,
+     "y": 440,
+     "text": "=",
+     "fontSize": 72,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "e6",
+     "x": 1380,
+     "y": 400,
+     "width": 420,
+     "height": 160,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Profit",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "e7",
+     "icon": "fluent-emoji-flat:classical-building",
+     "x": 1500,
+     "y": 590,
+     "width": 180,
+     "height": 180,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e8",
+     "x": 1403,
+     "y": 790,
+     "text": "Central bank, issuer",
+     "fontSize": 34,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "e9",
+     "icon": "fluent-emoji-flat:dollar-banknote",
+     "x": 200,
+     "y": 640,
+     "width": 240,
+     "height": 240,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "e10",
+     "x": 174,
+     "y": 900,
+     "text": "500 rupee note",
+     "fontSize": 38,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "arrow",
+     "id": "e11",
+     "x": 470,
+     "y": 760,
+     "width": 140,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       140,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "e12",
+     "x": 640,
+     "y": 690,
+     "width": 560,
+     "height": 140,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "costs about ₹3",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e13",
+     "x": 669,
+     "y": 870,
+     "text": "₹2.87 to ₹3.09 per piece",
+     "fontSize": 38,
+     "strokeColor": "#ffd43b",
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "e14",
+     "x": 640,
+     "y": 940,
+     "text": "Lok Sabha reply, 10 March 2017",
+     "fontSize": 34,
+     "strokeColor": "#a5d8ff",
+     "step": 4
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 KEY TERMS",
+   "heading": "Gresham's Law",
+   "say": [
+    "Gresham's Law says bad money drives good money out.",
+    "People spend bad coins and hold back good, full value ones.",
+    "The good coins are hoarded.",
+    "Or they are melted.",
+    "Or they are exported.",
+    "This law applies to metallic coins."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "e1",
+     "x": 517,
+     "y": 262,
+     "text": "Bad money drives good money out",
+     "fontSize": 52,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "e2",
+     "x": 140,
+     "y": 440,
+     "width": 440,
+     "height": 150,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Bad money",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "e3",
+     "icon": "fluent-emoji-flat:coin",
+     "x": 270,
+     "y": 620,
+     "width": 180,
+     "height": 180,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e4",
+     "x": 241,
+     "y": 830,
+     "text": "stays in use",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "e5",
+     "x": 760,
+     "y": 440,
+     "width": 440,
+     "height": 150,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Good coins",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "e6",
+     "icon": "fluent-emoji-flat:sparkles",
+     "x": 900,
+     "y": 610,
+     "width": 160,
+     "height": 160,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e7",
+     "x": 881,
+     "y": 800,
+     "text": "full value",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "e8",
+     "x": 1210,
+     "y": 515,
+     "width": 210,
+     "height": 90,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       210,
+       -90
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "e5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e9",
+     "x": 1420,
+     "y": 360,
+     "width": 300,
+     "height": 130,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Hoarded",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "e14",
+     "icon": "fluent-emoji-flat:locked",
+     "x": 1735,
+     "y": 370,
+     "width": 100,
+     "height": 100,
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "e10",
+     "x": 1210,
+     "y": 515,
+     "width": 210,
+     "height": 120,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       210,
+       120
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "e5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e11",
+     "x": 1420,
+     "y": 570,
+     "width": 300,
+     "height": 130,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Melted",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "e15",
+     "icon": "fluent-emoji-flat:fire",
+     "x": 1735,
+     "y": 580,
+     "width": 100,
+     "height": 100,
+     "step": 3
+    },
+    {
+     "type": "arrow",
+     "id": "e12",
+     "x": 1210,
+     "y": 515,
+     "width": 210,
+     "height": 330,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       210,
+       330
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 4,
+     "start": {
+      "id": "e5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "e13",
+     "x": 1420,
+     "y": 780,
+     "width": 300,
+     "height": 130,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Exported",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "e16",
+     "icon": "fluent-emoji-flat:ship",
+     "x": 1735,
+     "y": 790,
+     "width": 100,
+     "height": 100,
+     "step": 4
+    },
+    {
+     "type": "rectangle",
+     "id": "e17",
+     "x": 160,
+     "y": 900,
+     "width": 900,
+     "height": 100,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 5,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Gresham's Law: metallic coins",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 KEY TERMS",
+   "heading": "Velocity of money",
+   "say": [
+    "Next comes velocity.",
+    "Suppose a ten rupee note pays one person.",
+    "The same note is then used a second time.",
+    "That single note has done twenty rupees of transactions.",
+    "Velocity is the average number of times a unit of money changes hands in a period."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "e1",
+     "x": 698,
+     "y": 262,
+     "text": "Velocity of money",
+     "fontSize": 56,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "e2",
+     "icon": "fluent-emoji-flat:bust-in-silhouette",
+     "x": 180,
+     "y": 500,
+     "width": 220,
+     "height": 220,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "e3",
+     "icon": "fluent-emoji-flat:bust-in-silhouette",
+     "x": 850,
+     "y": 500,
+     "width": 220,
+     "height": 220,
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "e5",
+     "x": 440,
+     "y": 610,
+     "width": 370,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       370,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e6",
+     "x": 585,
+     "y": 540,
+     "text": "₹10",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "e4",
+     "icon": "fluent-emoji-flat:bust-in-silhouette",
+     "x": 1520,
+     "y": 500,
+     "width": 220,
+     "height": 220,
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "e7",
+     "x": 1110,
+     "y": 610,
+     "width": 370,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       370,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e8",
+     "x": 1176,
+     "y": 540,
+     "text": "₹10 again",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "e9",
+     "x": 560,
+     "y": 780,
+     "width": 800,
+     "height": 140,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "₹20 of transactions",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e10",
+     "x": 524,
+     "y": 390,
+     "text": "Average times one unit changes hands",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "e11",
+     "x": 792,
+     "y": 960,
+     "text": "in a given period",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 4
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 KEY TERMS",
+   "heading": "Money supply",
+   "say": [
+    "Finally, money supply.",
+    "It is currency plus deposit money.",
+    "Deposit money means the deposits of the public with banks.",
+    "Money supply is no part of a country's wealth.",
+    "Mines, dams and livestock, on the other hand, are wealth."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "e1",
+     "x": 348,
+     "y": 262,
+     "text": "Money supply",
+     "fontSize": 52,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "e2",
+     "x": 130,
+     "y": 380,
+     "width": 320,
+     "height": 160,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Currency",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e3",
+     "x": 480,
+     "y": 420,
+     "text": "+",
+     "fontSize": 72,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "e4",
+     "x": 550,
+     "y": 380,
+     "width": 360,
+     "height": 160,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Deposit money",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "e5",
+     "icon": "fluent-emoji-flat:money-bag",
+     "x": 410,
+     "y": 600,
+     "width": 220,
+     "height": 220,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "e6",
+     "x": 290,
+     "y": 860,
+     "text": "deposits of the public",
+     "fontSize": 38,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "e7",
+     "x": 416,
+     "y": 915,
+     "text": "with banks",
+     "fontSize": 38,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "e8",
+     "x": 990,
+     "y": 270,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       730
+      ]
+     ],
+     "strokeColor": "#a5d8ff",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "e9",
+     "x": 1163,
+     "y": 262,
+     "text": "A country's wealth",
+     "fontSize": 52,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "e16",
+     "x": 1090,
+     "y": 800,
+     "width": 660,
+     "height": 140,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Money supply is not in it",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "e10",
+     "icon": "fluent-emoji-flat:pick",
+     "x": 1100,
+     "y": 400,
+     "width": 200,
+     "height": 200,
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "e11",
+     "x": 1145,
+     "y": 630,
+     "text": "Mines",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 4
+    },
+    {
+     "type": "image",
+     "id": "e12",
+     "icon": "fluent-emoji-flat:droplet",
+     "x": 1340,
+     "y": 400,
+     "width": 200,
+     "height": 200,
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "e13",
+     "x": 1396,
+     "y": 630,
+     "text": "Dams",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 4
+    },
+    {
+     "type": "image",
+     "id": "e14",
+     "icon": "fluent-emoji-flat:cow",
+     "x": 1580,
+     "y": 400,
+     "width": 200,
+     "height": 200,
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "e15",
+     "x": 1581,
+     "y": 630,
+     "text": "Livestock",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 4
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "KNOW MONEY",
+   "subtitle": "Function, kind, key term",
+   "say": [
+    "So that ten rupee note is more than paper.",
+    "It exchanges, measures and stores value.",
+    "Which of these jobs did your last payment do?"
+   ]
+  }
+ ]
+}
