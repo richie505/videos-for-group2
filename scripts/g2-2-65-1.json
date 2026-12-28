@@ -1,0 +1,1964 @@
+{
+ "id": "g2-2-65-1",
+ "topic": "Fundamental Rights – Article 12, Article 13 and Doctrines",
+ "title": "Citizens Only vs All Persons; Aliens",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Indian Constitution",
+   "title": "CITIZENS OR ALL PERSONS?",
+   "subtitle": "Who gets which Fundamental Right",
+   "highlight": [],
+   "say": [
+    "Do all Fundamental Rights belong to everyone living in India?",
+    "Let us see what citizens get, and what foreigners get."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 TWO GROUPS",
+   "heading": "A British citizen in India",
+   "say": [
+    "Picture a British citizen who is staying in India.",
+    "This foreigner can claim equality before the law.",
+    "But the same person cannot claim freedom of speech and expression.",
+    "The reason is that some rights are for citizens only."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "pp",
+     "icon": "fluent-emoji-flat:passport-control",
+     "x": 160,
+     "y": 430,
+     "width": 260,
+     "height": 260,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "br",
+     "x": 110,
+     "y": 740,
+     "width": 360,
+     "height": 180,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "British\ncitizen",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "in",
+     "x": 130,
+     "y": 330,
+     "text": "Staying in India",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "yes",
+     "x": 900,
+     "y": 320,
+     "width": 840,
+     "height": 220,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Equality before law\nCan claim",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 480,
+     "y": 790,
+     "width": 400,
+     "height": 340,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       400,
+       -340
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "br"
+     },
+     "end": {
+      "id": "yes"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "no",
+     "x": 900,
+     "y": 640,
+     "width": 840,
+     "height": 220,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Speech and expression\nCannot claim",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 490,
+     "y": 830,
+     "width": 390,
+     "height": 80,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       390,
+       -80
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "br"
+     },
+     "end": {
+      "id": "no"
+     }
+    },
+    {
+     "type": "text",
+     "id": "why",
+     "x": 900,
+     "y": 930,
+     "text": "Some rights: citizens only",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 TWO GROUPS",
+   "heading": "Citizens only: Articles 15, 16, 19",
+   "say": [
+    "Think of a special room that opens only for citizens.",
+    "Article fifteen protects citizens against discrimination.",
+    "Article sixteen deals with public employment.",
+    "Article nineteen gives six freedoms, including speech and movement.",
+    "Trade and profession is also one of these freedoms."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "roof",
+     "x": 100,
+     "y": 420,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       860,
+       -160
+      ],
+      [
+       1720,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "floor",
+     "x": 100,
+     "y": 1010,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1720,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "cz",
+     "x": 730,
+     "y": 370,
+     "text": "CITIZENS ONLY",
+     "fontSize": 56,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "a15",
+     "x": 140,
+     "y": 480,
+     "width": 500,
+     "height": 250,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Article 15\nNo discrimination",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "a16",
+     "x": 710,
+     "y": 480,
+     "width": 500,
+     "height": 250,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Article 16\nPublic employment",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "a19",
+     "x": 1280,
+     "y": 480,
+     "width": 500,
+     "height": 250,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "Article 19\nSix freedoms",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "sp",
+     "icon": "fluent-emoji-flat:speaking-head",
+     "x": 1330,
+     "y": 780,
+     "width": 180,
+     "height": 180,
+     "step": 3
+    },
+    {
+     "type": "image",
+     "id": "br2",
+     "icon": "fluent-emoji-flat:briefcase",
+     "x": 1560,
+     "y": 780,
+     "width": 180,
+     "height": 180,
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "tp",
+     "x": 760,
+     "y": 850,
+     "text": "Trade and profession",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 4
+    },
+    {
+     "type": "arrow",
+     "id": "atp",
+     "x": 1240,
+     "y": 875,
+     "width": 75,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       75,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 4
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 TWO GROUPS",
+   "heading": "Two more for minorities",
+   "say": [
+    "Article twenty nine protects the language and culture of minorities.",
+    "Article thirty protects the institutions of minorities.",
+    "Both of these also belong to citizens only."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "a29",
+     "x": 140,
+     "y": 300,
+     "width": 760,
+     "height": 240,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Article 29\nLanguage and culture",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "bk",
+     "icon": "fluent-emoji-flat:books",
+     "x": 420,
+     "y": 580,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "a30",
+     "x": 1020,
+     "y": 300,
+     "width": 760,
+     "height": 240,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Article 30\nMinority institutions",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "sc",
+     "icon": "fluent-emoji-flat:school",
+     "x": 1300,
+     "y": 580,
+     "width": 200,
+     "height": 200,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "mi",
+     "x": 870,
+     "y": 640,
+     "text": "Minorities",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "both",
+     "x": 610,
+     "y": 860,
+     "width": 700,
+     "height": 140,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Citizens only",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "b1",
+     "x": 520,
+     "y": 800,
+     "width": 120,
+     "height": 50,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       120,
+       50
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "end": {
+      "id": "both"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "b2",
+     "x": 1400,
+     "y": 800,
+     "width": 120,
+     "height": 50,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -120,
+       50
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "end": {
+      "id": "both"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 TWO GROUPS",
+   "heading": "Remember the five",
+   "say": [
+    "So there are five citizens only Articles.",
+    "They are fifteen, sixteen, nineteen, twenty nine and thirty.",
+    "Contesting elections is also only for citizens.",
+    "However, contesting elections is not a Fundamental Right at all."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "five",
+     "x": 560,
+     "y": 280,
+     "text": "FIVE CITIZENS ONLY ARTICLES",
+     "fontSize": 52,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "n15",
+     "x": 150,
+     "y": 390,
+     "width": 260,
+     "height": 220,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "15",
+      "fontSize": 72,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "n16",
+     "x": 490,
+     "y": 390,
+     "width": 260,
+     "height": 220,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "16",
+      "fontSize": 72,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "n19",
+     "x": 830,
+     "y": 390,
+     "width": 260,
+     "height": 220,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "19",
+      "fontSize": 72,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "n29",
+     "x": 1170,
+     "y": 390,
+     "width": 260,
+     "height": 220,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "29",
+      "fontSize": 72,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "n30",
+     "x": 1510,
+     "y": 390,
+     "width": 260,
+     "height": 220,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "30",
+      "fontSize": 72,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "sep",
+     "x": 100,
+     "y": 680,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1720,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "bb",
+     "icon": "fluent-emoji-flat:ballot-box-with-ballot",
+     "x": 180,
+     "y": 750,
+     "width": 220,
+     "height": 220,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "el",
+     "x": 500,
+     "y": 780,
+     "width": 600,
+     "height": 170,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Contesting elections\nCitizens only",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "nfr",
+     "x": 1290,
+     "y": 780,
+     "width": 500,
+     "height": 170,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "Not a\nFundamental Right",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "ael",
+     "x": 1115,
+     "y": 865,
+     "width": 160,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       160,
+       0
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "el"
+     },
+     "end": {
+      "id": "nfr"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 ALL PERSONS",
+   "heading": "Open to citizens and foreigners",
+   "say": [
+    "The second group is open to all persons, both citizens and foreigners.",
+    "Article fourteen gives equality before law and equal protection of laws.",
+    "Article twenty gives protection in respect of conviction.",
+    "Article twenty one covers life and liberty.",
+    "Article twenty one A covers education."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "all",
+     "x": 660,
+     "y": 270,
+     "width": 600,
+     "height": 170,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "All persons",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "a14",
+     "x": 100,
+     "y": 560,
+     "width": 400,
+     "height": 280,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Article 14\nEquality before law\nEqual protection",
+      "fontSize": 32,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "a20",
+     "x": 540,
+     "y": 560,
+     "width": 400,
+     "height": 280,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Article 20\nProtection in\nconviction",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "a21",
+     "x": 980,
+     "y": 560,
+     "width": 400,
+     "height": 280,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "Article 21\nLife and liberty",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "a21a",
+     "x": 1420,
+     "y": 560,
+     "width": 400,
+     "height": 280,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 4,
+     "label": {
+      "text": "Article 21A\nEducation",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "q1",
+     "x": 700,
+     "y": 420,
+     "width": 380,
+     "height": 125,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -380,
+       125
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "all"
+     },
+     "end": {
+      "id": "a14"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "q2",
+     "x": 870,
+     "y": 455,
+     "width": 110,
+     "height": 90,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -110,
+       90
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "all"
+     },
+     "end": {
+      "id": "a20"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "q3",
+     "x": 1050,
+     "y": 455,
+     "width": 110,
+     "height": 90,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       110,
+       90
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "all"
+     },
+     "end": {
+      "id": "a21"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "q4",
+     "x": 1220,
+     "y": 420,
+     "width": 380,
+     "height": 125,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       380,
+       125
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 4,
+     "start": {
+      "id": "all"
+     },
+     "end": {
+      "id": "a21a"
+     }
+    },
+    {
+     "type": "image",
+     "id": "sc1",
+     "icon": "fluent-emoji-flat:balance-scale",
+     "x": 210,
+     "y": 860,
+     "width": 140,
+     "height": 140,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "bk1",
+     "icon": "fluent-emoji-flat:books",
+     "x": 1550,
+     "y": 860,
+     "width": 140,
+     "height": 140,
+     "step": 4
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 ALL PERSONS",
+   "heading": "More rights for all persons",
+   "say": [
+    "Article twenty two gives safeguards on arrest, but not to enemy aliens.",
+    "Articles twenty three and twenty four deal with exploitation.",
+    "Articles twenty five to twenty eight cover religion.",
+    "Article thirty two gives remedies."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "a22",
+     "x": 120,
+     "y": 290,
+     "width": 800,
+     "height": 260,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Article 22\nArrest safeguards\nNot for enemy aliens",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "a23",
+     "x": 1000,
+     "y": 290,
+     "width": 800,
+     "height": 260,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Articles 23 and 24\nExploitation",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "po",
+     "icon": "fluent-emoji-flat:man-police-officer",
+     "x": 430,
+     "y": 570,
+     "width": 150,
+     "height": 150,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "sh",
+     "icon": "fluent-emoji-flat:shield",
+     "x": 1330,
+     "y": 570,
+     "width": 150,
+     "height": 150,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "a25",
+     "x": 120,
+     "y": 740,
+     "width": 800,
+     "height": 260,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Articles 25 to 28\nReligion",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "a32",
+     "x": 1000,
+     "y": 740,
+     "width": 800,
+     "height": 260,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "Article 32\nRemedies",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "te",
+     "icon": "fluent-emoji-flat:hindu-temple",
+     "x": 720,
+     "y": 580,
+     "width": 130,
+     "height": 130,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "ju",
+     "icon": "fluent-emoji-flat:judge",
+     "x": 1620,
+     "y": 580,
+     "width": 130,
+     "height": 130,
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 FOREIGNERS",
+   "heading": "What the British citizen cannot claim",
+   "say": [
+    "Now return to our British citizen, or any other foreigner.",
+    "The person cannot claim freedom of trade and profession.",
+    "Freedom of speech and expression cannot be claimed either.",
+    "Free movement and residence are also not available.",
+    "All of these come under Article nineteen."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "pp2",
+     "icon": "fluent-emoji-flat:passport-control",
+     "x": 150,
+     "y": 380,
+     "width": 260,
+     "height": 260,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "fo",
+     "x": 140,
+     "y": 680,
+     "text": "Any foreigner",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "x1",
+     "x": 700,
+     "y": 290,
+     "width": 800,
+     "height": 180,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Trade and profession",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "x2",
+     "x": 700,
+     "y": 520,
+     "width": 800,
+     "height": 180,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Speech and expression",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "x3",
+     "x": 700,
+     "y": 750,
+     "width": 800,
+     "height": 180,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "Movement and residence",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "l1",
+     "icon": "fluent-emoji-flat:locked",
+     "x": 530,
+     "y": 320,
+     "width": 120,
+     "height": 120,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "l2",
+     "icon": "fluent-emoji-flat:locked",
+     "x": 530,
+     "y": 550,
+     "width": 120,
+     "height": 120,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "l3",
+     "icon": "fluent-emoji-flat:locked",
+     "x": 530,
+     "y": 780,
+     "width": 120,
+     "height": 120,
+     "step": 3
+    },
+    {
+     "type": "line",
+     "id": "br",
+     "x": 1540,
+     "y": 290,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       50,
+       0
+      ],
+      [
+       50,
+       640
+      ],
+      [
+       0,
+       640
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "19",
+     "x": 1630,
+     "y": 580,
+     "text": "Art. 19",
+     "fontSize": 54,
+     "strokeColor": "#ffd43b",
+     "step": 4
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 FOREIGNERS",
+   "heading": "What the foreigner does get",
+   "say": [
+    "Yet the foreigner gets equality before the law.",
+    "The person also gets life and liberty.",
+    "Religious freedom is available too.",
+    "Non citizens also get constitutional remedies.",
+    "But they do not get freedom of expression or of association."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "f",
+     "x": 780,
+     "y": 270,
+     "width": 360,
+     "height": 160,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Foreigner",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "g1",
+     "x": 100,
+     "y": 540,
+     "width": 400,
+     "height": 210,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Equality\nbefore law",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "g2",
+     "x": 540,
+     "y": 540,
+     "width": 400,
+     "height": 210,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Life and\nliberty",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "g3",
+     "x": 980,
+     "y": 540,
+     "width": 400,
+     "height": 210,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Religious\nfreedom",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "g4",
+     "x": 1420,
+     "y": 540,
+     "width": 400,
+     "height": 210,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "Constitutional\nremedies",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "h1",
+     "x": 790,
+     "y": 390,
+     "width": 440,
+     "height": 135,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -440,
+       135
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 0,
+     "start": {
+      "id": "f"
+     },
+     "end": {
+      "id": "g1"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "h2",
+     "x": 880,
+     "y": 440,
+     "width": 90,
+     "height": 85,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -90,
+       85
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "f"
+     },
+     "end": {
+      "id": "g2"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "h3",
+     "x": 1040,
+     "y": 440,
+     "width": 90,
+     "height": 85,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       90,
+       85
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "f"
+     },
+     "end": {
+      "id": "g3"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "h4",
+     "x": 1130,
+     "y": 390,
+     "width": 440,
+     "height": 135,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       440,
+       135
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "f"
+     },
+     "end": {
+      "id": "g4"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "no",
+     "x": 360,
+     "y": 850,
+     "width": 1200,
+     "height": 150,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 4,
+     "label": {
+      "text": "No freedom of expression or association",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 ALIENS",
+   "heading": "Friendly aliens and enemy aliens",
+   "say": [
+    "Aliens are not given the rights meant only for citizens.",
+    "The Constitution also separates friendly aliens from enemy aliens.",
+    "Under Article twenty two, clause three, enemy aliens get no protection.",
+    "That is, no protection against arrest and detention."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "al",
+     "x": 710,
+     "y": 270,
+     "width": 500,
+     "height": 180,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Aliens",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "lk",
+     "icon": "fluent-emoji-flat:locked",
+     "x": 1300,
+     "y": 290,
+     "width": 140,
+     "height": 140,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "nc",
+     "x": 1470,
+     "y": 340,
+     "text": "Citizen rights",
+     "fontSize": 40,
+     "strokeColor": "#ff8787",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "fr",
+     "x": 160,
+     "y": 580,
+     "width": 640,
+     "height": 180,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Friendly aliens",
+      "fontSize": 50,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "en",
+     "x": 1120,
+     "y": 580,
+     "width": 640,
+     "height": 180,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Enemy aliens",
+      "fontSize": 50,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "k1",
+     "x": 760,
+     "y": 430,
+     "width": 280,
+     "height": 135,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -280,
+       135
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "al"
+     },
+     "end": {
+      "id": "fr"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "k2",
+     "x": 1160,
+     "y": 430,
+     "width": 280,
+     "height": 135,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       280,
+       135
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "al"
+     },
+     "end": {
+      "id": "en"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "art",
+     "x": 1120,
+     "y": 850,
+     "width": 640,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Article 22(3)",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "k3",
+     "x": 1440,
+     "y": 775,
+     "width": 0,
+     "height": 60,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       60
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "en"
+     },
+     "end": {
+      "id": "art"
+     }
+    },
+    {
+     "type": "text",
+     "id": "np",
+     "x": 300,
+     "y": 900,
+     "text": "No arrest and detention safeguard",
+     "fontSize": 40,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    },
+    {
+     "type": "arrow",
+     "id": "k4",
+     "x": 1100,
+     "y": 920,
+     "width": 80,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -80,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "art"
+     },
+     "end": {
+      "id": "np"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 ALIENS",
+   "heading": "Who keeps all Fundamental Rights?",
+   "say": [
+    "Now do not confuse aliens with people facing difficulties.",
+    "Bankrupt persons keep all their Fundamental Rights.",
+    "Sick persons keep all of them as well.",
+    "Political sufferers also keep all their Fundamental Rights."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "h",
+     "x": 560,
+     "y": 290,
+     "text": "Difficulty does not remove rights",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "p1",
+     "x": 160,
+     "y": 450,
+     "width": 440,
+     "height": 200,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Bankrupt\npersons",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "p2",
+     "x": 740,
+     "y": 450,
+     "width": 440,
+     "height": 200,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Sick\npersons",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "p3",
+     "x": 1320,
+     "y": 450,
+     "width": 440,
+     "height": 200,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 2,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "Political\nsufferers",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "m",
+     "icon": "fluent-emoji-flat:money-bag",
+     "x": 290,
+     "y": 700,
+     "width": 180,
+     "height": 180,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "ho",
+     "icon": "fluent-emoji-flat:hospital",
+     "x": 870,
+     "y": 700,
+     "width": 180,
+     "height": 180,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "sp",
+     "icon": "fluent-emoji-flat:speaking-head",
+     "x": 1450,
+     "y": 700,
+     "width": 180,
+     "height": 180,
+     "step": 3
+    },
+    {
+     "type": "line",
+     "id": "base",
+     "x": 160,
+     "y": 930,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1600,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 4,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "keep",
+     "x": 660,
+     "y": 955,
+     "text": "Keep all Fundamental Rights",
+     "fontSize": 44,
+     "strokeColor": "#8ce99a",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "WHO QUALIFIES?",
+   "subtitle": "Citizen or any person: check first",
+   "say": [
+    "Before claiming a right, ask who it is meant for.",
+    "Five Articles are for citizens alone.",
+    "The others on our list reach every person, with limits for enemy aliens."
+   ]
+  }
+ ]
+}
