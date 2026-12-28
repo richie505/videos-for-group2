@@ -1,0 +1,1405 @@
+{
+ "id": "g2-3-141-8",
+ "topic": "Human Capital – Education and Health Expenditure; Nep 2020; Ayushman Bharat and Health Financing",
+ "title": "Human Capital Formation – Meaning, Means and Indicators",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Indian Economy",
+   "title": "HUMAN CAPITAL",
+   "subtitle": "Meaning, means and returns",
+   "highlight": [],
+   "say": [
+    "Think of a child who goes to school and sees a doctor when ill.",
+    "That child is slowly becoming human capital."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 MEANING",
+   "heading": "What is human capital?",
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "people",
+     "x": 660,
+     "y": 400,
+     "width": 600,
+     "height": 420,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "p1",
+     "icon": "fluent-emoji-flat:man-student",
+     "x": 710,
+     "y": 530,
+     "width": 160,
+     "height": 160,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "p2",
+     "icon": "fluent-emoji-flat:woman-teacher",
+     "x": 880,
+     "y": 620,
+     "width": 160,
+     "height": 160,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "p3",
+     "icon": "fluent-emoji-flat:man-office-worker",
+     "x": 1050,
+     "y": 530,
+     "width": 160,
+     "height": 160,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "stock",
+     "x": 445,
+     "y": 280,
+     "text": "Stock of skill and productive knowledge",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "emb",
+     "x": 742,
+     "y": 850,
+     "text": "embodied in people",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "heart",
+     "icon": "fluent-emoji-flat:red-heart",
+     "x": 905,
+     "y": 425,
+     "width": 110,
+     "height": 110,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "hl",
+     "x": 696,
+     "y": 930,
+     "text": "Health is part of it too",
+     "fontSize": 40,
+     "strokeColor": "#ff8787",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "edu",
+     "x": 100,
+     "y": 380,
+     "width": 400,
+     "height": 130,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Education",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "trn",
+     "x": 100,
+     "y": 560,
+     "width": 400,
+     "height": 130,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Training",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "med",
+     "x": 100,
+     "y": 740,
+     "width": 400,
+     "height": 130,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Medical care",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 515,
+     "y": 445,
+     "width": 170,
+     "height": 80,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       170,
+       80
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "edu"
+     },
+     "end": {
+      "id": "people"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 515,
+     "y": 620,
+     "width": 130,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       130,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "trn"
+     },
+     "end": {
+      "id": "people"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a3",
+     "x": 515,
+     "y": 800,
+     "width": 170,
+     "height": 80,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       170,
+       -80
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "med"
+     },
+     "end": {
+      "id": "people"
+     }
+    },
+    {
+     "type": "text",
+     "id": "inv",
+     "x": 190,
+     "y": 310,
+     "text": "Investment",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "hc",
+     "x": 1440,
+     "y": 540,
+     "width": 380,
+     "height": 150,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Human capital",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a4",
+     "x": 1275,
+     "y": 612,
+     "width": 150,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       150,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "people"
+     },
+     "end": {
+      "id": "hc"
+     }
+    }
+   ],
+   "say": [
+    "Human capital is the stock of skill and productive knowledge embodied in people.",
+    "Health is part of this stock too.",
+    "A population becomes human capital through investment in education, training and medical care."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 MEANING",
+   "heading": "Human capital formation",
+   "elements": [
+    {
+     "type": "text",
+     "id": "t0",
+     "x": 230,
+     "y": 280,
+     "text": "Formation is a process",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "stairs",
+     "x": 120,
+     "y": 940,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       270,
+       0
+      ],
+      [
+       270,
+       -140
+      ],
+      [
+       540,
+       -140
+      ],
+      [
+       540,
+       -280
+      ],
+      [
+       810,
+       -280
+      ],
+      [
+       810,
+       -420
+      ],
+      [
+       1000,
+       -420
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "k",
+     "x": 140,
+     "y": 810,
+     "width": 230,
+     "height": 100,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Knowledge",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "s",
+     "x": 410,
+     "y": 670,
+     "width": 230,
+     "height": 100,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Skills",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "c",
+     "x": 680,
+     "y": 530,
+     "width": 230,
+     "height": 100,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Capacities",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "kid",
+     "icon": "fluent-emoji-flat:man-student",
+     "x": 945,
+     "y": 345,
+     "width": 150,
+     "height": 150,
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "up",
+     "x": 150,
+     "y": 720,
+     "width": 420,
+     "height": 250,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       420,
+       -250
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "inc",
+     "x": 140,
+     "y": 520,
+     "text": "increasing",
+     "fontSize": 40,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "intang",
+     "x": 1220,
+     "y": 330,
+     "width": 600,
+     "height": 260,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Intangible wealth",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "brain",
+     "icon": "fluent-emoji-flat:brain",
+     "x": 1440,
+     "y": 620,
+     "width": 150,
+     "height": 150,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "touch",
+     "x": 1352,
+     "y": 790,
+     "text": "cannot be touched",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "phys",
+     "x": 1250,
+     "y": 870,
+     "width": 540,
+     "height": 110,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "Physical capital",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "x1",
+     "x": 1270,
+     "y": 855,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       500,
+       140
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 6,
+     "step": 3
+    },
+    {
+     "type": "line",
+     "id": "x2",
+     "x": 1270,
+     "y": 995,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       500,
+       -140
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 6,
+     "step": 3
+    },
+    {
+     "type": "image",
+     "id": "fac",
+     "icon": "fluent-emoji-flat:factory",
+     "x": 1080,
+     "y": 850,
+     "width": 130,
+     "height": 130,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "not",
+     "x": 743,
+     "y": 900,
+     "text": "Not this",
+     "fontSize": 44,
+     "strokeColor": "#ff8787",
+     "step": 3
+    }
+   ],
+   "say": [
+    "Human capital formation is a process.",
+    "It increases the knowledge, skill levels and capacities of the people.",
+    "This creates intangible wealth, which you cannot touch.",
+    "It is not the piling up of tangible wealth or physical capital."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 MEANS AND RETURNS",
+   "heading": "Ways to invest in people",
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "hub",
+     "x": 710,
+     "y": 520,
+     "width": 500,
+     "height": 220,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Human capital",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "five",
+     "x": 817,
+     "y": 420,
+     "text": "Five means",
+     "fontSize": 52,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "m1",
+     "x": 150,
+     "y": 300,
+     "width": 430,
+     "height": 130,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "1. Education",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i1",
+     "icon": "fluent-emoji-flat:books",
+     "x": 610,
+     "y": 290,
+     "width": 140,
+     "height": 140,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "m2",
+     "x": 1340,
+     "y": 300,
+     "width": 430,
+     "height": 130,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "2. Health",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i2",
+     "icon": "fluent-emoji-flat:hospital",
+     "x": 1170,
+     "y": 290,
+     "width": 140,
+     "height": 140,
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 520,
+     "y": 445,
+     "width": 240,
+     "height": 100,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       240,
+       100
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "m1"
+     },
+     "end": {
+      "id": "hub"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1400,
+     "y": 445,
+     "width": 240,
+     "height": 100,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -240,
+       100
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "m2"
+     },
+     "end": {
+      "id": "hub"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "m3",
+     "x": 100,
+     "y": 680,
+     "width": 430,
+     "height": 130,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "3. On the job",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i3",
+     "icon": "fluent-emoji-flat:construction-worker",
+     "x": 240,
+     "y": 840,
+     "width": 150,
+     "height": 150,
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "a3",
+     "x": 545,
+     "y": 725,
+     "width": 160,
+     "height": 70,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       160,
+       -70
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "m3"
+     },
+     "end": {
+      "id": "hub"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "m4",
+     "x": 1390,
+     "y": 680,
+     "width": 430,
+     "height": 130,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "4. Migration",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i4",
+     "icon": "fluent-emoji-flat:luggage",
+     "x": 1530,
+     "y": 840,
+     "width": 150,
+     "height": 150,
+     "step": 3
+    },
+    {
+     "type": "arrow",
+     "id": "a4",
+     "x": 1375,
+     "y": 725,
+     "width": 160,
+     "height": 70,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -160,
+       -70
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "m4"
+     },
+     "end": {
+      "id": "hub"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "m5",
+     "x": 745,
+     "y": 870,
+     "width": 430,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 4,
+     "label": {
+      "text": "5. Information",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i5",
+     "icon": "fluent-emoji-flat:newspaper",
+     "x": 1210,
+     "y": 865,
+     "width": 140,
+     "height": 140,
+     "step": 4
+    },
+    {
+     "type": "arrow",
+     "id": "a5",
+     "x": 960,
+     "y": 855,
+     "width": 0,
+     "height": 100,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -100
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 4,
+     "start": {
+      "id": "m5"
+     },
+     "end": {
+      "id": "hub"
+     }
+    }
+   ],
+   "say": [
+    "There are five means of building human capital.",
+    "The first is education, and the second is health.",
+    "The third is on the job training.",
+    "The fourth is migration.",
+    "The fifth is information."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 MEANS AND RETURNS",
+   "heading": "Returns come later",
+   "elements": [
+    {
+     "type": "line",
+     "id": "road",
+     "x": 100,
+     "y": 900,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1720,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "seed",
+     "icon": "fluent-emoji-flat:seedling",
+     "x": 230,
+     "y": 720,
+     "width": 160,
+     "height": 160,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "now",
+     "x": 189,
+     "y": 930,
+     "text": "Invest now",
+     "fontSize": 44,
+     "strokeColor": "#8ce99a",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "bag",
+     "icon": "fluent-emoji-flat:money-bag",
+     "x": 1600,
+     "y": 720,
+     "width": 160,
+     "height": 160,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "fut",
+     "x": 1354,
+     "y": 930,
+     "text": "Returns in future",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "arrow",
+     "id": "go",
+     "x": 440,
+     "y": 820,
+     "width": 1100,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1100,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "edu",
+     "x": 220,
+     "y": 310,
+     "width": 460,
+     "height": 140,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Education",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "bk",
+     "icon": "fluent-emoji-flat:books",
+     "x": 390,
+     "y": 490,
+     "width": 160,
+     "height": 160,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "hea",
+     "x": 1240,
+     "y": 310,
+     "width": 460,
+     "height": 140,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Health",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "st",
+     "icon": "fluent-emoji-flat:stethoscope",
+     "x": 1370,
+     "y": 490,
+     "width": 160,
+     "height": 160,
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "prod",
+     "x": 695,
+     "y": 430,
+     "width": 530,
+     "height": 240,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "More productive",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "e1",
+     "x": 695,
+     "y": 390,
+     "width": 170,
+     "height": 45,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       170,
+       45
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "edu"
+     },
+     "end": {
+      "id": "prod"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "h1",
+     "x": 1225,
+     "y": 390,
+     "width": 170,
+     "height": 45,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -170,
+       45
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "hea"
+     },
+     "end": {
+      "id": "prod"
+     }
+    }
+   ],
+   "say": [
+    "Investment in human capital yields returns in the future.",
+    "Education makes people more productive.",
+    "Health also makes people more productive."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 KERALA",
+   "heading": "Kerala shows the link",
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "ker",
+     "x": 710,
+     "y": 290,
+     "width": 500,
+     "height": 130,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Kerala",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "palm",
+     "icon": "fluent-emoji-flat:palm-tree",
+     "x": 500,
+     "y": 275,
+     "width": 160,
+     "height": 160,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "baby",
+     "icon": "fluent-emoji-flat:baby",
+     "x": 870,
+     "y": 480,
+     "width": 180,
+     "height": 180,
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "imr",
+     "x": 590,
+     "y": 690,
+     "width": 740,
+     "height": 240,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Lowest infant mortality",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "st",
+     "x": 784,
+     "y": 955,
+     "text": "among the States",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "hc",
+     "x": 100,
+     "y": 590,
+     "width": 420,
+     "height": 160,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Basic health care",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "h",
+     "icon": "fluent-emoji-flat:hospital",
+     "x": 230,
+     "y": 400,
+     "width": 160,
+     "height": 160,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "lit",
+     "x": 1400,
+     "y": 590,
+     "width": 420,
+     "height": 160,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "High female literacy",
+      "fontSize": 30,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "g",
+     "icon": "fluent-emoji-flat:woman-student",
+     "x": 1530,
+     "y": 400,
+     "width": 160,
+     "height": 160,
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 400,
+     "y": 765,
+     "width": 195,
+     "height": 45,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       195,
+       45
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "hc"
+     },
+     "end": {
+      "id": "imr"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1520,
+     "y": 765,
+     "width": 195,
+     "height": 45,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -195,
+       45
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "lit"
+     },
+     "end": {
+      "id": "imr"
+     }
+    }
+   ],
+   "say": [
+    "Now look at Kerala.",
+    "It has the lowest infant mortality rate among the States.",
+    "This goes with basic health care and high female literacy."
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "INVEST",
+   "subtitle": "In people, for future returns",
+   "say": [
+    "Human capital lives inside people, as skill, knowledge and health.",
+    "Invest in education and health today.",
+    "The returns come in the future, as more productive people."
+   ]
+  }
+ ]
+}
