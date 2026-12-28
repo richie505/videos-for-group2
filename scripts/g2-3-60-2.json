@@ -1,0 +1,2260 @@
+{
+ "id": "g2-3-60-2",
+ "topic": "Monetary Policy – Objectives, Instruments (crr, Slr, Repo, Reverse Repo, Msf, Omo, Laf), Transmission",
+ "title": "OMO, Sterilisation and Liquidity Management",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Indian Economy",
+   "title": "OPEN MARKET OPERATIONS",
+   "subtitle": "OMO, sterilisation and liquidity",
+   "highlight": [],
+   "say": [
+    "When the Reserve Bank buys dollars, fresh rupees enter the system.",
+    "How does it mop them up? Let us follow the money."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 OPEN MARKET OPS",
+   "heading": "What is an O M O?",
+   "say": [
+    "Open Market Operations, or O M O, is a tool of the Reserve Bank.",
+    "It means trading in government securities and treasury bills, buying and selling them.",
+    "The R B I deals through banks, not directly with the public."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "i1",
+     "icon": "fluent-emoji-flat:bank",
+     "x": 170,
+     "y": 330,
+     "width": 230,
+     "height": 230,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "rbi",
+     "x": 100,
+     "y": 600,
+     "width": 370,
+     "height": 150,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "RBI",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "banks",
+     "x": 800,
+     "y": 600,
+     "width": 360,
+     "height": 150,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Banks",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "public",
+     "x": 1470,
+     "y": 600,
+     "width": 340,
+     "height": 150,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Public",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t2",
+     "x": 577,
+     "y": 290,
+     "text": "Open Market Operations: O M O",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "i3",
+     "icon": "fluent-emoji-flat:scroll",
+     "x": 490,
+     "y": 390,
+     "width": 150,
+     "height": 150,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t4",
+     "x": 669,
+     "y": 420,
+     "text": "Government securities",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t5",
+     "x": 702,
+     "y": 480,
+     "text": "and treasury bills",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t6",
+     "x": 161,
+     "y": 790,
+     "text": "buys and sells",
+     "fontSize": 36,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t7",
+     "x": 92,
+     "y": 845,
+     "text": "trading in securities",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a8",
+     "x": 485,
+     "y": 645,
+     "width": 300,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       300,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "rbi"
+     },
+     "end": {
+      "id": "banks"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a9",
+     "x": 785,
+     "y": 710,
+     "width": 300,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -300,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "banks"
+     },
+     "end": {
+      "id": "rbi"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t10",
+     "x": 792,
+     "y": 790,
+     "text": "deals through banks",
+     "fontSize": 36,
+     "strokeColor": "#8ce99a",
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "l11",
+     "x": 1180,
+     "y": 675,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       270,
+       0
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "l12",
+     "x": 1280,
+     "y": 640,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       70,
+       70
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 6,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "l13",
+     "x": 1350,
+     "y": 640,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -70,
+       70
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 6,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t14",
+     "x": 1472,
+     "y": 790,
+     "text": "no direct dealing",
+     "fontSize": 36,
+     "strokeColor": "#ff8787",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 OPEN MARKET OPS",
+   "heading": "Sell or buy?",
+   "say": [
+    "When the R B I sells government securities, money flows back to it.",
+    "This absorbs liquidity and helps to fight inflation.",
+    "When it buys government securities, it injects liquidity.",
+    "Money supply goes up, and interest rates fall."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "t15",
+     "x": 216,
+     "y": 265,
+     "text": "RBI SELLS securities",
+     "fontSize": 48,
+     "strokeColor": "#ff8787",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t16",
+     "x": 1189,
+     "y": 265,
+     "text": "RBI BUYS securities",
+     "fontSize": 48,
+     "strokeColor": "#8ce99a",
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "l17",
+     "x": 960,
+     "y": 270,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       740
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "r1",
+     "x": 110,
+     "y": 360,
+     "width": 250,
+     "height": 130,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "RBI",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b1",
+     "x": 610,
+     "y": 360,
+     "width": 250,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Banks",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a18",
+     "x": 375,
+     "y": 390,
+     "width": 220,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       220,
+       0
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 0,
+     "start": {
+      "id": "r1"
+     },
+     "end": {
+      "id": "b1"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t19",
+     "x": 432,
+     "y": 335,
+     "text": "G-secs",
+     "fontSize": 32,
+     "strokeColor": "#ff8787",
+     "step": 0
+    },
+    {
+     "type": "arrow",
+     "id": "a20",
+     "x": 595,
+     "y": 465,
+     "width": 220,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -220,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 0,
+     "start": {
+      "id": "b1"
+     },
+     "end": {
+      "id": "r1"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t21",
+     "x": 441,
+     "y": 485,
+     "text": "money",
+     "fontSize": 32,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "i22",
+     "icon": "fluent-emoji-flat:sponge",
+     "x": 150,
+     "y": 600,
+     "width": 180,
+     "height": 180,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "s23",
+     "x": 390,
+     "y": 610,
+     "width": 480,
+     "height": 110,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Liquidity absorbed",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "s24",
+     "x": 390,
+     "y": 760,
+     "width": 480,
+     "height": 110,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Fights inflation",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r2",
+     "x": 1070,
+     "y": 360,
+     "width": 250,
+     "height": 130,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "RBI",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b2",
+     "x": 1570,
+     "y": 360,
+     "width": 250,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Banks",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a25",
+     "x": 1335,
+     "y": 390,
+     "width": 220,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       220,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "r2"
+     },
+     "end": {
+      "id": "b2"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t26",
+     "x": 1401,
+     "y": 335,
+     "text": "money",
+     "fontSize": 32,
+     "strokeColor": "#8ce99a",
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "a27",
+     "x": 1555,
+     "y": 465,
+     "width": 220,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -220,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "b2"
+     },
+     "end": {
+      "id": "r2"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t28",
+     "x": 1392,
+     "y": 485,
+     "text": "G-secs",
+     "fontSize": 32,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "i29",
+     "icon": "fluent-emoji-flat:droplet",
+     "x": 1090,
+     "y": 600,
+     "width": 170,
+     "height": 170,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "s30",
+     "x": 1320,
+     "y": 610,
+     "width": 480,
+     "height": 110,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Liquidity injected",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "s31",
+     "x": 1320,
+     "y": 760,
+     "width": 480,
+     "height": 110,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Money supply up",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "s32",
+     "x": 1320,
+     "y": 910,
+     "width": 480,
+     "height": 100,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Interest rates fall",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 OPEN MARKET OPS",
+   "heading": "What kind of tool?",
+   "say": [
+    "O M O is a quantitative tool of monetary policy.",
+    "It is also described as a part of credit policy.",
+    "It is the main tool for managing durable, or longer lasting, liquidity."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "core",
+     "x": 700,
+     "y": 500,
+     "width": 520,
+     "height": 260,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "O M O",
+      "fontSize": 72,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "q",
+     "x": 110,
+     "y": 300,
+     "width": 520,
+     "height": 140,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Quantitative tool",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a33",
+     "x": 720,
+     "y": 540,
+     "width": 200,
+     "height": 90,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -200,
+       -90
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "cp",
+     "x": 1290,
+     "y": 300,
+     "width": 520,
+     "height": 140,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Part of credit policy",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a34",
+     "x": 1200,
+     "y": 540,
+     "width": 200,
+     "height": 90,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       200,
+       -90
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "d",
+     "x": 660,
+     "y": 890,
+     "width": 600,
+     "height": 130,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Main tool: durable liquidity",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a35",
+     "x": 960,
+     "y": 775,
+     "width": 0,
+     "height": 100,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       100
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "core"
+     },
+     "end": {
+      "id": "d"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i36",
+     "icon": "fluent-emoji-flat:balance-scale",
+     "x": 250,
+     "y": 600,
+     "width": 240,
+     "height": 240,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "i37",
+     "icon": "fluent-emoji-flat:scroll",
+     "x": 1450,
+     "y": 600,
+     "width": 220,
+     "height": 220,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "i38",
+     "icon": "fluent-emoji-flat:hourglass-not-done",
+     "x": 1340,
+     "y": 850,
+     "width": 160,
+     "height": 160,
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 OPEN MARKET OPS",
+   "heading": "What changes money supply?",
+   "say": [
+    "Money supply rises when the central bank buys government securities from the public.",
+    "It also rises when the government borrows from the central bank.",
+    "Depositing currency in banks only shifts money from one form to another.",
+    "The sale of government securities, however, reduces money supply."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "t39",
+     "x": 100,
+     "y": 270,
+     "text": "RAISES money supply",
+     "fontSize": 44,
+     "strokeColor": "#8ce99a",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "s40",
+     "x": 90,
+     "y": 360,
+     "width": 480,
+     "height": 170,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "RBI buys G-secs",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t41",
+     "x": 190,
+     "y": 550,
+     "text": "from the public",
+     "fontSize": 34,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "s42",
+     "x": 90,
+     "y": 660,
+     "width": 480,
+     "height": 170,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Government borrows",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t43",
+     "x": 134,
+     "y": 850,
+     "text": "from the central bank",
+     "fontSize": 34,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "l44",
+     "x": 650,
+     "y": 270,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       740
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t45",
+     "x": 754,
+     "y": 270,
+     "text": "ONLY SHIFTS money",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "i46",
+     "icon": "fluent-emoji-flat:money-bag",
+     "x": 870,
+     "y": 370,
+     "width": 180,
+     "height": 180,
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "a47",
+     "x": 960,
+     "y": 580,
+     "width": 0,
+     "height": 130,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       130
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "i48",
+     "icon": "fluent-emoji-flat:bank",
+     "x": 870,
+     "y": 740,
+     "width": 180,
+     "height": 180,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t49",
+     "x": 792,
+     "y": 950,
+     "text": "currency deposited",
+     "fontSize": 34,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "l50",
+     "x": 1270,
+     "y": 270,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       740
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "t51",
+     "x": 1328,
+     "y": 270,
+     "text": "REDUCES money supply",
+     "fontSize": 44,
+     "strokeColor": "#ff8787",
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "s52",
+     "x": 1330,
+     "y": 500,
+     "width": 480,
+     "height": 170,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Sale of G-secs",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i53",
+     "icon": "fluent-emoji-flat:chart-decreasing",
+     "x": 1470,
+     "y": 740,
+     "width": 200,
+     "height": 200,
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 STERILISATION",
+   "heading": "What is sterilisation?",
+   "say": [
+    "Now suppose foreign money flows in, and the R B I buys those dollars.",
+    "It pays in rupees, so rupee liquidity in the system increases.",
+    "Offsetting this extra liquidity, by selling government securities, is called sterilisation."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "i54",
+     "icon": "fluent-emoji-flat:dollar-banknote",
+     "x": 90,
+     "y": 320,
+     "width": 220,
+     "height": 220,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t55",
+     "x": 91,
+     "y": 560,
+     "text": "forex inflows",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "rbi",
+     "x": 480,
+     "y": 360,
+     "width": 300,
+     "height": 140,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "RBI",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a56",
+     "x": 325,
+     "y": 430,
+     "width": 140,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       140,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 0,
+     "end": {
+      "id": "rbi"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t57",
+     "x": 505,
+     "y": 290,
+     "text": "buys dollars",
+     "fontSize": 38,
+     "strokeColor": "#8ce99a",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "l58",
+     "x": 1150,
+     "y": 330,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       580
+      ],
+      [
+       640,
+       580
+      ],
+      [
+       640,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "l59",
+     "x": 1160,
+     "y": 560,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       105,
+       -22
+      ],
+      [
+       210,
+       0
+      ],
+      [
+       315,
+       -22
+      ],
+      [
+       420,
+       0
+      ],
+      [
+       525,
+       -22
+      ],
+      [
+       620,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t60",
+     "x": 1272,
+     "y": 660,
+     "text": "rupee liquidity",
+     "fontSize": 48,
+     "strokeColor": "#74c0fc",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "i61",
+     "icon": "fluent-emoji-flat:droplet",
+     "x": 1400,
+     "y": 760,
+     "width": 130,
+     "height": 130,
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a62",
+     "x": 795,
+     "y": 430,
+     "width": 330,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       330,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "rbi"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t63",
+     "x": 901,
+     "y": 370,
+     "text": "rupees",
+     "fontSize": 36,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "sell",
+     "x": 350,
+     "y": 720,
+     "width": 560,
+     "height": 140,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Sells government securities",
+      "fontSize": 32,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a64",
+     "x": 630,
+     "y": 515,
+     "width": 0,
+     "height": 190,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       190
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "rbi"
+     },
+     "end": {
+      "id": "sell"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a65",
+     "x": 1135,
+     "y": 790,
+     "width": 210,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -210,
+       0
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 2,
+     "end": {
+      "id": "sell"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t66",
+     "x": 961,
+     "y": 725,
+     "text": "absorbs",
+     "fontSize": 36,
+     "strokeColor": "#ff8787",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t67",
+     "x": 430,
+     "y": 920,
+     "text": "STERILISATION",
+     "fontSize": 56,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 STERILISATION",
+   "heading": "Three ways to sterilise",
+   "say": [
+    "The first way is to sell government securities through O M O.",
+    "The second is the M S S route, which also uses securities.",
+    "The third is V R R R, a reverse repo done by auction.",
+    "In short, sterilisation means conducting open market operations."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "top",
+     "x": 660,
+     "y": 290,
+     "width": 600,
+     "height": 170,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "Sterilise",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "omo",
+     "x": 120,
+     "y": 610,
+     "width": 440,
+     "height": 160,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "O M O",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "mss",
+     "x": 740,
+     "y": 610,
+     "width": 440,
+     "height": 160,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "M S S",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "vrrr",
+     "x": 1360,
+     "y": 610,
+     "width": 440,
+     "height": 160,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "V R R R",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a68",
+     "x": 740,
+     "y": 450,
+     "width": 360,
+     "height": 145,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -360,
+       145
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 0,
+     "start": {
+      "id": "top"
+     },
+     "end": {
+      "id": "omo"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a69",
+     "x": 960,
+     "y": 475,
+     "width": 0,
+     "height": 120,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       120
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "top"
+     },
+     "end": {
+      "id": "mss"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a70",
+     "x": 1180,
+     "y": 450,
+     "width": 360,
+     "height": 145,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       360,
+       145
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "top"
+     },
+     "end": {
+      "id": "vrrr"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t71",
+     "x": 192,
+     "y": 800,
+     "text": "sell securities",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t72",
+     "x": 802,
+     "y": 800,
+     "text": "issue securities",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t73",
+     "x": 1382,
+     "y": 800,
+     "text": "reverse repo auction",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t74",
+     "x": 574,
+     "y": 930,
+     "text": "In short: conducting O M Os",
+     "fontSize": 52,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    },
+    {
+     "type": "image",
+     "id": "i75",
+     "icon": "fluent-emoji-flat:sponge",
+     "x": 290,
+     "y": 880,
+     "width": 130,
+     "height": 130,
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 STERILISATION",
+   "heading": "M S S and its separate account",
+   "say": [
+    "M S S began in April 2004.",
+    "Under it, treasury bills or dated securities are issued.",
+    "They withdraw excess liquidity, and the money raised goes into a separate account.",
+    "The government cannot spend this money."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "d",
+     "x": 110,
+     "y": 290,
+     "width": 520,
+     "height": 120,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "M S S : April 2004",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i76",
+     "icon": "fluent-emoji-flat:spiral-calendar",
+     "x": 260,
+     "y": 450,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "iss",
+     "x": 760,
+     "y": 290,
+     "width": 1040,
+     "height": 120,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Treasury bills or dated securities",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i77",
+     "icon": "fluent-emoji-flat:scroll",
+     "x": 800,
+     "y": 510,
+     "width": 180,
+     "height": 180,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t78",
+     "x": 831,
+     "y": 720,
+     "text": "issued",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a79",
+     "x": 1010,
+     "y": 600,
+     "width": 300,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       300,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t80",
+     "x": 1021,
+     "y": 530,
+     "text": "cash withdrawn",
+     "fontSize": 36,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "box",
+     "x": 1340,
+     "y": 480,
+     "width": 460,
+     "height": 300,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Separate account",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i81",
+     "icon": "fluent-emoji-flat:locked",
+     "x": 1490,
+     "y": 810,
+     "width": 160,
+     "height": 160,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "t82",
+     "x": 645,
+     "y": 900,
+     "text": "Government cannot spend it",
+     "fontSize": 44,
+     "strokeColor": "#ff8787",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 LIQUIDITY TOOLS",
+   "heading": "Auctions of different lengths",
+   "say": [
+    "V R R and V R R R are repo and reverse repo operations done by auction.",
+    "There is also the overnight S D F, which absorbs money for one night.",
+    "V R R R absorbs liquidity for longer than the overnight S D F."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "t83",
+     "x": 511,
+     "y": 270,
+     "text": "V R R and V R R R: done by auction",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "s84",
+     "x": 200,
+     "y": 370,
+     "width": 620,
+     "height": 140,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "V R R: repo auction",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "s85",
+     "x": 1100,
+     "y": 370,
+     "width": 620,
+     "height": 140,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "V R R R: reverse repo",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i86",
+     "icon": "fluent-emoji-flat:classical-building",
+     "x": 885,
+     "y": 360,
+     "width": 150,
+     "height": 150,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t87",
+     "x": 663,
+     "y": 580,
+     "text": "How long is money absorbed?",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "t88",
+     "x": 170,
+     "y": 700,
+     "text": "S D F",
+     "fontSize": 44,
+     "strokeColor": "#74c0fc",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "s89",
+     "x": 400,
+     "y": 690,
+     "width": 250,
+     "height": 80,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "overnight",
+      "fontSize": 32,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t90",
+     "x": 145,
+     "y": 850,
+     "text": "V R R R",
+     "fontSize": 44,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "s91",
+     "x": 400,
+     "y": 840,
+     "width": 1300,
+     "height": 80,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "longer than overnight",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a92",
+     "x": 400,
+     "y": 975,
+     "width": 1400,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1400,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "t93",
+     "x": 1645,
+     "y": 978,
+     "text": "time",
+     "fontSize": 32,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 LIQUIDITY TOOLS",
+   "heading": "What moves G-sec yields?",
+   "say": [
+    "Finally, what influences the yields on government securities?",
+    "Actions of the United States Federal Reserve matter.",
+    "So do the actions of the Reserve Bank of India.",
+    "Domestic inflation and short term interest rates also play a part."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "i94",
+     "icon": "fluent-emoji-flat:chart-increasing",
+     "x": 850,
+     "y": 300,
+     "width": 220,
+     "height": 220,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "y",
+     "x": 690,
+     "y": 560,
+     "width": 540,
+     "height": 160,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "G-sec yields",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "f",
+     "x": 100,
+     "y": 330,
+     "width": 460,
+     "height": 150,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "US Fed actions",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a95",
+     "x": 575,
+     "y": 440,
+     "width": 150,
+     "height": 110,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       150,
+       110
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "f"
+     },
+     "end": {
+      "id": "y"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r",
+     "x": 1360,
+     "y": 330,
+     "width": 460,
+     "height": 150,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "RBI actions",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a96",
+     "x": 1345,
+     "y": 440,
+     "width": 150,
+     "height": 110,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -150,
+       110
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "r"
+     },
+     "end": {
+      "id": "y"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "i",
+     "x": 200,
+     "y": 840,
+     "width": 620,
+     "height": 150,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Domestic inflation",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "s",
+     "x": 1100,
+     "y": 840,
+     "width": 620,
+     "height": 150,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Short-term rates",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a97",
+     "x": 560,
+     "y": 825,
+     "width": 230,
+     "height": 90,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       230,
+       -90
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "i"
+     },
+     "end": {
+      "id": "y"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a98",
+     "x": 1360,
+     "y": 825,
+     "width": 230,
+     "height": 90,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -230,
+       -90
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "s"
+     },
+     "end": {
+      "id": "y"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "BUY AND SELL",
+   "subtitle": "Liquidity flows in and out",
+   "say": [
+    "Remember, buying securities puts money in, and selling takes it out.",
+    "Behind every rupee mopped up is a careful choice of tool."
+   ]
+  }
+ ]
+}
