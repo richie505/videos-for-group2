@@ -1,0 +1,1565 @@
+{
+ "id": "g2-4-58-1",
+ "topic": "India – Automobile, Engineering, Electronics, Pharmaceutical and It Industries",
+ "title": "Shipbuilding and Ship-breaking",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Indian Economy",
+   "title": "SHIPS BUILT AND BROKEN",
+   "subtitle": "India's shipyards and ship-breaking",
+   "highlight": [
+    "Kerala",
+    "Andhra Pradesh",
+    "Maharashtra",
+    "Gujarat"
+   ],
+   "say": [
+    "A ship begins its life in a yard, and it can end in one too.",
+    "Let us see where India builds ships and where it breaks them."
+   ]
+  },
+  {
+   "kind": "map",
+   "chapter": "01 THE YARDS",
+   "heading": "Four yards on the coast",
+   "view": "india",
+   "say": [
+    "Four names on the coast are worth placing on the map.",
+    "Cochin Shipyard is at Kochi in Kerala.",
+    "Hindustan Shipyard is at Visakhapatnam in Andhra Pradesh.",
+    "Mazagon Dock is in Mumbai.",
+    "Alang-Sosiya is in Bhavnagar district of Gujarat."
+   ],
+   "pins": [
+    {
+     "place": "Kochi, Ernakulam",
+     "label": "Cochin Shipyard",
+     "sub": "KERALA",
+     "detail": "Largest shipyard",
+     "at": 1
+    },
+    {
+     "place": "Visakhapatnam, Visakhapatnam",
+     "label": "Hindustan Shipyard",
+     "sub": "ANDHRA PRADESH",
+     "detail": "Oldest, 1941",
+     "at": 2
+    },
+    {
+     "place": "Mumbai, Mumbai",
+     "label": "Mazagon Dock",
+     "sub": "MAHARASHTRA",
+     "detail": "Defence PSU",
+     "at": 3
+    },
+    {
+     "place": "Alang, Bhavnagar",
+     "label": "Alang-Sosiya",
+     "sub": "GUJARAT",
+     "detail": "Largest ship-breaking yard",
+     "at": 4
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 THE YARDS",
+   "heading": "Cochin Shipyard: the largest",
+   "say": [
+    "Start with size.",
+    "Cochin Shipyard is the largest shipyard in the list.",
+    "Remember it with its city, Kochi, in Kerala."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "dock",
+     "x": 180,
+     "y": 520,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       390
+      ],
+      [
+       1100,
+       390
+      ],
+      [
+       1100,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "hull",
+     "x": 300,
+     "y": 640,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       860,
+       0
+      ],
+      [
+       760,
+       200
+      ],
+      [
+       90,
+       200
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "deck1",
+     "x": 470,
+     "y": 540,
+     "width": 420,
+     "height": 100,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "deck2",
+     "x": 560,
+     "y": 450,
+     "width": 200,
+     "height": 90,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "funnel",
+     "x": 790,
+     "y": 420,
+     "width": 70,
+     "height": 120,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "sea",
+     "x": 200,
+     "y": 870,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       60,
+       24
+      ],
+      [
+       120,
+       0
+      ],
+      [
+       180,
+       24
+      ],
+      [
+       240,
+       0
+      ],
+      [
+       300,
+       24
+      ],
+      [
+       360,
+       0
+      ],
+      [
+       420,
+       24
+      ],
+      [
+       480,
+       0
+      ],
+      [
+       540,
+       24
+      ],
+      [
+       600,
+       0
+      ],
+      [
+       660,
+       24
+      ],
+      [
+       720,
+       0
+      ],
+      [
+       780,
+       24
+      ],
+      [
+       840,
+       0
+      ],
+      [
+       900,
+       24
+      ],
+      [
+       960,
+       0
+      ],
+      [
+       1020,
+       24
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "name",
+     "x": 500,
+     "y": 690,
+     "text": "Cochin Shipyard",
+     "fontSize": 52,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "cup",
+     "icon": "fluent-emoji-flat:trophy",
+     "x": 1420,
+     "y": 330,
+     "width": 220,
+     "height": 220,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "big",
+     "x": 1390,
+     "y": 590,
+     "text": "LARGEST",
+     "fontSize": 72,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "big2",
+     "x": 1420,
+     "y": 690,
+     "text": "shipyard",
+     "fontSize": 48,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "city",
+     "x": 1340,
+     "y": 820,
+     "width": 440,
+     "height": 130,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Kochi, Kerala",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "point",
+     "x": 1340,
+     "y": 885,
+     "width": -50,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -50,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 THE YARDS",
+   "heading": "Hindustan Shipyard: the oldest",
+   "say": [
+    "Next comes age.",
+    "Hindustan Shipyard at Visakhapatnam is the oldest.",
+    "The year to remember is 1941."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "road",
+     "x": 140,
+     "y": 760,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       400,
+       -20
+      ],
+      [
+       850,
+       20
+      ],
+      [
+       1250,
+       -10
+      ],
+      [
+       1640,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 5,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "past",
+     "x": 140,
+     "y": 690,
+     "text": "Earlier",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "now",
+     "x": 1660,
+     "y": 800,
+     "text": "Today",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "ship",
+     "icon": "fluent-emoji-flat:ship",
+     "x": 760,
+     "y": 300,
+     "width": 240,
+     "height": 240,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "yard",
+     "x": 580,
+     "y": 580,
+     "width": 600,
+     "height": 110,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Hindustan Shipyard",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "city",
+     "x": 1220,
+     "y": 430,
+     "text": "Visakhapatnam, AP",
+     "fontSize": 48,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "dot",
+     "x": 330,
+     "y": 710,
+     "width": 90,
+     "height": 90,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "post",
+     "x": 375,
+     "y": 710,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -190
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "year",
+     "x": 250,
+     "y": 390,
+     "width": 260,
+     "height": 130,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "1941",
+      "fontSize": 60,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "old",
+     "x": 260,
+     "y": 840,
+     "text": "Oldest shipyard",
+     "fontSize": 46,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 THE YARDS",
+   "heading": "Mazagon Dock: a defence unit",
+   "say": [
+    "Then comes Mazagon Dock in Mumbai.",
+    "It is a defence public sector undertaking.",
+    "So link it with defence and with government ownership."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "dock",
+     "x": 160,
+     "y": 560,
+     "width": 520,
+     "height": 200,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Mazagon Dock",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "city",
+     "x": 330,
+     "y": 800,
+     "text": "Mumbai",
+     "fontSize": 48,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "sea",
+     "x": 160,
+     "y": 880,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       60,
+       24
+      ],
+      [
+       120,
+       0
+      ],
+      [
+       180,
+       24
+      ],
+      [
+       240,
+       0
+      ],
+      [
+       300,
+       24
+      ],
+      [
+       360,
+       0
+      ],
+      [
+       420,
+       24
+      ],
+      [
+       480,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "shield",
+     "icon": "fluent-emoji-flat:shield",
+     "x": 850,
+     "y": 340,
+     "width": 230,
+     "height": 230,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "psu",
+     "x": 790,
+     "y": 610,
+     "text": "Defence PSU",
+     "fontSize": 52,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "full",
+     "x": 720,
+     "y": 670,
+     "text": "Public Sector Undertaking",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "def",
+     "x": 1300,
+     "y": 330,
+     "width": 460,
+     "height": 200,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Defence",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "gov",
+     "x": 1300,
+     "y": 720,
+     "width": 460,
+     "height": 200,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Government",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 1120,
+     "y": 520,
+     "width": 180,
+     "height": -80,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       180,
+       -80
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1120,
+     "y": 740,
+     "width": 180,
+     "height": 70,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       180,
+       70
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 BUILD AND BREAK",
+   "heading": "Alang-Sosiya: breaking ships",
+   "say": [
+    "Now the story turns from building to breaking.",
+    "Alang-Sosiya in Gujarat is the largest ship-breaking yard.",
+    "Here ships are taken apart, not put together.",
+    "The page also links it with Greenpeace's Rainbow Warrior campaign in Mumbai."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "h1",
+     "x": 130,
+     "y": 520,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       190,
+       0
+      ],
+      [
+       230,
+       90
+      ],
+      [
+       180,
+       190
+      ],
+      [
+       50,
+       190
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "h2",
+     "x": 420,
+     "y": 540,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       160,
+       -10
+      ],
+      [
+       180,
+       170
+      ],
+      [
+       30,
+       180
+      ],
+      [
+       60,
+       90
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "h3",
+     "x": 680,
+     "y": 520,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       200,
+       0
+      ],
+      [
+       140,
+       190
+      ],
+      [
+       30,
+       190
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "sea",
+     "x": 130,
+     "y": 760,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       60,
+       24
+      ],
+      [
+       120,
+       0
+      ],
+      [
+       180,
+       24
+      ],
+      [
+       240,
+       0
+      ],
+      [
+       300,
+       24
+      ],
+      [
+       360,
+       0
+      ],
+      [
+       420,
+       24
+      ],
+      [
+       480,
+       0
+      ],
+      [
+       540,
+       24
+      ],
+      [
+       600,
+       0
+      ],
+      [
+       660,
+       24
+      ],
+      [
+       720,
+       0
+      ],
+      [
+       780,
+       24
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "name",
+     "x": 180,
+     "y": 300,
+     "width": 640,
+     "height": 130,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Alang-Sosiya, Gujarat",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "big",
+     "x": 200,
+     "y": 830,
+     "text": "Largest ship-breaking yard",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "recycle",
+     "icon": "fluent-emoji-flat:recycling-symbol",
+     "x": 1020,
+     "y": 520,
+     "width": 200,
+     "height": 200,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "apart",
+     "x": 990,
+     "y": 760,
+     "text": "Taken apart",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "camp",
+     "x": 1350,
+     "y": 420,
+     "width": 460,
+     "height": 300,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "c1",
+     "x": 1450,
+     "y": 460,
+     "text": "Greenpeace",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "c2",
+     "x": 1390,
+     "y": 550,
+     "text": "Rainbow Warrior",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "c3",
+     "x": 1400,
+     "y": 635,
+     "text": "campaign, Mumbai",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 BUILD AND BREAK",
+   "heading": "Two kinds of yard",
+   "say": [
+    "Keep the two kinds of work apart in your mind.",
+    "Cochin, Hindustan and Mazagon are the shipyards to remember.",
+    "Alang-Sosiya is the name to remember for ship-breaking."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "mid",
+     "x": 960,
+     "y": 280,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       700
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "l",
+     "x": 380,
+     "y": 290,
+     "text": "BUILD",
+     "fontSize": 72,
+     "strokeColor": "#8ce99a",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "r",
+     "x": 1270,
+     "y": 290,
+     "text": "BREAK",
+     "fontSize": 72,
+     "strokeColor": "#ff8787",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "anchor",
+     "icon": "fluent-emoji-flat:anchor",
+     "x": 150,
+     "y": 270,
+     "width": 130,
+     "height": 130,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "rec",
+     "icon": "fluent-emoji-flat:recycling-symbol",
+     "x": 1650,
+     "y": 270,
+     "width": 130,
+     "height": 130,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "y1",
+     "x": 230,
+     "y": 430,
+     "width": 520,
+     "height": 130,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Cochin",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "y2",
+     "x": 230,
+     "y": 610,
+     "width": 520,
+     "height": 130,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Hindustan",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "y3",
+     "x": 230,
+     "y": 790,
+     "width": 520,
+     "height": 130,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Mazagon",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "hull",
+     "x": 1140,
+     "y": 540,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       240,
+       0
+      ],
+      [
+       210,
+       150
+      ],
+      [
+       60,
+       150
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "hull2",
+     "x": 1450,
+     "y": 570,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       240,
+       -30
+      ],
+      [
+       210,
+       120
+      ],
+      [
+       30,
+       150
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "alang",
+     "x": 1150,
+     "y": 790,
+     "width": 540,
+     "height": 130,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Alang-Sosiya",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 A NAVAL PLAN",
+   "heading": "A naval shipyard near Vizag",
+   "say": [
+    "One more fact belongs to Andhra Pradesh.",
+    "Reliance Defence signed an understanding with the state on 10 January 2016.",
+    "The plan was a naval shipyard at Rambilli, near Visakhapatnam.",
+    "The amount named was five thousand crore rupees."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "rel",
+     "x": 140,
+     "y": 330,
+     "width": 520,
+     "height": 150,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Andhra Pradesh",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "ap",
+     "x": 1260,
+     "y": 330,
+     "width": 520,
+     "height": 150,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Reliance Defence",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "hand",
+     "icon": "fluent-emoji-flat:handshake",
+     "x": 850,
+     "y": 300,
+     "width": 220,
+     "height": 220,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "date",
+     "x": 760,
+     "y": 560,
+     "text": "MoU: 10 January 2016",
+     "fontSize": 40,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "yard",
+     "x": 180,
+     "y": 720,
+     "width": 760,
+     "height": 190,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Naval shipyard at Rambilli",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "near",
+     "x": 300,
+     "y": 940,
+     "text": "near Visakhapatnam",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "anchor",
+     "icon": "fluent-emoji-flat:anchor",
+     "x": 1010,
+     "y": 720,
+     "width": 180,
+     "height": 180,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "bag",
+     "icon": "fluent-emoji-flat:money-bag",
+     "x": 1420,
+     "y": 620,
+     "width": 200,
+     "height": 200,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "amt",
+     "x": 1270,
+     "y": 860,
+     "text": "₹5,000 crore",
+     "fontSize": 72,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 A NAVAL PLAN",
+   "heading": "Quick recall",
+   "say": [
+    "Before we finish, match each name with one clue.",
+    "Cochin means largest, and Hindustan means oldest.",
+    "Mazagon means defence, and Alang-Sosiya means ship-breaking.",
+    "Rambilli goes with the Reliance naval shipyard plan."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "id": "q",
+     "x": 620,
+     "y": 270,
+     "text": "One name, one clue",
+     "fontSize": 60,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "c",
+     "x": 140,
+     "y": 420,
+     "width": 360,
+     "height": 120,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Cochin",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "cl",
+     "x": 540,
+     "y": 455,
+     "text": "Largest",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "h",
+     "x": 1000,
+     "y": 420,
+     "width": 420,
+     "height": 120,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Hindustan",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "hl",
+     "x": 1460,
+     "y": 455,
+     "text": "Oldest, 1941",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "m",
+     "x": 140,
+     "y": 620,
+     "width": 360,
+     "height": 120,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Mazagon",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "ml",
+     "x": 540,
+     "y": 655,
+     "text": "Defence",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "a",
+     "x": 1000,
+     "y": 620,
+     "width": 420,
+     "height": 120,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Alang-Sosiya",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "al",
+     "x": 1460,
+     "y": 655,
+     "text": "Breaking",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "r",
+     "x": 420,
+     "y": 840,
+     "width": 420,
+     "height": 130,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "Rambilli",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "rl",
+     "x": 900,
+     "y": 880,
+     "text": "Reliance naval plan",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "ANCHOR IT",
+   "subtitle": "Where ships are born and broken",
+   "say": [
+    "Each yard becomes easy when you tie it to one clear clue.",
+    "Picture the coast, place the four yards, and then add Rambilli near Visakhapatnam."
+   ]
+  }
+ ]
+}
