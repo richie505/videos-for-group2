@@ -1,0 +1,1366 @@
+{
+ "id": "g2-4-64-10",
+ "topic": "International Trade and India's Foreign Trade, Ports",
+ "title": "AP's Exports – Rank, Share and Items",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Indian Economy",
+   "title": "AP'S EXPORTS",
+   "subtitle": "Rank, share, items and districts",
+   "highlight": [
+    "Andhra Pradesh"
+   ],
+   "say": [
+    "Picture shrimp from West Godavari, Krishna and Nellore travelling to tables overseas.",
+    "Where does Andhra Pradesh stand among India's exporting States?"
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 RANK AND REACH",
+   "heading": "A new road after bifurcation",
+   "say": [
+    "Let us begin with what changed after bifurcation.",
+    "Andhra Pradesh lost the industrial clusters of Hyderabad.",
+    "So the State turned to port-led development."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "bif",
+     "x": 90,
+     "y": 520,
+     "width": 360,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Bifurcation",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "lost",
+     "x": 660,
+     "y": 300,
+     "width": 520,
+     "height": 150,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Hyderabad clusters",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "fac",
+     "icon": "fluent-emoji-flat:factory",
+     "x": 1250,
+     "y": 285,
+     "width": 180,
+     "height": 180,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "lt",
+     "x": 1470,
+     "y": 350,
+     "text": "Lost",
+     "fontSize": 56,
+     "strokeColor": "#ff8787",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 450,
+     "y": 560,
+     "width": 210,
+     "height": 160,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       210,
+       -160
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "bif"
+     },
+     "end": {
+      "id": "lost"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "port",
+     "x": 660,
+     "y": 740,
+     "width": 520,
+     "height": 150,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Port-led development",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 450,
+     "y": 640,
+     "width": 210,
+     "height": 160,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       210,
+       160
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "bif"
+     },
+     "end": {
+      "id": "port"
+     }
+    },
+    {
+     "type": "image",
+     "id": "anc",
+     "icon": "fluent-emoji-flat:anchor",
+     "x": 1260,
+     "y": 720,
+     "width": 190,
+     "height": 190,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "shp",
+     "icon": "fluent-emoji-flat:ship",
+     "x": 1530,
+     "y": 700,
+     "width": 220,
+     "height": 220,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "sea",
+     "x": 1230,
+     "y": 950,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       80,
+       -25
+      ],
+      [
+       160,
+       0
+      ],
+      [
+       240,
+       -25
+      ],
+      [
+       320,
+       0
+      ],
+      [
+       400,
+       -25
+      ],
+      [
+       480,
+       0
+      ],
+      [
+       580,
+       -25
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 RANK AND REACH",
+   "heading": "Where AP stands",
+   "say": [
+    "Andhra Pradesh is the sixth largest exporting State in India.",
+    "It held this rank in both 2023-24 and 2024-25.",
+    "Its exports include 824 commodities.",
+    "These reach 194 countries across the world.",
+    "From 1999 to 2006, its export sector grew quickly.",
+    "In compound growth rate, it ranked seventh in India."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "rk",
+     "x": 100,
+     "y": 300,
+     "width": 360,
+     "height": 300,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "6th",
+      "fontSize": 110,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "rk2",
+     "x": 110,
+     "y": 625,
+     "text": "largest exporting State",
+     "fontSize": 32,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "y1",
+     "x": 90,
+     "y": 710,
+     "width": 190,
+     "height": 90,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "2023-24",
+      "fontSize": 32,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "y2",
+     "x": 300,
+     "y": 710,
+     "width": 190,
+     "height": 90,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "2024-25",
+      "fontSize": 32,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "pk",
+     "icon": "fluent-emoji-flat:package",
+     "x": 640,
+     "y": 310,
+     "width": 200,
+     "height": 200,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "n1",
+     "x": 660,
+     "y": 540,
+     "text": "824",
+     "fontSize": 110,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "n1b",
+     "x": 630,
+     "y": 680,
+     "text": "commodities",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "go",
+     "x": 880,
+     "y": 420,
+     "width": 330,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       330,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "image",
+     "id": "gl",
+     "icon": "fluent-emoji-flat:globe-showing-asia-australia",
+     "x": 1260,
+     "y": 300,
+     "width": 250,
+     "height": 250,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "n2",
+     "x": 1570,
+     "y": 340,
+     "text": "194",
+     "fontSize": 100,
+     "strokeColor": "#74c0fc",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "n2b",
+     "x": 1560,
+     "y": 470,
+     "text": "countries",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "line",
+     "id": "ax",
+     "x": 830,
+     "y": 960,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       960,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "t1",
+     "x": 850,
+     "y": 975,
+     "text": "1999",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "t2",
+     "x": 1680,
+     "y": 975,
+     "text": "2006",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 4
+    },
+    {
+     "type": "line",
+     "id": "grow",
+     "x": 850,
+     "y": 940,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       230,
+       -30
+      ],
+      [
+       460,
+       -70
+      ],
+      [
+       690,
+       -130
+      ],
+      [
+       900,
+       -190
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 6,
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "cg",
+     "x": 850,
+     "y": 780,
+     "text": "Export sector growth",
+     "fontSize": 40,
+     "strokeColor": "#8ce99a",
+     "step": 4
+    },
+    {
+     "type": "rectangle",
+     "id": "s7",
+     "x": 90,
+     "y": 870,
+     "width": 540,
+     "height": 110,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 5,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "7th in compound growth",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 TOP PRODUCTS",
+   "heading": "Tobacco: first in India",
+   "say": [
+    "Now to the products where Andhra Pradesh ranks first.",
+    "Tobacco leads the list.",
+    "In 2023-24, the State gave 88.05 percent of India's tobacco exports.",
+    "In 2024-25, its share was 67 percent."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "tr",
+     "icon": "fluent-emoji-flat:trophy",
+     "x": 120,
+     "y": 290,
+     "width": 220,
+     "height": 220,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "h1",
+     "x": 420,
+     "y": 360,
+     "text": "AP ranks 1st in India",
+     "fontSize": 64,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "lf",
+     "icon": "fluent-emoji-flat:leafy-green",
+     "x": 120,
+     "y": 570,
+     "width": 200,
+     "height": 200,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "tb",
+     "x": 110,
+     "y": 800,
+     "text": "Tobacco",
+     "fontSize": 56,
+     "strokeColor": "#8ce99a",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "y1",
+     "x": 460,
+     "y": 580,
+     "text": "2023-24",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "pf",
+     "x": 660,
+     "y": 560,
+     "width": 704,
+     "height": 80,
+     "strokeColor": "#c2410c",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "pt",
+     "x": 1490,
+     "y": 575,
+     "text": "88.05%",
+     "fontSize": 48,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "y2",
+     "x": 460,
+     "y": 760,
+     "text": "2024-25",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "qf",
+     "x": 660,
+     "y": 740,
+     "width": 536,
+     "height": 80,
+     "strokeColor": "#c2410c",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "qt",
+     "x": 1490,
+     "y": 755,
+     "text": "67%",
+     "fontSize": 48,
+     "strokeColor": "#ffa94d",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "sh",
+     "x": 660,
+     "y": 900,
+     "text": "Share of India's tobacco exports",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 TOP PRODUCTS",
+   "heading": "Marine products and ores",
+   "say": [
+    "Andhra Pradesh also ranks first in marine products.",
+    "The Socio Economic Survey 2024-25 gives a share of 40 percent.",
+    "Another figure for financial year 2024-25 is 43 percent.",
+    "The State is also first in mica, coal and other ores."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "fi",
+     "icon": "fluent-emoji-flat:fish",
+     "x": 100,
+     "y": 290,
+     "width": 180,
+     "height": 180,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "sh",
+     "icon": "fluent-emoji-flat:shrimp",
+     "x": 320,
+     "y": 290,
+     "width": 180,
+     "height": 180,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "m1",
+     "x": 100,
+     "y": 500,
+     "text": "Marine products: 1st",
+     "fontSize": 48,
+     "strokeColor": "#74c0fc",
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "e1",
+     "x": 120,
+     "y": 620,
+     "width": 300,
+     "height": 240,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "label": {
+      "text": "40%",
+      "fontSize": 80,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e1t",
+     "x": 120,
+     "y": 890,
+     "text": "Survey 2024-25",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "e2",
+     "x": 540,
+     "y": 620,
+     "width": 300,
+     "height": 240,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "label": {
+      "text": "43%",
+      "fontSize": 80,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "e2t",
+     "x": 570,
+     "y": 890,
+     "text": "FY 2024-25",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "dv",
+     "x": 1000,
+     "y": 290,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       690
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "line",
+     "id": "mt",
+     "x": 1100,
+     "y": 800,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       180,
+       -330
+      ],
+      [
+       300,
+       -160
+      ],
+      [
+       430,
+       -420
+      ],
+      [
+       700,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 4,
+     "step": 3
+    },
+    {
+     "type": "image",
+     "id": "pk",
+     "icon": "fluent-emoji-flat:pick",
+     "x": 1040,
+     "y": 300,
+     "width": 150,
+     "height": 150,
+     "step": 3
+    },
+    {
+     "type": "image",
+     "id": "rk",
+     "icon": "fluent-emoji-flat:rock",
+     "x": 1330,
+     "y": 660,
+     "width": 130,
+     "height": 130,
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "ore",
+     "x": 1110,
+     "y": 860,
+     "width": 660,
+     "height": 110,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Mica, coal, ores: 1st",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 ITEMS AND PLACES",
+   "heading": "Which district, which item",
+   "say": [
+    "Next, match each item with its place.",
+    "The shrimp exported is mainly the white-leg variety.",
+    "It comes from West Godavari, Krishna and Nellore.",
+    "It goes to the United States and the European Union.",
+    "For chillies, remember Guntur."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "sh",
+     "icon": "fluent-emoji-flat:shrimp",
+     "x": 100,
+     "y": 300,
+     "width": 220,
+     "height": 220,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "st",
+     "x": 120,
+     "y": 540,
+     "text": "Shrimp",
+     "fontSize": 52,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "wl",
+     "x": 90,
+     "y": 620,
+     "text": "Mainly white-leg",
+     "fontSize": 38,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "d1",
+     "x": 520,
+     "y": 270,
+     "width": 440,
+     "height": 100,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "West Godavari",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "d2",
+     "x": 520,
+     "y": 400,
+     "width": 440,
+     "height": 100,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Krishna",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "d3",
+     "x": 520,
+     "y": 530,
+     "width": 440,
+     "height": 100,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Nellore",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 970,
+     "y": 450,
+     "width": 330,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       330,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "image",
+     "id": "sp",
+     "icon": "fluent-emoji-flat:ship",
+     "x": 1040,
+     "y": 290,
+     "width": 150,
+     "height": 150,
+     "step": 3
+    },
+    {
+     "type": "ellipse",
+     "id": "us",
+     "x": 1320,
+     "y": 270,
+     "width": 460,
+     "height": 170,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "label": {
+      "text": "United States",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "eu",
+     "x": 1320,
+     "y": 490,
+     "width": 460,
+     "height": 170,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "label": {
+      "text": "European Union",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "sep",
+     "x": 100,
+     "y": 720,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1720,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 4
+    },
+    {
+     "type": "image",
+     "id": "pe",
+     "icon": "fluent-emoji-flat:hot-pepper",
+     "x": 300,
+     "y": 780,
+     "width": 200,
+     "height": 200,
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "ch",
+     "x": 560,
+     "y": 850,
+     "text": "Chillies",
+     "fontSize": 60,
+     "strokeColor": "#ff8787",
+     "step": 4
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 870,
+     "y": 885,
+     "width": 210,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       210,
+       0
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 4
+    },
+    {
+     "type": "rectangle",
+     "id": "gu",
+     "x": 1100,
+     "y": 820,
+     "width": 460,
+     "height": 130,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Guntur",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 SHRIMP AND TARIFF",
+   "heading": "Shrimp power, tariff shock",
+   "say": [
+    "As of January 2026, Andhra Pradesh supplies about 70 percent of India's shrimp exports.",
+    "So a 50 percent tariff by the United States hit its aqua sector.",
+    "About 25,000 crore rupees of exports were involved.",
+    "It affected about two and a half lakh farm families.",
+    "Also remember, crude oil is not among the State's exports."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "p70",
+     "x": 100,
+     "y": 290,
+     "width": 380,
+     "height": 330,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "~70%",
+      "fontSize": 90,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "p70t",
+     "x": 100,
+     "y": 650,
+     "text": "of India's shrimp exports",
+     "fontSize": 32,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "jan",
+     "x": 190,
+     "y": 705,
+     "text": "Jan 2026",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "wa",
+     "icon": "fluent-emoji-flat:warning",
+     "x": 700,
+     "y": 290,
+     "width": 200,
+     "height": 200,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "tar",
+     "x": 620,
+     "y": 520,
+     "width": 360,
+     "height": 130,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "50% US tariff",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 990,
+     "y": 585,
+     "width": 150,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       150,
+       0
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "aq",
+     "x": 1150,
+     "y": 520,
+     "width": 300,
+     "height": 130,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "AP aqua",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "mb",
+     "icon": "fluent-emoji-flat:money-bag",
+     "x": 1600,
+     "y": 290,
+     "width": 170,
+     "height": 170,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "cr",
+     "x": 1470,
+     "y": 490,
+     "text": "~Rs 25,000 cr",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "crb",
+     "x": 1560,
+     "y": 550,
+     "text": "of exports",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "h1",
+     "icon": "fluent-emoji-flat:house",
+     "x": 1500,
+     "y": 650,
+     "width": 120,
+     "height": 120,
+     "step": 3
+    },
+    {
+     "type": "image",
+     "id": "h2",
+     "icon": "fluent-emoji-flat:house",
+     "x": 1650,
+     "y": 650,
+     "width": 120,
+     "height": 120,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "fam",
+     "x": 1500,
+     "y": 790,
+     "text": "2.5 lakh",
+     "fontSize": 56,
+     "strokeColor": "#ffa94d",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "famb",
+     "x": 1500,
+     "y": 860,
+     "text": "farm families",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "image",
+     "id": "oil",
+     "icon": "fluent-emoji-flat:oil-drum",
+     "x": 100,
+     "y": 800,
+     "width": 180,
+     "height": 180,
+     "step": 4
+    },
+    {
+     "type": "line",
+     "id": "x1",
+     "x": 310,
+     "y": 830,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       100,
+       100
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 8,
+     "step": 4
+    },
+    {
+     "type": "line",
+     "id": "x2",
+     "x": 410,
+     "y": 830,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -100,
+       100
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 8,
+     "step": 4
+    },
+    {
+     "type": "text",
+     "id": "no",
+     "x": 450,
+     "y": 850,
+     "text": "Crude oil: not an AP export",
+     "fontSize": 44,
+     "strokeColor": "#ff8787",
+     "step": 4
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "PORT POWER",
+   "subtitle": "Sixth overall, first in marine products",
+   "say": [
+    "So connect the ports, the products and the places.",
+    "And remember how one tariff touched lakhs of farm families."
+   ]
+  }
+ ]
+}
