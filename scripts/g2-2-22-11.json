@@ -1,0 +1,1083 @@
+{
+ "id": "g2-2-22-11",
+ "topic": "Crimes Against Women – Trafficking, Honour Crimes, Acid Attacks; Criminal Law Amendments 2013 and 2018",
+ "title": "Attempt to Suicide in Law",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Indian Society",
+   "title": "ATTEMPT TO SUICIDE",
+   "subtitle": "How the law moved from penalty to care",
+   "highlight": [],
+   "say": [
+    "Should the law punish a person who tries to end their own life?",
+    "Let us see how Indian law has answered this question."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 AN UNUSUAL OFFENCE",
+   "heading": "Attempted and completed acts",
+   "say": [
+    "Think of murder, theft and rape.",
+    "These are punishable whether the act is attempted or completed.",
+    "Suicide stood apart from them.",
+    "Here, the attempt was punishable, but the completed act could not be punished.",
+    "The reason is simple: the culprit is dead."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "m",
+     "x": 120,
+     "y": 290,
+     "width": 300,
+     "height": 130,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Murder",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "t",
+     "x": 120,
+     "y": 480,
+     "width": 300,
+     "height": 130,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Theft",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r",
+     "x": 120,
+     "y": 670,
+     "width": 300,
+     "height": 130,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Rape",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "p",
+     "x": 660,
+     "y": 460,
+     "width": 460,
+     "height": 170,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Punishable",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 440,
+     "y": 355,
+     "width": 200,
+     "height": 140,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       200,
+       140
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "m"
+     },
+     "end": {
+      "id": "p"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 440,
+     "y": 545,
+     "width": 200,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       200,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "t"
+     },
+     "end": {
+      "id": "p"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a3",
+     "x": 440,
+     "y": 735,
+     "width": 200,
+     "height": -140,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       200,
+       -140
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "r"
+     },
+     "end": {
+      "id": "p"
+     }
+    },
+    {
+     "type": "text",
+     "id": "o",
+     "x": 700,
+     "y": 660,
+     "text": "attempted or done",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "div",
+     "x": 1210,
+     "y": 280,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       680
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "sh",
+     "x": 1420,
+     "y": 285,
+     "text": "Suicide",
+     "fontSize": 64,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "at",
+     "x": 1300,
+     "y": 400,
+     "width": 480,
+     "height": 150,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Attempt: punishable",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "co",
+     "x": 1280,
+     "y": 640,
+     "width": 520,
+     "height": 150,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Completed: no penalty",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "why",
+     "x": 1290,
+     "y": 850,
+     "text": "The culprit is dead",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 4
+    },
+    {
+     "type": "image",
+     "id": "sc",
+     "icon": "fluent-emoji-flat:balance-scale",
+     "x": 790,
+     "y": 800,
+     "width": 190,
+     "height": 190,
+     "step": 4
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 THE OLD LAW",
+   "heading": "Section 309 of the Indian Penal Code",
+   "say": [
+    "Section 309 of the Indian Penal Code punished the attempt to suicide.",
+    "The penalty was simple imprisonment for up to one year, or a fine, or both.",
+    "This section was repealed on 1 July 2024."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "bk",
+     "icon": "fluent-emoji-flat:closed-book",
+     "x": 140,
+     "y": 330,
+     "width": 220,
+     "height": 220,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "s",
+     "x": 480,
+     "y": 320,
+     "width": 960,
+     "height": 220,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Section 309 IPC",
+      "fontSize": 72,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "su",
+     "x": 720,
+     "y": 570,
+     "text": "attempt to suicide",
+     "fontSize": 48,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "j",
+     "x": 140,
+     "y": 700,
+     "width": 620,
+     "height": 200,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Simple jail: up to 1 year",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "or",
+     "x": 870,
+     "y": 775,
+     "text": "and / or",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "f",
+     "x": 1160,
+     "y": 700,
+     "width": 620,
+     "height": 200,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Fine",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "rep",
+     "x": 1540,
+     "y": 330,
+     "width": 280,
+     "height": 200,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "label": {
+      "text": "Repealed",
+      "fontSize": 32,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "d",
+     "x": 1500,
+     "y": 570,
+     "text": "1 July 2024",
+     "fontSize": 44,
+     "strokeColor": "#ff8787",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 CARE, NOT PENALTY",
+   "heading": "The Mental Healthcare Act, 2017",
+   "say": [
+    "The Mental Healthcare Act of 2017 had already changed the approach.",
+    "Under Section 115, a person who attempts suicide is presumed to have severe stress.",
+    "So there is no trial and no punishment.",
+    "Instead, the State must provide care."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "hs",
+     "icon": "fluent-emoji-flat:hospital",
+     "x": 140,
+     "y": 300,
+     "width": 230,
+     "height": 230,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "act",
+     "x": 480,
+     "y": 330,
+     "width": 620,
+     "height": 170,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Act of 2017",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "n",
+     "x": 1260,
+     "y": 330,
+     "width": 480,
+     "height": 170,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Section 115",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a0",
+     "x": 1120,
+     "y": 415,
+     "width": 120,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       120,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "act"
+     },
+     "end": {
+      "id": "n"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "pr",
+     "x": 140,
+     "y": 650,
+     "width": 460,
+     "height": 220,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Severe stress presumed",
+      "fontSize": 30,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "nt",
+     "x": 750,
+     "y": 650,
+     "width": 460,
+     "height": 220,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "No trial, no penalty",
+      "fontSize": 32,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "cr",
+     "x": 1360,
+     "y": 650,
+     "width": 420,
+     "height": 220,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "State care",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 620,
+     "y": 760,
+     "width": 110,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       110,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "pr"
+     },
+     "end": {
+      "id": "nt"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1230,
+     "y": 760,
+     "width": 110,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       110,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "nt"
+     },
+     "end": {
+      "id": "cr"
+     }
+    },
+    {
+     "type": "image",
+     "id": "st",
+     "icon": "fluent-emoji-flat:stethoscope",
+     "x": 1500,
+     "y": 900,
+     "width": 110,
+     "height": 110,
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 THE NEW CODE",
+   "heading": "Bharatiya Nyaya Sanhita, 2023",
+   "say": [
+    "The Bharatiya Nyaya Sanhita of 2023 came into force on 1 July 2024.",
+    "It has no general offence of attempted suicide.",
+    "But Section 226 covers one special situation.",
+    "It is an attempt to suicide made to coerce a public servant."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "cl",
+     "icon": "fluent-emoji-flat:spiral-calendar",
+     "x": 140,
+     "y": 300,
+     "width": 220,
+     "height": 220,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "bns",
+     "x": 480,
+     "y": 310,
+     "width": 820,
+     "height": 200,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "BNS 2023",
+      "fontSize": 72,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "fd",
+     "x": 1400,
+     "y": 380,
+     "text": "1 July 2024",
+     "fontSize": 56,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "ng",
+     "x": 140,
+     "y": 620,
+     "width": 620,
+     "height": 240,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "No general offence",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "x",
+     "x": 960,
+     "y": 640,
+     "width": 420,
+     "height": 200,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Section 226",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "sp",
+     "x": 1010,
+     "y": 880,
+     "text": "one special case",
+     "fontSize": 40,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "ps",
+     "x": 1530,
+     "y": 620,
+     "width": 280,
+     "height": 240,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "image",
+     "id": "of",
+     "icon": "fluent-emoji-flat:man-police-officer",
+     "x": 1575,
+     "y": 640,
+     "width": 190,
+     "height": 190,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "pl",
+     "x": 1490,
+     "y": 890,
+     "text": "public servant",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 1400,
+     "y": 740,
+     "width": 110,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       110,
+       0
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "x"
+     },
+     "end": {
+      "id": "ps"
+     }
+    },
+    {
+     "type": "text",
+     "id": "co",
+     "x": 1390,
+     "y": 560,
+     "text": "to coerce",
+     "fontSize": 44,
+     "strokeColor": "#ff8787",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 THE NEW CODE",
+   "heading": "The road of change",
+   "say": [
+    "On one road, the story starts with punishment under Section 309.",
+    "In 2017, the law turned towards care.",
+    "On 1 July 2024, Section 309 was repealed and the new code came into force."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "rd1",
+     "x": 100,
+     "y": 640,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       560,
+       -40
+      ],
+      [
+       1100,
+       40
+      ],
+      [
+       1720,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "rd2",
+     "x": 100,
+     "y": 760,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       560,
+       -40
+      ],
+      [
+       1100,
+       40
+      ],
+      [
+       1720,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "a",
+     "x": 180,
+     "y": 320,
+     "width": 420,
+     "height": 180,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Penalty",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "al",
+     "x": 290,
+     "y": 840,
+     "text": "Sec. 309",
+     "fontSize": 48,
+     "strokeColor": "#ff8787",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "b",
+     "x": 750,
+     "y": 320,
+     "width": 420,
+     "height": 180,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Care",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "bl",
+     "x": 890,
+     "y": 840,
+     "text": "2017",
+     "fontSize": 56,
+     "strokeColor": "#8ce99a",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "cc",
+     "x": 1340,
+     "y": 320,
+     "width": 420,
+     "height": 180,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "New code",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "cl",
+     "x": 1390,
+     "y": 840,
+     "text": "1 July 2024",
+     "fontSize": 52,
+     "strokeColor": "#74c0fc",
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "g1",
+     "x": 620,
+     "y": 410,
+     "width": 110,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       110,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "a"
+     },
+     "end": {
+      "id": "b"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "g2",
+     "x": 1190,
+     "y": 410,
+     "width": 130,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       130,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "b"
+     },
+     "end": {
+      "id": "cc"
+     }
+    },
+    {
+     "type": "image",
+     "id": "h",
+     "icon": "fluent-emoji-flat:green-heart",
+     "x": 1100,
+     "y": 850,
+     "width": 110,
+     "height": 110,
+     "step": 1
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "CARE FIRST",
+   "subtitle": "Care under Section 115",
+   "say": [
+    "The law has moved from punishing distress towards caring for the person.",
+    "Remember Section 115 for care, and Section 226 for coercing a public servant."
+   ]
+  }
+ ]
+}

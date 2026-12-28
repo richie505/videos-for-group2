@@ -1,0 +1,826 @@
+{
+ "id": "g2-2-22-5",
+ "topic": "Crimes Against Women – Trafficking, Honour Crimes, Acid Attacks; Criminal Law Amendments 2013 and 2018",
+ "title": "Acid Attacks and Honour Crimes",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Crimes Against Women",
+   "title": "ACID AND HONOUR CRIMES",
+   "subtitle": "Two court cases and four Articles",
+   "highlight": [],
+   "say": [
+    "Picture a bottle of acid, and a couple who wish to marry.",
+    "What protection does the law offer in each case?"
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 ACID SALE RULES",
+   "heading": "Three checks before acid is sold",
+   "say": [
+    "Laxmi versus Union of India, in 2013, is the key case on acid sale.",
+    "Acid can be sold only against a photo identity card.",
+    "The buyer must also state the purpose for buying it.",
+    "And the seller must keep a register."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "acid",
+     "x": 120,
+     "y": 480,
+     "width": 340,
+     "height": 330,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "bottle",
+     "icon": "fluent-emoji-flat:test-tube",
+     "x": 200,
+     "y": 510,
+     "width": 180,
+     "height": 180,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "acidt",
+     "x": 160,
+     "y": 720,
+     "text": "Acid sale",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "case",
+     "x": 490,
+     "y": 290,
+     "text": "Laxmi v. Union of India, 2013",
+     "fontSize": 54,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "idb",
+     "x": 590,
+     "y": 480,
+     "width": 340,
+     "height": 330,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "idi",
+     "icon": "fluent-emoji-flat:identification-card",
+     "x": 670,
+     "y": 510,
+     "width": 180,
+     "height": 180,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "idt",
+     "x": 645,
+     "y": 720,
+     "text": "Photo ID",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 470,
+     "y": 645,
+     "width": 110,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       110,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "start": {
+      "id": "acid"
+     },
+     "end": {
+      "id": "idb"
+     },
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "pur",
+     "x": 1060,
+     "y": 480,
+     "width": 340,
+     "height": 330,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "puri",
+     "icon": "fluent-emoji-flat:speech-balloon",
+     "x": 1140,
+     "y": 510,
+     "width": 180,
+     "height": 180,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "purt",
+     "x": 1129,
+     "y": 720,
+     "text": "Purpose",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 940,
+     "y": 645,
+     "width": 110,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       110,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "start": {
+      "id": "idb"
+     },
+     "end": {
+      "id": "pur"
+     },
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "reg",
+     "x": 1530,
+     "y": 480,
+     "width": 300,
+     "height": 330,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3
+    },
+    {
+     "type": "image",
+     "id": "regi",
+     "icon": "fluent-emoji-flat:ledger",
+     "x": 1590,
+     "y": 510,
+     "width": 180,
+     "height": 180,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "regt",
+     "x": 1565,
+     "y": 720,
+     "text": "Register",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "arrow",
+     "id": "a3",
+     "x": 1410,
+     "y": 645,
+     "width": 110,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       110,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "start": {
+      "id": "pur"
+     },
+     "end": {
+      "id": "reg"
+     },
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "foot",
+     "x": 564,
+     "y": 900,
+     "text": "Every check comes before the sale",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 ACID SALE RULES",
+   "heading": "An age bar and a compensation floor",
+   "say": [
+    "No acid may be sold to anyone under 18.",
+    "The case also deals with compensation.",
+    "The minimum compensation is three lakh rupees.",
+    "Remember that this figure is a floor, not an upper limit."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "age",
+     "x": 140,
+     "y": 300,
+     "width": 720,
+     "height": 620,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "agei",
+     "icon": "fluent-emoji-flat:no-one-under-eighteen",
+     "x": 380,
+     "y": 360,
+     "width": 240,
+     "height": 240,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "aget",
+     "x": 327,
+     "y": 660,
+     "text": "Under 18",
+     "fontSize": 72,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "aget2",
+     "x": 284,
+     "y": 780,
+     "text": "No sale of acid",
+     "fontSize": 48,
+     "strokeColor": "#ff8787",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "comp",
+     "x": 1060,
+     "y": 300,
+     "width": 720,
+     "height": 620,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "compi",
+     "icon": "fluent-emoji-flat:money-bag",
+     "x": 1300,
+     "y": 350,
+     "width": 240,
+     "height": 240,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "compt",
+     "x": 1226,
+     "y": 620,
+     "text": "Compensation",
+     "fontSize": 54,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "amt",
+     "x": 1269,
+     "y": 710,
+     "text": "₹3 lakh",
+     "fontSize": 72,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "floor",
+     "x": 1180,
+     "y": 820,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       480,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 4,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "floort",
+     "x": 1235,
+     "y": 840,
+     "text": "Minimum amount",
+     "fontSize": 44,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 KHAP INTERFERENCE",
+   "heading": "Shakti Vahini versus Union of India",
+   "say": [
+    "The next case is Shakti Vahini versus Union of India, from 2018.",
+    "It concerns marriages between adults who both consent.",
+    "Sometimes a Khap interferes in such a marriage.",
+    "This case holds that such interference is illegal."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "court",
+     "icon": "fluent-emoji-flat:classical-building",
+     "x": 160,
+     "y": 290,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "yr",
+     "x": 188,
+     "y": 510,
+     "text": "2018",
+     "fontSize": 60,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "w",
+     "icon": "fluent-emoji-flat:woman",
+     "x": 1270,
+     "y": 330,
+     "width": 200,
+     "height": 200,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "m",
+     "icon": "fluent-emoji-flat:man",
+     "x": 1530,
+     "y": 330,
+     "width": 200,
+     "height": 200,
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "couple",
+     "x": 1180,
+     "y": 580,
+     "width": 640,
+     "height": 240,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Consenting adults",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "mar",
+     "x": 1298,
+     "y": 870,
+     "text": "Their marriage",
+     "fontSize": 48,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "khap",
+     "x": 120,
+     "y": 620,
+     "width": 380,
+     "height": 180,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Khap",
+      "fontSize": 60,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "int",
+     "x": 510,
+     "y": 705,
+     "width": 660,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       660,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "start": {
+      "id": "khap"
+     },
+     "end": {
+      "id": "couple"
+     },
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "intt",
+     "x": 682,
+     "y": 560,
+     "text": "Interference",
+     "fontSize": 44,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "x1",
+     "x": 780,
+     "y": 645,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       120,
+       120
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 8,
+     "step": 3
+    },
+    {
+     "type": "line",
+     "id": "x2",
+     "x": 900,
+     "y": 645,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -120,
+       120
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 8,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "ill",
+     "x": 689,
+     "y": 820,
+     "text": "Illegal",
+     "fontSize": 72,
+     "strokeColor": "#ff8787",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 CONSTITUTION",
+   "heading": "Honour killings and the Constitution",
+   "say": [
+    "Honour killings also have a constitutional angle.",
+    "They violate Article 14 and Article 15.",
+    "They violate Article 19 and Article 21 as well."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "hk",
+     "x": 110,
+     "y": 520,
+     "width": 420,
+     "height": 240,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Honour killings",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "roof",
+     "x": 700,
+     "y": 430,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       550,
+       -160
+      ],
+      [
+       1100,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 4,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "base",
+     "x": 700,
+     "y": 840,
+     "width": 1100,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Constitution of India",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "vio",
+     "x": 219,
+     "y": 800,
+     "text": "Violate",
+     "fontSize": 48,
+     "strokeColor": "#ff8787",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "hit",
+     "x": 540,
+     "y": 700,
+     "width": 150,
+     "height": 190,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       150,
+       190
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 3,
+     "start": {
+      "id": "hk"
+     },
+     "end": {
+      "id": "base"
+     },
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "p14",
+     "x": 730,
+     "y": 460,
+     "width": 220,
+     "height": 360,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Art. 14",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "p15",
+     "x": 1010,
+     "y": 460,
+     "width": 220,
+     "height": 360,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Art. 15",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "p19",
+     "x": 1290,
+     "y": 460,
+     "width": 220,
+     "height": 360,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Art. 19",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "p21",
+     "x": 1570,
+     "y": 460,
+     "width": 220,
+     "height": 360,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Art. 21",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "SAFE AND FREE",
+   "subtitle": "Two cases and four Articles",
+   "say": [
+    "Keep Laxmi with acid sale, and Shakti Vahini with Khap interference.",
+    "For honour killings, recall Articles 14, 15, 19 and 21.",
+    "Behind these rules is a simple hope, that people can live safely and choose freely."
+   ]
+  }
+ ]
+}
