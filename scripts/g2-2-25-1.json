@@ -1,0 +1,2813 @@
+{
+ "id": "g2-2-25-1",
+ "topic": "Public Policy – Meaning, Types, Policy Cycle (formulation, Implementation, Evaluation), Policy Instruments",
+ "title": "Policy Cycle – Formulation, Implementation, Monitoring, Evaluation",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Public Policy",
+   "title": "THE POLICY CYCLE",
+   "subtitle": "From a problem to a checked result",
+   "highlight": [],
+   "say": [
+    "A government announces a new programme, but what happens before and after?",
+    "Let us follow the full journey of a public policy."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 THE CYCLE",
+   "heading": "A cycle with six stages",
+   "say": [
+    "A policy moves through a cycle of stages.",
+    "First comes agenda setting, and then formulation.",
+    "Next are adoption and implementation.",
+    "Then monitoring and evaluation, followed by termination or revision.",
+    "The lessons then return to the start, so the circle keeps turning."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "i1",
+     "icon": "fluent-emoji-flat:gear",
+     "x": 870,
+     "y": 510,
+     "width": 180,
+     "height": 180,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "t0",
+     "x": 775,
+     "y": 720,
+     "text": "Policy cycle",
+     "fontSize": 56,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "s1",
+     "x": 760,
+     "y": 260,
+     "width": 400,
+     "height": 130,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "1 Agenda",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "s2",
+     "x": 1360,
+     "y": 420,
+     "width": 420,
+     "height": 130,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "2 Formulation",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 1165,
+     "y": 335,
+     "width": 315,
+     "height": 80,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       315,
+       80
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "s1"
+     },
+     "end": {
+      "id": "s2"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "s3",
+     "x": 1360,
+     "y": 710,
+     "width": 420,
+     "height": 130,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "3 Adoption",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "s4",
+     "x": 710,
+     "y": 870,
+     "width": 500,
+     "height": 130,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "4 Implementation",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1570,
+     "y": 555,
+     "width": 0,
+     "height": 150,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       150
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "s2"
+     },
+     "end": {
+      "id": "s3"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a3",
+     "x": 1460,
+     "y": 840,
+     "width": 245,
+     "height": 80,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -245,
+       80
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "s3"
+     },
+     "end": {
+      "id": "s4"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "s5",
+     "x": 140,
+     "y": 710,
+     "width": 420,
+     "height": 130,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "5 Evaluation",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "s6",
+     "x": 140,
+     "y": 420,
+     "width": 420,
+     "height": 130,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "6 Revision",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a4",
+     "x": 705,
+     "y": 920,
+     "width": 245,
+     "height": 80,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -245,
+       -80
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "s4"
+     },
+     "end": {
+      "id": "s5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a5",
+     "x": 350,
+     "y": 705,
+     "width": 0,
+     "height": 150,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -150
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "s5"
+     },
+     "end": {
+      "id": "s6"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a6",
+     "x": 440,
+     "y": 415,
+     "width": 315,
+     "height": 80,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       315,
+       -80
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 4,
+     "start": {
+      "id": "s6"
+     },
+     "end": {
+      "id": "s1"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 THE CYCLE",
+   "heading": "Agenda setting",
+   "say": [
+    "The first stage begins when a problem is identified.",
+    "The media can push the problem forward.",
+    "Advocacy groups can push it too.",
+    "Experts also press for attention.",
+    "This is how an issue reaches the agenda."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "p",
+     "x": 720,
+     "y": 520,
+     "width": 480,
+     "height": 190,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Problem identified",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "pt",
+     "x": 852,
+     "y": 400,
+     "text": "Stage 1",
+     "fontSize": 56,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "m",
+     "icon": "fluent-emoji-flat:newspaper",
+     "x": 150,
+     "y": 300,
+     "width": 200,
+     "height": 200,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "mt",
+     "x": 184,
+     "y": 520,
+     "text": "Media",
+     "fontSize": 48,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 390,
+     "y": 420,
+     "width": 320,
+     "height": 140,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       320,
+       140
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "end": {
+      "id": "p"
+     }
+    },
+    {
+     "type": "image",
+     "id": "d",
+     "icon": "fluent-emoji-flat:megaphone",
+     "x": 150,
+     "y": 740,
+     "width": 200,
+     "height": 200,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "dt",
+     "x": 144,
+     "y": 960,
+     "text": "Advocacy",
+     "fontSize": 48,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 390,
+     "y": 820,
+     "width": 320,
+     "height": 140,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       320,
+       -140
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "end": {
+      "id": "p"
+     }
+    },
+    {
+     "type": "image",
+     "id": "x",
+     "icon": "fluent-emoji-flat:magnifying-glass-tilted-left",
+     "x": 1570,
+     "y": 300,
+     "width": 200,
+     "height": 200,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "xt",
+     "x": 1578,
+     "y": 520,
+     "text": "Experts",
+     "fontSize": 48,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    },
+    {
+     "type": "arrow",
+     "id": "a3",
+     "x": 1530,
+     "y": 420,
+     "width": 320,
+     "height": 140,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -320,
+       140
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3,
+     "end": {
+      "id": "p"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "ag",
+     "x": 1330,
+     "y": 780,
+     "width": 450,
+     "height": 150,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 4,
+     "label": {
+      "text": "Policy agenda",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a4",
+     "x": 1100,
+     "y": 715,
+     "width": 225,
+     "height": 105,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       225,
+       105
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 4,
+     "start": {
+      "id": "p"
+     },
+     "end": {
+      "id": "ag"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 THE CYCLE",
+   "heading": "Formulation: preparing the policy",
+   "say": [
+    "The second stage is formulation, where the policy is prepared.",
+    "It starts with research.",
+    "Stakeholders, the people concerned, are consulted.",
+    "A cost-benefit analysis weighs what we spend against what we gain.",
+    "An impact assessment studies the likely effects."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "f",
+     "x": 660,
+     "y": 270,
+     "width": 600,
+     "height": 130,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "2 Formulation",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "r",
+     "x": 100,
+     "y": 560,
+     "width": 370,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Research",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 700,
+     "y": 405,
+     "width": 415,
+     "height": 150,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -415,
+       150
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "f"
+     },
+     "end": {
+      "id": "r"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i1",
+     "icon": "fluent-emoji-flat:magnifying-glass-tilted-right",
+     "x": 205,
+     "y": 800,
+     "width": 160,
+     "height": 160,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "c",
+     "x": 540,
+     "y": 560,
+     "width": 390,
+     "height": 150,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Consultation",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "ct",
+     "x": 567,
+     "y": 740,
+     "text": "with stakeholders",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 860,
+     "y": 405,
+     "width": 125,
+     "height": 150,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -125,
+       150
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "f"
+     },
+     "end": {
+      "id": "c"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i2",
+     "icon": "fluent-emoji-flat:speech-balloon",
+     "x": 655,
+     "y": 800,
+     "width": 160,
+     "height": 160,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "cb",
+     "x": 1000,
+     "y": 560,
+     "width": 390,
+     "height": 150,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "Cost-benefit",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "cbt",
+     "x": 1116,
+     "y": 740,
+     "text": "analysis",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    },
+    {
+     "type": "arrow",
+     "id": "a3",
+     "x": 1060,
+     "y": 405,
+     "width": 135,
+     "height": 150,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       135,
+       150
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "f"
+     },
+     "end": {
+      "id": "cb"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i3",
+     "icon": "fluent-emoji-flat:balance-scale",
+     "x": 1115,
+     "y": 800,
+     "width": 160,
+     "height": 160,
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "im",
+     "x": 1460,
+     "y": 560,
+     "width": 370,
+     "height": 150,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 4,
+     "label": {
+      "text": "Impact",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "imt",
+     "x": 1546,
+     "y": 740,
+     "text": "assessment",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 4
+    },
+    {
+     "type": "arrow",
+     "id": "a4",
+     "x": 1220,
+     "y": 405,
+     "width": 425,
+     "height": 150,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       425,
+       150
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 4,
+     "start": {
+      "id": "f"
+     },
+     "end": {
+      "id": "im"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i4",
+     "icon": "fluent-emoji-flat:clipboard",
+     "x": 1565,
+     "y": 800,
+     "width": 160,
+     "height": 160,
+     "step": 4
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 THE CYCLE",
+   "heading": "Adoption: making the choice",
+   "say": [
+    "The third stage is adoption.",
+    "Here, one course of action is formally chosen.",
+    "Policy making is the major function of the Cabinet.",
+    "This is true for the Centre and for the States."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "o",
+     "x": 100,
+     "y": 330,
+     "width": 420,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Option A",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "o2",
+     "x": 100,
+     "y": 560,
+     "width": 420,
+     "height": 120,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Option B",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "o3",
+     "x": 100,
+     "y": 790,
+     "width": 420,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Option C",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "ch",
+     "x": 800,
+     "y": 530,
+     "width": 460,
+     "height": 180,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Chosen course",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 525,
+     "y": 620,
+     "width": 270,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       270,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "o2"
+     },
+     "end": {
+      "id": "ch"
+     }
+    },
+    {
+     "type": "image",
+     "id": "b",
+     "icon": "fluent-emoji-flat:classical-building",
+     "x": 1500,
+     "y": 300,
+     "width": 240,
+     "height": 240,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "bt",
+     "x": 1504,
+     "y": 560,
+     "text": "Cabinet",
+     "fontSize": 60,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1480,
+     "y": 450,
+     "width": 300,
+     "height": 75,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -300,
+       75
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "end": {
+      "id": "ch"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "ce",
+     "x": 1340,
+     "y": 720,
+     "width": 210,
+     "height": 120,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "Centre",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "st",
+     "x": 1610,
+     "y": 720,
+     "width": 210,
+     "height": 120,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "States",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "l1",
+     "x": 1620,
+     "y": 645,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -175,
+       70
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "line",
+     "id": "l2",
+     "x": 1620,
+     "y": 645,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       95,
+       70
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "mf",
+     "x": 644,
+     "y": 900,
+     "text": "Policy making: a major Cabinet function",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 ACT AND CHECK",
+   "heading": "Implementation: putting it to work",
+   "say": [
+    "The fourth stage is implementation, when the decision is put to work.",
+    "It needs careful planning.",
+    "It needs resources.",
+    "It needs coordination.",
+    "Communication and transparency run through this and every other stage."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "g",
+     "x": 80,
+     "y": 500,
+     "width": 330,
+     "height": 200,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Decision",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "p",
+     "x": 540,
+     "y": 500,
+     "width": 330,
+     "height": 200,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Planning",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 415,
+     "y": 600,
+     "width": 120,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       120,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "g"
+     },
+     "end": {
+      "id": "p"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i1",
+     "icon": "fluent-emoji-flat:spiral-calendar",
+     "x": 620,
+     "y": 280,
+     "width": 170,
+     "height": 170,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "r",
+     "x": 1000,
+     "y": 500,
+     "width": 330,
+     "height": 200,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Resources",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 875,
+     "y": 600,
+     "width": 120,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       120,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "p"
+     },
+     "end": {
+      "id": "r"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i2",
+     "icon": "fluent-emoji-flat:money-bag",
+     "x": 1080,
+     "y": 280,
+     "width": 170,
+     "height": 170,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "c",
+     "x": 1460,
+     "y": 500,
+     "width": 370,
+     "height": 200,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "Coordination",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a3",
+     "x": 1335,
+     "y": 600,
+     "width": 120,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       120,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "r"
+     },
+     "end": {
+      "id": "c"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i3",
+     "icon": "fluent-emoji-flat:gear",
+     "x": 1560,
+     "y": 280,
+     "width": 170,
+     "height": 170,
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "com",
+     "x": 80,
+     "y": 850,
+     "width": 1750,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 4,
+     "label": {
+      "text": "Communication and transparency run through every stage",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "u1",
+     "x": 245,
+     "y": 710,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       130
+      ]
+     ],
+     "strokeColor": "#a5d8ff",
+     "strokeWidth": 3,
+     "step": 4
+    },
+    {
+     "type": "line",
+     "id": "u2",
+     "x": 705,
+     "y": 710,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       130
+      ]
+     ],
+     "strokeColor": "#a5d8ff",
+     "strokeWidth": 3,
+     "step": 4
+    },
+    {
+     "type": "line",
+     "id": "u3",
+     "x": 1165,
+     "y": 710,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       130
+      ]
+     ],
+     "strokeColor": "#a5d8ff",
+     "strokeWidth": 3,
+     "step": 4
+    },
+    {
+     "type": "line",
+     "id": "u4",
+     "x": 1645,
+     "y": 710,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       130
+      ]
+     ],
+     "strokeColor": "#a5d8ff",
+     "strokeWidth": 3,
+     "step": 4
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 ACT AND CHECK",
+   "heading": "Monitoring while the work runs",
+   "say": [
+    "The fifth stage is monitoring and evaluation.",
+    "Monitoring means keeping a careful watch on a programme while it runs.",
+    "It follows the specific events or activities that form its main components.",
+    "Data then test whether the goals are being met.",
+    "The findings come back as feedback."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "run",
+     "x": 100,
+     "y": 440,
+     "width": 1180,
+     "height": 110,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Programme in progress",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "ey",
+     "icon": "fluent-emoji-flat:eyes",
+     "x": 140,
+     "y": 270,
+     "width": 150,
+     "height": 150,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "mo",
+     "x": 320,
+     "y": 320,
+     "text": "Monitoring: watch while it runs",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "e1",
+     "x": 150,
+     "y": 620,
+     "width": 240,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Activity",
+      "fontSize": 32,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "e2",
+     "x": 540,
+     "y": 620,
+     "width": 240,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Event",
+      "fontSize": 32,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "e3",
+     "x": 930,
+     "y": 620,
+     "width": 240,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Activity",
+      "fontSize": 32,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "l1",
+     "x": 270,
+     "y": 555,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       60
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "l2",
+     "x": 660,
+     "y": 555,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       60
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "l3",
+     "x": 1050,
+     "y": 555,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       60
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "ch",
+     "icon": "fluent-emoji-flat:bar-chart",
+     "x": 1500,
+     "y": 270,
+     "width": 200,
+     "height": 200,
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "go",
+     "x": 1370,
+     "y": 540,
+     "width": 460,
+     "height": 150,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "Goals met?",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 1600,
+     "y": 480,
+     "width": 0,
+     "height": 55,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       55
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3,
+     "end": {
+      "id": "go"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "fb",
+     "x": 1370,
+     "y": 850,
+     "width": 460,
+     "height": 130,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 4,
+     "label": {
+      "text": "Feedback",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1600,
+     "y": 695,
+     "width": 0,
+     "height": 150,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       150
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 4,
+     "start": {
+      "id": "go"
+     },
+     "end": {
+      "id": "fb"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a3",
+     "x": 1365,
+     "y": 915,
+     "width": 705,
+     "height": 175,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -705,
+       -175
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 4,
+     "start": {
+      "id": "fb"
+     },
+     "end": {
+      "id": "e2"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 ACT AND CHECK",
+   "heading": "Two kinds of evaluation",
+   "say": [
+    "Evaluation can happen at two different times.",
+    "Formative evaluation is internal.",
+    "It judges a programme's worth while its activities are still forming.",
+    "Summative evaluation comes at the end and judges the outcomes."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "road",
+     "x": 100,
+     "y": 640,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1720,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 6,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "st",
+     "x": 100,
+     "y": 590,
+     "width": 100,
+     "height": 100,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "en",
+     "x": 1720,
+     "y": 590,
+     "width": 100,
+     "height": 100,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "s0",
+     "x": 110,
+     "y": 720,
+     "text": "Start",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "s9",
+     "x": 1730,
+     "y": 720,
+     "text": "End",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "f",
+     "x": 330,
+     "y": 330,
+     "width": 640,
+     "height": 160,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Formative evaluation",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "l1",
+     "x": 650,
+     "y": 495,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       140
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "fi",
+     "x": 553,
+     "y": 270,
+     "text": "Internal",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "fw",
+     "x": 452,
+     "y": 710,
+     "text": "Judges worth while",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "fw2",
+     "x": 408,
+     "y": 765,
+     "text": "activities are forming",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "i1",
+     "icon": "fluent-emoji-flat:magnifying-glass-tilted-left",
+     "x": 570,
+     "y": 850,
+     "width": 160,
+     "height": 160,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "s",
+     "x": 1150,
+     "y": 330,
+     "width": 640,
+     "height": 160,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "Summative evaluation",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "l2",
+     "x": 1720,
+     "y": 495,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       40,
+       90
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "sw",
+     "x": 1349,
+     "y": 710,
+     "text": "At the end,",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "sw2",
+     "x": 1349,
+     "y": 765,
+     "text": "on outcomes",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    },
+    {
+     "type": "image",
+     "id": "i2",
+     "icon": "fluent-emoji-flat:bar-chart",
+     "x": 1390,
+     "y": 850,
+     "width": 160,
+     "height": 160,
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 ACT AND CHECK",
+   "heading": "Termination or revision",
+   "say": [
+    "The sixth stage is termination or revision.",
+    "A failing policy is either ended or changed.",
+    "The government also learns from this experience.",
+    "This policy learning goes back to agenda setting."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "bad",
+     "x": 100,
+     "y": 450,
+     "width": 460,
+     "height": 160,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Failing policy",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "end",
+     "x": 800,
+     "y": 280,
+     "width": 420,
+     "height": 130,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Ended",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "chg",
+     "x": 800,
+     "y": 640,
+     "width": 420,
+     "height": 130,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Changed",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 565,
+     "y": 490,
+     "width": 230,
+     "height": 140,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       230,
+       -140
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "bad"
+     },
+     "end": {
+      "id": "end"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 565,
+     "y": 570,
+     "width": 230,
+     "height": 130,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       230,
+       130
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "bad"
+     },
+     "end": {
+      "id": "chg"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i1",
+     "icon": "fluent-emoji-flat:open-book",
+     "x": 1530,
+     "y": 290,
+     "width": 200,
+     "height": 200,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "lt",
+     "x": 1448,
+     "y": 510,
+     "text": "Policy learning",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "ag",
+     "x": 1380,
+     "y": 850,
+     "width": 450,
+     "height": 140,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "Agenda setting",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a3",
+     "x": 1630,
+     "y": 590,
+     "width": 0,
+     "height": 255,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       255
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3,
+     "end": {
+      "id": "ag"
+     }
+    },
+    {
+     "type": "text",
+     "id": "lp",
+     "x": 410,
+     "y": 900,
+     "text": "The cycle begins again",
+     "fontSize": 48,
+     "strokeColor": "#a5d8ff",
+     "step": 3
+    },
+    {
+     "type": "arrow",
+     "id": "a4",
+     "x": 1370,
+     "y": 920,
+     "width": 320,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -320,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "ag"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 TOOLS IN INDIA",
+   "heading": "DMEO and the shift to outcomes",
+   "say": [
+    "The apex monitoring and evaluation office is DMEO, under NITI Aayog.",
+    "It evaluates the Central schemes.",
+    "Andhra Pradesh uses Action Taken Reports, called ATRs.",
+    "Together, they mark a shift from announcement-based to outcome-based governance."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "n",
+     "x": 660,
+     "y": 260,
+     "width": 600,
+     "height": 120,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "NITI Aayog",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "d",
+     "x": 660,
+     "y": 500,
+     "width": 600,
+     "height": 140,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "DMEO",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 960,
+     "y": 385,
+     "width": 0,
+     "height": 110,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       110
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 0,
+     "start": {
+      "id": "n"
+     },
+     "end": {
+      "id": "d"
+     }
+    },
+    {
+     "type": "text",
+     "id": "dt",
+     "x": 594,
+     "y": 660,
+     "text": "Apex monitoring and evaluation office",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "cs",
+     "x": 100,
+     "y": 500,
+     "width": 400,
+     "height": 140,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Central schemes",
+      "fontSize": 32,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 655,
+     "y": 570,
+     "width": 150,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -150,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "d"
+     },
+     "end": {
+      "id": "cs"
+     }
+    },
+    {
+     "type": "text",
+     "id": "ev",
+     "x": 211,
+     "y": 450,
+     "text": "evaluates",
+     "fontSize": 36,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "at",
+     "x": 1420,
+     "y": 500,
+     "width": 400,
+     "height": 140,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "AP's ATRs",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i1",
+     "icon": "fluent-emoji-flat:clipboard",
+     "x": 1540,
+     "y": 290,
+     "width": 160,
+     "height": 160,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "ab",
+     "x": 150,
+     "y": 830,
+     "width": 620,
+     "height": 140,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "Announcement-based",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "ob",
+     "x": 1150,
+     "y": 830,
+     "width": 620,
+     "height": 140,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "Outcome-based",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a3",
+     "x": 775,
+     "y": 900,
+     "width": 370,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       370,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "ab"
+     },
+     "end": {
+      "id": "ob"
+     }
+    },
+    {
+     "type": "text",
+     "id": "sh",
+     "x": 802,
+     "y": 790,
+     "text": "governance shift",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 TOOLS IN INDIA",
+   "heading": "Budgets and direct transfers",
+   "say": [
+    "India began gender budgeting in 2005-06.",
+    "The Outcome Budget also dates from 2005-06.",
+    "Direct Benefit Transfer, or DBT, started from 1 January 2013.",
+    "It rests on the JAM trio of Jan Dhan, Aadhaar and Mobile."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "tl",
+     "x": 100,
+     "y": 620,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1720,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 6,
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "y1",
+     "x": 430,
+     "y": 570,
+     "width": 100,
+     "height": 100,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "yt",
+     "x": 372,
+     "y": 700,
+     "text": "2005-06",
+     "fontSize": 56,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "gb",
+     "x": 120,
+     "y": 300,
+     "width": 370,
+     "height": 140,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 0,
+     "label": {
+      "text": "Gender budgeting",
+      "fontSize": 32,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "l1",
+     "x": 310,
+     "y": 445,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       145,
+       130
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "i2",
+     "icon": "fluent-emoji-flat:bank",
+     "x": 150,
+     "y": 830,
+     "width": 170,
+     "height": 170,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "ob",
+     "x": 530,
+     "y": 300,
+     "width": 370,
+     "height": 140,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 1,
+     "label": {
+      "text": "Outcome Budget",
+      "fontSize": 32,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "l2",
+     "x": 710,
+     "y": 445,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -200,
+       135
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "y2",
+     "x": 1340,
+     "y": 570,
+     "width": 100,
+     "height": 100,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "yt2",
+     "x": 1174,
+     "y": 700,
+     "text": "1 January 2013",
+     "fontSize": 56,
+     "strokeColor": "#74c0fc",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "db",
+     "x": 1110,
+     "y": 300,
+     "width": 560,
+     "height": 140,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 2,
+     "label": {
+      "text": "Direct Benefit Transfer",
+      "fontSize": 32,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "l3",
+     "x": 1390,
+     "y": 445,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       120
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "j",
+     "x": 920,
+     "y": 860,
+     "width": 270,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "Jan Dhan",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "aa",
+     "x": 1240,
+     "y": 860,
+     "width": 270,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "Aadhaar",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "mb",
+     "x": 1560,
+     "y": 860,
+     "width": 270,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "roundness": {
+      "type": 3
+     },
+     "step": 3,
+     "label": {
+      "text": "Mobile",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "i3",
+     "icon": "fluent-emoji-flat:mobile-phone",
+     "x": 680,
+     "y": 830,
+     "width": 160,
+     "height": 160,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "jam",
+     "x": 1335,
+     "y": 790,
+     "text": "JAM",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "KEEP LEARNING",
+   "subtitle": "Plan, act, check, and improve",
+   "say": [
+    "So a policy is set, shaped, chosen, carried out, checked and revised.",
+    "Good governance does not stop at an announcement.",
+    "It asks what the result actually was."
+   ]
+  }
+ ]
+}
