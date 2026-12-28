@@ -1,0 +1,1594 @@
+{
+ "id": "g2-2-91-5",
+ "topic": "Parliamentary Committees – Pac, Estimates, Public Undertakings, DRSCs, Ad Hoc",
+ "title": "Ad Hoc Committees, JPCs and the Role of Committees",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Indian Polity",
+   "title": "AD HOC AND JOINT PANELS",
+   "subtitle": "Temporary committees that examine in detail",
+   "highlight": [],
+   "say": [
+    "In two thousand and eleven, thirty members of Parliament formed one team to examine the two G spectrum matter.",
+    "Why does Parliament hand such work to a small committee?"
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 THE ROLE",
+   "say": [
+    "Parliament has to exercise control over the administration.",
+    "But the whole House has no time for detailed scrutiny.",
+    "So it exercises this control mainly through parliamentary committees.",
+    "The committees look closely at what the full House cannot."
+   ],
+   "heading": "How Parliament controls administration",
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "parl",
+     "x": 120,
+     "y": 430,
+     "width": 470,
+     "height": 230,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Parliament",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "bld",
+     "icon": "fluent-emoji-flat:classical-building",
+     "x": 260,
+     "y": 260,
+     "width": 160,
+     "height": 160,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "adm",
+     "x": 1330,
+     "y": 430,
+     "width": 470,
+     "height": 230,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Administration",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "hg",
+     "icon": "fluent-emoji-flat:hourglass-done",
+     "x": 290,
+     "y": 700,
+     "width": 150,
+     "height": 150,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "notime",
+     "x": 150,
+     "y": 875,
+     "text": "Whole House: no time",
+     "fontSize": 40,
+     "strokeColor": "#ff8787",
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "com",
+     "x": 750,
+     "y": 410,
+     "width": 420,
+     "height": 270,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "label": {
+      "text": "Committees",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 590,
+     "y": 545,
+     "width": 160,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       160,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "parl"
+     },
+     "end": {
+      "id": "com"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1170,
+     "y": 545,
+     "width": 160,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       160,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "com"
+     },
+     "end": {
+      "id": "adm"
+     }
+    },
+    {
+     "type": "text",
+     "id": "ctl",
+     "x": 800,
+     "y": 310,
+     "text": "Main route of control",
+     "fontSize": 34,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "mag",
+     "icon": "fluent-emoji-flat:magnifying-glass-tilted-left",
+     "x": 870,
+     "y": 720,
+     "width": 170,
+     "height": 170,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "det",
+     "x": 760,
+     "y": 920,
+     "text": "Detailed scrutiny",
+     "fontSize": 44,
+     "strokeColor": "#8ce99a",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 AD HOC COMMITTEES",
+   "say": [
+    "One group is called ad hoc committees.",
+    "They are temporary, and they end once they give their report.",
+    "There are two kinds here.",
+    "The first kind is inquiry committees, and the second is advisory committees."
+   ],
+   "heading": "Two kinds of ad hoc committees",
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "top",
+     "x": 680,
+     "y": 270,
+     "width": 560,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Ad hoc committees",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "temp",
+     "x": 130,
+     "y": 300,
+     "text": "Temporary",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "t1",
+     "x": 170,
+     "y": 400,
+     "width": 330,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       330,
+       0
+      ]
+     ],
+     "strokeColor": "#ffd43b",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "rep",
+     "x": 520,
+     "y": 370,
+     "width": 70,
+     "height": 60,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "endr",
+     "x": 130,
+     "y": 450,
+     "text": "Report given, it ends",
+     "fontSize": 34,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "trunk",
+     "x": 960,
+     "y": 400,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       140
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "bar",
+     "x": 480,
+     "y": 540,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       960,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "line",
+     "id": "d1",
+     "x": 480,
+     "y": 540,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       90
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "line",
+     "id": "d2",
+     "x": 1440,
+     "y": 540,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       90
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "inq",
+     "x": 230,
+     "y": 630,
+     "width": 500,
+     "height": 180,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Inquiry",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "adv",
+     "x": 1190,
+     "y": 630,
+     "width": 500,
+     "height": 180,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Advisory",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "m1",
+     "icon": "fluent-emoji-flat:magnifying-glass-tilted-left",
+     "x": 410,
+     "y": 840,
+     "width": 140,
+     "height": 140,
+     "step": 3
+    },
+    {
+     "type": "image",
+     "id": "m2",
+     "icon": "fluent-emoji-flat:memo",
+     "x": 1370,
+     "y": 840,
+     "width": 140,
+     "height": 140,
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 AD HOC COMMITTEES",
+   "say": [
+    "Inquiry committees include one on the conduct of members during the President's address.",
+    "The Railway Convention Committee is another example.",
+    "A third example is the committee on M P L A D S."
+   ],
+   "heading": "Examples of inquiry committees",
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "head",
+     "x": 660,
+     "y": 270,
+     "width": 600,
+     "height": 120,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Inquiry committees",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "trunk",
+     "x": 960,
+     "y": 390,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       80
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "bar",
+     "x": 360,
+     "y": 470,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1200,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "d1",
+     "x": 360,
+     "y": 470,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       60
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "i1",
+     "icon": "fluent-emoji-flat:microphone",
+     "x": 280,
+     "y": 550,
+     "width": 160,
+     "height": 160,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "c1",
+     "x": 110,
+     "y": 740,
+     "width": 500,
+     "height": 200,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "President's address",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t1",
+     "x": 170,
+     "y": 960,
+     "text": "Conduct of members",
+     "fontSize": 34,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "d2",
+     "x": 960,
+     "y": 470,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       60
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "i2",
+     "icon": "fluent-emoji-flat:locomotive",
+     "x": 880,
+     "y": 550,
+     "width": 160,
+     "height": 160,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "c2",
+     "x": 710,
+     "y": 740,
+     "width": 500,
+     "height": 200,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Railway Convention",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t2",
+     "x": 850,
+     "y": 960,
+     "text": "Committee",
+     "fontSize": 34,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "d3",
+     "x": 1560,
+     "y": 470,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       60
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "i3",
+     "icon": "fluent-emoji-flat:classical-building",
+     "x": 1480,
+     "y": 550,
+     "width": 160,
+     "height": 160,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "c3",
+     "x": 1310,
+     "y": 740,
+     "width": 500,
+     "height": 200,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "MPLADS",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 AD HOC COMMITTEES",
+   "say": [
+    "Advisory committees include Select Committees and Joint Committees on Bills.",
+    "They also include the Committee on the Draft Five Year Plan."
+   ],
+   "heading": "Examples of advisory committees",
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "head",
+     "x": 660,
+     "y": 270,
+     "width": 600,
+     "height": 120,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Advisory committees",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "trunk",
+     "x": 960,
+     "y": 390,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       90
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "bar",
+     "x": 500,
+     "y": 480,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       920,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "d1",
+     "x": 500,
+     "y": 480,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       70
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "i1",
+     "icon": "fluent-emoji-flat:scroll",
+     "x": 410,
+     "y": 570,
+     "width": 180,
+     "height": 180,
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "c1",
+     "x": 210,
+     "y": 780,
+     "width": 580,
+     "height": 190,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Committees on Bills",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t1",
+     "x": 300,
+     "y": 978,
+     "text": "Select or Joint",
+     "fontSize": 30,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "d2",
+     "x": 1420,
+     "y": 480,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       70
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "i2",
+     "icon": "fluent-emoji-flat:memo",
+     "x": 1330,
+     "y": 570,
+     "width": 180,
+     "height": 180,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "c2",
+     "x": 1130,
+     "y": 780,
+     "width": 580,
+     "height": 190,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Draft Five Year Plan",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 AD HOC COMMITTEES",
+   "say": [
+    "How does a Bill reach such a committee?",
+    "It goes there by a motion adopted in the House.",
+    "A Select Committee has members from one House.",
+    "A Joint Committee has members from both Houses."
+   ],
+   "heading": "How a Bill reaches a committee",
+   "elements": [
+    {
+     "type": "image",
+     "id": "bill",
+     "icon": "fluent-emoji-flat:page-facing-up",
+     "x": 140,
+     "y": 480,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "bl",
+     "x": 200,
+     "y": 710,
+     "text": "Bill",
+     "fontSize": 48,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "mot",
+     "x": 560,
+     "y": 490,
+     "width": 420,
+     "height": 190,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Motion adopted",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "inh",
+     "x": 670,
+     "y": 710,
+     "text": "in the House",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a0",
+     "x": 370,
+     "y": 585,
+     "width": 180,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       180,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "end": {
+      "id": "mot"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "sel",
+     "x": 1290,
+     "y": 290,
+     "width": 520,
+     "height": 200,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Select Committee",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 980,
+     "y": 550,
+     "width": 300,
+     "height": 160,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       300,
+       -160
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "mot"
+     },
+     "end": {
+      "id": "sel"
+     }
+    },
+    {
+     "type": "image",
+     "id": "h1",
+     "icon": "fluent-emoji-flat:classical-building",
+     "x": 1480,
+     "y": 510,
+     "width": 120,
+     "height": 120,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "one",
+     "x": 1430,
+     "y": 645,
+     "text": "One House",
+     "fontSize": 40,
+     "strokeColor": "#74c0fc",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "joint",
+     "x": 1290,
+     "y": 720,
+     "width": 520,
+     "height": 200,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Joint Committee",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 980,
+     "y": 620,
+     "width": 300,
+     "height": 200,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       300,
+       200
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "mot"
+     },
+     "end": {
+      "id": "joint"
+     }
+    },
+    {
+     "type": "image",
+     "id": "h2",
+     "icon": "fluent-emoji-flat:classical-building",
+     "x": 1420,
+     "y": 930,
+     "width": 80,
+     "height": 80,
+     "step": 3
+    },
+    {
+     "type": "image",
+     "id": "h3",
+     "icon": "fluent-emoji-flat:classical-building",
+     "x": 1600,
+     "y": 930,
+     "width": 80,
+     "height": 80,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "both",
+     "x": 920,
+     "y": 945,
+     "text": "Both Houses",
+     "fontSize": 40,
+     "strokeColor": "#8ce99a",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 JOINT COMMITTEES",
+   "say": [
+    "A well known example is the Joint Parliamentary Committee on two G spectrum, in two thousand and eleven.",
+    "Its chairman was P C Chacko.",
+    "It had thirty members, twenty from the Lok Sabha and ten from the Rajya Sabha.",
+    "Its report went to the Speaker, Meira Kumar."
+   ],
+   "heading": "JPC on the 2G spectrum, 2011",
+   "elements": [
+    {
+     "type": "image",
+     "id": "ant",
+     "icon": "fluent-emoji-flat:satellite-antenna",
+     "x": 150,
+     "y": 270,
+     "width": 180,
+     "height": 180,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "g",
+     "x": 110,
+     "y": 480,
+     "text": "2G spectrum, 2011",
+     "fontSize": 40,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "ellipse",
+     "id": "chair",
+     "x": 610,
+     "y": 270,
+     "width": 700,
+     "height": 180,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "label": {
+      "text": "Chairman: P.C. Chacko",
+      "fontSize": 36,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "ls",
+     "x": 120,
+     "y": 620,
+     "width": 640,
+     "height": 180,
+     "strokeColor": "#8ce99a",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Lok Sabha: 20",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "rs",
+     "x": 120,
+     "y": 840,
+     "width": 640,
+     "height": 160,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Rajya Sabha: 10",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "tot",
+     "x": 900,
+     "y": 680,
+     "width": 340,
+     "height": 260,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "label": {
+      "text": "30 members",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 760,
+     "y": 710,
+     "width": 150,
+     "height": 60,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       150,
+       60
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "ls"
+     },
+     "end": {
+      "id": "tot"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 760,
+     "y": 920,
+     "width": 150,
+     "height": 60,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       150,
+       -60
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "rs"
+     },
+     "end": {
+      "id": "tot"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "spk",
+     "x": 1430,
+     "y": 690,
+     "width": 390,
+     "height": 240,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Speaker",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "a3",
+     "x": 1240,
+     "y": 810,
+     "width": 190,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       190,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "tot"
+     },
+     "end": {
+      "id": "spk"
+     }
+    },
+    {
+     "type": "image",
+     "id": "rp",
+     "icon": "fluent-emoji-flat:page-facing-up",
+     "x": 1560,
+     "y": 500,
+     "width": 140,
+     "height": 140,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "mk",
+     "x": 1500,
+     "y": 950,
+     "text": "Meira Kumar",
+     "fontSize": 40,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 JOINT COMMITTEES",
+   "say": [
+    "As of two thousand and twenty six, some Bills are before Joint Parliamentary Committees.",
+    "One is the Constitution One Hundred and Twenty Ninth Amendment Bill of two thousand and twenty four, on One Nation One Election.",
+    "Another is the F C R A Amendment Bill of two thousand and twenty six.",
+    "The third is the Viksit Bharat Shiksha Adhishthan Bill of two thousand and twenty five."
+   ],
+   "heading": "Bills before JPCs in 2026",
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "jpc",
+     "x": 690,
+     "y": 270,
+     "width": 540,
+     "height": 180,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "Before JPCs",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "trunk",
+     "x": 960,
+     "y": 450,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       70
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "bar",
+     "x": 360,
+     "y": 520,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1200,
+       0
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "d1",
+     "x": 360,
+     "y": 520,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       50
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "i1",
+     "icon": "fluent-emoji-flat:ballot-box-with-ballot",
+     "x": 280,
+     "y": 590,
+     "width": 160,
+     "height": 160,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "b1",
+     "x": 100,
+     "y": 780,
+     "width": 520,
+     "height": 160,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "129th Amendment, 2024",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t1",
+     "x": 170,
+     "y": 965,
+     "text": "One Nation One Election",
+     "fontSize": 34,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "d2",
+     "x": 960,
+     "y": 520,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       50
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "i2",
+     "icon": "fluent-emoji-flat:globe-showing-asia-australia",
+     "x": 880,
+     "y": 590,
+     "width": 160,
+     "height": 160,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "b2",
+     "x": 700,
+     "y": 780,
+     "width": 520,
+     "height": 160,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "FCRA Amendment, 2026",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "d3",
+     "x": 1560,
+     "y": 520,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       50
+      ]
+     ],
+     "strokeColor": "#e7f5ff",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "image",
+     "id": "i3",
+     "icon": "fluent-emoji-flat:graduation-cap",
+     "x": 1480,
+     "y": 590,
+     "width": 160,
+     "height": 160,
+     "step": 3
+    },
+    {
+     "type": "rectangle",
+     "id": "b3",
+     "x": 1300,
+     "y": 780,
+     "width": 520,
+     "height": 160,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Shiksha Adhishthan, 2025",
+      "fontSize": 34,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "t3",
+     "x": 1350,
+     "y": 965,
+     "text": "Viksit Bharat Bill",
+     "fontSize": 34,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "LOOK CLOSER",
+   "subtitle": "Committees do the detailed scrutiny",
+   "say": [
+    "So remember the idea behind all of this.",
+    "The whole House has limited time, but a committee can examine in detail.",
+    "Ad hoc committees do their task, report, and then end."
+   ]
+  }
+ ]
+}
