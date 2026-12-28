@@ -1,0 +1,1996 @@
+{
+ "id": "g2-5-8-0",
+ "topic": "Blockchain, Distributed Ledger, Cryptocurrency and Cbdc (e-rupee)",
+ "title": "Cryptocurrency and Bitcoin",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Science and Technology",
+   "title": "CRYPTO AND BITCOIN",
+   "subtitle": "Money without a central bank",
+   "highlight": [],
+   "say": [
+    "Can you pay someone without knowing who they are?",
+    "Cryptocurrency makes that possible, and this lesson explains how."
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 THE IDEA",
+   "heading": "What is cryptocurrency?",
+   "say": [
+    "Cryptocurrency is a way of transferring money.",
+    "These transfers are secured with encryption, also called cryptography.",
+    "They move peer to peer, directly from one person to another.",
+    "No central bank sits in the middle."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "p1",
+     "x": 130,
+     "y": 520,
+     "width": 300,
+     "height": 220,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "Sender",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "ellipse",
+     "id": "p2",
+     "x": 1490,
+     "y": 520,
+     "width": 300,
+     "height": 220,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "Receiver",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "m",
+     "icon": "fluent-emoji-flat:money-bag",
+     "x": 500,
+     "y": 540,
+     "width": 180,
+     "height": 180,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "lk",
+     "icon": "fluent-emoji-flat:locked",
+     "x": 860,
+     "y": 500,
+     "width": 200,
+     "height": 200,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "lkt",
+     "x": 740,
+     "y": 730,
+     "text": "Encryption (cryptography)",
+     "fontSize": 40,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 440,
+     "y": 630,
+     "width": 40,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       40,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 700,
+     "y": 630,
+     "width": 140,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       140,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "a3",
+     "x": 1080,
+     "y": 630,
+     "width": 390,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       390,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "pp",
+     "x": 760,
+     "y": 840,
+     "text": "Peer to peer",
+     "fontSize": 56,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "bk",
+     "icon": "fluent-emoji-flat:bank",
+     "x": 860,
+     "y": 265,
+     "width": 180,
+     "height": 180,
+     "step": 3
+    },
+    {
+     "type": "line",
+     "id": "xa",
+     "x": 850,
+     "y": 265,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       200,
+       180
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 8,
+     "step": 3
+    },
+    {
+     "type": "line",
+     "id": "xb",
+     "x": 1050,
+     "y": 265,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -200,
+       180
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 8,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "nb",
+     "x": 1100,
+     "y": 330,
+     "text": "No central bank",
+     "fontSize": 44,
+     "strokeColor": "#ff8787",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 THE IDEA",
+   "heading": "Bitcoin, the first one",
+   "say": [
+    "Bitcoin was the first cryptocurrency.",
+    "It appeared in 2009.",
+    "Its creator used a pseudonym, or pen name, Satoshi Nakamoto.",
+    "Bitcoin is decentralised, so no single authority controls it."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "coin",
+     "x": 180,
+     "y": 380,
+     "width": 400,
+     "height": 400,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "ci",
+     "icon": "fluent-emoji-flat:coin",
+     "x": 280,
+     "y": 480,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "bt",
+     "x": 260,
+     "y": 820,
+     "text": "BITCOIN",
+     "fontSize": 60,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "first",
+     "x": 250,
+     "y": 290,
+     "text": "The first one",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "tl",
+     "x": 700,
+     "y": 420,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       420,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 6,
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "dot",
+     "x": 680,
+     "y": 400,
+     "width": 40,
+     "height": 40,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#ffa94d",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "yr",
+     "x": 760,
+     "y": 290,
+     "width": 240,
+     "height": 100,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "2009",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "image",
+     "id": "who",
+     "icon": "fluent-emoji-flat:detective",
+     "x": 730,
+     "y": 540,
+     "width": 220,
+     "height": 220,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "sn",
+     "x": 660,
+     "y": 790,
+     "width": 440,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Satoshi Nakamoto",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "pen",
+     "x": 800,
+     "y": 930,
+     "text": "pen name",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "n1",
+     "x": 1450,
+     "y": 300,
+     "width": 120,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3
+    },
+    {
+     "type": "ellipse",
+     "id": "n2",
+     "x": 1680,
+     "y": 510,
+     "width": 120,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3
+    },
+    {
+     "type": "ellipse",
+     "id": "n3",
+     "x": 1590,
+     "y": 760,
+     "width": 120,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3
+    },
+    {
+     "type": "ellipse",
+     "id": "n4",
+     "x": 1300,
+     "y": 760,
+     "width": 120,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3
+    },
+    {
+     "type": "ellipse",
+     "id": "n5",
+     "x": 1220,
+     "y": 510,
+     "width": 120,
+     "height": 120,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3
+    },
+    {
+     "type": "line",
+     "id": "e1",
+     "x": 1575,
+     "y": 385,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       115,
+       135
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "line",
+     "id": "e2",
+     "x": 1725,
+     "y": 645,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -45,
+       110
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "line",
+     "id": "e3",
+     "x": 1575,
+     "y": 820,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -140,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "line",
+     "id": "e4",
+     "x": 1325,
+     "y": 750,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -35,
+       -105
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "line",
+     "id": "e5",
+     "x": 1330,
+     "y": 510,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       125,
+       -120
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "dc",
+     "x": 1345,
+     "y": 940,
+     "text": "Decentralised",
+     "fontSize": 48,
+     "strokeColor": "#8ce99a",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 HOW IT WORKS",
+   "heading": "Mining creates the coins",
+   "say": [
+    "So where do new coins come from?",
+    "They are created by a process called mining.",
+    "Mining means complex computation done by software."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "q",
+     "icon": "fluent-emoji-flat:red-question-mark",
+     "x": 180,
+     "y": 500,
+     "width": 220,
+     "height": 220,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "qt",
+     "x": 140,
+     "y": 790,
+     "text": "New coins?",
+     "fontSize": 48,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "arrow",
+     "id": "a0",
+     "x": 450,
+     "y": 610,
+     "width": 170,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       170,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "pk",
+     "icon": "fluent-emoji-flat:pick",
+     "x": 660,
+     "y": 500,
+     "width": 230,
+     "height": 230,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "mn",
+     "x": 680,
+     "y": 790,
+     "text": "MINING",
+     "fontSize": 64,
+     "strokeColor": "#ffa94d",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 930,
+     "y": 610,
+     "width": 150,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       150,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "pc",
+     "x": 1120,
+     "y": 380,
+     "width": 440,
+     "height": 380,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "image",
+     "id": "lp",
+     "icon": "fluent-emoji-flat:laptop",
+     "x": 1210,
+     "y": 400,
+     "width": 260,
+     "height": 260,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "cp",
+     "x": 1180,
+     "y": 690,
+     "text": "Complex software",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "cp2",
+     "x": 1150,
+     "y": 800,
+     "text": "Heavy computation",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "arrow",
+     "id": "a2",
+     "x": 1580,
+     "y": 570,
+     "width": 90,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       90,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "ellipse",
+     "id": "c1",
+     "x": 1690,
+     "y": 480,
+     "width": 140,
+     "height": 140,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "cc",
+     "icon": "fluent-emoji-flat:coin",
+     "x": 1715,
+     "y": 505,
+     "width": 90,
+     "height": 90,
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 HOW IT WORKS",
+   "heading": "Who can use it, who can see it",
+   "say": [
+    "Central banks do not track these coins.",
+    "Anyone with an address can send or receive them.",
+    "A payment can happen without either side knowing the other's identity."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "bk",
+     "icon": "fluent-emoji-flat:bank",
+     "x": 860,
+     "y": 270,
+     "width": 190,
+     "height": 190,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "ey",
+     "icon": "fluent-emoji-flat:eye",
+     "x": 640,
+     "y": 300,
+     "width": 150,
+     "height": 150,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "xa",
+     "x": 630,
+     "y": 290,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       170,
+       170
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 8,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "xb",
+     "x": 800,
+     "y": 290,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -170,
+       170
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 8,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "nt",
+     "x": 1100,
+     "y": 340,
+     "text": "Not tracked",
+     "fontSize": 48,
+     "strokeColor": "#ff8787",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "a",
+     "x": 180,
+     "y": 560,
+     "width": 420,
+     "height": 200,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Address A",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "rectangle",
+     "id": "b",
+     "x": 1320,
+     "y": 560,
+     "width": 420,
+     "height": 200,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Address B",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "s",
+     "x": 610,
+     "y": 630,
+     "width": 700,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       700,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "a"
+     },
+     "end": {
+      "id": "b"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "r",
+     "x": 1310,
+     "y": 700,
+     "width": 700,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -700,
+       0
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "b"
+     },
+     "end": {
+      "id": "a"
+     }
+    },
+    {
+     "type": "text",
+     "id": "sr",
+     "x": 830,
+     "y": 550,
+     "text": "Send and receive",
+     "fontSize": 36,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "m1",
+     "icon": "fluent-emoji-flat:bust-in-silhouette",
+     "x": 300,
+     "y": 800,
+     "width": 180,
+     "height": 180,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "q1",
+     "icon": "fluent-emoji-flat:red-question-mark",
+     "x": 500,
+     "y": 830,
+     "width": 120,
+     "height": 120,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "m2",
+     "icon": "fluent-emoji-flat:bust-in-silhouette",
+     "x": 1440,
+     "y": 800,
+     "width": 180,
+     "height": 180,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "q2",
+     "icon": "fluent-emoji-flat:red-question-mark",
+     "x": 1300,
+     "y": 830,
+     "width": 120,
+     "height": 120,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "id",
+     "x": 760,
+     "y": 870,
+     "text": "Identity unknown",
+     "fontSize": 48,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 HOW IT WORKS",
+   "heading": "What does the RBI say?",
+   "say": [
+    "Now look at the Reserve Bank of India.",
+    "The RBI has never recognised cryptocurrency as legal tender.",
+    "Legal tender simply means official money that must be accepted as payment."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "bk",
+     "icon": "fluent-emoji-flat:bank",
+     "x": 180,
+     "y": 400,
+     "width": 260,
+     "height": 260,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "rbi",
+     "x": 250,
+     "y": 700,
+     "text": "RBI",
+     "fontSize": 64,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "rb2",
+     "x": 130,
+     "y": 800,
+     "text": "Reserve Bank of India",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 0
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 500,
+     "y": 530,
+     "width": 230,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       230,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "c",
+     "x": 780,
+     "y": 380,
+     "width": 300,
+     "height": 300,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "ci",
+     "icon": "fluent-emoji-flat:coin",
+     "x": 840,
+     "y": 440,
+     "width": 180,
+     "height": 180,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "xa",
+     "x": 780,
+     "y": 380,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       300,
+       300
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 8,
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "xb",
+     "x": 1080,
+     "y": 380,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -300,
+       300
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 8,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "nl",
+     "x": 760,
+     "y": 740,
+     "text": "Never legal tender",
+     "fontSize": 44,
+     "strokeColor": "#ff8787",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "lt",
+     "x": 1270,
+     "y": 390,
+     "width": 540,
+     "height": 300,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "h",
+     "x": 1410,
+     "y": 420,
+     "text": "Legal tender",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "rc",
+     "icon": "fluent-emoji-flat:receipt",
+     "x": 1330,
+     "y": 510,
+     "width": 140,
+     "height": 140,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "hs",
+     "icon": "fluent-emoji-flat:handshake",
+     "x": 1560,
+     "y": 510,
+     "width": 140,
+     "height": 140,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "o",
+     "x": 1300,
+     "y": 740,
+     "text": "Official money that must",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "o2",
+     "x": 1340,
+     "y": 800,
+     "text": "be accepted as payment",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 AROUND THE WORLD",
+   "heading": "Japan and Bitcoin",
+   "say": [
+    "Japan took a different path.",
+    "It recognised Bitcoin as a legal payment method from 1 April 2017.",
+    "Japan's own fiat currency, the money issued by its government, is still the Yen."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "id": "jc",
+     "icon": "fluent-emoji-flat:japanese-castle",
+     "x": 150,
+     "y": 430,
+     "width": 300,
+     "height": 300,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "jp",
+     "x": 220,
+     "y": 780,
+     "text": "JAPAN",
+     "fontSize": 64,
+     "strokeColor": "#ffa94d",
+     "step": 0
+    },
+    {
+     "type": "arrow",
+     "id": "a1",
+     "x": 490,
+     "y": 580,
+     "width": 210,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       210,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "c",
+     "x": 740,
+     "y": 430,
+     "width": 300,
+     "height": 300,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "ci",
+     "icon": "fluent-emoji-flat:coin",
+     "x": 800,
+     "y": 490,
+     "width": 180,
+     "height": 180,
+     "step": 1
+    },
+    {
+     "type": "image",
+     "id": "ok",
+     "icon": "fluent-emoji-flat:check-mark-button",
+     "x": 1000,
+     "y": 340,
+     "width": 130,
+     "height": 130,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "lp",
+     "x": 680,
+     "y": 780,
+     "text": "Legal payment method",
+     "fontSize": 44,
+     "strokeColor": "#8ce99a",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "dt",
+     "x": 730,
+     "y": 850,
+     "text": "From 1 April 2017",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "line",
+     "id": "dv",
+     "x": 1270,
+     "y": 330,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       620
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "yn",
+     "icon": "fluent-emoji-flat:yen-banknote",
+     "x": 1420,
+     "y": 430,
+     "width": 280,
+     "height": 280,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "yy",
+     "x": 1500,
+     "y": 780,
+     "text": "YEN",
+     "fontSize": 64,
+     "strokeColor": "#ffd43b",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "fc",
+     "x": 1420,
+     "y": 880,
+     "text": "Fiat currency",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 AROUND THE WORLD",
+   "heading": "Two firsts to remember",
+   "say": [
+    "The first United Nations organisation to accept crypto donations was UNICEF.",
+    "Its Cryptocurrency Fund began in October 2019, taking ether and bitcoin.",
+    "In India, BuyUcoin launched the first wholesale cryptocurrency trading platform in 2019.",
+    "Wholesale here means bulk trades done over the counter."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "id": "l",
+     "x": 100,
+     "y": 270,
+     "width": 820,
+     "height": 720,
+     "strokeColor": "#74c0fc",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "u",
+     "x": 370,
+     "y": 300,
+     "text": "UNICEF",
+     "fontSize": 72,
+     "strokeColor": "#74c0fc",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "u2",
+     "x": 190,
+     "y": 400,
+     "text": "First UN body to take crypto",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "ch",
+     "icon": "fluent-emoji-flat:child",
+     "x": 200,
+     "y": 510,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "gf",
+     "icon": "fluent-emoji-flat:wrapped-gift",
+     "x": 640,
+     "y": 510,
+     "width": 200,
+     "height": 200,
+     "step": 0
+    },
+    {
+     "type": "arrow",
+     "id": "g",
+     "x": 620,
+     "y": 610,
+     "width": 200,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -200,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "f",
+     "x": 260,
+     "y": 760,
+     "text": "Cryptocurrency Fund",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "d",
+     "x": 340,
+     "y": 840,
+     "text": "October 2019",
+     "fontSize": 40,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "eb",
+     "x": 300,
+     "y": 910,
+     "text": "Ether and bitcoin",
+     "fontSize": 40,
+     "strokeColor": "#8ce99a",
+     "step": 1
+    },
+    {
+     "type": "rectangle",
+     "id": "r",
+     "x": 1000,
+     "y": 270,
+     "width": 820,
+     "height": 720,
+     "strokeColor": "#ffa94d",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "bu",
+     "x": 1220,
+     "y": 300,
+     "text": "BuyUcoin",
+     "fontSize": 72,
+     "strokeColor": "#ffa94d",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "b2",
+     "x": 1110,
+     "y": 400,
+     "text": "India's first wholesale platform",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "sc",
+     "icon": "fluent-emoji-flat:chart-increasing",
+     "x": 1310,
+     "y": 480,
+     "width": 200,
+     "height": 200,
+     "step": 2
+    },
+    {
+     "type": "text",
+     "id": "yr",
+     "x": 1360,
+     "y": 710,
+     "text": "In 2019",
+     "fontSize": 44,
+     "strokeColor": "#a5d8ff",
+     "step": 2
+    },
+    {
+     "type": "image",
+     "id": "k1",
+     "icon": "fluent-emoji-flat:coin",
+     "x": 1090,
+     "y": 800,
+     "width": 100,
+     "height": 100,
+     "step": 3
+    },
+    {
+     "type": "image",
+     "id": "k2",
+     "icon": "fluent-emoji-flat:coin",
+     "x": 1160,
+     "y": 800,
+     "width": 100,
+     "height": 100,
+     "step": 3
+    },
+    {
+     "type": "image",
+     "id": "k3",
+     "icon": "fluent-emoji-flat:coin",
+     "x": 1230,
+     "y": 800,
+     "width": 100,
+     "height": 100,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "bk",
+     "x": 1380,
+     "y": 800,
+     "text": "Bulk trades",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "otc",
+     "x": 1380,
+     "y": 880,
+     "text": "Over the counter",
+     "fontSize": 44,
+     "strokeColor": "#ffd43b",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 INDIA'S RULES",
+   "heading": "Status and watch",
+   "say": [
+    "Back home, crypto is not legal tender in India.",
+    "But the law still watches it.",
+    "Since March 2023, VDA providers come under the PMLA."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "c",
+     "x": 180,
+     "y": 420,
+     "width": 320,
+     "height": 320,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "ci",
+     "icon": "fluent-emoji-flat:coin",
+     "x": 250,
+     "y": 490,
+     "width": 180,
+     "height": 180,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "xa",
+     "x": 180,
+     "y": 420,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       320,
+       320
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 8,
+     "step": 0
+    },
+    {
+     "type": "line",
+     "id": "xb",
+     "x": 500,
+     "y": 420,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -320,
+       320
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 8,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "id": "nl",
+     "x": 150,
+     "y": 800,
+     "text": "Not legal tender",
+     "fontSize": 48,
+     "strokeColor": "#ff8787",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "id": "mg",
+     "icon": "fluent-emoji-flat:magnifying-glass-tilted-left",
+     "x": 720,
+     "y": 460,
+     "width": 240,
+     "height": 240,
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "w",
+     "x": 730,
+     "y": 800,
+     "text": "Still watched",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 1
+    },
+    {
+     "type": "arrow",
+     "id": "a",
+     "x": 1000,
+     "y": 580,
+     "width": 160,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       160,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "v",
+     "x": 1200,
+     "y": 300,
+     "width": 560,
+     "height": 180,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "VDA providers",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "arrow",
+     "id": "d",
+     "x": 1480,
+     "y": 500,
+     "width": 0,
+     "height": 150,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       150
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "p",
+     "x": 1200,
+     "y": 670,
+     "width": 560,
+     "height": 200,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Under PMLA",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "m",
+     "x": 1340,
+     "y": 920,
+     "text": "March 2023",
+     "fontSize": 48,
+     "strokeColor": "#8ce99a",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 INDIA'S RULES",
+   "heading": "The tax on VDA gains",
+   "say": [
+    "Gains on VDAs are taxed at 30 per cent.",
+    "This is under section 115BBH, brought in by the Finance Act 2022.",
+    "There is also a 1 per cent TDS, or tax deducted at source, under section 194S.",
+    "And losses cannot be set off."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "id": "t",
+     "x": 130,
+     "y": 330,
+     "width": 400,
+     "height": 400,
+     "strokeColor": "#ffd43b",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "30%",
+      "fontSize": 72,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "g",
+     "x": 190,
+     "y": 770,
+     "text": "Tax on VDA gains",
+     "fontSize": 40,
+     "strokeColor": "#ffd43b",
+     "step": 0
+    },
+    {
+     "type": "rectangle",
+     "id": "s1",
+     "x": 100,
+     "y": 850,
+     "width": 460,
+     "height": 140,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     }
+    },
+    {
+     "type": "text",
+     "id": "s1a",
+     "x": 190,
+     "y": 870,
+     "text": "Section 115BBH",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "id": "s1b",
+     "x": 160,
+     "y": 930,
+     "text": "Finance Act 2022",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 1
+    },
+    {
+     "type": "ellipse",
+     "id": "o",
+     "x": 760,
+     "y": 380,
+     "width": 300,
+     "height": 300,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "label": {
+      "text": "1% TDS",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "text",
+     "id": "o1",
+     "x": 730,
+     "y": 730,
+     "text": "Deducted at source",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 2
+    },
+    {
+     "type": "rectangle",
+     "id": "s2",
+     "x": 700,
+     "y": 850,
+     "width": 420,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Section 194S",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     }
+    },
+    {
+     "type": "line",
+     "id": "dv",
+     "x": 1230,
+     "y": 300,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       680
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 3
+    },
+    {
+     "type": "image",
+     "id": "dn",
+     "icon": "fluent-emoji-flat:chart-decreasing",
+     "x": 1420,
+     "y": 330,
+     "width": 240,
+     "height": 240,
+     "step": 3
+    },
+    {
+     "type": "image",
+     "id": "sc",
+     "icon": "fluent-emoji-flat:balance-scale",
+     "x": 1420,
+     "y": 620,
+     "width": 200,
+     "height": 200,
+     "step": 3
+    },
+    {
+     "type": "line",
+     "id": "xa",
+     "x": 1420,
+     "y": 620,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       200,
+       200
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 8,
+     "step": 3
+    },
+    {
+     "type": "line",
+     "id": "xb",
+     "x": 1620,
+     "y": 620,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -200,
+       200
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 8,
+     "step": 3
+    },
+    {
+     "type": "text",
+     "id": "ls",
+     "x": 1300,
+     "y": 880,
+     "text": "Losses: no set off",
+     "fontSize": 48,
+     "strokeColor": "#ff8787",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "THINK",
+   "subtitle": "Accepted is not the same as official",
+   "say": [
+    "Crypto can travel without a central bank, yet governments still set rules around it.",
+    "Remember the contrast: Japan accepts Bitcoin for payments, while in India crypto is not legal tender.",
+    "In India, gains are taxed and providers are covered by the PMLA."
+   ]
+  }
+ ]
+}
