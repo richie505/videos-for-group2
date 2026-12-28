@@ -1,0 +1,2159 @@
+{
+ "id": "g2-4-39-8",
+ "topic": "India – Soil Types, Characteristics and Distribution; Soil Erosion and Conservation",
+ "title": "Soil Formation, Profile, Water and Nutrients",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "Indian Geography",
+   "title": "SOIL FROM TOP TO ROCK",
+   "subtitle": "Formation, profile, water and nutrients",
+   "highlight": [],
+   "say": [
+    "Dig straight down into a field, and the soil changes layer by layer.",
+    "How is that soil made, and what does it hold?"
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 FORMATION",
+   "heading": "Five factors make soil",
+   "say": [
+    "Let us begin with how soil is formed.",
+    "Five factors shape it, starting with parent material and climate.",
+    "The other three are relief, organisms and time.",
+    "Soil colour is a property of soil, not a forming factor."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "x": 520,
+     "y": 540,
+     "width": 360,
+     "height": 200,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "SOIL",
+      "fontSize": 64,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "soil"
+    },
+    {
+     "type": "rectangle",
+     "x": 100,
+     "y": 300,
+     "width": 420,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Parent material",
+      "fontSize": 38,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "f1"
+    },
+    {
+     "type": "rectangle",
+     "x": 880,
+     "y": 300,
+     "width": 420,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Climate",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "f2"
+    },
+    {
+     "type": "arrow",
+     "x": 440,
+     "y": 415,
+     "width": 130,
+     "height": 140,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       130,
+       140
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "f1"
+     },
+     "end": {
+      "id": "soil"
+     },
+     "id": "s1e3"
+    },
+    {
+     "type": "arrow",
+     "x": 960,
+     "y": 415,
+     "width": 130,
+     "height": 140,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -130,
+       140
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "f2"
+     },
+     "end": {
+      "id": "soil"
+     },
+     "id": "s1e4"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:sun-behind-rain-cloud",
+     "x": 1330,
+     "y": 290,
+     "width": 130,
+     "height": 130,
+     "step": 1,
+     "id": "s1e5"
+    },
+    {
+     "type": "rectangle",
+     "x": 100,
+     "y": 860,
+     "width": 340,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Relief",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "f3"
+    },
+    {
+     "type": "rectangle",
+     "x": 530,
+     "y": 860,
+     "width": 340,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Organisms",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "f4"
+    },
+    {
+     "type": "rectangle",
+     "x": 960,
+     "y": 860,
+     "width": 340,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Time",
+      "fontSize": 40,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "f5"
+    },
+    {
+     "type": "arrow",
+     "x": 300,
+     "y": 855,
+     "width": 260,
+     "height": 150,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       260,
+       -150
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "f3"
+     },
+     "end": {
+      "id": "soil"
+     },
+     "id": "s1e9"
+    },
+    {
+     "type": "arrow",
+     "x": 700,
+     "y": 855,
+     "width": 0,
+     "height": 110,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -110
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "f4"
+     },
+     "end": {
+      "id": "soil"
+     },
+     "id": "s1e10"
+    },
+    {
+     "type": "arrow",
+     "x": 1100,
+     "y": 855,
+     "width": 260,
+     "height": 150,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -260,
+       -150
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "f5"
+     },
+     "end": {
+      "id": "soil"
+     },
+     "id": "s1e11"
+    },
+    {
+     "type": "rectangle",
+     "x": 1430,
+     "y": 560,
+     "width": 390,
+     "height": 120,
+     "strokeColor": "#ff8787",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Soil colour",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "s1e12"
+    },
+    {
+     "type": "line",
+     "x": 1450,
+     "y": 575,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       350,
+       90
+      ]
+     ],
+     "strokeColor": "#ff8787",
+     "strokeWidth": 5,
+     "step": 3,
+     "id": "s1e13"
+    },
+    {
+     "type": "text",
+     "x": 1480,
+     "y": 710,
+     "text": "A property,",
+     "fontSize": 38,
+     "strokeColor": "#a5d8ff",
+     "step": 3,
+     "id": "s1e14"
+    },
+    {
+     "type": "text",
+     "x": 1480,
+     "y": 760,
+     "text": "not a factor",
+     "fontSize": 38,
+     "strokeColor": "#ff8787",
+     "step": 3,
+     "id": "s1e15"
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "01 FORMATION",
+   "heading": "Parent rock leaves its mark",
+   "say": [
+    "The parent rock also passes its nature on to the soil.",
+    "For example, limestone gives a soil rich in calcium."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "x": 150,
+     "y": 480,
+     "width": 520,
+     "height": 330,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Parent rock",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "s2e0"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:rock",
+     "x": 345,
+     "y": 300,
+     "width": 150,
+     "height": 150,
+     "step": 0,
+     "id": "s2e1"
+    },
+    {
+     "type": "arrow",
+     "x": 720,
+     "y": 645,
+     "width": 420,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       420,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 0,
+     "id": "s2e2"
+    },
+    {
+     "type": "rectangle",
+     "x": 1200,
+     "y": 480,
+     "width": 520,
+     "height": 330,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Soil",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "s2e3"
+    },
+    {
+     "type": "text",
+     "x": 220,
+     "y": 860,
+     "text": "Limestone",
+     "fontSize": 60,
+     "strokeColor": "#ffa94d",
+     "step": 1,
+     "id": "s2e4"
+    },
+    {
+     "type": "text",
+     "x": 1220,
+     "y": 860,
+     "text": "Rich in calcium",
+     "fontSize": 60,
+     "strokeColor": "#8ce99a",
+     "step": 1,
+     "id": "s2e5"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:seedling",
+     "x": 1385,
+     "y": 300,
+     "width": 150,
+     "height": 150,
+     "step": 1,
+     "id": "s2e6"
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "02 SOIL PROFILE",
+   "heading": "The soil profile",
+   "say": [
+    "A soil profile is the vertical arrangement of horizons down to the parent rock.",
+    "A single layer is called a horizon.",
+    "At the top, the O horizon is organic litter.",
+    "Below it, the A horizon is the topsoil, which is rich in humus.",
+    "Next, the E horizon is the leached layer.",
+    "The B horizon is the subsoil, where washed down minerals collect.",
+    "The C horizon is weathered parent material.",
+    "At the bottom, the R horizon is bedrock.",
+    "The main order from the surface is O, A, B, C and R."
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "x": 500,
+     "y": 270,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -40,
+       0
+      ],
+      [
+       -40,
+       740
+      ],
+      [
+       0,
+       740
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 4,
+     "step": 0,
+     "id": "s3e0"
+    },
+    {
+     "type": "text",
+     "x": 90,
+     "y": 560,
+     "text": "Soil profile",
+     "fontSize": 48,
+     "strokeColor": "#74c0fc",
+     "step": 0,
+     "id": "s3e1"
+    },
+    {
+     "type": "text",
+     "x": 90,
+     "y": 625,
+     "text": "Top to rock",
+     "fontSize": 38,
+     "strokeColor": "#a5d8ff",
+     "step": 0,
+     "id": "s3e2"
+    },
+    {
+     "type": "arrow",
+     "x": 1790,
+     "y": 300,
+     "width": 0,
+     "height": 660,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       660
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 0,
+     "id": "s3e3"
+    },
+    {
+     "type": "text",
+     "x": 1140,
+     "y": 292,
+     "text": "One layer = horizon",
+     "fontSize": 40,
+     "strokeColor": "#ffd43b",
+     "step": 1,
+     "id": "s3e4"
+    },
+    {
+     "type": "rectangle",
+     "x": 560,
+     "y": 270,
+     "width": 520,
+     "height": 95,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "O",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "s3e5"
+    },
+    {
+     "type": "text",
+     "x": 1140,
+     "y": 345,
+     "text": "Organic litter",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 2,
+     "id": "s3e6"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:fallen-leaf",
+     "x": 140,
+     "y": 290,
+     "width": 130,
+     "height": 130,
+     "step": 2,
+     "id": "s3e7"
+    },
+    {
+     "type": "rectangle",
+     "x": 560,
+     "y": 375,
+     "width": 520,
+     "height": 115,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "A",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "s3e8"
+    },
+    {
+     "type": "text",
+     "x": 1140,
+     "y": 412,
+     "text": "Topsoil, rich in humus",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 3,
+     "id": "s3e9"
+    },
+    {
+     "type": "rectangle",
+     "x": 560,
+     "y": 500,
+     "width": 520,
+     "height": 100,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "E",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "s3e10"
+    },
+    {
+     "type": "text",
+     "x": 1140,
+     "y": 528,
+     "text": "Leached layer",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 4,
+     "id": "s3e11"
+    },
+    {
+     "type": "rectangle",
+     "x": 560,
+     "y": 610,
+     "width": 520,
+     "height": 130,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 5,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "B",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "s3e12"
+    },
+    {
+     "type": "text",
+     "x": 1140,
+     "y": 635,
+     "text": "Subsoil: minerals",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 5,
+     "id": "s3e13"
+    },
+    {
+     "type": "text",
+     "x": 1140,
+     "y": 685,
+     "text": "collect here",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 5,
+     "id": "s3e14"
+    },
+    {
+     "type": "rectangle",
+     "x": 560,
+     "y": 750,
+     "width": 520,
+     "height": 125,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#0b7285",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 6,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "C",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "s3e15"
+    },
+    {
+     "type": "text",
+     "x": 1140,
+     "y": 790,
+     "text": "Weathered parent material",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 6,
+     "id": "s3e16"
+    },
+    {
+     "type": "rectangle",
+     "x": 560,
+     "y": 885,
+     "width": 520,
+     "height": 125,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 7,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "R",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "s3e17"
+    },
+    {
+     "type": "text",
+     "x": 1140,
+     "y": 925,
+     "text": "Bedrock",
+     "fontSize": 40,
+     "strokeColor": "#f1f3f5",
+     "step": 7,
+     "id": "s3e18"
+    },
+    {
+     "type": "text",
+     "x": 90,
+     "y": 830,
+     "text": "O, A, B, C, R",
+     "fontSize": 44,
+     "strokeColor": "#ffa94d",
+     "step": 8,
+     "id": "s3e19"
+    },
+    {
+     "type": "text",
+     "x": 90,
+     "y": 900,
+     "text": "from the surface",
+     "fontSize": 36,
+     "strokeColor": "#a5d8ff",
+     "step": 8,
+     "id": "s3e20"
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 AIR AND WATER",
+   "heading": "Good soil, by volume",
+   "say": [
+    "Now let us see what fills a good soil, measured by volume.",
+    "Mineral matter makes up forty five percent.",
+    "Organic matter is only five percent.",
+    "Water takes twenty five percent.",
+    "Air takes the remaining twenty five percent."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "x": 100,
+     "y": 300,
+     "text": "A good soil = 100% by volume",
+     "fontSize": 52,
+     "strokeColor": "#ffd43b",
+     "step": 0,
+     "id": "s4e0"
+    },
+    {
+     "type": "rectangle",
+     "x": 100,
+     "y": 500,
+     "width": 1700,
+     "height": 220,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "id": "s4e1"
+    },
+    {
+     "type": "rectangle",
+     "x": 100,
+     "y": 500,
+     "width": 765,
+     "height": 220,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Mineral 45%",
+      "fontSize": 52,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "s4e2"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:rock",
+     "x": 420,
+     "y": 760,
+     "width": 140,
+     "height": 140,
+     "step": 1,
+     "id": "s4e3"
+    },
+    {
+     "type": "rectangle",
+     "x": 865,
+     "y": 500,
+     "width": 85,
+     "height": 220,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "id": "s4e4"
+    },
+    {
+     "type": "line",
+     "x": 907,
+     "y": 495,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -70
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 2,
+     "id": "s4e5"
+    },
+    {
+     "type": "text",
+     "x": 790,
+     "y": 370,
+     "text": "Organic 5%",
+     "fontSize": 44,
+     "strokeColor": "#8ce99a",
+     "step": 2,
+     "id": "s4e6"
+    },
+    {
+     "type": "rectangle",
+     "x": 950,
+     "y": 500,
+     "width": 425,
+     "height": 220,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Water 25%",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "s4e7"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:droplet",
+     "x": 1095,
+     "y": 760,
+     "width": 140,
+     "height": 140,
+     "step": 3,
+     "id": "s4e8"
+    },
+    {
+     "type": "rectangle",
+     "x": 1375,
+     "y": 500,
+     "width": 425,
+     "height": 220,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Air 25%",
+      "fontSize": 48,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "s4e9"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:leaf-fluttering-in-wind",
+     "x": 1520,
+     "y": 760,
+     "width": 140,
+     "height": 140,
+     "step": 4,
+     "id": "s4e10"
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 AIR AND WATER",
+   "heading": "Why clay holds water",
+   "say": [
+    "Which soil holds the most water?",
+    "The answer is clay.",
+    "Clay has many small pores, and these retain the water."
+   ],
+   "elements": [
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:droplet",
+     "x": 885,
+     "y": 300,
+     "width": 150,
+     "height": 150,
+     "step": 0,
+     "id": "s5e0"
+    },
+    {
+     "type": "text",
+     "x": 690,
+     "y": 470,
+     "text": "Holds most water?",
+     "fontSize": 56,
+     "strokeColor": "#ffd43b",
+     "step": 0,
+     "id": "s5e1"
+    },
+    {
+     "type": "rectangle",
+     "x": 150,
+     "y": 600,
+     "width": 660,
+     "height": 370,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "id": "s5e2"
+    },
+    {
+     "type": "text",
+     "x": 400,
+     "y": 520,
+     "text": "Clay",
+     "fontSize": 60,
+     "strokeColor": "#ffa94d",
+     "step": 1,
+     "id": "s5e3"
+    },
+    {
+     "type": "ellipse",
+     "x": 185,
+     "y": 635,
+     "width": 44,
+     "height": 44,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "id": "s5e4"
+    },
+    {
+     "type": "ellipse",
+     "x": 185,
+     "y": 721,
+     "width": 44,
+     "height": 44,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "id": "s5e5"
+    },
+    {
+     "type": "ellipse",
+     "x": 185,
+     "y": 807,
+     "width": 44,
+     "height": 44,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "id": "s5e6"
+    },
+    {
+     "type": "ellipse",
+     "x": 185,
+     "y": 893,
+     "width": 44,
+     "height": 44,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "id": "s5e7"
+    },
+    {
+     "type": "ellipse",
+     "x": 271,
+     "y": 635,
+     "width": 44,
+     "height": 44,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "id": "s5e8"
+    },
+    {
+     "type": "ellipse",
+     "x": 271,
+     "y": 721,
+     "width": 44,
+     "height": 44,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "id": "s5e9"
+    },
+    {
+     "type": "ellipse",
+     "x": 271,
+     "y": 807,
+     "width": 44,
+     "height": 44,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "id": "s5e10"
+    },
+    {
+     "type": "ellipse",
+     "x": 271,
+     "y": 893,
+     "width": 44,
+     "height": 44,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "id": "s5e11"
+    },
+    {
+     "type": "ellipse",
+     "x": 357,
+     "y": 635,
+     "width": 44,
+     "height": 44,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "id": "s5e12"
+    },
+    {
+     "type": "ellipse",
+     "x": 357,
+     "y": 721,
+     "width": 44,
+     "height": 44,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "id": "s5e13"
+    },
+    {
+     "type": "ellipse",
+     "x": 357,
+     "y": 807,
+     "width": 44,
+     "height": 44,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "id": "s5e14"
+    },
+    {
+     "type": "ellipse",
+     "x": 357,
+     "y": 893,
+     "width": 44,
+     "height": 44,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "id": "s5e15"
+    },
+    {
+     "type": "ellipse",
+     "x": 443,
+     "y": 635,
+     "width": 44,
+     "height": 44,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "id": "s5e16"
+    },
+    {
+     "type": "ellipse",
+     "x": 443,
+     "y": 721,
+     "width": 44,
+     "height": 44,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "id": "s5e17"
+    },
+    {
+     "type": "ellipse",
+     "x": 443,
+     "y": 807,
+     "width": 44,
+     "height": 44,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "id": "s5e18"
+    },
+    {
+     "type": "ellipse",
+     "x": 443,
+     "y": 893,
+     "width": 44,
+     "height": 44,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "id": "s5e19"
+    },
+    {
+     "type": "ellipse",
+     "x": 529,
+     "y": 635,
+     "width": 44,
+     "height": 44,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "id": "s5e20"
+    },
+    {
+     "type": "ellipse",
+     "x": 529,
+     "y": 721,
+     "width": 44,
+     "height": 44,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "id": "s5e21"
+    },
+    {
+     "type": "ellipse",
+     "x": 529,
+     "y": 807,
+     "width": 44,
+     "height": 44,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "id": "s5e22"
+    },
+    {
+     "type": "ellipse",
+     "x": 529,
+     "y": 893,
+     "width": 44,
+     "height": 44,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "id": "s5e23"
+    },
+    {
+     "type": "ellipse",
+     "x": 615,
+     "y": 635,
+     "width": 44,
+     "height": 44,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "id": "s5e24"
+    },
+    {
+     "type": "ellipse",
+     "x": 615,
+     "y": 721,
+     "width": 44,
+     "height": 44,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "id": "s5e25"
+    },
+    {
+     "type": "ellipse",
+     "x": 615,
+     "y": 807,
+     "width": 44,
+     "height": 44,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "id": "s5e26"
+    },
+    {
+     "type": "ellipse",
+     "x": 615,
+     "y": 893,
+     "width": 44,
+     "height": 44,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "id": "s5e27"
+    },
+    {
+     "type": "ellipse",
+     "x": 701,
+     "y": 635,
+     "width": 44,
+     "height": 44,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "id": "s5e28"
+    },
+    {
+     "type": "ellipse",
+     "x": 701,
+     "y": 721,
+     "width": 44,
+     "height": 44,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "id": "s5e29"
+    },
+    {
+     "type": "ellipse",
+     "x": 701,
+     "y": 807,
+     "width": 44,
+     "height": 44,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "id": "s5e30"
+    },
+    {
+     "type": "ellipse",
+     "x": 701,
+     "y": 893,
+     "width": 44,
+     "height": 44,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "id": "s5e31"
+    },
+    {
+     "type": "arrow",
+     "x": 860,
+     "y": 785,
+     "width": 200,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       200,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "id": "s5e32"
+    },
+    {
+     "type": "text",
+     "x": 1110,
+     "y": 700,
+     "text": "Many small pores",
+     "fontSize": 56,
+     "strokeColor": "#74c0fc",
+     "step": 2,
+     "id": "s5e33"
+    },
+    {
+     "type": "text",
+     "x": 1110,
+     "y": 800,
+     "text": "Water is retained",
+     "fontSize": 48,
+     "strokeColor": "#8ce99a",
+     "step": 2,
+     "id": "s5e34"
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "03 AIR AND WATER",
+   "heading": "How water moves",
+   "say": [
+    "Four terms describe water in soil.",
+    "Infiltration is the entry of water at the surface.",
+    "Percolation is its movement down through the soil column.",
+    "Permeability is the ease with which water moves.",
+    "Saturated flow happens when all the soil pores are filled with water."
+   ],
+   "elements": [
+    {
+     "type": "rectangle",
+     "x": 120,
+     "y": 450,
+     "width": 640,
+     "height": 560,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1b3a5c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "roundness": {
+      "type": 3
+     },
+     "id": "s6e0"
+    },
+    {
+     "type": "line",
+     "x": 120,
+     "y": 450,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       640,
+       0
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 6,
+     "step": 0,
+     "id": "s6e1"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:sun-behind-rain-cloud",
+     "x": 370,
+     "y": 260,
+     "width": 140,
+     "height": 140,
+     "step": 0,
+     "id": "s6e2"
+    },
+    {
+     "type": "arrow",
+     "x": 250,
+     "y": 330,
+     "width": 0,
+     "height": 160,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       160
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "id": "s6e3"
+    },
+    {
+     "type": "text",
+     "x": 860,
+     "y": 420,
+     "text": "Infiltration",
+     "fontSize": 48,
+     "strokeColor": "#ffa94d",
+     "step": 1,
+     "id": "s6e4"
+    },
+    {
+     "type": "text",
+     "x": 860,
+     "y": 480,
+     "text": "Water enters at the surface",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 1,
+     "id": "s6e5"
+    },
+    {
+     "type": "arrow",
+     "x": 440,
+     "y": 500,
+     "width": 0,
+     "height": 300,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       300
+      ]
+     ],
+     "strokeColor": "#74c0fc",
+     "strokeWidth": 3,
+     "step": 2,
+     "id": "s6e6"
+    },
+    {
+     "type": "text",
+     "x": 860,
+     "y": 570,
+     "text": "Percolation",
+     "fontSize": 48,
+     "strokeColor": "#74c0fc",
+     "step": 2,
+     "id": "s6e7"
+    },
+    {
+     "type": "text",
+     "x": 860,
+     "y": 630,
+     "text": "Moves down the soil column",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 2,
+     "id": "s6e8"
+    },
+    {
+     "type": "arrow",
+     "x": 620,
+     "y": 500,
+     "width": 0,
+     "height": 200,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       200
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 3,
+     "id": "s6e9"
+    },
+    {
+     "type": "arrow",
+     "x": 660,
+     "y": 500,
+     "width": 0,
+     "height": 200,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       200
+      ]
+     ],
+     "strokeColor": "#8ce99a",
+     "strokeWidth": 3,
+     "step": 3,
+     "id": "s6e10"
+    },
+    {
+     "type": "text",
+     "x": 860,
+     "y": 720,
+     "text": "Permeability",
+     "fontSize": 48,
+     "strokeColor": "#8ce99a",
+     "step": 3,
+     "id": "s6e11"
+    },
+    {
+     "type": "text",
+     "x": 860,
+     "y": 780,
+     "text": "How easily water moves",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 3,
+     "id": "s6e12"
+    },
+    {
+     "type": "rectangle",
+     "x": 135,
+     "y": 840,
+     "width": 610,
+     "height": 155,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "All pores full",
+      "fontSize": 44,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "s6e13"
+    },
+    {
+     "type": "text",
+     "x": 860,
+     "y": 870,
+     "text": "Saturated flow",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 4,
+     "id": "s6e14"
+    },
+    {
+     "type": "text",
+     "x": 860,
+     "y": 930,
+     "text": "All soil pores filled with water",
+     "fontSize": 36,
+     "strokeColor": "#f1f3f5",
+     "step": 4,
+     "id": "s6e15"
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 NUTRIENTS",
+   "heading": "Where nutrients come from",
+   "say": [
+    "Soil also supplies nutrients, each with a main source.",
+    "Nitrogen comes mainly from organic matter.",
+    "The main source of iron is pyrites.",
+    "Calcium comes mainly from gypsum.",
+    "Boron comes mainly from tourmaline."
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "x": 150,
+     "y": 270,
+     "text": "Source in soil",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 0,
+     "id": "s7e0"
+    },
+    {
+     "type": "text",
+     "x": 1010,
+     "y": 270,
+     "text": "Nutrient",
+     "fontSize": 48,
+     "strokeColor": "#ffd43b",
+     "step": 0,
+     "id": "s7e1"
+    },
+    {
+     "type": "rectangle",
+     "x": 150,
+     "y": 380,
+     "width": 500,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Organic matter",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "src0"
+    },
+    {
+     "type": "rectangle",
+     "x": 1010,
+     "y": 380,
+     "width": 400,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#2b8a3e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Nitrogen",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "nut0"
+    },
+    {
+     "type": "arrow",
+     "x": 660,
+     "y": 435,
+     "width": 340,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       340,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "start": {
+      "id": "src0"
+     },
+     "end": {
+      "id": "nut0"
+     },
+     "id": "s7e4"
+    },
+    {
+     "type": "rectangle",
+     "x": 150,
+     "y": 540,
+     "width": 500,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Pyrites",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "src1"
+    },
+    {
+     "type": "rectangle",
+     "x": 1010,
+     "y": 540,
+     "width": 400,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 2,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Iron",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "nut1"
+    },
+    {
+     "type": "arrow",
+     "x": 660,
+     "y": 595,
+     "width": 340,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       340,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 2,
+     "start": {
+      "id": "src1"
+     },
+     "end": {
+      "id": "nut1"
+     },
+     "id": "s7e7"
+    },
+    {
+     "type": "rectangle",
+     "x": 150,
+     "y": 700,
+     "width": 500,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Gypsum",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "src2"
+    },
+    {
+     "type": "rectangle",
+     "x": 1010,
+     "y": 700,
+     "width": 400,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 3,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Calcium",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "nut2"
+    },
+    {
+     "type": "arrow",
+     "x": 660,
+     "y": 755,
+     "width": 340,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       340,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 3,
+     "start": {
+      "id": "src2"
+     },
+     "end": {
+      "id": "nut2"
+     },
+     "id": "s7e10"
+    },
+    {
+     "type": "rectangle",
+     "x": 150,
+     "y": 860,
+     "width": 500,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#22486e",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Tourmaline",
+      "fontSize": 42,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "src3"
+    },
+    {
+     "type": "rectangle",
+     "x": 1010,
+     "y": 860,
+     "width": 400,
+     "height": 110,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#5f3dc4",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 4,
+     "roundness": {
+      "type": 3
+     },
+     "label": {
+      "text": "Boron",
+      "fontSize": 46,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "nut3"
+    },
+    {
+     "type": "arrow",
+     "x": 660,
+     "y": 915,
+     "width": 340,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       340,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 4,
+     "start": {
+      "id": "src3"
+     },
+     "end": {
+      "id": "nut3"
+     },
+     "id": "s7e13"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:seedling",
+     "x": 1580,
+     "y": 520,
+     "width": 200,
+     "height": 200,
+     "step": 0,
+     "id": "s7e14"
+    }
+   ]
+  },
+  {
+   "kind": "draw",
+   "chapter": "04 NUTRIENTS",
+   "heading": "The biggest shortage",
+   "say": [
+    "One shortage stands out in Indian soils.",
+    "The micronutrient most often lacking is zinc."
+   ],
+   "elements": [
+    {
+     "type": "ellipse",
+     "x": 180,
+     "y": 380,
+     "width": 600,
+     "height": 460,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#c2410c",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 0,
+     "label": {
+      "text": "Indian soils",
+      "fontSize": 56,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "s8e0"
+    },
+    {
+     "type": "image",
+     "icon": "fluent-emoji-flat:herb",
+     "x": 405,
+     "y": 860,
+     "width": 140,
+     "height": 140,
+     "step": 0,
+     "id": "s8e1"
+    },
+    {
+     "type": "arrow",
+     "x": 830,
+     "y": 610,
+     "width": 260,
+     "height": 0,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       260,
+       0
+      ]
+     ],
+     "strokeColor": "#ffa94d",
+     "strokeWidth": 3,
+     "step": 1,
+     "id": "s8e2"
+    },
+    {
+     "type": "ellipse",
+     "x": 1140,
+     "y": 360,
+     "width": 620,
+     "height": 500,
+     "strokeColor": "#e7f5ff",
+     "backgroundColor": "#1864ab",
+     "fillStyle": "solid",
+     "strokeWidth": 3,
+     "roughness": 1,
+     "step": 1,
+     "label": {
+      "text": "Zinc",
+      "fontSize": 110,
+      "strokeColor": "#f1f3f5"
+     },
+     "id": "s8e3"
+    },
+    {
+     "type": "text",
+     "x": 1090,
+     "y": 900,
+     "text": "Most deficient micronutrient",
+     "fontSize": 42,
+     "strokeColor": "#ffd43b",
+     "step": 1,
+     "id": "s8e4"
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "title": "KNOW SOIL",
+   "subtitle": "Five factors, horizons, water, nutrients",
+   "say": [
+    "So soil is shaped by five factors and arranged in horizons.",
+    "It holds minerals, organic matter, water and air.",
+    "The next time you see a field, picture what lies beneath it."
+   ]
+  }
+ ]
+}
